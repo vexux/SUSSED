@@ -11,10 +11,22 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Set up Node.js 22
+      - name: Set up minimum Studio runtime
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: '22.13.0'
+
+      - name: Verify Studio on Node.js 22.13.0
+        run: |
+          npm --prefix client ci
+          npm --prefix studio test
+          npm --prefix studio run build
+
+      - name: Set up current Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'
+          check-latest: true
 
       - name: Install root dependencies
         run: npm ci
@@ -72,5 +84,5 @@ jobs:
       - name: Install Chromium for browser smoke test
         run: npx playwright install --with-deps chromium
 
-      - name: Run two-player browser smoke test
+      - name: Run two-player and Studio browser smoke tests
         run: npm run test:browser

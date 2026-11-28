@@ -1,6 +1,7 @@
 {
   "name": "sussed-studio",
   "private": true,
+  "engines": { "node": ">=22.13.0" },
   "scripts": {
     "dev": "concurrently -k -n api,studio \"npm run api\" \"npm run ui\"",
     "api": "node server/index.js",
