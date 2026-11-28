@@ -1,4 +1,5 @@
 import { promotionPanel } from "./promotion";
+import { batchWorkspace } from "./batches";
 import "./style.css";
 import { openEditor } from "./editor";
 declare const __API_ORIGIN__: string;
@@ -70,9 +71,11 @@ const nav = {
   general: "General",
   bruh: "Bruh WTF",
   incoming: "Incoming batches",
+  batches: "Batch review",
 };
 type View = keyof typeof nav;
 const icons = {
+  batches: "▤",
   overview: "▦",
   analytics: "▥",
   anime: "✦",
@@ -458,14 +461,16 @@ function render() {
     "</small></div>" +
     (g
       ? library(g)
-      : view === "incoming"
-        ? inbox()
-        : view === "analytics"
-          ? analytics()
-          : overview()) +
+      : view === "batches"
+        ? '<section id="batch-workspace"></section>'
+        : view === "incoming"
+          ? inbox()
+          : view === "analytics"
+            ? analytics()
+            : overview()) +
     "</main>";
   if (view === "incoming") $("main").append(promotionPanel());
-  $("#refresh").onclick = refresh;
+  $("#refresh").onclick = view === "batches" ? batchWorkspace($("#batch-workspace")) : refresh;
   if (g && tab === "Questions") {
     $("#search").oninput = (e) =>
       filter("search", (e.target as HTMLInputElement).value);

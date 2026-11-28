@@ -105,6 +105,8 @@ function createServer(repository = root) {
     )
       return reply(403, { error: "Local access only" });
     if (origin) res.setHeader("Access-Control-Allow-Origin", origin);
+    if (/^\/api\/import-batches(?:[/?]|$)/.test(req.url))
+      return require("./batchApi").batchApi(repository, req, res, reply);
     const draft =
       /^\/api\/drafts\/([a-f0-9]{64})(?:\/(target|candidate|metadata|validate|review|publication-preview|publish))?$/.exec(
         req.url,

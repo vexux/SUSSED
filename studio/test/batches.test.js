@@ -1,0 +1,412 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const http = require("node:http");
+const path = require("node:path");
+const { spawnSync } = require("node:child_process");
+const { DatabaseSync } = require("node:sqlite");
+const { fixture, pack } = require("./batchFixture.cjs");
+const { createServer } = require("../server/index");
+const { transaction, importFile, original, MAX_BYTES } = require("../server/batchStore");
+const { ledgers, directories, incoming } = require("../server/inventory");
+
+async function api(t) {
+  const f = fixture();
+  t.after(f.close);
+  const server = createServer(f.root);
+  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  t.after(() => new Promise(resolve => server.close(resolve)));
+  const origin = "http://127.0.0.1:" + server.address().port;
+  const base = origin + "/api/import-batches";
+  async function request(route = "", options, expected = 200) {
+    const res = await fetch(base + route, options);
+    const body = await res.json();
+    assert.equal(res.status, expected, JSON.stringify(body).slice(0, 500));
+    return body;
+  }
+  const send = (filename, bytes, game = "general", expected = 201) => request("?" +
+    new URLSearchParams({ filename, method: "upload", target: game }), { method: "POST", body: bytes,
+      headers: { origin, "Content-Type": "application/octet-stream" } }, expected);
+  const change = (url, body, expected = 200) => request(url, { method: "POST", body: JSON.stringify(body),
+    headers: { origin, "Content-Type": "application/json" } }, expected);
+  const detail = id => request("/rows/" + id);
+  const decide = (row, decision = "approved", expected = 200) => change("/rows/" + row.id + "/review",
+    { token: row.token, decision, reason: "Checked this revision.", reviewer: "Editor" }, expected);
+  const edit = (row, draft, metadata = row.metadata, expected = 200) => change("/rows/" + row.id + "/edit",
+    { token: row.token, draft, metadata }, expected);
+  return { ...f, base, origin, request, send, change, detail, decide, edit };
+}
+
+test("three 50-row uploads and a 200-row upload retain independent identity, provenance, exact bytes and progress", async t => {
+  const f = await api(t);
+  for (const [name, size] of [["one", 50], ["two", 50], ["three", 50], ["four", 200]]) {
+    const bytes = Buffer.from("\ufeff" + JSON.stringify(pack(name, size), null, 2) + "\r\n");
+    const b = await f.send(name + ".json", bytes);
+    const retry = await f.send(name + ".json", bytes, "general", 200);
+    assert.equal(retry.id, b.id);
+    assert.equal(retry.repeated, true);
+    assert.deepEqual(Buffer.from(await (await fetch(f.base + "/" + b.id + "/original")).arrayBuffer()), bytes);
+    const view = await f.request("?batch=" + b.id);
+    assert.equal(view.total, size);
+    assert.equal(view.batches.find(x => x.id === b.id).progress.unreviewed, size);
+  }
+  const queue = await f.request();
+  assert.equal(queue.total, 350);
+  assert.equal(queue.rows.length, 25);
+  const chosen = await f.detail(queue.rows[0].id);
+  const sibling = await f.detail(queue.rows[1].id);
+  await f.decide(chosen);
+  await f.edit(sibling, { ...sibling.draft, text: "Independent edit ____." });
+  const approved = await f.detail(chosen.id);
+  assert.equal(approved.status, "approved");
+  assert.equal(approved.revision, chosen.revision);
+  await f.edit(approved, { ...approved.draft, text: "New wording ____.", id: "corrected-id" });
+  const edited = await f.detail(chosen.id);
+  assert.equal(edited.pointer, chosen.pointer);
+  assert.equal(edited.batchId, chosen.batchId);
+  assert.equal(edited.status, "stale-approval");
+  assert.equal(edited.history[0].revision, chosen.revision);
+  assert.equal(edited.history[0].reviewer, "Editor");
+  assert.deepEqual(edited.history[0].snapshot.draft, chosen.draft);
+  const originalAfterEdit = await (await fetch(f.base + "/" + chosen.batchId + "/original")).text();
+  assert.deepEqual(JSON.parse(originalAfterEdit).questions[chosen.sourceIndex], chosen.draft);
+  await f.decide(approved, "approved", 409);
+  for (const status of ["deferred", "needs-changes", "rejected"]) {
+    await f.decide(await f.detail(chosen.id), status);
+    assert.equal((await f.request("?status=" + status)).total, 1);
+  }
+  const r = await f.send("one.json", JSON.stringify(pack("bulk", 1000)));
+  assert.equal((await f.request("?batch=" + r.id + "&page=40")).rows.length, 25);
+  assert.equal((await f.request()).total, 1350);
+});
+
+test("simultaneous import retries, conflicting row edits and independent sibling reviews", async t => {
+  const f = await api(t);
+  const contents = JSON.stringify(pack("parallel", 2));
+  const upload = () => fetch(f.base + "?filename=parallel.json&method=upload&target=general", {
+    method: "POST", headers: { origin: f.origin, "Content-Type": "application/octet-stream" }, body: contents,
+  });
+  const responses = await Promise.all([upload(), upload()]);
+  assert.deepEqual(responses.map(r => r.status).sort(), [200, 201]);
+  const [first, retry] = await Promise.all(responses.map(r => r.json()));
+  assert.equal(first.id, retry.id);
+  const queue = await f.request();
+  assert.equal(queue.batches.length, 1);
+  assert.equal(queue.total, 2);
+  const [a, b] = await Promise.all(queue.rows.map(row => f.detail(row.id)));
+  const submit = text => fetch(f.base + "/rows/" + a.id + "/edit", {
+    method: "POST", headers: { origin: f.origin, "Content-Type": "application/json" },
+    body: JSON.stringify({ token: a.token, draft: { ...a.draft, text }, metadata: {} }),
+  });
+  const texts = ["First edit ____.", "Second edit ____."];
+  const edits = await Promise.all(texts.map(submit));
+  assert.deepEqual(edits.map(r => r.status).sort(), [200, 409]);
+  await Promise.all(edits.map(r => r.json()));
+  const winner = await f.detail(a.id);
+  assert.equal(winner.revision, a.revision + 1);
+  assert.equal(winner.draft.text, texts[edits.findIndex(r => r.status === 200)]);
+  await Promise.all([f.decide(winner), f.decide(b)]);
+  const reviewed = await f.request("?status=approved");
+  assert.equal(reviewed.total, 2);
+  assert.equal(reviewed.batches[0].revision, 4);
+});
+
+test("incoming, published and native duplicate evidence invalidates only affected approvals", async t => {
+  const f = await api(t);
+  const first = pack("first", 2);
+  const b = await f.send("first.json", JSON.stringify(first));
+  const [a, sibling] = (await f.request()).rows;
+  await f.decide(await f.detail(a.id));
+  await f.decide(await f.detail(sibling.id));
+  const conflict = pack("second", 4);
+  conflict.questions[0].id = first.questions[0].id;
+  conflict.questions[1].id = "anime-0";
+  conflict.questions[2].text = first.questions[0].text.toUpperCase();
+  conflict.questions[3].id = conflict.questions[2].id;
+  await f.send("second.json", JSON.stringify(conflict), "anime");
+  const stale = await f.detail(a.id);
+  assert.equal(stale.status, "stale-approval");
+  assert.deepEqual(stale.duplicates.map(m => m.kind), ["id", "text"]);
+  assert.equal((await f.detail(sibling.id)).status, "approved");
+  await f.decide(stale, "approved", 409);
+  assert.equal((await f.request("?game=anime&duplicates=yes&validation=invalid")).total, 4);
+  assert.equal((await f.request("?batch=" + b.id + "&status=stale-approval")).total, 1);
+});
+
+test("external text matches require an explicit evidence-bound acknowledgement, while ID and same-batch matches block", async t => {
+  const f = await api(t);
+  const p = pack("policy", 6);
+  p.questions[0].text = "QUESTION ABOUT GENERAL 0 ____.";
+  p.questions[0].correctCompletion = "Different from the published answer";
+  p.questions[2].text = p.questions[3].text.toUpperCase();
+  p.questions[2].correctCompletion = "Different within this batch";
+  p.questions[4].id = "anime-0";
+  const before = await f.send("policy.json", JSON.stringify(p));
+  const other = pack("peer", 1);
+  other.questions[0].text = p.questions[1].text;
+  other.questions[0].correctCompletion = "Different across batches";
+  await f.send("peer.json", JSON.stringify(other));
+  const rows = (await f.request("?batch=" + before.id)).rows;
+  const approve = (r, ack, code) => f.change("/rows/" + r.id + "/review", {
+    token: r.token, decision: "approved", reviewer: "Editor", reason: "Editorial review complete.", duplicateAcknowledgement: ack,
+  }, code);
+  const ack = { acknowledged: true, reason: "Different audience and question context." };
+  for (const r of rows.slice(0, 2)) {
+    const row = await f.detail(r.id);
+    assert.equal(row.requiresDuplicateAcknowledgement, true);
+    assert.equal(row.errors.length, 0);
+    await f.decide(row, "approved", 409);
+    await approve(row, { ...ack, acknowledged: false }, 409);
+    await approve(row, { ...ack, reason: "  " }, 409);
+    await approve(row, ack, 200);
+    const recorded = await f.detail(r.id);
+    assert.equal(recorded.status, "approved");
+    assert.equal(recorded.history[0].duplicateAcknowledgement, ack.reason);
+    assert.deepEqual(recorded.history[0].snapshot.duplicates, row.duplicates);
+  }
+  for (const r of rows.slice(2, 5)) {
+    const row = await f.detail(r.id);
+    assert.ok(row.errors.some(e => e.includes("Resolve duplicate")));
+    await f.decide(row, "approved", 409);
+    await approve(row, ack, 400);
+    await f.decide(row, "deferred");
+  }
+  other.questions[0].id = "another-peer";
+  await f.send("another.json", JSON.stringify(other));
+  assert.equal((await f.detail(rows[1].id)).status, "stale-approval");
+  assert.equal((await f.detail(rows[0].id)).status, "approved");
+  const b = { formatVersion: 1, contentPackId: "bruh-policy", packType: "production", questions: [
+    { id: "new-bruh", prompt: "Where is {{player1}}?", requiredPlayers: 1, category: "friend-roasts", contentPackId: "bruh-policy" },
+  ] };
+  const imported = await f.send("bruh.json", JSON.stringify(b), "bruh");
+  const bruh = await f.detail((await f.request("?batch=" + imported.id)).rows[0].id);
+  await f.decide(bruh, "approved", 409);
+  await approve(bruh, ack, 200);
+});
+
+test("v1 migration preserves the original and review history, and flags legacy approvals needing acknowledgement", async t => {
+  const f = await api(t);
+  const p = pack("legacy", 2);
+  p.questions[1].text = "Question about general 0 ____.";
+  const bytes = JSON.stringify(p);
+  const b = await f.send("legacy.json", bytes);
+  const [clean, matched] = await Promise.all((await f.request()).rows.map(r => f.detail(r.id)));
+  await f.decide(clean);
+  const oldClean = (await f.detail(clean.id)).history[0];
+  const db = new DatabaseSync(path.join(f.root, "studio/.local/import-batches/workspace.sqlite"));
+  try {
+    db.exec("ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
+    db.prepare("INSERT INTO reviews(rowId,revision,binding,decision,reviewer,reason,at,snapshot) VALUES(?,?,?,?,?,?,?,?)")
+      .run(matched.id, matched.revision, matched.binding, "approved", "Legacy editor", "Prior decision", "2026-01-01", '{"legacy":true}');
+  } finally { db.close(); }
+  const legacy = await f.detail(matched.id);
+  assert.equal(legacy.status, "stale-approval");
+  assert.equal(legacy.history.length, 1);
+  assert.deepEqual(legacy.history[0].snapshot, { legacy: true });
+  assert.equal(legacy.history[0].reason, "Prior decision");
+  assert.equal(legacy.history[0].duplicateAcknowledgement, null);
+  const untouched = await f.detail(clean.id);
+  assert.equal(untouched.status, "approved");
+  assert.deepEqual(untouched.history[0], oldClean);
+  assert.equal(await (await fetch(f.base + "/" + b.id + "/original")).text(), bytes);
+});
+
+test("schema initialization, repeated opens, foreign keys and unsupported versions", t => {
+  const f = fixture(); t.after(f.close);
+  for (const write of [false, true, false]) transaction(f.root, write, db => {
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 2);
+    assert.equal(db.prepare("PRAGMA foreign_keys").get().foreign_keys, 1);
+    assert.throws(() => db.exec("INSERT INTO originals VALUES('absent',X'00')"), /FOREIGN KEY constraint/);
+    assert.throws(() => db.exec("INSERT INTO rows(id,batchId,sourceIndex,draft) VALUES('x','absent',0,'null')"), /FOREIGN KEY constraint/);
+    assert.throws(() => db.exec("INSERT INTO reviews(rowId,revision,binding,decision,reviewer,reason,at,snapshot) VALUES('absent',1,'x','deferred','a','b','c','{}')"), /FOREIGN KEY constraint/);
+    assert.deepEqual(db.prepare("PRAGMA foreign_key_check").all(), []);
+  });
+  const file = path.join(f.root, "studio/.local/import-batches/workspace.sqlite");
+  for (const version of [99, 0]) {
+    const setup = new DatabaseSync(file);
+    setup.exec("PRAGMA user_version=" + version); setup.close();
+    assert.throws(() => transaction(f.root, true, () => assert.fail("unexpected operation")), /workspace version|Unversioned nonempty/);
+    const check = new DatabaseSync(file);
+    assert.equal(check.prepare("PRAGMA user_version").get().user_version, version);
+    check.close();
+  }
+});
+
+test("migration refuses orphaned v1 records without rewriting or discarding them", t => {
+  const f = fixture(); t.after(f.close);
+  transaction(f.root, true, () => {});
+  const file = path.join(f.root, "studio/.local/import-batches/workspace.sqlite");
+  const prior = new DatabaseSync(file);
+  try {
+    prior.exec("PRAGMA foreign_keys=OFF; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
+    prior.exec("INSERT INTO originals VALUES('missing-batch',X'00FF')");
+  } finally { prior.close(); }
+  assert.throws(() => transaction(f.root, true, () => assert.fail("unexpected operation")), /orphan records/);
+  const check = new DatabaseSync(file);
+  try {
+    assert.equal(check.prepare("PRAGMA user_version").get().user_version, 1);
+    assert.equal(check.prepare("SELECT hex(bytes) AS bytes FROM originals").get().bytes, "00FF");
+    assert.equal(check.prepare("PRAGMA table_info(reviews)").all().some(c => c.name === "duplicateAcknowledgement"), false);
+  } finally { check.close(); }
+});
+
+test("shared context and referenced taxonomy revisions stale the affected reviews", async t => {
+  const f = await api(t);
+  const b = await f.send("facts.json", JSON.stringify(pack("facts", 2)));
+  const [r, s] = (await f.request()).rows;
+  const item = await f.detail(r.id);
+  await f.edit(item, item.draft, { topicId: "space", subtopicId: "moon" });
+  await f.decide(await f.detail(r.id)); await f.decide(await f.detail(s.id));
+  f.write(ledgers.general, { taxonomy: [{ topicId: "space", definition: "Revised definition", subtopics: ["moon"] }],
+    classificationConventions: { questionTypes: [] } });
+  assert.equal((await f.detail(r.id)).status, "stale-approval");
+  assert.equal((await f.detail(s.id)).status, "approved");
+  const batch = (await f.request()).batches[0];
+  await f.change("/" + b.id + "/context", { revision: batch.revision, target: "anime", note: "Anime review" });
+  assert.equal((await f.detail(s.id)).status, "stale-approval");
+  assert.ok((await f.detail(r.id)).errors.length);
+  await f.change("/" + b.id + "/context", { revision: batch.revision, target: "general", note: "" }, 409);
+  await f.decide(await f.detail(s.id));
+  const latest = (await f.request()).batches[0];
+  await f.change("/" + b.id + "/context", { revision: latest.revision, target: "anime", note: "Recheck license." });
+  assert.equal((await f.detail(s.id)).status, "stale-approval");
+});
+
+test("mixed validity and file-level errors retain evidence without suppressing healthy siblings", async t => {
+  const f = await api(t);
+  const p = pack("mixed", 1);
+  p.questions.push(null, { id: p.questions[0].id + "-broken" });
+  const b = await f.send("mixed.json", JSON.stringify(p), "unassigned");
+  const q = await f.request();
+  assert.equal(q.total, 3);
+  assert.equal(new Set(q.rows.map(x => x.id)).size, 3);
+  await f.change("/" + b.id + "/context", { revision: 1, target: "general", note: "" });
+  assert.equal((await f.request("?validation=valid")).total, 1);
+  assert.equal((await f.request("?validation=invalid")).total, 2);
+  await f.decide(await f.detail(q.rows[0].id));
+  for (const source of ["{", Buffer.from([255]), '{"manifestVersion":1,"entries":[]}']) {
+    const result = await f.send("problem.json", source);
+    assert.ok(result.issue);
+    assert.equal((await f.request("?batch=" + result.id)).total, 0);
+  }
+  const bruh = { formatVersion: 1, contentPackId: "party-new", packType: "production", questions: [
+    { id: "unique", prompt: "How is {{player1}}?", requiredPlayers: 1, category: "ordinary-life", contentPackId: "party-new" },
+    { id: "second", prompt: "Where is {{player1}}?", requiredPlayers: 2, category: "ordinary-life", contentPackId: "party-new" },
+  ] };
+  await f.send("party.json", JSON.stringify(bruh), "unassigned");
+  assert.equal((await f.request("?game=bruh&validation=valid")).total, 1);
+  const bad = await f.detail((await f.request("?game=bruh&validation=invalid")).rows[0].id);
+  assert.ok(bad.errors.some(e => e.includes("placeholder")));
+  assert.equal(bad.duplicates[0].kind, "text");
+});
+
+test("a process exit during import exposes no partial rows and retry recovers exact original", t => {
+  const f = fixture(); t.after(f.close);
+  transaction(f.root, true, () => {});
+  const script = [
+    "const {transaction, importFile}=require(process.argv[1]);",
+    "transaction(process.argv[2], true, db => {",
+    "db.function('interrupt', () => process.exit(73));",
+    "db.exec(\"CREATE TEMP TRIGGER interrupt_import AFTER INSERT ON rows WHEN NEW.sourceIndex=1 BEGIN SELECT interrupt(); END\");",
+    "importFile(db, Buffer.from(process.argv[3]), 'crash.json', 'upload','general'); });",
+  ].join("\n");
+  const data = JSON.stringify(pack("crash", 3));
+  const crash = spawnSync(process.execPath, ["-e", script, require.resolve("../server/batchStore"), f.root, data]);
+  assert.equal(crash.status, 73, String(crash.stderr));
+  const id = transaction(f.root, true, db => {
+    for (const table of ["originals", "rows", "batches"]) assert.equal(db.prepare("SELECT count(*) AS n FROM " + table).get().n, 0);
+    return importFile(db, Buffer.from(data), "crash.json", "upload", "general").id;
+  });
+  transaction(f.root, false, db => {
+    assert.equal(original(db, id).toString(), data);
+    assert.equal(db.prepare("SELECT count(*) AS n FROM rows WHERE batchId=?").get(id).n, 3);
+  });
+  const restarted = spawnSync(process.execPath, ["-e", [
+    "const {transaction,original}=require(process.argv[1]);",
+    "transaction(process.argv[2],false,db=>console.log(JSON.stringify({",
+    "ids:db.prepare('SELECT id FROM rows ORDER BY sourceIndex').all().map(r=>r.id),",
+    "original:original(db,process.argv[3]).toString()})));",
+  ].join("\n"), require.resolve("../server/batchStore"), f.root, id], { encoding: "utf8" });
+  assert.equal(restarted.status, 0, restarted.stderr);
+  const restored = JSON.parse(restarted.stdout);
+  const ids = transaction(f.root, false, db => db.prepare("SELECT id FROM rows ORDER BY sourceIndex").all().map(r => r.id));
+  assert.deepEqual(restored, { ids, original: data });
+});
+
+test("private workspace permissions protect fresh and existing data", t => {
+  const f = fixture(); t.after(f.close);
+  const bytes = Buffer.from(JSON.stringify(pack("private", 1)));
+  const id = transaction(f.root, true, db => importFile(db, bytes, "private.json", "upload", "general").id);
+  const dir = path.join(f.root, "studio/.local/import-batches");
+  const file = path.join(dir, "workspace.sqlite");
+  if (process.platform === "win32") {
+    const shell = path.join(process.env.SystemRoot, "System32/WindowsPowerShell/v1.0/powershell.exe");
+    for (const name of [file, dir]) {
+      const acl = action => {
+        const result = spawnSync(shell, ["-NoProfile", "-NonInteractive", "-Command", [
+          "$ErrorActionPreference='Stop'; $item=Get-Item -LiteralPath $env:BATCH_FIXTURE_PATH;",
+          "$acl=$item.GetAccessControl([Security.AccessControl.AccessControlSections]::Access);",
+          "$sid=[Security.Principal.SecurityIdentifier]::new('S-1-1-0');",
+          "$rule=[Security.AccessControl.FileSystemAccessRule]::new($sid,'Read','Allow');",
+          action, "$item.SetAccessControl($acl)",
+        ].join(" ")], { env: { ...process.env, BATCH_FIXTURE_PATH: name }, encoding: "utf8" });
+        assert.equal(result.status, 0, result.stderr);
+      };
+      acl("$acl.AddAccessRule($rule);");
+      assert.throws(() => transaction(f.root, false, () => {}), /private batch workspace/);
+      acl("$acl.RemoveAccessRuleSpecific($rule);");
+    }
+  } else {
+    const mode = name => fs.statSync(name).mode & 0o777;
+    assert.equal(mode(dir), 0o700);
+    assert.equal(mode(file), 0o600);
+    fs.chmodSync(dir, 0o775); fs.chmodSync(file, 0o664);
+    transaction(f.root, false, () => {});
+    assert.equal(mode(dir), 0o700);
+    assert.equal(mode(file), 0o600);
+  }
+  assert.deepEqual(transaction(f.root, false, db => original(db, id)), bytes);
+});
+
+test("refuses linked workspace paths and a hard-linked database", t => {
+  const f = fixture(); t.after(f.close);
+  const storage = path.join(f.root, "studio", ".local");
+  const external = path.join(f.root, "private");
+  fs.mkdirSync(external);
+  fs.symlinkSync(external, storage, process.platform === "win32" ? "junction" : "dir");
+  assert.throws(() => transaction(f.root, false, () => {}), /Unsafe batch workspace directory/);
+  assert.deepEqual(fs.readdirSync(external), []);
+  fs.unlinkSync(storage);
+  transaction(f.root, true, () => {});
+  fs.linkSync(path.join(storage, "import-batches", "workspace.sqlite"), path.join(external, "copy"));
+  assert.throws(() => transaction(f.root, false, () => {}), /Unsafe batch workspace file/);
+});
+
+test("batch endpoints enforce local origin, containment, size, exact contracts and the publication boundary", async t => {
+  const f = await api(t);
+  const protectedPaths = [ledgers.general, ledgers.anime, directories.general + "/fixture.json",
+    directories.anime + "/fixture.json", directories.bruh + "/fixture.json", incoming + "/sentinel.json",
+    "server/games/fact-or-cap/.publication-recovery/transaction.json"];
+  for (const p of protectedPaths.slice(-2)) f.write(p, { sentinel: true });
+  const before = protectedPaths.map(p => fs.readFileSync(path.join(f.root, p)));
+  const data = JSON.stringify(pack("test", 1));
+  await f.send("../test.json", data, "general", 400);
+  await f.send("big.json", Buffer.alloc(MAX_BYTES + 1), "general", 413);
+  await f.request("", { method: "POST" }, 403);
+  await f.request("", { method: "POST", headers: { origin: "http://untrusted.test" } }, 403);
+  const hostResponse = await new Promise((resolve, reject) => {
+    http.get(f.base, { headers: { Host: "untrusted.test" } }, res => {
+      res.resume();
+      resolve(res.statusCode);
+    }).on("error", reject);
+  });
+  assert.equal(hostResponse, 403);
+  await f.request("", { method: "POST", headers: { origin: f.origin } }, 415);
+  await f.request("?path=secret", {}, 400);
+  await f.send("safe.json", data);
+  const row = (await f.request()).rows[0];
+  await f.change("/rows/" + row.id + "/review", { decision: "approved" }, 400);
+  await f.request("/rows/" + row.id + "/publish", { method: "POST" }, 404);
+  assert.deepEqual(before, protectedPaths.map(p => fs.readFileSync(path.join(f.root, p))));
+  assert.equal(Object.keys(require.cache).some(p => /(?:publicationBridge|publicationTransaction|promotionGit|contentPublication)\.js$/u.test(p)), false);
+});

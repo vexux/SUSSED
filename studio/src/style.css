@@ -459,3 +459,34 @@ summary {
 .promotion-panel select { max-width: 100%; }
 .promotion-panel button { margin: .25rem; }
 .promotion-panel pre, .draft-workspace details pre { max-height: 28rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+#batch-workspace section, .batch-detail section {
+  display: grid;
+  gap: .8rem;
+  margin-block: 1rem;
+}
+#batch-workspace label {
+  display: grid;
+  gap: .3rem;
+  margin-block: .45rem;
+}
+.batch-intake {
+  border: 1px dashed currentColor;
+  padding: 1rem;
+}
+.batch-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: .6rem;
+}
+.batch-detail {
+  width: min(38rem, 95vw);
+  max-height: 90vh;
+  overflow: auto;
+}
+.batch-detail textarea, #batch-workspace input, #batch-workspace select {
+  max-width: 100%;
+}
+.batch-detail pre, #batch-workspace code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
