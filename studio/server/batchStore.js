@@ -64,17 +64,29 @@ function transaction(repository, write, operation) {
   const db = new DatabaseSync(databasePath(repository));
   try {
     db.exec("PRAGMA foreign_keys=ON; PRAGMA busy_timeout=3000");
-    const needsMigration = db.prepare("PRAGMA user_version").get().user_version < 2;
+    const needsMigration = db.prepare("PRAGMA user_version").get().user_version < 3;
     db.exec(write || needsMigration ? "BEGIN IMMEDIATE" : "BEGIN");
     const version = db.prepare("PRAGMA user_version").get().user_version;
     if (version === 0) {
       if (db.prepare("SELECT 1 FROM sqlite_schema LIMIT 1").get())
         fail("Unversioned nonempty batch workspace. Inspect before migrating.", 409);
       schema.forEach(statement => db.exec(statement));
-    } else if (version !== 1 && version !== 2) fail("Unsupported Studio batch workspace version.", 409);
+    } else if (version !== 1 && version !== 2 && version !== 3) fail("Unsupported Studio batch workspace version.", 409);
     if (version < 2) {
       if (db.prepare("PRAGMA foreign_key_check").get()) fail("Workspace contains orphan records. Inspect before migrating.", 409);
       db.exec("ALTER TABLE reviews ADD COLUMN duplicateAcknowledgement TEXT; PRAGMA user_version=2");
+    }
+    if (version < 3) {
+      if (db.prepare("PRAGMA foreign_key_check").get()) fail("Workspace contains orphan records. Inspect before migrating.", 409);
+      db.exec(`
+        ALTER TABLE rows ADD COLUMN modifiedAt TEXT;
+        CREATE TABLE approvedSelection (
+          rowId TEXT PRIMARY KEY NOT NULL REFERENCES rows(id),
+          reviewSequence INTEGER REFERENCES reviews(sequence),
+          version INTEGER NOT NULL
+        );
+        PRAGMA user_version=3;
+      `);
     }
     const value = operation(db);
     db.exec("COMMIT");
