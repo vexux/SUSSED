@@ -80,6 +80,210 @@ test("three 50-row uploads and a 200-row upload retain independent identity, pro
   assert.equal((await f.request()).total, 1350);
 });
 
+async function verifyDraftRoute(t, action) {
+  const f = await api(t);
+  const p = pack("editor", 2);
+  p.questions[0].extra = { preserved: true };
+  const bytes = Buffer.from("\ufeff" + JSON.stringify(p, null, 2) + "\r\n");
+  const b = await f.send("editor.json", bytes);
+  const [first, second] = (await f.request()).rows;
+  await f.decide(await f.detail(first.id)); await f.decide(await f.detail(second.id));
+  const row = await f.detail(first.id);
+  const route = "/rows/" + row.id;
+  const persist = (payload, status) => f.change(route + "/" + action, payload, status);
+  const payload = { draft: { ...row.draft, sourceUrl: "invalid" }, metadata: {}, token: row.token };
+  for (const invalid of [payload, { ...payload, draft: row.draft, metadata: { topicId: "missing-topic" } }]) {
+    const report = await f.change(route + "/check", invalid);
+    assert.ok(report.errors.length);
+    assert.equal((await persist(invalid, 422)).error, report.errors.join("\n"));
+    assert.deepEqual(await f.detail(row.id), row);
+  }
+  const bulk = await f.change("/bulk", { action: "topicId", value: "missing-topic", confirmed: true,
+    targets: [{ id: row.id, token: row.actionToken }] });
+  assert.equal(bulk.results[0].ok, false);
+  assert.match(bulk.results[0].error, /Unknown General topic/);
+  assert.deepEqual(await f.detail(row.id), row);
+  payload.draft.sourceUrl = "https://example.com/revised";
+  await persist(payload, 200);
+  await persist(payload, 409);
+  const after = await f.detail(row.id);
+  assert.deepEqual(after.draft, payload.draft);
+  assert.deepEqual(after.draft.extra, { preserved: true });
+  assert.equal(after.revision, row.revision + 1);
+  assert.equal(after.status, "stale-approval");
+  assert.deepEqual(after.history, row.history);
+  assert.equal((await f.detail(second.id)).status, "approved");
+  assert.deepEqual(Buffer.from(await (await fetch(f.base + "/" + b.id + "/original")).arrayBuffer()), bytes);
+}
+
+for (const route of ["edit", "save"]) {
+  test("/" + route + " validates proposed drafts without touching history, siblings or original bytes",
+    t => verifyDraftRoute(t, route));
+}
+
+test("workspace search, sorting, filters and explicit targets span multiple pages", async t => {
+  const f = await api(t);
+  const b = await f.send("large.json", JSON.stringify(pack("large", 200)));
+  await f.send("anime.json", JSON.stringify(pack("anime-import", 50)), "anime");
+  const q = "?game=general&search=LARGE&sort=id";
+  const first = await f.request(q);
+  assert.equal(first.total, 200);
+  assert.equal(first.rows.length, 25);
+  assert.equal(first.rows[2].questionId, "large-2");
+  const last = await f.request(q + "&page=8");
+  assert.equal(last.rows.at(-1).questionId, "large-199");
+  const matches = await f.request("/targets" + q);
+  assert.equal(matches.targets.length, 200);
+  assert.equal(new Set(matches.targets.map(r => r.id)).size, 200);
+  assert.deepEqual(Object.keys(matches.targets[0]).sort(), ["id", "token"]);
+  const row = await f.detail(first.rows[0].id);
+  await f.decide(row);
+  assert.equal((await f.request("?approval=eligible&batch=" + b.id)).total, 1);
+  assert.equal((await f.request("?sort=modified")).rows[0].id, row.id);
+  assert.equal((await f.request("?search=" + row.id)).total, 1);
+  await f.request("?sort=arbitrary", {}, 400);
+  const start = performance.now();
+  const { targets } = await f.request("/targets" + q);
+  const listed = performance.now();
+  const updates = await f.change("/bulk", { action: "category", value: "history", targets, confirmed: true });
+  t.diagnostic("200 of 250 rows: matching IDs " + Math.round(listed - start) + "ms, bulk edit " + Math.round(performance.now() - listed) + "ms");
+  assert.equal(updates.results.length, 200);
+  assert.ok(updates.results.every(r => r.ok && r.changed));
+  assert.equal((await f.detail(row.id)).status, "stale-approval");
+  assert.ok(!(await f.detail((await f.request("?game=anime")).rows[0].id)).draft.category);
+});
+
+test("Anime and Bruh drafts use native game fields and taxonomy, including malformed Bruh templates", async t => {
+  const f = await api(t);
+  const title = await f.send("anime-editor.json", JSON.stringify(pack("anime-editor", 1)), "anime");
+  f.write(ledgers.anime, { franchises: [{ franchiseId: "moon", displayName: "Moon", aliases: [] }] });
+  const [a] = (await f.request("?batch=" + title.id)).rows;
+  const row = await f.detail(a.id);
+  await f.change("/rows/" + a.id + "/save", { token: row.token, draft: { ...row.draft, difficulty: "hard" }, metadata: { franchiseId: "moon" } });
+  assert.equal((await f.detail(a.id)).metadata.franchiseId, "moon");
+  const party = { formatVersion: 1, packType: "production", contentPackId: "party-editor", questions: [
+    { id: "party-editor-1", prompt: "Which task suits {{player1}}?", requiredPlayers: 1, category: "ordinary-life", contentPackId: "party-editor" },
+  ] };
+  const bruh = await f.send("bruh-editor.json", JSON.stringify(party), "bruh");
+  const [b] = (await f.request("?batch=" + bruh.id)).rows;
+  const detail = await f.detail(b.id);
+  const payload = { token: detail.token, draft: { ...detail.draft, requiredPlayers: 2 }, metadata: {} };
+  await f.change("/rows/" + b.id + "/save", payload, 422);
+  payload.draft.prompt = "Can {{player1}} teach {{player2}}?";
+  await f.change("/rows/" + b.id + "/save", payload);
+  assert.equal((await f.detail(b.id)).draft.requiredPlayers, 2);
+});
+
+test("bulk commands enforce explicit current targets, duplicate policy, partial outcomes and history", async t => {
+  const f = await api(t);
+  const p = pack("bulk-review", 8);
+  p.questions[2].sourceUrl = "bad";
+  p.questions[3].text = "Question about general 0 ____."; // Published prompt.
+  p.questions[4].text = p.questions[5].text;
+  p.questions[6].id = "anime-0";
+  p.questions[7].unknown = true; // Native warning.
+  await f.send("bulk-review.json", JSON.stringify(p));
+  const peer = pack("peer", 1); peer.questions[0].text = p.questions[1].text;
+  await f.send("peer.json", JSON.stringify(peer), "anime");
+  const targets = async () => (await f.request("/targets?game=general")).targets;
+  const initial = await targets();
+  const command = (targets, action = "approved") => ({ action, targets, confirmed: true, reviewer: "Editor", reason: "Reviewed questions" });
+  await f.change("/bulk", command([]), 400);
+  await f.change("/bulk", { ...command(initial), confirmed: false }, 400);
+  await f.change("/bulk", { ...command(initial), status: "approved" }, 400);
+  await f.change("/bulk", command([initial[0], initial[0]]), 400);
+  const result = await f.change("/bulk", command(initial));
+  assert.deepEqual(result.results.map(r => r.ok), [true, false, false, false, false, false, false, false]);
+  assert.match(result.results[1].error, /individually/);
+  assert.match(result.results[3].error, /individually/);
+  assert.equal((await f.detail(initial[0].id)).history.length, 1);
+  assert.equal((await f.request("?status=unreviewed")).total, 8);
+  const mixed = await f.change("/bulk", command(initial.slice(0, 2), "rejected"));
+  assert.deepEqual(mixed.results.map(r => r.ok), [false, true]);
+  const pending = await f.change("/bulk", command((await targets()).slice(0, 2), "unreviewed"));
+  assert.ok(pending.results.every(r => r.ok));
+  const history = (await f.detail(initial[1].id)).history;
+  assert.deepEqual(history.map(r => r.decision), ["rejected", "unreviewed"]);
+  assert.ok(history.every(r => r.revision === 1 && r.binding && r.snapshot));
+});
+
+test("bulk tags, category and taxonomy merge per question and roll back storage failures", async t => {
+  const f = await api(t);
+  const p = pack("labels", 3); p.questions[0].tags = ["original"]; p.questions[0].custom = "kept";
+  await f.send("labels.json", JSON.stringify(p));
+  await f.send("mixed-anime.json", JSON.stringify(pack("other-anime", 1)), "anime");
+  const targets = async game => (await f.request("/targets?game=" + game)).targets;
+  const general = await targets("general"), anime = await targets("anime");
+  await f.decide(await f.detail(general[0].id));
+  await f.decide(await f.detail(general[2].id));
+  const apply = (action, targets, value, expected = 200) => f.change("/bulk", { confirmed: true, action, targets, value }, expected);
+  const category = await apply("category", (await targets("general")).slice(0, 2), "history");
+  assert.ok(category.results.every(r => r.ok));
+  const tags = await apply("tag", (await targets("general")).slice(0, 2), "new-tag");
+  assert.ok(tags.results.every(r => r.ok));
+  const taxonomy = await apply("topicId", [(await targets("general"))[0], anime[0]], "space");
+  assert.deepEqual(taxonomy.results.map(r => r.ok), [true, false]);
+  const changed = await f.detail(general[0].id);
+  assert.deepEqual(changed.draft.tags, ["original", "new-tag"]);
+  assert.equal(changed.draft.category, "history");
+  assert.equal(changed.draft.custom, "kept");
+  assert.equal(changed.metadata.topicId, "space");
+  assert.equal(changed.status, "stale-approval");
+  assert.equal((await f.detail(general[2].id)).status, "approved");
+  const before = await targets("general");
+  transaction(f.root, true, db => db.exec("CREATE TRIGGER fail_edit BEFORE UPDATE ON rows WHEN OLD.sourceIndex=1 BEGIN SELECT RAISE(ABORT,'fixture storage failure'); END"));
+  await apply("category", before, "failed-change", 503);
+  assert.deepEqual(await targets("general"), before);
+  assert.equal((await f.detail(general[0].id)).draft.category, "history");
+});
+
+test("approved selection persists exact approval and provenance and never revives after reapproval", async t => {
+  const f = await api(t);
+  const batch = await f.send("selection.json", JSON.stringify(pack("selection", 2)));
+  const targets = async () => (await f.request("/targets")).targets;
+  const [a, b] = await targets();
+  await f.decide(await f.detail(a.id));
+  const select = (action, targets) => f.change("/bulk", { action, targets, confirmed: true });
+  const prior = await targets();
+  assert.deepEqual((await select("select", prior)).results.map(r => r.ok), [true, false]);
+  assert.equal((await select("remove", [prior[0]])).results[0].ok, false);
+  const q = await f.request("?approval=selected");
+  assert.equal(q.selectedCount, 1); assert.equal(q.rows[0].id, a.id);
+  assert.equal(q.rows[0].batchId, batch.id); assert.equal(q.rows[0].sourceIndex, 0);
+  const processCheck = spawnSync(process.execPath, ["-e",
+    "const {transaction}=require(process.argv[1]);const {analyse}=require(process.argv[2]);" +
+    "console.log(transaction(process.argv[3],false,db=>analyse(db,process.argv[3]).rows.find(r=>r.selection==='selected').id))",
+    require.resolve("../server/batchStore"), require.resolve("../server/batchValidation"), f.root], { encoding: "utf8" });
+  assert.equal(processCheck.status, 0, processCheck.stderr); assert.equal(processCheck.stdout.trim(), a.id);
+  const originalApproval = await f.detail(a.id);
+  await f.decide(originalApproval);
+  const renewed = await f.detail(a.id);
+  assert.equal(renewed.revision, originalApproval.revision);
+  assert.notEqual(renewed.approvalSequence, originalApproval.approvalSequence);
+  assert.equal(renewed.eligible, true);
+  assert.equal(renewed.selection, "outdated");
+  assert.equal((await select("select", [(await targets())[0]])).results[0].ok, true);
+  const row = await f.detail(a.id);
+  await f.edit(row, { ...row.draft, text: "Revised selection ____." });
+  assert.equal((await f.request("?approval=selected")).total, 0);
+  assert.equal((await f.request("?approval=outdated")).rows[0].id, a.id);
+  await f.decide(await f.detail(a.id));
+  assert.equal((await f.request("?approval=selected")).total, 0);
+  assert.equal((await select("select", [(await targets())[0]])).results[0].ok, true);
+  assert.equal((await select("remove", [(await targets())[0]])).results[0].ok, true);
+  assert.equal((await f.request()).selectedCount, 0);
+  assert.equal((await f.detail(b.id)).history.length, 0);
+  const fresh = await f.detail(a.id);
+  await select("select", [{ id: a.id, token: fresh.actionToken }]);
+  const incoming = pack("another-selection", 1);
+  incoming.questions[0].text = fresh.draft.text;
+  await f.send("another-selection.json", JSON.stringify(incoming));
+  const withMatch = await f.detail(a.id);
+  assert.equal(withMatch.status, "stale-approval");
+  assert.equal(withMatch.selection, "outdated");
+  assert.equal((await f.request("?approval=selected")).total, 0);
+});
+
 test("simultaneous import retries, conflicting row edits and independent sibling reviews", async t => {
   const f = await api(t);
   const contents = JSON.stringify(pack("parallel", 2));
@@ -195,7 +399,7 @@ test("v1 migration preserves the original and review history, and flags legacy a
   const oldClean = (await f.detail(clean.id)).history[0];
   const db = new DatabaseSync(path.join(f.root, "studio/.local/import-batches/workspace.sqlite"));
   try {
-    db.exec("ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
+    db.exec("DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
     db.prepare("INSERT INTO reviews(rowId,revision,binding,decision,reviewer,reason,at,snapshot) VALUES(?,?,?,?,?,?,?,?)")
       .run(matched.id, matched.revision, matched.binding, "approved", "Legacy editor", "Prior decision", "2026-01-01", '{"legacy":true}');
   } finally { db.close(); }
@@ -211,10 +415,40 @@ test("v1 migration preserves the original and review history, and flags legacy a
   assert.equal(await (await fetch(f.base + "/" + b.id + "/original")).text(), bytes);
 });
 
+test("v2 upgrade preserves review tokens and bytes, and a failed v3 migration rolls back its DDL", async t => {
+  const f = await api(t);
+  const bytes = JSON.stringify(pack("upgrade", 1));
+  const batch = await f.send("upgrade.json", bytes);
+  const id = (await f.request()).rows[0].id;
+  await f.decide(await f.detail(id));
+  const before = await f.detail(id);
+  const file = path.join(f.root, "studio/.local/import-batches/workspace.sqlite");
+  const previous = new DatabaseSync(file);
+  try {
+    previous.exec("DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; PRAGMA user_version=2");
+    previous.exec("CREATE TABLE approvedSelection(operatorNote TEXT); INSERT INTO approvedSelection VALUES('keep me')");
+  } finally { previous.close(); }
+  assert.throws(() => transaction(f.root, false, () => {}), /already exists/);
+  const repair = new DatabaseSync(file);
+  try {
+    assert.equal(repair.prepare("PRAGMA user_version").get().user_version, 2);
+    assert.equal(repair.prepare("SELECT operatorNote FROM approvedSelection").get().operatorNote, "keep me");
+    assert.ok(!repair.prepare("PRAGMA table_info(rows)").all().some(c => c.name === "modifiedAt"));
+    repair.exec("ALTER TABLE approvedSelection RENAME TO fixtureNote");
+  } finally { repair.close(); }
+  const after = await f.detail(id);
+  assert.equal(after.token, before.token); assert.deepEqual(after.history, before.history);
+  assert.equal(after.eligible, true); assert.equal(after.selection, "none");
+  assert.equal(await (await fetch(f.base + "/" + batch.id + "/original")).text(), bytes);
+  transaction(f.root, true, db => {
+    assert.throws(() => db.prepare("INSERT INTO approvedSelection VALUES(?,?,1)").run(id, 9000), /FOREIGN KEY/);
+  });
+});
+
 test("schema initialization, repeated opens, foreign keys and unsupported versions", t => {
   const f = fixture(); t.after(f.close);
   for (const write of [false, true, false]) transaction(f.root, write, db => {
-    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 2);
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 3);
     assert.equal(db.prepare("PRAGMA foreign_keys").get().foreign_keys, 1);
     assert.throws(() => db.exec("INSERT INTO originals VALUES('absent',X'00')"), /FOREIGN KEY constraint/);
     assert.throws(() => db.exec("INSERT INTO rows(id,batchId,sourceIndex,draft) VALUES('x','absent',0,'null')"), /FOREIGN KEY constraint/);
@@ -238,7 +472,7 @@ test("migration refuses orphaned v1 records without rewriting or discarding them
   const file = path.join(f.root, "studio/.local/import-batches/workspace.sqlite");
   const prior = new DatabaseSync(file);
   try {
-    prior.exec("PRAGMA foreign_keys=OFF; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
+    prior.exec("PRAGMA foreign_keys=OFF; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
     prior.exec("INSERT INTO originals VALUES('missing-batch',X'00FF')");
   } finally { prior.close(); }
   assert.throws(() => transaction(f.root, true, () => assert.fail("unexpected operation")), /orphan records/);
@@ -407,6 +641,13 @@ test("batch endpoints enforce local origin, containment, size, exact contracts a
   const row = (await f.request()).rows[0];
   await f.change("/rows/" + row.id + "/review", { decision: "approved" }, 400);
   await f.request("/rows/" + row.id + "/publish", { method: "POST" }, 404);
+  const detail = await f.detail(row.id);
+  await f.change("/rows/" + row.id + "/save", { token: detail.token, draft: { ...detail.draft, difficulty: "easy" }, metadata: {} });
+  await f.decide(await f.detail(row.id));
+  const { targets } = await f.request("/targets?approval=eligible");
+  await f.change("/bulk", { action: "select", confirmed: true, targets });
+  await f.change("/bulk", { action: "publish", confirmed: true, targets }, 400);
+  await f.request("/bulk", { method: "POST", headers: { origin: "https://untrusted.test" } }, 403);
   assert.deepEqual(before, protectedPaths.map(p => fs.readFileSync(path.join(f.root, p))));
   assert.equal(Object.keys(require.cache).some(p => /(?:publicationBridge|publicationTransaction|promotionGit|contentPublication)\.js$/u.test(p)), false);
 });

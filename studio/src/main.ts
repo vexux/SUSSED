@@ -65,13 +65,13 @@ const titles = {
   bruh: "Bruh WTF",
 };
 const nav = {
-  overview: "Overview",
+  overview: "Dashboard",
+  batches: "Incoming · Batch review",
   analytics: "Analytics",
   anime: "Anime",
   general: "General",
   bruh: "Bruh WTF",
-  incoming: "Incoming batches",
-  batches: "Batch review",
+  incoming: "Publication Center",
 };
 type View = keyof typeof nav;
 const icons = {
@@ -203,11 +203,11 @@ function overview() {
       .join("") +
     '</div><div class="lower"><section><h2>Questions by library</h2>' +
     bars(data.games.map((g) => [titles[g.id], g.count])) +
-    "</section><section><h2>Incoming batches</h2><p>" +
+    "</section><section><h2>Publication candidates</h2><p>" +
     num(candidates) +
     " candidate files · " +
     num(issues) +
-    ' files needing inspection</p><button data-view="incoming">Open inbox →</button></section></div>'
+    ' files needing inspection</p><button data-view="incoming">Inspect candidates →</button></section></div>'
   );
 }
 function bars(values: Pair[]) {

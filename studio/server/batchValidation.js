@@ -21,7 +21,7 @@ function reference(root, game, name) {
   return JSON.parse(decodeUtf8(read(root, name), game));
 }
 
-function analyse(db, repository, inspectedId) {
+function analyse(db, repository, inspectedId, proposed) {
   const batches = db.prepare("SELECT * FROM batches ORDER BY importedAt,id").all().map(b => ({
     ...b, header: JSON.parse(b.header), progress: Object.fromEntries(statuses.map(s => [s, 0])), total: 0,
   }));
@@ -29,6 +29,12 @@ function analyse(db, repository, inspectedId) {
   const rows = db.prepare("SELECT * FROM rows ORDER BY batchId,sourceIndex").all().map(r => ({
     ...r, draft: JSON.parse(r.draft), metadata: JSON.parse(r.metadata), pointer: "/questions/" + r.sourceIndex,
   }));
+  if (proposed) {
+    for (const row of rows) {
+      const edit = proposed.get(row.id);
+      if (edit) Object.assign(row, { draft: edit.draft, metadata: edit.metadata });
+    }
+  }
   if (!rows.length) return { batches, rows };
   const root = fs.realpathSync.native(repository);
   const groups = new Map();
@@ -80,7 +86,8 @@ function analyse(db, repository, inspectedId) {
     }
     collisions.set(key, { members, count: members.length, countsByBatch, hash: digest(members) });
   }
-  const latest = new Map(db.prepare("SELECT rowId, sequence, decision, binding, duplicateAcknowledgement FROM reviews WHERE sequence IN (SELECT MAX(sequence) FROM reviews GROUP BY rowId)")
+  const selections = new Map(db.prepare("SELECT * FROM approvedSelection").all().map(s => [s.rowId, s]));
+  const latest = new Map(db.prepare("SELECT rowId, sequence, decision, binding, duplicateAcknowledgement, at FROM reviews WHERE sequence IN (SELECT MAX(sequence) FROM reviews GROUP BY rowId)")
     .all().map(review => [review.rowId, review]));
   for (const row of rows) {
     const batch = byId.get(row.batchId);
@@ -88,14 +95,24 @@ function analyse(db, repository, inspectedId) {
     const q = row.draft;
     const report = (game === "bruh" ? bruh : fact).validateQuestionPack({ ...batch.header, questions: [q] }, "Draft");
     const errors = [...report.errors];
+    const schemaErrorCount = errors.length;
     if (batch.issue) errors.push(batch.issue);
     if (game === "unassigned") errors.push("Choose the target game.");
+    const contextErrorEnd = errors.length;
     if (game !== "bruh") {
       if (typeof q?.id !== "string" || !/^[a-z0-9][a-z0-9-]{0,95}$/u.test(q.id)) errors.push("Invalid stable question ID.");
       if (!q?.sourceName || !q?.sourceUrl) errors.push("Source name and URL are required.");
       if (q?.contentPackId !== undefined && q.contentPackId !== batch.packId) errors.push("Question pack ID differs from batch.");
     }
     const referenceValues = validateMetadata(game, row.metadata, taxonomy, errors);
+    const draftErrors = errors.slice(0, schemaErrorCount).concat(errors.slice(contextErrorEnd));
+    if (row.id === inspectedId) {
+      row.choices = game === "general" ? {
+        topicId: [...taxonomy.topics.keys()], questionType: [...taxonomy.types],
+        subtopicId: [...new Set([...taxonomy.topics.values()].flatMap(t => t.subtopics ?? []))],
+      } : game === "anime" ? { franchiseId: [...taxonomy.franchises.keys()] } :
+        game === "bruh" ? { category: [...bruh.CATEGORIES] } : {};
+    }
     const duplicates = [];
     let requiresDuplicateAcknowledgement = false;
     for (const [kind, key] of Object.entries(keys(game, q))) {
@@ -115,8 +132,15 @@ function analyse(db, repository, inspectedId) {
     if (last && last.binding !== binding) status = status === "approved" ? "stale-approval" : "unreviewed";
     if (status === "approved" && requiresDuplicateAcknowledgement && !last.duplicateAcknowledgement)
       status = "stale-approval";
-    Object.assign(row, { game, errors, warnings: report.warnings ?? [], duplicates, requiresDuplicateAcknowledgement, binding, status,
+    Object.assign(row, { game, errors, draftErrors, warnings: report.warnings ?? [], duplicates, requiresDuplicateAcknowledgement, binding, status,
       token: digest([binding, last?.sequence ?? null]) });
+    const entry = selections.get(row.id);
+    row.eligible = status === "approved" && !errors.length;
+    row.selection = entry?.reviewSequence == null ? "none" :
+      row.eligible && entry.reviewSequence === last?.sequence ? "selected" : "outdated";
+    row.approvalSequence = row.eligible ? last.sequence : null;
+    row.actionToken = digest([row.token, entry?.version ?? 0]);
+    row.modifiedAt = [row.modifiedAt, last?.at, batch.importedAt].filter(Boolean).sort().at(-1);
     batch.progress[status]++;
     batch.total++;
   }

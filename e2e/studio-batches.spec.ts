@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
 import { execFileSync } from "node:child_process";
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
@@ -8,7 +8,7 @@ import path from "node:path";
 const { fixture, pack } = require("../studio/test/batchFixture.cjs");
 const { createServer: studioApi } = require("../studio/server/index");
 
-test("an editor uploads a batch, independently approves a row and restores its review", async ({ page }) => {
+async function withStudio(page: Page, run: () => Promise<void>) {
   const workspace = fixture();
   const output = path.join(workspace.root, "ui");
   const api = studioApi(workspace.root).listeners("request")[0];
@@ -31,6 +31,15 @@ test("an editor uploads a batch, independently approves a row and restores its r
         STUDIO_UI_PORT: String(port === 43202 ? 43203 : 43202) }, stdio: "pipe",
     });
     await page.goto("http://127.0.0.1:" + port);
+    await run();
+  } finally {
+    await new Promise<void>(resolve => server.close(() => resolve()));
+    workspace.close();
+  }
+}
+
+test("an editor uploads a batch, independently approves a row and restores its review", async ({ page }) => {
+  await withStudio(page, async () => {
     const navigate = () => page.getByRole("button", { name: /Batch review/ }).click();
     await navigate();
     await page.getByLabel("Import target").selectOption("general");
@@ -79,8 +88,193 @@ test("an editor uploads a batch, independently approves a row and restores its r
       heading.dispatchEvent(new DragEvent("drop", { bubbles: true, dataTransfer: transfer }));
     }, JSON.stringify(pack("from-drop", 1)));
     await expect(page.getByRole("button", { name: /from-drop-0/ })).toBeVisible();
-  } finally {
-    await new Promise<void>(resolve => server.close(() => resolve()));
-    workspace.close();
-  }
+  });
+});
+
+test("visual and raw edits share a draft, and bulk selection survives reload", async ({ page }) => {
+  await withStudio(page, async () => {
+    const navigate = () => page.getByRole("button", { name: /Batch review/ }).click();
+    await navigate();
+    await page.getByLabel("Import target").selectOption("general");
+    const p = pack("desk", 50);
+    p.questions[0].extra = { immutableInVisualMode: 7 };
+    await page.getByLabel("Choose or drop JSON files").setInputFiles({
+      name: "desk.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(p)) });
+    await expect(page.getByText("50 matching questions", { exact: true })).toBeVisible();
+    await page.getByRole("button", { name: /desk-0\b/ }).click();
+    const dialog = page.getByRole("dialog", { name: "Question review" });
+    await dialog.getByLabel("Correct answer").fill("revised answer");
+    await dialog.getByRole("button", { name: "Raw JSON" }).click();
+    const raw = dialog.getByLabel("Question JSON");
+    const current = JSON.parse(await raw.inputValue());
+    expect(current.correctCompletion).toBe("revised answer");
+    expect(current.extra).toEqual({ immutableInVisualMode: 7 });
+    await raw.fill("{");
+    await expect(dialog.getByRole("button", { name: "Visual editor" })).toBeDisabled();
+    await expect(dialog.getByRole("button", { name: "Save question" })).toBeDisabled();
+    page.once("dialog", d => d.dismiss());
+    await dialog.getByRole("button", { name: "Close", exact: true }).click();
+    await expect(raw).toHaveValue("{");
+    await raw.fill(JSON.stringify({ ...current, sourceUrl: "bad" }));
+    await expect(dialog.getByText(/invalid sourceUrl/).first()).toBeVisible();
+    await expect(dialog.getByRole("button", { name: "Save question" })).toBeDisabled();
+    await dialog.getByRole("button", { name: "Visual editor" }).click();
+    await dialog.getByLabel("Source URL").fill("https://example.test/new");
+    await dialog.getByRole("button", { name: "Save question" }).click();
+    await expect(dialog.getByText(/revision 2 · unreviewed/)).toBeVisible();
+    await dialog.getByRole("button", { name: "Close", exact: true }).click();
+    await page.reload(); await navigate();
+    await page.getByRole("button", { name: /desk-0\b/ }).click();
+    await expect(dialog.getByLabel("Correct answer")).toHaveValue("revised answer");
+    await dialog.getByRole("button", { name: "Raw JSON" }).click();
+    expect(JSON.parse(await raw.inputValue()).extra).toEqual(current.extra);
+    await dialog.getByRole("button", { name: "Close", exact: true }).click();
+
+    await page.getByRole("button", { name: "Check this page" }).click();
+    await expect(page.getByText("25 checked", { exact: true })).toBeVisible();
+    await page.getByRole("button", { name: "Check all matching" }).click();
+    await expect(page.getByText("50 checked", { exact: true })).toBeVisible();
+    await page.getByLabel("Bulk reviewer").fill("Fixture editor");
+    await page.getByLabel("Bulk reason").fill("Checked the source.");
+    const apply = page.getByRole("button", { name: "Apply to checked questions" });
+    page.once("dialog", async d => { expect(d.message()).toContain("50 checked"); await d.dismiss(); });
+    await apply.click();
+    await expect(page.getByText("50 checked", { exact: true })).toBeVisible();
+    page.once("dialog", d => d.accept()); await apply.click();
+    await expect(page.getByText("49 succeeded · 1 failed")).toBeVisible();
+    await expect(page.getByText(/Open this question to review its warnings/)).toBeVisible();
+    await page.getByRole("button", { name: "Clear checked" }).click();
+    await page.getByLabel("Approval state").selectOption("eligible");
+    await expect(page.getByText("49 matching questions")).toBeVisible();
+    await page.getByRole("button", { name: "Check all matching" }).click();
+    await expect(page.getByText("49 checked", { exact: true })).toBeVisible();
+    await page.getByLabel("Bulk action").selectOption("select");
+    page.once("dialog", d => d.accept()); await apply.click();
+    await expect(page.getByText("49 in approved selection · 0 need review")).toBeVisible();
+    await page.reload(); await navigate();
+    await page.getByLabel("Approval state").selectOption("selected");
+    await page.getByLabel("Search questions").fill("desk-49");
+    await expect(page.getByText("1 matching question", { exact: true })).toBeVisible();
+    await page.getByRole("button", { name: /desk-49/ }).click();
+    page.once("dialog", d => d.accept());
+    await dialog.getByRole("button", { name: "Remove from approved selection" }).click();
+    await expect(dialog.getByRole("button", { name: "Add to approved selection" })).toBeEnabled();
+    await dialog.getByRole("button", { name: "Close", exact: true }).click();
+    await expect(page.getByText("No questions match this view.")).toBeVisible();
+  });
+});
+
+test("editing a selected question keeps the previous approval outdated until explicit reselection", async ({ page }) => {
+  await withStudio(page, async () => {
+    const navigate = () => page.getByRole("button", { name: /Batch review/ }).click();
+    await navigate();
+    const batch = pack("audit", 2);
+    batch.questions[1].sourceUrl = "invalid";
+    await page.getByLabel("Import target").selectOption("general");
+    await page.getByLabel("Choose or drop JSON files").setInputFiles({
+      name: "audit.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(batch)) });
+    await expect(page.getByText("2 matching questions", { exact: true })).toBeVisible();
+    await page.getByRole("button", { name: "Check this page" }).click();
+    await page.getByLabel("Bulk reviewer").fill("Editor");
+    await page.getByLabel("Bulk reason").fill("Checked the sources.");
+    page.once("dialog", d => d.accept());
+    await page.getByRole("button", { name: "Apply to checked questions" }).click();
+    await expect(page.getByText("1 succeeded · 1 failed")).toBeVisible();
+    await expect(page.getByRole("listitem").filter({ hasText: "audit-1" })).toContainText("Resolve validation errors");
+
+    const question = page.getByRole("button", { name: /audit-0/ });
+    const dialog = page.getByRole("dialog", { name: "Question review" });
+    const close = dialog.getByRole("button", { name: "Close", exact: true });
+    const add = dialog.getByRole("button", { name: "Add to approved selection" });
+    await question.click();
+    page.once("dialog", d => d.accept());
+    await add.click();
+    await expect(dialog.getByText("Current approval selected.")).toBeVisible();
+    await dialog.getByRole("button", { name: "Raw JSON" }).click();
+    const json = dialog.getByLabel("Question JSON");
+    await json.fill("{");
+    await expect(dialog.getByRole("button", { name: "Save question" })).toBeDisabled();
+    page.once("dialog", d => d.dismiss());
+    await close.click();
+    await expect(json).toBeEditable();
+    await expect(json).toHaveValue("{");
+    page.once("dialog", d => d.accept());
+    await close.click();
+    await page.reload(); await navigate();
+    await page.getByLabel("Approval state").selectOption("selected");
+    await question.click();
+    await expect(dialog.getByLabel("Question text")).toHaveValue(batch.questions[0].text);
+    await expect(dialog.getByText(/revision 1 · approved/)).toBeVisible();
+    await dialog.getByRole("button", { name: "Raw JSON" }).click();
+    const newText = "Which revised question is on screen ____?";
+    await json.fill(JSON.stringify({ ...batch.questions[0], text: newText }));
+    await dialog.getByRole("button", { name: "Visual editor" }).click();
+    await expect(dialog.getByLabel("Question text")).toHaveValue(newText);
+    await dialog.getByRole("button", { name: "Save question" }).click();
+    await expect(dialog.getByText(/revision 2 · stale-approval/)).toBeVisible();
+    await close.click();
+    await expect(page.getByText("No questions match this view.")).toBeVisible();
+    await page.reload(); await navigate();
+    await page.getByLabel("Approval state").selectOption("outdated");
+    await expect(question).toContainText(newText);
+    await question.click();
+    await dialog.getByLabel("Decision", { exact: true }).selectOption("approved");
+    await dialog.getByLabel("Reviewer", { exact: true }).fill("Second editor");
+    await dialog.getByLabel("Reason", { exact: true }).fill("Reviewed revised wording.");
+    await dialog.getByRole("button", { name: "Record decision" }).click();
+    await expect(dialog.getByText(/revision 2 · approved/)).toBeVisible();
+    await expect(dialog.getByText("Previous selection needs review.")).toBeVisible();
+    page.once("dialog", d => d.accept());
+    await add.click();
+    await expect(dialog.getByText("Current approval selected.")).toBeVisible();
+    await close.click();
+    await expect(page.getByText("No questions match this view.")).toBeVisible();
+    await page.getByLabel("Approval state").selectOption("selected");
+    await expect(question).toContainText(newText);
+  });
+});
+
+test("Anime and Bruh editors preserve native fields and recover from invalid intermediate input", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await withStudio(page, async () => {
+    await page.getByRole("button", { name: /Batch review/ }).click();
+    const dialog = page.getByRole("dialog", { name: "Question review" });
+    const upload = async (game: string, filename: string, contents: unknown) => {
+      await page.getByLabel("Import target").selectOption(game);
+      await page.getByLabel("Choose or drop JSON files").setInputFiles({
+        name: filename, mimeType: "application/json", buffer: Buffer.from(JSON.stringify(contents)) });
+    };
+    await upload("anime", "anime-edit.json", pack("anime-edit", 1));
+    await page.getByRole("button", { name: /anime-edit-0/ }).click();
+    await expect(dialog.getByLabel("Franchise ID")).toBeVisible();
+    expect(await dialog.evaluate(node => node.scrollWidth <= node.clientWidth + 1)).toBe(true);
+    await dialog.getByLabel("Difficulty").fill("hard");
+    await dialog.getByRole("button", { name: "Raw JSON" }).click();
+    const metadata = dialog.getByLabel("Editorial metadata JSON");
+    await metadata.fill("[");
+    await expect(dialog.getByRole("button", { name: "Visual editor" })).toBeDisabled();
+    await expect(dialog.getByRole("button", { name: "Save question" })).toBeDisabled();
+    await metadata.fill("{}");
+    await dialog.getByRole("button", { name: "Visual editor" }).click();
+    await expect(dialog.getByLabel("Difficulty")).toHaveValue("hard");
+    await dialog.getByRole("button", { name: "Save question" }).click();
+    await expect(dialog.getByText(/revision 2 · unreviewed/)).toBeVisible();
+    await dialog.getByRole("button", { name: "Close", exact: true }).click();
+    await upload("bruh", "party-edit.json", { formatVersion: 1, packType: "production", contentPackId: "party-edit",
+      questions: [{ id: "party-edit-1", prompt: "Where will {{player1}} fly?", requiredPlayers: 1, category: "ordinary-life", contentPackId: "party-edit" }] });
+    await page.getByRole("button", { name: /party-edit-1/ }).click();
+    await dialog.getByLabel("Required players").fill("2");
+    await expect(dialog.getByRole("button", { name: "Save question" })).toBeDisabled();
+    await dialog.getByLabel("Prompt", { exact: true }).fill("What can {{player1}} teach {{player2}}?");
+    await dialog.getByRole("button", { name: "Save question" }).click();
+    await expect(dialog.getByText(/revision 2 · unreviewed/)).toBeVisible();
+    await dialog.getByLabel("Category", { exact: true }).fill("unsaved");
+    page.once("dialog", d => d.accept());
+    await dialog.getByRole("button", { name: "Discard edits" }).click();
+    await expect(dialog.getByLabel("Category", { exact: true })).toHaveValue("ordinary-life");
+    await dialog.getByRole("button", { name: "Raw JSON" }).click();
+    const native = JSON.parse(await dialog.getByLabel("Question JSON").inputValue());
+    expect(native.requiredPlayers).toBe(2);
+    expect(native.contentPackId).toBe("party-edit");
+  });
 });
