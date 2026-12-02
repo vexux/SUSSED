@@ -10,6 +10,7 @@ $dir = $env:SUSSED_BATCH_DIRECTORY
 $me = [Security.Principal.WindowsIdentity]::GetCurrent().User
 $trusted = @($me.Value, 'S-1-5-18', 'S-1-5-32-544')
 if (-not [IO.Directory]::Exists($dir)) {
+  if ($env:SUSSED_BATCH_CREATE -ne '1') { exit 2 }
   $acl = New-Object Security.AccessControl.DirectorySecurity
   $acl.SetAccessRuleProtection($true, $false)
   foreach ($sid in $trusted) {
@@ -37,11 +38,11 @@ foreach ($name in $names) {
 }
 `;
 
-function checkWindowsPermissions(dir) {
+function checkWindowsPermissions(dir, create) {
   const shell = path.join(process.env.SystemRoot, "System32/WindowsPowerShell/v1.0/powershell.exe");
   try {
     execFileSync(shell, ["-NoProfile", "-NonInteractive", "-Command", windowsAcl], {
-      env: { ...process.env, SUSSED_BATCH_DIRECTORY: dir }, windowsHide: true, stdio: "pipe", timeout: 10000,
+      env: { ...process.env, SUSSED_BATCH_DIRECTORY: dir, SUSSED_BATCH_CREATE: create ? "1" : "0" }, windowsHide: true, stdio: "pipe", timeout: 10000,
     });
   } catch {
     throw Object.assign(new Error("Cannot verify a private batch workspace. Check NTFS ownership and restrict access to your account, SYSTEM and Administrators."), { status: 409 });

@@ -13,26 +13,29 @@ function fail(message, status = 400) {
   throw Object.assign(new Error(message), { status });
 }
 
-function databasePath(repository) {
+function databasePath(repository, write) {
   let dir = fs.realpathSync.native(repository);
   for (const name of ["studio", ".local"]) {
     dir = path.join(dir, name);
-    if (name !== "studio") {
+    if (name !== "studio" && write) {
       try { fs.mkdirSync(dir, { mode: 0o700 }); }
       catch (error) { if (error.code !== "EEXIST") throw error; }
     }
-    if (!fs.lstatSync(dir).isDirectory() || fs.realpathSync.native(dir) !== dir)
+    const stat = fs.lstatSync(dir, { throwIfNoEntry: false });
+    if (!stat && !write) return null;
+    if (!stat?.isDirectory() || fs.realpathSync.native(dir) !== dir)
       fail("Unsafe batch workspace directory.", 409);
   }
   if (process.platform !== "win32" && (fs.statSync(dir).mode & 0o022))
     fail("Restrict write access to the parent studio/.local directory.", 409);
   dir = path.join(dir, "import-batches");
   const prior = fs.lstatSync(dir, { throwIfNoEntry: false });
+  if (!prior && !write) return null;
   if (prior && (!prior.isDirectory() || fs.realpathSync.native(dir) !== dir))
     fail("Unsafe batch workspace directory.", 409);
-  if (process.platform === "win32") checkWindowsPermissions(dir);
+  if (process.platform === "win32") checkWindowsPermissions(dir, write);
   else {
-    fs.mkdirSync(dir, { recursive: true, mode: 0o700 });
+    if (write) fs.mkdirSync(dir, { recursive: true, mode: 0o700 });
     restrictPosix(dir, true);
   }
   const file = path.join(dir, "workspace.sqlite");
@@ -44,6 +47,7 @@ function databasePath(repository) {
     if (stat && process.platform !== "win32") restrictPosix(name, false);
   }
   // SQLite's own create mode is platform dependent. Never truncate an existing database.
+  if (!write) return fs.existsSync(file) ? file : null;
   try { fs.closeSync(fs.openSync(file, "wx", 0o600)); }
   catch (error) { if (error.code !== "EEXIST") throw error; }
   return file;
@@ -60,24 +64,32 @@ const schema = [
   "PRAGMA user_version=1",
 ];
 
-function transaction(repository, write, operation) {
-  const db = new DatabaseSync(databasePath(repository));
+function transaction(repository, write, operation, onMissing) {
+  const file = databasePath(repository, write);
+  if (!file) {
+    if (onMissing) return onMissing();
+    fail("Batch workspace does not exist.", 404);
+  }
+  const db = new DatabaseSync(file, { readOnly: !write });
   try {
     db.exec("PRAGMA foreign_keys=ON; PRAGMA busy_timeout=3000");
-    const needsMigration = db.prepare("PRAGMA user_version").get().user_version < 3;
-    db.exec(write || needsMigration ? "BEGIN IMMEDIATE" : "BEGIN");
+    db.exec(write ? "BEGIN IMMEDIATE" : "BEGIN");
     const version = db.prepare("PRAGMA user_version").get().user_version;
     if (version === 0) {
       if (db.prepare("SELECT 1 FROM sqlite_schema LIMIT 1").get())
         fail("Unversioned nonempty batch workspace. Inspect before migrating.", 409);
+      if (!write) {
+        if (onMissing) return onMissing();
+        fail("Batch workspace does not exist.", 404);
+      }
       schema.forEach(statement => db.exec(statement));
-    } else if (version !== 1 && version !== 2 && version !== 3) fail("Unsupported Studio batch workspace version.", 409);
-    if (version < 2) {
-      if (db.prepare("PRAGMA foreign_key_check").get()) fail("Workspace contains orphan records. Inspect before migrating.", 409);
+    } else if (![1, 2, 3, 4].includes(version)) fail("Unsupported Studio batch workspace version.", 409);
+    if (version < 4 && db.prepare("PRAGMA foreign_key_check").get())
+      fail("Workspace contains orphan records. Inspect before migrating.", 409);
+    if (write && version < 2) {
       db.exec("ALTER TABLE reviews ADD COLUMN duplicateAcknowledgement TEXT; PRAGMA user_version=2");
     }
-    if (version < 3) {
-      if (db.prepare("PRAGMA foreign_key_check").get()) fail("Workspace contains orphan records. Inspect before migrating.", 409);
+    if (write && version < 3) {
       db.exec(`
         ALTER TABLE rows ADD COLUMN modifiedAt TEXT;
         CREATE TABLE approvedSelection (
@@ -86,6 +98,22 @@ function transaction(repository, write, operation) {
           version INTEGER NOT NULL
         );
         PRAGMA user_version=3;
+      `);
+    }
+    if (write && version < 4) {
+      // Ordered membership lives inside the sealed manifest, so it cannot be appended to later.
+      db.exec(`
+        CREATE TABLE generations (
+          id TEXT PRIMARY KEY, requestId TEXT NOT NULL UNIQUE, requestHash TEXT NOT NULL,
+          packId TEXT NOT NULL UNIQUE, createdAt TEXT NOT NULL, manifest TEXT NOT NULL,
+          candidate BLOB NOT NULL, sidecar BLOB NOT NULL
+        ) WITHOUT ROWID;
+        CREATE TRIGGER preserve_generation BEFORE UPDATE ON generations BEGIN SELECT RAISE(ABORT,'Immutable generation'); END;
+        CREATE TRIGGER retain_generation BEFORE DELETE ON generations BEGIN SELECT RAISE(ABORT,'Immutable generation'); END;
+        CREATE TRIGGER prevent_generation_replacement BEFORE INSERT ON generations
+          WHEN EXISTS (SELECT 1 FROM generations WHERE id=NEW.id OR requestId=NEW.requestId OR packId=NEW.packId)
+          BEGIN SELECT RAISE(ABORT,'Immutable generation'); END;
+        PRAGMA user_version=4;
       `);
     }
     const value = operation(db);

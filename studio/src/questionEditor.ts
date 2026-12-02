@@ -1,19 +1,28 @@
-import { el, label, button, change } from "./batchControls";
+import { el, label, button, change, select } from "./batchControls";
 
 type Model = Record<string, unknown>;
+export type PublicationReadiness = { ready: boolean; reasons: string[] };
 type RecordDetail = { draft: unknown; metadata: Model; game: string; token: string; errors: string[]; warnings: string[];
-  choices: Record<string, string[]> };
-type Report = { errors: string[]; approvalErrors: string[]; warnings: string[] };
+  choices: Record<string, string[]>; publicationReadiness: PublicationReadiness };
+type Report = { errors: string[]; approvalErrors: string[]; warnings: string[]; publicationReadiness: PublicationReadiness };
 const object = (v: unknown): v is Model => v !== null && typeof v === "object" && !Array.isArray(v);
 const pretty = (v: unknown) => JSON.stringify(v, null, 2);
 const names: Record<string, string> = { id: "Question ID", text: "Question text", correctCompletion: "Correct answer",
   prompt: "Prompt", requiredPlayers: "Required players", sourceName: "Source name", sourceUrl: "Source URL",
   category: "Category", difficulty: "Difficulty", tags: "Tags (one per line)", contentPackId: "Content pack ID",
-  topicId: "Topic ID", subtopicId: "Subtopic ID", questionType: "Question type", franchiseId: "Franchise ID" };
+  topicId: "Topic ID", subtopicId: "Subtopic ID", questionType: "Question type", franchiseId: "Franchise ID",
+  underlyingClaimSummary: "Underlying claim summary", outcome: "Repetition review outcome", note: "Repetition review note" };
 
 export function questionEditor(row: RecordDetail, route: string, saved: () => Promise<void>) {
   const pane = el("section"), toolbar = el("div"), form = el("div"), validation = el("ul"), state = el("p");
   const fields = new Map<string, HTMLElement>();
+  const readiness = el("section"), readinessStatus = el("p"), requirements = el("ul");
+  readiness.setAttribute("aria-label", "Publication readiness");
+  readiness.append(el("h3", "Publication readiness"), readinessStatus, requirements);
+  function showReadiness(result?: PublicationReadiness, pending = "Awaiting draft validation") {
+    readinessStatus.textContent = result ? (result.ready ? "Publication-ready" : "Not publication-ready") : pending;
+    requirements.replaceChildren(...(result?.reasons ?? []).map(reason => el("li", reason)));
+  }
   let draft: unknown = structuredClone(row.draft), metadata = structuredClone(row.metadata);
   let raw = !object(draft), source = pretty(draft), syntax = "", generation = 0, busy = false;
   let metadataSource = pretty(metadata), metadataSyntax = "";
@@ -42,21 +51,31 @@ export function questionEditor(row: RecordDetail, route: string, saved: () => Pr
     if (!raw) { source = pretty(draft); metadataSource = pretty(metadata); }
     update(); clearTimeout(timer);
     const seq = ++generation;
-    if (syntax || metadataSyntax) { display([syntax, metadataSyntax].filter(Boolean)); return; }
+    if (syntax || metadataSyntax) {
+      showReadiness(undefined, "Fix the JSON to check publication readiness.");
+      display([syntax, metadataSyntax].filter(Boolean)); return;
+    }
+    showReadiness();
     display([]);
     timer = setTimeout(async () => {
       try {
         const report = await change<Report>(route + "/check", { draft, metadata, token: row.token });
         if (seq === generation) {
           invalidDraft = report.errors.length > 0;
+          showReadiness(report.publicationReadiness);
           errors = [...report.approvalErrors, ...report.warnings]; display(errors); update();
         }
-      } catch (e) { if (seq === generation) display([String(e)]); }
+      } catch (e) {
+        if (seq === generation) { showReadiness(undefined, "Publication readiness could not be checked."); display([String(e)]); }
+      }
     }, 350);
   }
-  function field(model: Model, key: string) {
-    const multiline = ["text", "prompt", "tags"].includes(key);
-    const input = multiline ? el("textarea") : el("input"), value = model[key];
+  function field(model: Model, key: string, onEdit?: () => void) {
+    const multiline = ["text", "prompt", "tags", "underlyingClaimSummary", "note"].includes(key);
+    const input = key === "outcome" ? select(row.choices.outcome, "Choose an outcome") : multiline ? el("textarea") : el("input");
+    const value = model[key];
+    if (input instanceof HTMLSelectElement && typeof value === "string" && !row.choices.outcome.includes(value))
+      input.add(new Option(value, value));
     input.value = Array.isArray(value) ? value.join("\n") : value == null ? "" : String(value);
     if (input instanceof HTMLInputElement && key === "requiredPlayers") { input.type = "number"; input.min = "1"; input.max = "8"; }
     const message = el("small");
@@ -66,6 +85,7 @@ export function questionEditor(row: RecordDetail, route: string, saved: () => Pr
       else if (key === "tags") model[key] = input.value.split("\n").map(t => t.trim()).filter(Boolean);
       else if (key === "requiredPlayers") model[key] = Number(input.value);
       else model[key] = input.value;
+      onEdit?.();
       changed();
     };
     fields.set(key, message);
@@ -105,8 +125,17 @@ export function questionEditor(row: RecordDetail, route: string, saved: () => Pr
       const keys = row.game === "bruh" ? ["id", "prompt", "requiredPlayers", "category", "tags", "contentPackId"] :
         ["id", "text", "correctCompletion", "sourceName", "sourceUrl", "category", "difficulty", "tags", "contentPackId"];
       for (const key of keys) field(draft, key);
-      for (const key of row.game === "general" ? ["topicId", "subtopicId", "questionType"] : row.game === "anime" ? ["franchiseId"] : [])
+      for (const key of row.game === "general" ? ["topicId", "subtopicId", "questionType", "underlyingClaimSummary"] : row.game === "anime" ? ["franchiseId"] : [])
         field(metadata, key);
+      if (row.game === "general") {
+        const review = object(metadata.repetitionReview) ? metadata.repetitionReview : {};
+        const editReview = () => {
+          if (Object.keys(review).length) metadata.repetitionReview = review;
+          else delete metadata.repetitionReview;
+        };
+        field(review, "outcome", editReview);
+        field(review, "note", editReview);
+      }
     }
     display(errors); update();
   }
@@ -117,6 +146,7 @@ export function questionEditor(row: RecordDetail, route: string, saved: () => Pr
     generation++; clearTimeout(timer); draft = structuredClone(row.draft); metadata = structuredClone(row.metadata);
     metadataSource = pretty(metadata); metadataSyntax = "";
     source = pretty(draft); syntax = ""; invalidDraft = false; raw = !object(draft); errors = row.errors; render();
+    showReadiness(row.publicationReadiness);
   });
   const save = button("Save question", async () => {
     if (syntax || metadataSyntax || invalidDraft || busy) return;
@@ -127,7 +157,8 @@ export function questionEditor(row: RecordDetail, route: string, saved: () => Pr
   });
   state.setAttribute("aria-live", "polite"); state.setAttribute("aria-label", "Draft status");
   validation.setAttribute("aria-live", "polite"); form.className = "editor-fields"; toolbar.className = "editor-actions";
-  toolbar.append(visual, json, state); pane.append(toolbar, form, validation, save, cancel);
+  toolbar.append(visual, json, state); pane.append(toolbar, form, validation, readiness, save, cancel);
+  showReadiness(row.publicationReadiness);
   render(); display([...row.errors, ...row.warnings]);
   return { pane, dirty, dispose, canClose: () => !busy && (!dirty() || window.confirm("Discard unsaved question edits?")) };
 }

@@ -12,7 +12,8 @@ function rowOperation(db, repository, id, action, body) {
   if (!row) fail("Unknown question.", 404);
   if (!action) {
     const history = db.prepare("SELECT * FROM reviews WHERE rowId=? ORDER BY sequence").all(id);
-    return { ...row, history: history.map(entry => ({ ...entry, snapshot: JSON.parse(entry.snapshot) })) };
+    return { ...row, history: history.map(entry => ({ ...entry, duplicateAcknowledgement: entry.duplicateAcknowledgement ?? null,
+      snapshot: JSON.parse(entry.snapshot) })) };
   }
   const editing = ["edit", "check", "save"].includes(action);
   if (editing) {
@@ -27,7 +28,8 @@ function rowOperation(db, repository, id, action, body) {
   if (body.token !== row.token) fail("Question or review evidence changed. Reload this question.", 409);
   if (editing) {
     const candidate = analyse(db, repository, id, new Map([[id, body]])).rows.find(r => r.id === id);
-    if (action === "check") return { errors: candidate.draftErrors, approvalErrors: candidate.errors, warnings: candidate.warnings };
+    if (action === "check") return { errors: candidate.draftErrors, approvalErrors: candidate.errors,
+      warnings: candidate.warnings, publicationReadiness: candidate.publicationReadiness };
     return saveDraft(db, row, candidate);
   }
   return recordReview(db, row, batches.find(b => b.id === row.batchId), body);
@@ -78,7 +80,8 @@ async function batchApi(repository, req, res, reply) {
           "X-Content-Type-Options": "nosniff", "Content-Disposition": 'attachment; filename="original.json"' });
         return res.end(buffer);
       }
-      if (list || matches) return reply(200, transaction(repository, false, db => queue(analyse(db, repository), query, matches)));
+      if (list || matches) return reply(200, transaction(repository, false,
+        db => queue(analyse(db, repository), query, matches), () => queue({ batches: [], rows: [] }, query, matches)));
       if (row && !parts[2]) return reply(200, transaction(repository, false, db => rowOperation(db, repository, parts[1])));
       fail("POST required.", 405);
     }

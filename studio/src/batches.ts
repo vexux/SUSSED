@@ -1,7 +1,7 @@
 import { base, el, label, select, button, request, change } from "./batchControls";
 import { reviewEvidence, type MatchGroup, type Review } from "./reviewEvidence";
 import { bulkActions } from "./bulkActions";
-import { questionEditor } from "./questionEditor";
+import { questionEditor, type PublicationReadiness } from "./questionEditor";
 const games = ["unassigned", "general", "anime", "bruh"];
 const states = ["unreviewed", "approved", "needs-changes", "deferred", "rejected", "stale-approval"];
 type Batch = { id: string; filename: string; total: number; progress: Record<string, number>; revision: number;
@@ -10,7 +10,8 @@ type Batch = { id: string; filename: string; total: number; progress: Record<str
 type Item = { id: string; batchId: string; sourceIndex: number; questionId: string; text: string; game: string; status: string; invalid: boolean; duplicates: boolean; token: string; eligible: boolean; selection: string; modifiedAt: string };
 type Detail = { id: string; pointer: string; draft: unknown; revision: number; metadata: Record<string, unknown>;
   token: string; game: string; status: string; errors: string[]; warnings: string[]; duplicates: MatchGroup[]; history: Review[];
-  requiresDuplicateAcknowledgement: boolean; actionToken: string; eligible: boolean; selection: string; choices: Record<string, string[]> };
+  requiresDuplicateAcknowledgement: boolean; actionToken: string; eligible: boolean; selection: string; choices: Record<string, string[]>;
+  publicationReadiness: PublicationReadiness };
 
 export function batchWorkspace(root: HTMLElement) {
   const upload = el("section"), queue = el("section"), controls = el("div"), context = el("div");
