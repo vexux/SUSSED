@@ -121,6 +121,102 @@ for (const route of ["edit", "save"]) {
     t => verifyDraftRoute(t, route));
 }
 
+test("General publication readiness requires each native classification field and rejects invalid evidence", async t => {
+  const f = await api(t);
+  await f.send("readiness.json", JSON.stringify(pack("readiness", 1)));
+  f.write(ledgers.general, { taxonomy: [
+    { topicId: "space", subtopics: ["moon"] }, { topicId: "nature", subtopics: ["plants"] }
+  ], classificationConventions: { questionTypes: ["identification"] } });
+  const row = await f.detail((await f.request()).rows[0].id);
+  const url = "/rows/" + row.id;
+  const complete = { topicId: "space", subtopicId: "moon", questionType: "identification",
+    underlyingClaimSummary: "The visible side of the Moon faces Earth.", repetitionReview: {
+      outcome: "no-known-overlap", note: "Compared the lunar rotation claim with the published questions." } };
+  const payload = metadata => ({ draft: row.draft, token: row.token, metadata });
+  for (const field of ["topicId", "subtopicId", "questionType", "underlyingClaimSummary", "repetitionReview.outcome", "repetitionReview.note"]) {
+    const partial = structuredClone(complete);
+    if (field.startsWith("repetitionReview.")) delete partial.repetitionReview[field.split(".")[1]];
+    else delete partial[field];
+    const report = await f.change(url + "/check", payload(partial));
+    assert.equal(report.publicationReadiness.ready, false);
+    assert.ok(report.publicationReadiness.reasons.includes(field + " is required for publication."), field);
+  }
+  for (const [change, error] of [
+    [{ topicId: "unknown" }, /Unknown General topic/], [{ subtopicId: "plants" }, /Unknown subtopic/],
+    [{ questionType: "unknown" }, /Unknown question type/], [{ underlyingClaimSummary: "  " }, /underlyingClaimSummary/],
+    [{ repetitionReview: { outcome: "likely" } }, /repetitionReview.outcome/],
+    [{ repetitionReview: { note: "  " } }, /repetitionReview.note/], [{ repetitionReview: [] }, /must be an object/],
+    [{ repetitionReview: { invented: true } }, /repetitionReview.invented/],
+  ]) {
+    const body = payload({ ...complete, ...change });
+    assert.match((await f.change(url + "/save", body, 422)).error, error);
+    assert.equal((await f.change(url + "/check", body)).publicationReadiness.ready, false);
+  }
+  await f.change(url + "/save", { ...payload(complete), publicationReadiness: { ready: true } }, 400);
+  assert.deepEqual(await f.detail(row.id), row);
+  await f.edit(row, row.draft, complete);
+  const pending = await f.detail(row.id);
+  assert.equal(pending.status, "unreviewed");
+  assert.deepEqual(pending.publicationReadiness.reasons, ["This revision needs a current editorial approval."]);
+  await f.decide(pending);
+  assert.deepEqual((await f.detail(row.id)).publicationReadiness, { ready: true, reasons: [] });
+  await f.decide(await f.detail(row.id), "rejected");
+  assert.equal((await f.detail(row.id)).publicationReadiness.ready, false);
+});
+
+test("metadata revisions preserve original bytes, sibling approval and immutable selection history", async t => {
+  const f = await api(t);
+  const bytes = Buffer.from("\ufeff" + JSON.stringify(pack("revision", 2), null, 2) + "\r\n");
+  const batch = await f.send("revision.json", bytes);
+  const [a, b] = (await f.request()).rows;
+  await f.decide(await f.detail(a.id)); await f.decide(await f.detail(b.id));
+  await f.change("/bulk", { action: "select", confirmed: true, targets: (await f.request("/targets")).targets });
+  const before = await f.detail(a.id), sibling = await f.detail(b.id);
+  assert.equal(before.status, "approved");
+  assert.equal(before.selection, "selected");
+  assert.equal(before.publicationReadiness.ready, false);
+  assert.equal(before.publicationReadiness.reasons.length, 6);
+  const metadata = { topicId: "space", subtopicId: "moon", questionType: "identification",
+    underlyingClaimSummary: "Both questions ask about the same lunar feature.",
+    repetitionReview: { outcome: "flagged", note: "Adjacent claim identified during human review." } };
+  await f.edit(before, before.draft, metadata);
+  await f.edit(before, before.draft, metadata, 409);
+  const stale = await f.detail(a.id);
+  assert.equal(stale.revision, before.revision + 1);
+  assert.equal(stale.status, "stale-approval");
+  assert.equal(stale.selection, "outdated");
+  assert.equal(stale.publicationReadiness.ready, false);
+  assert.deepEqual(stale.history, before.history);
+  assert.deepEqual(await f.detail(b.id), sibling);
+  await f.decide(stale);
+  const ready = await f.detail(a.id);
+  assert.deepEqual(ready.publicationReadiness, { ready: true, reasons: [] });
+  assert.equal(ready.selection, "outdated");
+  assert.deepEqual(ready.history.at(-1).snapshot.metadata, metadata);
+  assert.deepEqual(Buffer.from(await (await fetch(f.base + "/" + batch.id + "/original")).arrayBuffer()), bytes);
+});
+
+test("Anime publication readiness requires a reviewed existing franchise assignment", async t => {
+  const f = await api(t);
+  f.write(ledgers.anime, { franchises: [{ franchiseId: "moon", displayName: "Moon", aliases: [] }] });
+  await f.send("assignment.json", JSON.stringify(pack("assignment", 1)), "anime");
+  const id = (await f.request()).rows[0].id;
+  await f.decide(await f.detail(id));
+  const incomplete = await f.detail(id);
+  assert.deepEqual(incomplete.publicationReadiness, { ready: false, reasons: ["franchiseId is required for publication."] });
+  await f.edit(incomplete, incomplete.draft, { franchiseId: "new-franchise" }, 422);
+  await f.edit(incomplete, incomplete.draft, { franchiseId: "moon" });
+  await f.decide(await f.detail(id));
+  const ready = await f.detail(id);
+  assert.deepEqual(ready.metadata, { franchiseId: "moon" });
+  assert.deepEqual(ready.publicationReadiness, { ready: true, reasons: [] });
+  f.write(ledgers.anime, { franchises: [] });
+  const stale = await f.detail(id);
+  assert.equal(stale.status, "stale-approval");
+  assert.equal(stale.publicationReadiness.ready, false);
+  assert.ok(stale.publicationReadiness.reasons.includes("Unknown Anime franchise."));
+});
+
 test("workspace search, sorting, filters and explicit targets span multiple pages", async t => {
   const f = await api(t);
   const b = await f.send("large.json", JSON.stringify(pack("large", 200)));
@@ -399,11 +495,12 @@ test("v1 migration preserves the original and review history, and flags legacy a
   const oldClean = (await f.detail(clean.id)).history[0];
   const db = new DatabaseSync(path.join(f.root, "studio/.local/import-batches/workspace.sqlite"));
   try {
-    db.exec("DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
+    db.exec("DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
     db.prepare("INSERT INTO reviews(rowId,revision,binding,decision,reviewer,reason,at,snapshot) VALUES(?,?,?,?,?,?,?,?)")
       .run(matched.id, matched.revision, matched.binding, "approved", "Legacy editor", "Prior decision", "2026-01-01", '{"legacy":true}');
   } finally { db.close(); }
   const legacy = await f.detail(matched.id);
+  assert.equal(transaction(f.root, false, db => db.prepare("PRAGMA user_version").get().user_version), 1);
   assert.equal(legacy.status, "stale-approval");
   assert.equal(legacy.history.length, 1);
   assert.deepEqual(legacy.history[0].snapshot, { legacy: true });
@@ -413,6 +510,8 @@ test("v1 migration preserves the original and review history, and flags legacy a
   assert.equal(untouched.status, "approved");
   assert.deepEqual(untouched.history[0], oldClean);
   assert.equal(await (await fetch(f.base + "/" + b.id + "/original")).text(), bytes);
+  transaction(f.root, true, () => {});
+  assert.deepEqual(await f.detail(matched.id), legacy);
 });
 
 test("v2 upgrade preserves review tokens and bytes, and a failed v3 migration rolls back its DDL", async t => {
@@ -425,10 +524,10 @@ test("v2 upgrade preserves review tokens and bytes, and a failed v3 migration ro
   const file = path.join(f.root, "studio/.local/import-batches/workspace.sqlite");
   const previous = new DatabaseSync(file);
   try {
-    previous.exec("DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; PRAGMA user_version=2");
+    previous.exec("DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; PRAGMA user_version=2");
     previous.exec("CREATE TABLE approvedSelection(operatorNote TEXT); INSERT INTO approvedSelection VALUES('keep me')");
   } finally { previous.close(); }
-  assert.throws(() => transaction(f.root, false, () => {}), /already exists/);
+  assert.throws(() => transaction(f.root, true, () => {}), /already exists/);
   const repair = new DatabaseSync(file);
   try {
     assert.equal(repair.prepare("PRAGMA user_version").get().user_version, 2);
@@ -447,9 +546,15 @@ test("v2 upgrade preserves review tokens and bytes, and a failed v3 migration ro
 
 test("schema initialization, repeated opens, foreign keys and unsupported versions", t => {
   const f = fixture(); t.after(f.close);
-  for (const write of [false, true, false]) transaction(f.root, write, db => {
-    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 3);
+  assert.throws(() => transaction(f.root, false, () => {}), /does not exist/);
+  assert.equal(fs.existsSync(path.join(f.root, "studio/.local")), false);
+  for (const write of [true, true, false]) transaction(f.root, write, db => {
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 4);
     assert.equal(db.prepare("PRAGMA foreign_keys").get().foreign_keys, 1);
+    if (!write) {
+      assert.throws(() => db.exec("INSERT INTO originals VALUES('absent',X'00')"), /readonly/);
+      return;
+    }
     assert.throws(() => db.exec("INSERT INTO originals VALUES('absent',X'00')"), /FOREIGN KEY constraint/);
     assert.throws(() => db.exec("INSERT INTO rows(id,batchId,sourceIndex,draft) VALUES('x','absent',0,'null')"), /FOREIGN KEY constraint/);
     assert.throws(() => db.exec("INSERT INTO reviews(rowId,revision,binding,decision,reviewer,reason,at,snapshot) VALUES('absent',1,'x','deferred','a','b','c','{}')"), /FOREIGN KEY constraint/);

@@ -234,6 +234,49 @@ test("editing a selected question keeps the previous approval outdated until exp
   });
 });
 
+test("General editorial evidence stays synchronized and becomes publication-ready only after review", async ({ page }) => {
+  await withStudio(page, async () => {
+    await page.getByRole("button", { name: /Batch review/ }).click();
+    await page.getByLabel("Import target").selectOption("general");
+    await page.getByLabel("Choose or drop JSON files").setInputFiles({
+      name: "evidence.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(pack("evidence", 1))) });
+    await page.getByRole("button", { name: /evidence-0/ }).click();
+    const dialog = page.getByRole("dialog", { name: "Question review" });
+    const readiness = dialog.getByRole("region", { name: "Publication readiness" });
+    const approve = async () => {
+      await dialog.getByLabel("Decision", { exact: true }).selectOption("approved");
+      await dialog.getByLabel("Reviewer", { exact: true }).fill("Editor");
+      await dialog.getByLabel("Reason", { exact: true }).fill("Checked the evidence.");
+      await dialog.getByRole("button", { name: "Record decision" }).click();
+    };
+    await approve();
+    await expect(dialog.getByText(/revision 1 · approved/)).toBeVisible();
+    await expect(readiness).toContainText("underlyingClaimSummary is required");
+    await dialog.getByLabel("Topic ID", { exact: true }).fill("space");
+    await dialog.getByLabel("Subtopic ID", { exact: true }).fill("moon");
+    await dialog.getByLabel("Question type", { exact: true }).fill("identification");
+    await dialog.getByLabel("Underlying claim summary").fill("The Moon rotates once per orbit.");
+    await dialog.getByLabel("Repetition review outcome").selectOption("no-known-overlap");
+    await dialog.getByLabel("Repetition review note").fill("Compared the lunar questions.");
+    await dialog.getByRole("button", { name: "Raw JSON" }).click();
+    const raw = dialog.getByLabel("Editorial metadata JSON");
+    const metadata = JSON.parse(await raw.inputValue());
+    expect(metadata.repetitionReview).toEqual({ outcome: "no-known-overlap", note: "Compared the lunar questions." });
+    metadata.repetitionReview = { outcome: "flagged", note: "A related question concerns lunar motion." };
+    await raw.fill(JSON.stringify(metadata));
+    await dialog.getByRole("button", { name: "Visual editor" }).click();
+    await expect(dialog.getByLabel("Repetition review outcome")).toHaveValue("flagged");
+    await expect(dialog.getByLabel("Repetition review note")).toHaveValue(metadata.repetitionReview.note);
+    page.once("dialog", d => d.dismiss());
+    await dialog.getByRole("button", { name: "Close", exact: true }).click();
+    await dialog.getByRole("button", { name: "Save question" }).click();
+    await expect(dialog.getByText(/revision 2 · stale-approval/)).toBeVisible();
+    await expect(readiness).toContainText("This revision needs a current editorial approval.");
+    await approve();
+    await expect(readiness.getByText("Publication-ready", { exact: true })).toBeVisible();
+  });
+});
+
 test("Anime and Bruh editors preserve native fields and recover from invalid intermediate input", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await withStudio(page, async () => {

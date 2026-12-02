@@ -7,6 +7,9 @@ const { hash, fail } = require("./batchStore");
 
 const digest = value => hash(JSON.stringify(value));
 const statuses = ["unreviewed", "needs-changes", "approved", "rejected", "deferred", "stale-approval"];
+const generalFields = ["topicId", "subtopicId", "questionType", "underlyingClaimSummary"];
+const repetitionOutcomes = ["no-known-overlap", "flagged"];
+const nonblank = value => typeof value === "string" && !!value.trim();
 
 function keys(game, q) {
   const namespace = game === "bruh" ? "bruh" : "fact";
@@ -21,7 +24,19 @@ function reference(root, game, name) {
   return JSON.parse(decodeUtf8(read(root, name), game));
 }
 
-function analyse(db, repository, inspectedId, proposed) {
+function readBank(root, game) {
+  const dir = directories[game];
+  const names = fs.readdirSync(safePath(root, dir)).filter(n => n.endsWith(".json")).sort();
+  if (!names.length) fail("Published library unavailable: " + game, 503);
+  return names.map(name => {
+    const pack = reference(root, game, dir + "/" + name);
+    const result = (game === "bruh" ? bruh : fact).validateQuestionPack(pack, name);
+    if (result.errors.length) fail("Invalid reference pack: " + name, 503);
+    return { name, packId: pack.contentPackId ?? name.slice(0, -5), questions: result.questions };
+  });
+}
+
+function analyse(db, repository, inspectedId, proposed, factBanks) {
   const batches = db.prepare("SELECT * FROM batches ORDER BY importedAt,id").all().map(b => ({
     ...b, header: JSON.parse(b.header), progress: Object.fromEntries(statuses.map(s => [s, 0])), total: 0,
   }));
@@ -49,14 +64,8 @@ function analyse(db, repository, inspectedId, proposed) {
   const published = [...games].some(g => g !== "bruh") ? ["anime", "general"] : [];
   if (games.has("bruh")) published.push("bruh");
   for (const game of published) {
-    const dir = directories[game];
-    const files = fs.readdirSync(safePath(root, dir)).filter(n => n.endsWith(".json")).sort();
-    if (!files.length) fail("Published library unavailable: " + game, 503);
-    for (const name of files) {
-      const pack = reference(root, game, dir + "/" + name);
-      const result = (game === "bruh" ? bruh : fact).validateQuestionPack(pack, name);
-      if (result.errors.length) fail("Invalid reference pack: " + name, 503);
-      for (const q of result.questions)
+    for (const { name, questions } of factBanks?.[game] ?? readBank(root, game)) {
+      for (const q of questions)
         index(game, q, { game, pack: name, questionId: q.id, digest: digest(q) });
     }
   }
@@ -86,8 +95,11 @@ function analyse(db, repository, inspectedId, proposed) {
     }
     collisions.set(key, { members, count: members.length, countsByBatch, hash: digest(members) });
   }
-  const selections = new Map(db.prepare("SELECT * FROM approvedSelection").all().map(s => [s.rowId, s]));
-  const latest = new Map(db.prepare("SELECT rowId, sequence, decision, binding, duplicateAcknowledgement, at FROM reviews WHERE sequence IN (SELECT MAX(sequence) FROM reviews GROUP BY rowId)")
+  // Older workspaces can be inspected before the next write upgrades them.
+  const version = db.prepare("PRAGMA user_version").get().user_version;
+  const selections = new Map(version < 3 ? [] : db.prepare("SELECT * FROM approvedSelection").all().map(s => [s.rowId, s]));
+  const acknowledgement = version < 2 ? "NULL AS duplicateAcknowledgement" : "duplicateAcknowledgement";
+  const latest = new Map(db.prepare(`SELECT rowId, sequence, decision, binding, ${acknowledgement}, at FROM reviews WHERE sequence IN (SELECT MAX(sequence) FROM reviews GROUP BY rowId)`)
     .all().map(review => [review.rowId, review]));
   for (const row of rows) {
     const batch = byId.get(row.batchId);
@@ -108,7 +120,7 @@ function analyse(db, repository, inspectedId, proposed) {
     const draftErrors = errors.slice(0, schemaErrorCount).concat(errors.slice(contextErrorEnd));
     if (row.id === inspectedId) {
       row.choices = game === "general" ? {
-        topicId: [...taxonomy.topics.keys()], questionType: [...taxonomy.types],
+        topicId: [...taxonomy.topics.keys()], questionType: [...taxonomy.types], outcome: repetitionOutcomes,
         subtopicId: [...new Set([...taxonomy.topics.values()].flatMap(t => t.subtopics ?? []))],
       } : game === "anime" ? { franchiseId: [...taxonomy.franchises.keys()] } :
         game === "bruh" ? { category: [...bruh.CATEGORIES] } : {};
@@ -136,6 +148,7 @@ function analyse(db, repository, inspectedId, proposed) {
       token: digest([binding, last?.sequence ?? null]) });
     const entry = selections.get(row.id);
     row.eligible = status === "approved" && !errors.length;
+    if (row.id === inspectedId) row.publicationReadiness = publicationReadiness(game, row.metadata, status, errors);
     row.selection = entry?.reviewSequence == null ? "none" :
       row.eligible && entry.reviewSequence === last?.sequence ? "selected" : "outdated";
     row.approvalSequence = row.eligible ? last.sequence : null;
@@ -148,9 +161,22 @@ function analyse(db, repository, inspectedId, proposed) {
 }
 
 function validateMetadata(game, meta, taxonomy, errors) {
-  const allowed = game === "general" ? ["topicId", "subtopicId", "questionType"] : game === "anime" ? ["franchiseId"] : [];
+  const allowed = game === "general" ? generalFields : game === "anime" ? ["franchiseId"] : [];
   for (const [key, value] of Object.entries(meta)) {
-    if (!allowed.includes(key) || typeof value !== "string" || !value.trim()) errors.push("Unsupported editorial metadata: " + key);
+    if (game === "general" && key === "repetitionReview") {
+      if (!value || typeof value !== "object" || Array.isArray(value)) {
+        errors.push("repetitionReview must be an object.");
+        continue;
+      }
+      for (const field of Object.keys(value)) {
+        if (field !== "outcome" && field !== "note") errors.push("Unsupported editorial metadata: repetitionReview." + field);
+      }
+      if (Object.hasOwn(value, "outcome") && !repetitionOutcomes.includes(value.outcome))
+        errors.push("repetitionReview.outcome must be no-known-overlap or flagged.");
+      if (Object.hasOwn(value, "note") && !nonblank(value.note)) errors.push("repetitionReview.note must contain a nonblank editorial note.");
+    } else if (game === "general" && key === "underlyingClaimSummary" && !nonblank(value)) {
+      errors.push("underlyingClaimSummary must contain a nonblank claim summary.");
+    } else if (!allowed.includes(key) || !nonblank(value)) errors.push("Unsupported editorial metadata: " + key);
   }
   const topic = taxonomy.topics?.get(meta.topicId);
   if (meta.topicId && !topic) errors.push("Unknown General topic.");
@@ -161,4 +187,22 @@ function validateMetadata(game, meta, taxonomy, errors) {
   return [topic?.label, topic?.definition, franchise];
 }
 
-module.exports = { analyse, statuses };
+// Completeness is an additional publication gate. Missing fields do not change historical M2 approval bindings.
+function publicationReadiness(game, meta, status, errors) {
+  if (game !== "general" && game !== "anime") return { ready: false, reasons: [
+    game === "bruh" ? "Bruh WTF publication is unavailable." : "Choose a publication target."
+  ] };
+  const reasons = [...errors];
+  const requireField = (name, value) => {
+    if (!nonblank(value)) reasons.push(name + " is required for publication.");
+  };
+  if (game === "general") {
+    for (const field of generalFields) requireField(field, meta[field]);
+    requireField("repetitionReview.outcome", meta.repetitionReview?.outcome);
+    requireField("repetitionReview.note", meta.repetitionReview?.note);
+  } else requireField("franchiseId", meta.franchiseId);
+  if (status !== "approved") reasons.push("This revision needs a current editorial approval.");
+  return { ready: reasons.length === 0, reasons };
+}
+
+module.exports = { analyse, publicationReadiness, readBank, statuses };
