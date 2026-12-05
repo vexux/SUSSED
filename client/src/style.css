@@ -1,75 +1,4 @@
 :root {
-  color-scheme: dark;
-  --color-background: #191919;
-  --chat-history: var(--color-surface-alt);
-  --color-surface: #232322;
-  --color-surface-raised: var(--color-surface);
-  --color-surface-alt: #2e2c2a;
-  --color-text: #f9f4ec;
-  --color-text-strong: var(--color-text);
-  --color-text-secondary: #c7bdb2;
-  --color-text-soft: var(--color-text-secondary);
-  --color-text-muted: var(--color-text-secondary);
-  --color-text-subtle: #b0a499;
-  --color-border: #736c64;
-  --color-border-subtle: #48433e;
-  --color-control-border: #948980;
-  --color-accent: #ff9a63;
-  --color-accent-light: #ffb68f;
-  --color-accent-contrast: #191919;
-  --color-accent-border: var(--color-control-border);
-  --color-accent-border-strong: var(--color-accent);
-  --color-accent-surface-strong: color-mix(in srgb, rgb(var(--color-accent-rgb)) 8%, var(--color-surface));
-  --color-local-player-border: var(--color-accent);
-  --color-host-badge-background: color-mix(in srgb, var(--color-host-badge-text) 12%, var(--color-surface));
-  --color-host-badge-text: #d6a5c7;
-  --color-in-game-surface: var(--color-surface-alt);
-  --color-in-game-border: var(--color-control-border);
-  --color-in-game-text: var(--color-text);
-  --color-answer-badge-background: var(--color-surface-alt);
-  --color-answer-author: var(--color-text);
-  --color-success-surface: #202b23;
-  --color-success-surface-strong: #202c24;
-  --color-success-badge-background: #23432e;
-  --color-success-badge-text: var(--color-success-bright);
-  --color-not-ready-background: var(--color-surface-alt);
-  --color-not-ready-badge-text: var(--color-text-secondary);
-  --color-disabled-background: var(--color-surface-alt);
-  --color-disabled-text: var(--color-text-secondary);
-  --color-success-border: #536b58;
-  --color-success-border-strong: #557c61;
-  --color-success-bright: #87d7a4;
-  --color-success-text: var(--color-success-bright);
-  --color-success-soft-text: var(--color-success-bright);
-  --color-warning-border: #80683c;
-  --color-warning-text: #e7c970;
-  --color-error: #ff94a6;
-  --color-error-light: var(--color-error);
-  --color-trophy: var(--color-medal);
-  --color-medal: #f0cf7a;
-  --color-medal-surface: #332a1b;
-  --color-medal-border: #80683c;
-  --color-visibility-public: var(--color-success-text);
-  --color-visibility-private: var(--color-text-secondary);
-  --color-dialog-shadow: #00000052;
-  --color-accent-rgb: 255 154 99;
-  --color-overlay: rgb(0 0 0 / 75%);
-  --color-feedback-overlay: rgb(0 0 0 / 78%);
-  --font-family: system-ui, "Segoe UI", sans-serif;
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.5rem;
-  --space-6: 2rem;
-  --space-7: 3rem;
-  --radius-sm: 0.5rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
-  --radius-pill: 999px;
-  --focus-ring: 2px solid var(--color-accent-light);
-  --control-touch-size: 44px;
-
   font-family: var(--font-family);
   color: var(--color-text);
   background: var(--color-background);
@@ -118,38 +47,6 @@
   color: var(--color-success-bright);
 }
 
-:root[data-theme="light"] {
-  color-scheme: only light;
-  --color-background: #fff8ef;
-  --color-surface: #ffffff;
-  --color-surface-alt: #f1e8dd;
-  --color-text: #25201d;
-  --color-text-secondary: #594e47;
-  --color-text-subtle: #695e54;
-  --color-border: #968a7f;
-  --color-border-subtle: #d8cdc1;
-  --color-control-border: #81766B;
-  --color-accent: #a43e12;
-  --color-accent-light: #84300c;
-  --color-accent-contrast: #ffffff;
-  --color-host-badge-text: #744469;
-  --color-success-surface: #e8f3e9;
-  --color-success-surface-strong: #deefdf;
-  --color-success-badge-background: #d5ead8;
-  --color-success-border: #8bac91;
-  --color-success-border-strong: #709878;
-  --color-success-bright: #22643e;
-  --color-warning-border: #b09a70;
-  --color-warning-text: #75560c;
-  --color-error: #a22c42;
-  --color-medal: #805b0c;
-  --color-medal-surface: #fbf2d9;
-  --color-medal-border: #b09a70;
-  --color-dialog-shadow: #241b151f;
-  --color-accent-rgb: 164 62 18;
-  --color-overlay: rgb(36 27 21 / 58%);
-  --color-feedback-overlay: rgb(36 27 21 / 64%);
-}
 
 * {
   box-sizing: border-box;
@@ -899,7 +796,6 @@ button:disabled {
 .email-auth-title {
   margin: 0;
   color: var(--color-text-strong);
-  font-size: clamp(1.8rem, 7vw, 2.5rem) !important;
   text-align: center;
 }
 
@@ -921,7 +817,6 @@ button:disabled {
   width: min(100%, 820px);
   margin: 0 0 var(--space-2) !important;
   color: var(--color-text-strong);
-  font-size: clamp(1.75rem, 6vw, 2.5rem) !important;
   text-align: left;
 }
 
@@ -2587,10 +2482,6 @@ select:focus:not(:focus-visible) {
   letter-spacing: 0.16em;
 }
 
-.selection-heading {
-  font-size: clamp(2.25rem, 8vw, 3.75rem) !important;
-}
-
 .game-selection-screen {
   gap: var(--space-3);
   padding-top: clamp(var(--space-5), 5vh, 3rem);
@@ -2618,7 +2509,7 @@ select:focus:not(:focus-visible) {
   width: min(100%, 640px);
   grid-template-columns: minmax(112px, 0.34fr) minmax(0, 1fr);
   text-align: left;
-  box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 16%);
+  box-shadow: var(--shadow-floating);
 }
 
 .selected-lobby-game .game-card-art {
@@ -2841,7 +2732,7 @@ select:focus:not(:focus-visible) {
 
 .game-card:hover {
   border-color: var(--color-accent-border);
-  box-shadow: 0 0.8rem 2rem rgb(0 0 0 / 18%);
+  box-shadow: var(--shadow-floating);
   transform: translateY(-2px);
 }
 
@@ -3455,7 +3346,8 @@ select:focus:not(:focus-visible) {
 }
 
 .bluff-author {
-  flex: 0 1 auto;
+  flex: 0 0 auto;
+  max-inline-size: 45%;
   color: var(--color-answer-author);
   font-weight: 750;
   overflow-wrap: anywhere;
@@ -3752,15 +3644,33 @@ select:focus:not(:focus-visible) {
   }
 
   .answer-card-main-row {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: var(--space-1) var(--space-2);
   }
 
   .answer-card-content {
-    flex: 1 1 100%;
+    display: contents;
   }
 
-  .answer-card-main-row > .answer-vote-count {
-    margin-left: auto;
+  .bluff-author {
+    grid-area: 1 / 1;
+    max-inline-size: none;
+  }
+
+  .bluff-author-separator {
+    display: none;
+  }
+
+  .answer-vote-count {
+    grid-area: 1 / 2;
+  }
+
+  .answer-card-answer {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin: 0;
   }
 
   .standing-score {
