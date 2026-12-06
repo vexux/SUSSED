@@ -29,7 +29,10 @@ export function appendGameHeader(
   const round = document.createElement("p");
   round.className = "round-counter";
   round.textContent = `Round ${currentRound} of ${totalRounds}`;
-  screen.append(game, title, round);
+  const header = document.createElement("header");
+  header.className = "round-heading";
+  header.append(game, title, round);
+  screen.append(header);
 }
 
 export function createQuestionText(text: string): HTMLParagraphElement {

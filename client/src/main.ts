@@ -1,4 +1,4 @@
-import "./style.css";
+import "./application.css";
 import { openReportReview } from "./reportReview";
 import { onIdTokenChanged } from "firebase/auth";
 import {
@@ -773,7 +773,6 @@ function showOperationError(response: RoomOperationResponse): void {
     roomEntryPending = false;
     state.currentView = "home";
     state.roomCode = null;
-    state.localPlayerId = null;
     state.lobby = null;
     state.game = null;
     resetFakeAnswerViewState();
@@ -1063,9 +1062,10 @@ function isCurrentBruhIdentity(identity: { sessionId: string; roundId: string })
 }
 
 function recoverFromUnavailableGame(): void {
+  roomMembershipUnavailable = true;
+  roomEntryPending = false;
   state.currentView = "home";
   state.roomCode = null;
-  state.localPlayerId = null;
   state.lobby = null;
   state.game = null;
   resetFakeAnswerViewState();
@@ -2304,7 +2304,6 @@ const actions: AppActions = {
       state.roomCode = null;
       roomMembershipUnavailable = true;
       roomEntryPending = false;
-      state.localPlayerId = null;
       state.lobby = null;
       state.game = null;
       state.isSendingResultsReminder = false;
@@ -3510,7 +3509,6 @@ function applyRemovedFromRoom(payload: {
   if (state.game) retiredGameSessionIds.add(state.game.sessionId);
   state.currentView = "home";
   state.roomCode = null;
-  state.localPlayerId = null;
   state.lobby = null;
   state.game = null;
   state.pendingKickPlayerId = null;
