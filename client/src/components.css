@@ -1,0 +1,197 @@
+/* Paint and type only. Screen geometry and the placement of overlays live in the screen layer. */
+body { font-size: var(--type-body); }
+button, input, textarea, select { font-family: inherit; }
+button, summary { touch-action: manipulation; }
+input[type="radio"], input[type="checkbox"] { accent-color: var(--color-accent); }
+.app-screen h1:not(.welcome-wordmark, .landing-wordmark, .final-winner-heading), .page-heading {
+  font-size: var(--type-page); line-height: 1.12; letter-spacing: -.04em; font-weight: 780;
+  text-wrap: balance; overflow-wrap: anywhere;
+}
+.display-heading, .final-winner-names {
+  font-size: var(--type-display); font-weight: 820; line-height: 1.04; letter-spacing: -.055em;
+}
+.section-heading, .landing-action-heading, .game-card-title, .lobby-panel-title,
+.results-section-heading {
+  color: var(--color-text); font-size: var(--type-section); line-height: 1.22;
+  letter-spacing: -.025em; font-weight: 730;
+}
+.question-text { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 720; letter-spacing: -.025em; }
+.screen-description, .game-card-description, .result-detail { color: var(--color-text-secondary); }
+.field-label { color: var(--color-text-secondary); font-size: var(--type-label); font-weight: 650; }
+.eyebrow, .round-counter { color: var(--color-secondary); font-size: var(--type-meta); font-weight: 750; }
+.standing-score, .standing-rank, .standing-round-score, .room-code-chip-value { font-variant-numeric: tabular-nums; }
+
+.primary-button, .secondary-button, .destructive-button, .outline-button {
+  min-height: var(--control-touch-size); border: 1px solid var(--control-line);
+  border-radius: var(--radius-sm); padding: .6em 1em;
+  background: var(--control-fill); color: var(--control-ink); font-weight: 700;
+  transition: background-color var(--motion-fast), border-color var(--motion-fast);
+}
+.primary-button {
+  --control-fill: var(--color-accent); --control-line: var(--color-accent); --control-ink: var(--color-accent-contrast);
+  --control-hover: var(--color-accent-hover);
+}
+.secondary-button {
+  --control-fill: var(--color-secondary-surface); --control-line: var(--color-control-border); --control-ink: var(--color-secondary);
+  --control-hover: var(--color-secondary-hover);
+}
+.outline-button { --control-fill: transparent; --control-line: var(--color-control-border); --control-ink: var(--color-text); --control-hover: var(--color-surface-alt); }
+.destructive-button {
+  --control-fill: var(--color-error-surface); --control-line: var(--color-error); --control-ink: var(--color-error);
+  --control-hover: var(--color-error); --control-hover-ink: var(--color-background);
+}
+:is(.primary-button,.secondary-button,.outline-button,.destructive-button):hover:not(:disabled) {
+  background: var(--control-hover); color: var(--control-hover-ink, var(--control-ink)); border-color: var(--control-line);
+}
+.text-button, .auth-text-button { color: var(--color-accent-light); font-weight: 650; }
+.text-button:hover:not(:disabled), .auth-text-button:hover:not(:disabled) { text-decoration: underline; text-underline-offset: .2em; }
+.icon-button, .room-chat-send { padding: 0; }
+.theme-toggle, .room-lock, .notification-trigger, .invitation-dialog-close, .player-detail-close {
+  color: var(--color-text-secondary); background: var(--color-surface); border: 1px solid var(--color-control-border);
+}
+:is(.theme-toggle,.room-lock,.notification-trigger,.invitation-dialog-close,.player-detail-close):hover:not(:disabled,[aria-disabled="true"]),
+.room-lock[aria-pressed="true"]:not([aria-disabled="true"]), .notification-center[open] .notification-trigger {
+  color: var(--color-accent-light); background: var(--color-selected-surface); border-color: var(--color-accent);
+}
+.room-code-chip, .player-avatar { background: var(--color-secondary-surface); color: var(--color-secondary); }
+.room-code-chip:is(:hover, :focus-visible):not(:disabled) { background: var(--color-secondary-hover); }
+.room-code-chip svg, .room-code-label, .invite-friends-button svg { color: currentColor; }
+.create-room-ticket .primary-button { padding-inline: var(--space-3); }
+.browse-public-rooms { border-color: transparent; }
+.game-selection-screen .game-card-title { border-radius: var(--radius-sm); background: var(--color-surface); }
+
+.text-input, .room-chat-input, textarea, select, .emoji-search input {
+  border: 1px solid var(--color-control-border); border-radius: var(--radius-sm);
+  background: var(--color-surface); color: var(--color-text); font: inherit;
+}
+.text-input::placeholder, textarea::placeholder, .emoji-search input::placeholder { color: var(--color-text-muted); opacity: 1; }
+:is(input, textarea, select)[aria-invalid="true"] { border-color: var(--color-error); }
+button:disabled, input:disabled, textarea:disabled, select:disabled, .room-lock[aria-disabled="true"] {
+  background: var(--color-disabled-background); color: var(--color-disabled-text);
+  border-color: var(--color-control-border); box-shadow: none; opacity: 1; cursor: not-allowed;
+}
+.vote-option:has(input:disabled, input[aria-disabled="true"]) {
+  color: var(--color-disabled-text); background: var(--color-disabled-background); cursor: default;
+}
+.vote-option:has(input:checked), .visibility-option.selected, .auth-mode-choices .is-selected,
+.game-card-action[aria-pressed="true"], .search-mode-button[aria-pressed="true"] {
+  color: var(--color-accent-light); background: var(--color-selected-surface);
+  border-color: var(--color-accent); box-shadow: inset 0 0 0 1px var(--color-accent);
+}
+.round-option.selected, .history-page.selected { background: var(--color-accent); color: var(--color-accent-contrast); }
+:is(.friends-tab, .request-tab)[aria-selected="true"] {
+  background: var(--color-secondary-surface); color: var(--color-secondary); border-color: var(--color-control-border);
+  box-shadow: inset 0 -2px var(--color-secondary);
+}
+:where(button, a, input, select, textarea, summary, [tabindex="0"]):focus-visible,
+:is(.vote-option,.visibility-option):has(input:focus-visible) { outline: var(--focus-ring); outline-offset: 2px; }
+.round-option:focus-visible { outline-offset: -4px; }
+.round-option.selected:focus-visible { outline-color: var(--color-accent-contrast); }
+
+.surface-panel, .landing-action-card, .game-card, .lobby-panel, .room-chat, .public-room-card,
+.public-room-empty, .social-profile-card, .auth-panel, .result-card, .game-spectator-notice {
+  border: 1px solid var(--color-border-subtle); border-radius: var(--radius-lg);
+  background-color: var(--color-surface); box-shadow: none;
+}
+.game-card.selected, .game-card:focus-within { border-color: var(--color-accent); }
+.game-card.selected { box-shadow: inset 0 0 0 1px var(--color-accent); }
+.result-card-correct, .real-answer-card { border-color: var(--color-success-border); background: var(--color-success-surface); }
+.host-badge, .ready-badge, .not-ready-badge, .in-game-badge, .disconnected-badge, .answer-badge {
+  border-radius: var(--radius-pill); font-size: var(--type-meta); line-height: 1.35; font-weight: 650;
+}
+.disconnected-badge { background: var(--color-warning-surface); color: var(--color-warning-text); border-color: var(--color-warning-border); }
+.room-visibility-icon-public { color: var(--color-support); }
+.invitation-dialog, .player-detail-dialog, .round-feedback-dialog, .kick-confirmation, .report-review,
+.results-reminder-dialog, .notification-popover, .account-menu-items, .room-visibility-options, .reaction-picker {
+  color: var(--color-text); background-color: var(--color-surface-raised); box-shadow: var(--shadow-floating);
+  overscroll-behavior: contain;
+}
+.floating-notification { background: var(--color-surface-raised); box-shadow: var(--shadow-floating); }
+.loading-indicator::before, .auth-loading-message::before, .room-chat-loading::before {
+  content: ""; display: inline-block; width: .85em; height: .85em; margin-inline-end: .5em;
+  vertical-align: -.08em; border: 2px solid var(--color-control-border); border-top-color: var(--color-accent);
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .loading-indicator::before, .auth-loading-message::before, .room-chat-loading::before { animation: refresh-spin .9s linear infinite; }
+}
+@media (forced-colors: active) {
+  :root { --focus-ring: 3px solid Highlight; }
+  .vote-option:has(input:checked), [aria-pressed="true"], [aria-selected="true"] { border-color: Highlight; }
+}
+
+/* The room pairs setup with invitations, then gives the roster and chat their own space. */
+.lobby-setup { display: grid; gap: var(--space-3); align-items: stretch; }
+.lobby-setup .selected-lobby-game { width: 100%; }
+.lobby-setup .lobby-room-tools { align-content: center; gap: var(--space-3); }
+.roster-heading { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-2); }
+.roster-heading .player-count { margin: 0; font-variant-numeric: tabular-nums; }
+.player-self-label { color: var(--color-accent-light); font-size: var(--type-meta); font-weight: 750; }
+.lobby-player-panel .player-card { min-width: 0; }
+.room-chat .room-chat-system-message { font-style: normal; text-align: start; border-inline-start: 2px solid var(--color-border); padding-inline-start: .65em; }
+.room-chat .room-chat-system-message[data-system-event] { color: var(--color-text-muted); }
+@media (min-width: 800px) {
+  .lobby-setup { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--space-4); }
+  .lobby-setup .lobby-room-tools { display: grid; justify-content: stretch; padding-inline-start: var(--space-4); border-inline-start: 1px solid var(--color-border); }
+  .lobby-setup .lobby-settings-row { justify-self: start; margin: 0; }
+  .lobby-setup .selected-lobby-game .game-card-details { display: flex; align-items: flex-start; }
+  .lobby-setup .selected-lobby-game .game-card-action { align-self: start; }
+}
+@media (max-width: 420px) {
+  .lobby-player-panel .player-card { display: grid; grid-template-columns: auto minmax(0,1fr); text-align: start; }
+  .lobby-player-panel .player-avatar { grid-row: span 2; }
+  .lobby-player-panel .player-card-badges { justify-content: start; grid-column: 2; }
+}
+
+/* One reading column keeps the prompt, a player's action and the room's progress in order. */
+.app-screen.question-screen {
+  width: min(100%, 46rem); margin-inline: auto; padding-block: clamp(1.25rem, 4vw, 3rem);
+  align-items: stretch; justify-content: start; text-align: start; gap: var(--space-3);
+}
+.round-heading {
+  display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center;
+  gap: .2rem var(--space-3); padding-block-end: var(--space-3); border-bottom: 1px solid var(--color-border);
+}
+.round-heading .game-card-art { grid-area: 1 / 1 / span 2; width: clamp(3.75rem, 8vw, 5.25rem); height: auto; aspect-ratio: 1; min-height: 0; border-radius: var(--radius-sm); object-fit: cover; }
+.round-heading .screen-description { grid-area: 1 / 2; align-self: end; margin: 0; font-size: var(--type-label); font-weight: 650; color: var(--color-text-secondary); }
+.round-heading h1 { grid-area: 2 / 2; align-self: start; margin: 0; }
+.round-heading .round-counter { grid-area: 1 / 3 / span 2; border-radius: var(--radius-pill); padding: .4em .8em; background: var(--color-secondary-surface); white-space: nowrap; }
+.question-screen .question-text {
+  width: 100%; padding: clamp(1rem, 3vw, 1.6rem); margin: 0; background: var(--color-surface);
+  border-inline-start: .25rem solid var(--color-accent); border-radius: var(--radius-sm); overflow-wrap: anywhere;
+}
+.question-screen :is(.submission-form, .vote-form, .revealed-options, .result-card-list, .reveal-content) { width: 100%; margin-block: 0; min-width: 0; }
+.question-screen :is(.screen-description, .status-message, .error-message) { margin-block: 0; }
+.question-screen :is(.submission-form, .vote-form) > .primary-button { justify-self: start; }
+.question-screen :is(.submission-progress, .vote-progress, .continue-progress) { margin: var(--space-2) 0 0; padding-block-start: var(--space-3); border-top: 1px solid var(--color-border); color: var(--color-text-secondary); }
+.question-screen :is(.submission-player-list,.vote-player-list,.continue-player-list) { justify-content: start; }
+.question-screen :is(.vote-option, .revealed-options li, .standing-name) { overflow-wrap: anywhere; }
+.question-screen .vote-option { border-color: var(--color-control-border); }
+.question-screen .vote-option:has(:checked) { border-color: var(--color-accent); }
+.question-screen .results-section-heading { margin: var(--space-3) 0 0; }
+.question-screen .game-spectator-notice { padding: var(--space-3); margin: 0; border-inline-start: 3px solid var(--color-warning-border); }
+.question-screen .final-winner-card {
+  width: 100%; grid-template-columns: auto minmax(0,1fr); justify-items: start; align-items: center;
+  column-gap: var(--space-4); row-gap: .2rem; text-align: start; padding: clamp(1rem, 4vw, 2rem);
+}
+.final-winner-card .final-winner-medal { grid-row: span 3; align-self: center; }
+.question-screen .final-winner-heading { font-size: var(--type-label); }
+.question-screen .final-winner-names { font-size: clamp(1.65rem,5vw,3.25rem); }
+.history-pagination, .history-page-numbers { flex-wrap: wrap; }
+.app-screen.account-screen { width: min(100%, 44rem); margin-inline: auto; align-items: stretch; text-align: start; padding-block: clamp(1.25rem,4vw,3rem); }
+.account-screen .account-screen-title { padding-block-end: var(--space-3); border-bottom: 1px solid var(--color-border); }
+.account-screen :is(.social-profile-card,.account-edit-row) { flex-wrap: wrap; }
+.account-screen .account-edit-row > .field { flex-basis: 13rem; }
+.account-screen .empty-state { padding-block: var(--space-4); }
+.question-screen .reveal-content { align-items: stretch; }
+.round-heading .game-art-object { font-size: clamp(.85rem, 2vw, 1.4rem); }
+.round-heading div.game-card-art .game-art-object { border-width: 2px; box-shadow: 2px 2px 0 currentColor; }
+.app-screen.starting-screen { justify-content: center; }
+:is(.invitation-dialog,.report-review,.results-reminder-dialog,.round-feedback-dialog,.kick-confirmation) { max-height: calc(100dvh - 2rem); overflow-y: auto; }
+@media (max-width: 520px) {
+  .round-heading { grid-template-columns: auto minmax(0,1fr); gap: .25rem var(--space-2); }
+  .round-heading .round-counter { grid-area: auto / 2; justify-self: start; padding: .15em .6em; }
+  .round-heading .game-card-art { grid-row: 1 / span 3; }
+  .question-screen :is(.submission-form,.vote-form) > .primary-button { width: 100%; }
+  .question-screen .final-winner-medal { width: 3rem; height: 3rem; }
+}

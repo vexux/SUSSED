@@ -43,6 +43,68 @@ async function standings(page: Page) {
   })));
 }
 
+test("a connected guest can rejoin after leaving or removal and receives the room's ban decision", async ({ page: host, browser, baseURL }) => {
+  const context = await browser.newContext({ baseURL });
+  try {
+    const guest = await context.newPage();
+    await host.goto("/");
+    await host.getByLabel("Player name").fill("Robin");
+    await host.getByRole("button", { name: "Choose a game" }).click();
+    const card = host.locator('.game-card[data-game-id="fact-or-cap"]');
+    const select = card.getByRole("button", { name: "Select game" });
+    await expect(card).toBeVisible();
+    if (await select.isVisible()) await select.click();
+    await host.getByRole("button", { name: "Create room" }).click();
+    const code = await host.locator(".room-code-chip-value").innerText();
+    await guest.goto("/");
+    await guest.getByLabel("Player name").fill("Wren");
+    const join = async () => {
+      await guest.getByLabel("Room code").fill(code);
+      await guest.getByRole("button", { name: "Join room", exact: true }).click();
+    };
+    await join();
+    const self = guest.locator(".local-player");
+    await expect(self).toContainText("You");
+    const id = await self.getAttribute("data-player-id");
+    if (!id) throw new Error("Guest roster entry is missing its identity");
+    guest.once("dialog", dialog => dialog.accept());
+    await guest.getByRole("button", { name: "Leave room" }).click();
+    await join();
+    await expect(self).toHaveAttribute("data-player-id", id);
+
+    const guestCard = host.locator(".player-card").filter({ hasText: "Wren" });
+    await guestCard.click();
+    await host.getByRole("button", { name: "Remove from room" }).click();
+    await host.getByRole("button", { name: "Remove player" }).click();
+    await expect(guestCard).toHaveCount(0);
+    await expect(guest.getByLabel("Room code")).toBeVisible();
+    await host.getByRole("button", { name: "Lock room", exact: true }).click();
+    await expect(host.getByRole("button", { name: "Unlock room" })).toBeVisible();
+    await join();
+    await expect(guest.getByRole("alert")).toHaveText("This room is locked.");
+    await expect(guest.locator(".lobby-screen")).toHaveCount(0);
+    await host.getByRole("button", { name: "Unlock room" }).click();
+    await expect(host.getByRole("button", { name: "Lock room", exact: true })).toBeVisible();
+    await join();
+    await expect(self).toHaveAttribute("data-player-id", id);
+
+    await guestCard.click();
+    host.once("dialog", dialog => dialog.accept());
+    await host.getByRole("button", { name: "Ban from room" }).click();
+    await join();
+    await expect(guest.getByRole("alert")).toHaveText("You cannot rejoin this room.");
+    await expect(guestCard).toHaveCount(0);
+
+    await guest.reload();
+    await guest.getByLabel("Player name").fill("Wren");
+    await join();
+    await expect(guest.getByRole("alert")).toHaveText("You cannot rejoin this room.");
+    await expect(guestCard).toHaveCount(0);
+  } finally {
+    await context.close();
+  }
+});
+
 test("two guests finish a match and restore live and archived results", async ({ page: host, browser, baseURL }) => {
   const guestContext = await browser.newContext({ baseURL });
   try {

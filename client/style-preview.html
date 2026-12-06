@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>After Dark design system · SUSSED!</title>
+    <link rel="icon" href="/assets/brand/favicon.png">
+  </head>
+  <body class="preview">
+    <a class="preview-skip" href="#components">Skip to components</a>
+    <header class="preview-bar">
+      <span class="after-dark-brand"><span class="brand-lettering"><span class="brand-name">SUSSED!</span></span></span>
+      <button class="secondary-button" id="theme">Light theme</button>
+    </header>
+    <main id="components">
+      <div class="preview-title">
+        <div><h1 class="display-heading">After Dark</h1><p>Component library</p></div>
+        <img src="/assets/brand/mascot-full.png" width="512" height="624" alt="">
+      </div>
+      <section class="palette" aria-label="Theme colors"></section>
+      <div class="preview-grid">
+        <section class="surface-panel specimen">
+          <h2 class="section-heading">Actions</h2>
+          <div class="preview-actions">
+            <button class="primary-button" id="ready">Ready</button>
+            <button class="secondary-button" id="invite">Invite friends</button>
+            <button class="destructive-button" id="remove">Remove player</button>
+          </div>
+          <div class="preview-actions">
+            <button class="outline-button" id="notify">Show notification</button>
+            <button class="text-button" id="reset">Reset examples</button>
+            <button class="secondary-button icon-button" id="refresh" aria-label="Refresh room list"></button>
+          </div>
+          <button class="primary-button" disabled>Waiting for host</button>
+        </section>
+        <section class="surface-panel specimen">
+          <h2 class="section-heading">Fields</h2>
+          <div class="preview-pair">
+            <label class="field"><span class="field-label">Player name</span><input class="text-input" name="playerName" autocomplete="off" value="Wren"></label>
+            <label class="field"><span class="field-label">Game</span><select class="text-input" name="game"><option>Fact or Cap</option><option>Fact or Cap (Anime)</option><option>Bruh WTF</option></select></label>
+          </div>
+          <label class="field"><span class="field-label">Message</span><textarea class="text-input" name="message" rows="2" placeholder="Write a message…"></textarea></label>
+          <label class="field"><span class="field-label">Search players</span><input class="text-input" type="search" name="query" autocomplete="off" placeholder="Name or handle…"></label>
+        </section>
+        <section class="surface-panel specimen">
+          <h2 class="section-heading">Lobby controls</h2>
+          <div class="friends-tabs" role="tablist" aria-label="Room activity">
+            <button class="friends-tab" type="button" role="tab" id="players-tab" aria-controls="players-panel" aria-selected="true">Players</button>
+            <button class="friends-tab" type="button" role="tab" id="chat-tab" aria-controls="chat-panel" aria-selected="false" tabindex="-1">Chat</button>
+          </div>
+          <div id="players-panel" role="tabpanel" aria-labelledby="players-tab" class="preview-row">
+            <span class="player-avatar">MR</span><strong>Morgan Reed</strong><span class="host-badge">Host</span>
+          </div>
+          <p id="chat-panel" role="tabpanel" aria-labelledby="chat-tab" hidden>No messages yet.</p>
+          <div class="preview-row"><span class="ready-badge">Ready</span><span class="not-ready-badge">Waiting</span><span class="in-game-badge">In game</span><span class="disconnected-badge">Disconnected</span></div>
+          <div class="preview-row"><span class="field-label">Rounds</span><div class="round-options" role="group" aria-label="Rounds">
+            <button class="round-option selected" aria-pressed="true">5</button><button class="round-option" aria-pressed="false">7</button><button class="round-option" aria-pressed="false">10</button>
+          </div></div>
+        </section>
+        <section class="surface-panel specimen">
+          <h2 class="section-heading">Voting</h2>
+          <div id="sample-vote"></div>
+        </section>
+        <section class="surface-panel specimen">
+          <h2 class="section-heading">Feedback</h2>
+          <p class="loading-indicator" role="status">Finding open rooms…</p>
+          <p class="game-spectator-notice">You can play again next round.</p>
+          <label class="field"><span class="field-label">Room code</span><input class="text-input" name="roomCode" autocomplete="off" aria-invalid="true" aria-describedby="code-error" value="ABC"></label>
+          <p id="code-error" class="error-message">Enter the four-letter room code.</p>
+          <p class="invitation-dialog-feedback">Invitation link copied</p>
+        </section>
+        <section class="surface-panel specimen">
+          <h2 class="section-heading">Results and overlays</h2>
+          <ul class="result-card-list" id="sample-result"></ul>
+          <details class="preview-details">
+            <summary class="account-menu-trigger">Player menu</summary>
+            <div class="account-menu-items"><button class="account-menu-item" id="view-card">View player card</button></div>
+          </details>
+        </section>
+      </div>
+    </main>
+    <dialog class="invitation-dialog" id="sample-dialog" aria-labelledby="dialog-title">
+      <h2 id="dialog-title"></h2><p class="screen-description" id="dialog-copy"></p>
+      <form method="dialog"><button class="secondary-button">Close</button></form>
+    </dialog>
+    <p id="feedback" role="status" aria-live="polite"></p>
+    <script type="module" src="/src/stylePreview.ts"></script>
+  </body>
+</html>

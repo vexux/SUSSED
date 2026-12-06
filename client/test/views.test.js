@@ -19,6 +19,7 @@ import { reconcilePublicRooms } from "../src/publicRoomState.ts";
 import { resolveAuthFeatureFlag } from "../src/authFeatureFlag.ts";
 import { shouldConnectSocket } from "../src/socketConfig.ts";
 import { renderApp } from "../src/views.ts";
+import { updateBruhSubmissionProgress } from "../src/games/bruhWtf.ts";
 import {
   addRoomChatMessage,
   applyRoomChatHistoryPage,
@@ -920,6 +921,11 @@ test("remote game updates preserve active answer inputs in both shared game flow
         const currentState = state.game.state;
         currentState.submissionCount = submittedCount;
         currentState.submissionProgress[submittedCount].submitted = true;
+        if (gameId === "bruh-wtf") {
+          assert.equal(updateBruhSubmissionProgress(root, currentState, "local"), true);
+          assert.equal(root.querySelector(".submission-progress").textContent, `${submittedCount} of 3 answers submitted`);
+          assert.equal(root.querySelector("#bruh-answer"), input);
+        }
         state.connectionStatus = submittedCount === 1 ? "disconnected" : "connected";
         render();
 
@@ -1243,9 +1249,9 @@ test("lobby offers a room-code chip and invitation dialog while preserving host-
     const transferConfirmation = root.query((element) => element.className.includes("kick-confirmation"));
     assert.equal(transferConfirmation.query((element) => element.tagName === "h2").textContent, "Make Guest host?");
     assert.match(transferConfirmation.text, /gain control of this lobby/u);
-    assert.ok(transferConfirmation.query((element) => element.textContent === "Yes"));
+    assert.ok(transferConfirmation.query((element) => element.textContent === "Transfer host"));
     assert.equal(transferConfirmation.query((element) => element.className.includes("destructive-button")), null);
-    transferConfirmation.query((element) => element.textContent === "Yes").dispatch("click");
+    transferConfirmation.query((element) => element.textContent === "Transfer host").dispatch("click");
     assert.ok(calls.some(([name]) => name === "onConfirmHostTransfer"));
     state.lobby.players.find(({ id }) => id === "guest").isHost = true;
     renderApp(root, state, actions, {}, {});
@@ -1256,12 +1262,12 @@ test("lobby offers a room-code chip and invitation dialog while preserving host-
     state.pendingKickPlayerId = "guest";
     renderApp(root, state, actions, {}, {});
     const removeConfirmation = root.query((element) => element.className.includes("kick-confirmation"));
-    assert.equal(removeConfirmation.query((element) => element.tagName === "h2").textContent, "Kick Guest?");
+    assert.equal(removeConfirmation.query((element) => element.tagName === "h2").textContent, "Remove Guest from the room?");
     assert.match(removeConfirmation.text, /can rejoin with the room code/u);
-    assert.ok(removeConfirmation.query((element) => element.textContent === "Kick!"));
+    assert.ok(removeConfirmation.query((element) => element.textContent === "Remove player"));
     removeConfirmation.query((element) => element.textContent === "Cancel").dispatch("click");
     removeConfirmation.dispatch("keydown", { key: "Escape" });
-    removeConfirmation.query((element) => element.textContent === "Kick!").dispatch("click");
+    removeConfirmation.query((element) => element.textContent === "Remove player").dispatch("click");
     assert.equal(calls.some(([name]) => name === "onCancelKickPlayer"), true);
     assert.equal(calls.some(([name]) => name === "onConfirmKickPlayer"), true);
 
@@ -1629,7 +1635,9 @@ test("room visibility uses accessible radio choices and remains read-only for gu
     assert.equal(roomLockFeedback(true), "Room locked. New players cannot join.");
     assert.equal(roomLockFeedback(false), "Room unlocked. New players can join.");
     assert.equal(root.query((element) => element.className.includes("invite-friends-button")).disabled, true);
-    assert.equal(hostActions.parentElement.className.includes("lobby-content-grid"), true);
+    assert.ok(hostActions.parentElement.classList.contains("lobby-player-panel"));
+    assert.ok(hostActions.parentElement.children.indexOf(hostActions) <
+      hostActions.parentElement.children.indexOf(hostActions.parentElement.querySelector(".player-list")));
     assert.equal(root.query((element) => element.className.includes("visibility-field")), null);
 
     state.localPlayerId = "guest";
@@ -2029,6 +2037,24 @@ test("public room browser renders compact cards, accessible refresh, and a conci
     state.publicRooms = [];
     render();
     assert.equal(root.query((element) => element.className.includes("public-room-empty")), null);
+  });
+});
+
+test("the game filter can be cleared after the last public room disappears", () => {
+  withFakeDocument(() => {
+    const state = createInitialAppState();
+    state.currentView = "public-rooms";
+    state.discoveryGame = "bruh-wtf";
+    const actions = { onDiscoveryGame(value) { state.discoveryGame = value; } };
+    const root = new FakeElement("root");
+    renderApp(root, state, actions, {}, {});
+    assert.match(root.text, /No open rooms for this game/u);
+    const filter = root.query(element => element.tagName === "select");
+    assert.equal(filter.value, "bruh-wtf");
+    filter.value = "";
+    filter.dispatch("change");
+    renderApp(root, state, actions, {}, {});
+    assert.match(root.text, /No open rooms yet/u);
   });
 });
 

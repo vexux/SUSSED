@@ -889,23 +889,22 @@ export function renderFakeAnswerGame(
       return screen;
     }
     if (viewerHasSubmitted) {
-      screen.append(progress, playerList);
-      updateFakeAnswerProgress(screen, publicState, submission.currentPlayerId);
       const submitted = document.createElement("p");
       submitted.className = "status-message";
+      submitted.setAttribute("role", "status");
       const waitingCount = publicState.playerCount - publicState.submissionCount;
       submitted.textContent = waitingCount > 0
         ? `Answer submitted. Waiting for ${waitingCount} ${waitingCount === 1 ? "player" : "players"}...`
         : "Answer submitted. Preparing the answers…";
-      screen.append(submitted);
+      screen.append(submitted, progress, playerList);
+      updateFakeAnswerProgress(screen, publicState, submission.currentPlayerId);
       return screen;
     }
 
     const waiting = document.createElement("p");
     waiting.className = "status-message";
     waiting.textContent = "Write a believable fake completion. Other players will try to spot the real one.";
-    screen.append(waiting, progress, playerList);
-    updateFakeAnswerProgress(screen, publicState, submission.currentPlayerId);
+    screen.append(waiting);
     if (submission.submissionError) {
       const error = document.createElement("p");
       error.className = "error-message";
@@ -922,7 +921,8 @@ export function renderFakeAnswerGame(
       isSubmitting: submission.isSubmitting,
       onSubmit,
     });
-    screen.append(form);
+    screen.append(form, progress, playerList);
+    updateFakeAnswerProgress(screen, publicState, submission.currentPlayerId);
   }
 
   if (publicState.phase === "reveal") {
@@ -945,24 +945,23 @@ export function renderFakeAnswerGame(
       ({ playerId, voted }) =>
         playerId === submission.currentPlayerId && voted,
     ) === true;
-    screen.append(instructions);
+    if (!viewerHasVoted && !publicState.viewerIsSpectator) screen.append(instructions);
 
     const voteProgress = createVoteProgress(
       publicState.voteCount ?? 0,
       publicState.playerCount,
       publicState.voteProgress ?? [],
     );
-    screen.append(...voteProgress);
-
     if (viewerHasVoted) {
-      updateFakeAnswerVoteProgress(screen, publicState);
       const waiting = document.createElement("p");
       waiting.className = "status-message";
+      waiting.setAttribute("role", "status");
       const waitingCount = publicState.playerCount - (publicState.voteCount ?? 0);
       waiting.textContent = waitingCount > 0
         ? `Vote submitted. Waiting for ${waitingCount} ${waitingCount === 1 ? "player" : "players"}…`
         : "Vote submitted. Preparing results…";
-      screen.append(waiting);
+      screen.append(waiting, ...voteProgress);
+      updateFakeAnswerVoteProgress(screen, publicState);
       return screen;
     }
     if (publicState.viewerIsSpectator) {
@@ -973,7 +972,7 @@ export function renderFakeAnswerGame(
         item.textContent = formatAnswerForDisplay(option.completion);
         options.append(item);
       }
-      screen.append(options);
+      screen.append(options, ...voteProgress);
       return screen;
     }
 
@@ -986,7 +985,7 @@ export function renderFakeAnswerGame(
       onSelect: onSelectVote,
       onSubmit: onVote,
     });
-    screen.append(form);
+    screen.append(form, ...voteProgress);
   }
 
   if (submission.voteError) {
