@@ -3,6 +3,7 @@ import {
   appendGameHeader,
   appendWinnerPresentation,
   createAnswerResultCard,
+  createFooledPlayers,
   createQuestionText,
   createRoundHistorySection,
   createStandingsList,
@@ -172,7 +173,7 @@ export function renderBruhWtfGame(
   view: BruhWtfViewState,
   onSubmit: (answer: string) => void,
   onDraftChange: (answer: string) => void,
-  onSelectVote: (optionId: string) => void,
+  onSelectVote: (optionId: string | null) => void,
   onVote: (optionId: string) => void,
   onContinue: () => void,
   onReturnToLobby: () => void,
@@ -223,6 +224,7 @@ export function renderBruhWtfGame(
         gameName: gameDisplayName,
         round: round.round,
         prompt: round.prompt,
+        fooledVoterNames: round.answers.find(answer => answer.authorId === view.currentPlayerId)?.voterNames ?? [],
         sections: [{
           heading: "Answers",
           voterPrefix: "Voted by",
@@ -359,7 +361,8 @@ export function renderBruhWtfGame(
         noVotesText: "No votes",
       }));
     }
-    screen.append(answersHeading, answers);
+    const ownAnswer = results.answers.find(answer => answer.authorId === view.currentPlayerId);
+    screen.append(createFooledPlayers(ownAnswer?.voterNames ?? []), answersHeading, answers);
     const presentationStandings = (results.activeLeaderboard ?? results.leaderboard).map(({ playerId, name, score, rank }) => ({
       playerId,
       name,

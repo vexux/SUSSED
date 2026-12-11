@@ -1,3 +1,5 @@
+import { createIcon } from "./icon.ts";
+
 export interface PresentationPlayer {
   playerId: string;
   name: string;
@@ -212,7 +214,7 @@ export function createVotingForm(options: {
   hasVoted?: boolean;
   radioName: string;
   formatAnswer?: (answer: string) => string;
-  onSelect: (optionId: string) => void;
+  onSelect: (optionId: string | null) => void;
   onSubmit: (optionId: string) => void;
 }): HTMLFormElement {
   const form = document.createElement("form");
@@ -221,7 +223,8 @@ export function createVotingForm(options: {
   if (selectableCount < 1) {
     throw new Error("A voting form requires at least one answer from another player.");
   }
-  let selectedOptionId = options.selectedOptionId;
+  let selectedOptionId = options.answers.some(option => !option.isOwnAnswer && option.id === options.selectedOptionId)
+    ? options.selectedOptionId : null;
   let submit: HTMLButtonElement | null = null;
   for (const option of options.answers) {
     const label = document.createElement("label");
@@ -231,20 +234,17 @@ export function createVotingForm(options: {
     input.name = options.radioName;
     input.value = option.id;
     input.checked = selectedOptionId === option.id;
-    input.disabled = options.isSubmitting || options.hasVoted === true;
-    if (option.isOwnAnswer) {
-      input.setAttribute("aria-disabled", "true");
-      input.tabIndex = -1;
-      input.addEventListener("click", (event) => {
-        event.preventDefault();
-        event.stopPropagation();
+    input.disabled = option.isOwnAnswer || options.isSubmitting || options.hasVoted === true;
+    if (!option.isOwnAnswer) {
+      input.addEventListener("click", () => {
+        if (selectedOptionId !== option.id) return;
+        input.checked = false;
+        selectedOptionId = null;
+        options.onSelect(null);
+        if (submit) submit.disabled = true;
       });
-      input.addEventListener("keydown", (event) => {
-        event.preventDefault();
-        event.stopPropagation();
-      });
-    } else {
       input.addEventListener("change", () => {
+        if (!input.checked) return;
         selectedOptionId = option.id;
         options.onSelect(option.id);
         if (submit) {
@@ -318,6 +318,39 @@ export function createAnswerResultCard(options: {
   return item;
 }
 
+export function createFooledPlayers(voterNames: readonly string[], headingLevel: "h2" | "h3" = "h2"): HTMLElement {
+  const section = document.createElement("section");
+  section.className = "fooled-players";
+  const heading = document.createElement(headingLevel);
+  heading.className = "results-section-heading";
+  heading.textContent = "You Siked!";
+  section.append(heading);
+  if (voterNames.length === 0) {
+    const empty = document.createElement("div");
+    empty.className = "result-card";
+    const title = document.createElement("strong");
+    title.textContent = "Nobody LOL";
+    empty.append(title);
+    section.append(empty);
+    return section;
+  }
+  const list = document.createElement("ul");
+  for (const name of voterNames) {
+    const item = document.createElement("li");
+    item.className = "result-card";
+    const avatar = document.createElement("span");
+    avatar.className = "player-avatar";
+    avatar.setAttribute("aria-hidden", "true");
+    avatar.textContent = getPlayerInitials(name);
+    const label = document.createElement("span");
+    label.textContent = name;
+    item.append(avatar, label);
+    list.append(item);
+  }
+  section.append(list);
+  return section;
+}
+
 export function createStandingsList(
   standings: PresentationStanding[],
   options: {
@@ -362,6 +395,7 @@ export function createStandingsList(
 }
 
 export interface HistoricalRoundView {
+  fooledVoterNames?: string[];
   gameName: string;
   round: number;
   prompt: string;
@@ -442,7 +476,8 @@ export function createRoundHistorySection(
   const prompt = document.createElement("p");
   prompt.className = "question-text history-prompt";
   prompt.textContent = round.prompt;
-  const content: HTMLElement[] = [game, heading, prompt];
+  const content: HTMLElement[] = [heading, prompt];
+  if (round.fooledVoterNames) content.push(createFooledPlayers(round.fooledVoterNames, "h3"));
   for (const answerSection of round.sections) {
     const answerHeading = document.createElement("h3");
     answerHeading.className = "results-section-heading";
@@ -475,30 +510,28 @@ export function createRoundHistorySection(
   const previous = document.createElement("button");
   previous.className = "secondary-button";
   previous.type = "button";
-  previous.textContent = "←";
+  const previousIcon = createIcon("chevron");
+  previousIcon.classList.add("history-previous-icon");
+  previous.append(previousIcon);
   previous.setAttribute("aria-label", "Previous round");
   previous.disabled = page === 0;
   previous.addEventListener("click", () => onPageChange(page - 1));
-  const pages = document.createElement("div");
-  pages.className = "history-page-numbers";
-  safeHistory.forEach((entry, index) => {
-    const button = document.createElement("button");
-    button.className = `history-page${page === index ? " selected" : ""}`;
-    button.type = "button";
-    button.textContent = String(entry.round);
-    button.setAttribute("aria-label", `Round ${entry.round}`);
-    button.setAttribute("aria-current", page === index ? "page" : "false");
-    button.addEventListener("click", () => onPageChange(index));
-    pages.append(button);
-  });
+  const label = document.createElement("span");
+  label.className = "history-round-label";
+  label.tabIndex = -1;
+  const totalRounds = Math.max(...safeHistory.map(entry => entry.round));
+  label.textContent = `Round ${round.round} of ${totalRounds}`;
   const next = document.createElement("button");
   next.className = "secondary-button";
   next.type = "button";
-  next.textContent = "→";
+  next.append(createIcon("chevron"));
   next.setAttribute("aria-label", "Next round");
   next.disabled = page === safeHistory.length - 1;
   next.addEventListener("click", () => onPageChange(page + 1));
-  pagination.append(previous, pages, next);
+  const caption = document.createElement("div");
+  caption.className = "history-caption";
+  caption.append(label, game);
+  pagination.append(previous, caption, next);
   section.append(...content, leaderboardHeading, leaderboard, pagination);
   return section;
 }

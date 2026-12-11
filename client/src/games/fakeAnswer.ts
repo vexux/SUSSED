@@ -3,6 +3,7 @@ import {
   appendGameHeader,
   appendWinnerPresentation,
   createAnswerResultCard,
+  createFooledPlayers,
   createQuestionText,
   createRoundHistorySection,
   createStandingsList,
@@ -651,6 +652,7 @@ function createFinalResultsScreen(
       gameName: gameDisplayName,
       round: round.round,
       prompt: round.prompt,
+      fooledVoterNames: fakeOptions.find(option => option.authorId === submission.currentPlayerId)?.voters.map(({ name }) => name) ?? [],
       sections: [
         { heading: "Correct Answer", voterPrefix: "Chosen by", noVotesText: "No one chose this answer.", formatAnswer: formatAnswerForDisplay, answers: realOption ? [{
           completion: realOption.completion,
@@ -729,7 +731,7 @@ export function renderFakeAnswerGame(
   publicState: unknown,
   submission: FakeAnswerViewState,
   onSubmit: (completion: string) => void,
-  onSelectVote: (optionId: string) => void,
+  onSelectVote: (optionId: string | null) => void,
   onVote: (optionId: string) => void,
   onContinue: () => void,
   onReturnToLobby: () => void,
@@ -791,9 +793,6 @@ export function renderFakeAnswerGame(
     const { realOption, fakeOptions } = getRevealAnswerGroups(
       publicState.results.options,
     );
-    const realHeading = document.createElement("h2");
-    realHeading.className = "results-section-heading";
-    realHeading.textContent = "Correct Answer";
     const realVoters = realOption?.voters ?? [];
     const realOptions = document.createElement("ul");
     realOptions.className = "result-card-list";
@@ -805,7 +804,11 @@ export function renderFakeAnswerGame(
         true,
       ),
     );
-    screen.append(realHeading, realOptions);
+    const ownBluff = fakeOptions.find(option => option.authorId === submission.currentPlayerId);
+    const correctHeading = document.createElement("h2");
+    correctHeading.className = "results-section-heading";
+    correctHeading.textContent = "Correct Answer";
+    screen.append(createFooledPlayers(ownBluff?.voters.map(({ name }) => name) ?? []), correctHeading, realOptions);
 
     const optionsHeading = document.createElement("h2");
     optionsHeading.className = "results-section-heading";

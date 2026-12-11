@@ -6,12 +6,12 @@ import {
   HOME_TAGLINE,
   LANDING_TAGLINE,
   persistThemePreference,
+  persistDiscoveryGames,
   readThemePreference,
   resolveThemePreference,
   roomLockFeedback,
   resolveAuthEntryView,
   resolveInitialAppView,
-  toggleThemePreference,
   THEME_STORAGE_KEY,
 } from "../src/appState.ts";
 import { validatePlayerName } from "../src/playerName.ts";
@@ -699,7 +699,7 @@ test("profile, friends, public profile, and achievements screens expose safe emp
     assert.match(root.text, /Player/u);
     render("achievements");
     assert.match(root.text, /No achievements yet\./u);
-    assert.ok(root.query((element) => element.classList.contains("theme-toggle")));
+    assert.ok(root.query((element) => element.classList.contains("theme-control")));
     assert.ok(root.query((element) => element.classList.contains("appearance-option")));
   });
 });
@@ -1021,19 +1021,17 @@ test("guest home keeps original branding and room controls", () => {
     assert.equal(root.query((element) => element.classList.contains("auth-panel")), null);
     assert.equal(root.query((element) => element.id === "profile-display-name"), null);
     assert.equal(root.query((element) => element.classList.contains("account-menu")), null);
-    const themeToggle = root.query((element) => element.classList.contains("theme-toggle"));
-    assert.equal(themeToggle.tagName, "button");
-    assert.equal(themeToggle.type, "button");
-    assert.equal(themeToggle.getAttribute("aria-label"), "Switch to light theme");
-    assert.ok(themeToggle.query((element) => element.classList.contains("theme-toggle-sun")));
-    assert.ok(themeToggle.query((element) => element.classList.contains("theme-toggle-moon")));
+    const themeToggle = root.query((element) => element.classList.contains("theme-control"));
+    assert.equal(themeToggle.getAttribute("aria-label"), "Color theme");
+    assert.ok(themeToggle.query((element) => element.classList.contains("icon-sun")));
+    assert.ok(themeToggle.query((element) => element.classList.contains("icon-moon")));
     assert.equal(root.query((element) => element.textContent === "Appearance"), null);
     assert.equal(codeInput.placeholder, "CODE");
     assert.ok(root.query((element) => element.tagName === "button" && element.textContent === "Choose a game"));
     const actionCards = root.query((element) => element.className.includes("landing-actions")).children;
     assert.equal(actionCards.length, 3);
     assert.deepEqual(actionCards.map((card) => card.query((element) => element.tagName === "h2").text), [
-      "Create a room", "Join with code", "Browse public rooms",
+      "Create a room", "Join with code", "Browse public roomsFind an open game and join the chaos.",
     ]);
     nameInput.value = "Alex";
     nameInput.dispatch("input");
@@ -1042,7 +1040,7 @@ test("guest home keeps original branding and room controls", () => {
     root.query((element) => element.textContent === "Choose a game").dispatch("click");
     root.query((element) => element.id === "room-code").value = "ABCD";
     root.query((element) => element.textContent === "Join room").dispatch("click");
-    root.query((element) => element.tagName === "button" && element.textContent === "Browse public rooms").dispatch("click");
+    root.query((element) => element.tagName === "button" && element.getAttribute("aria-labelledby") === "browse-public-title").dispatch("click");
     assert.equal(calls.create, 1);
     assert.deepEqual(calls.join, ["ABCD"]);
     assert.deepEqual(calls.names, ["Alex"]);
@@ -1244,7 +1242,7 @@ test("lobby offers a room-code chip and invitation dialog while preserving host-
     assert.equal(ownCard.query((element) => element.textContent === "Remove from room"), null);
 
     state.selectedPlayerId = null;
-    state.pendingHostTransferId = "guest";
+    state.lobbyConfirmation = { kind: "transfer", playerId: "guest" };
     renderApp(root, state, actions, {}, {});
     const transferConfirmation = root.query((element) => element.className.includes("kick-confirmation"));
     assert.equal(transferConfirmation.query((element) => element.tagName === "h2").textContent, "Make Guest host?");
@@ -1252,14 +1250,13 @@ test("lobby offers a room-code chip and invitation dialog while preserving host-
     assert.ok(transferConfirmation.query((element) => element.textContent === "Transfer host"));
     assert.equal(transferConfirmation.query((element) => element.className.includes("destructive-button")), null);
     transferConfirmation.query((element) => element.textContent === "Transfer host").dispatch("click");
-    assert.ok(calls.some(([name]) => name === "onConfirmHostTransfer"));
+    assert.ok(calls.some(([name]) => name === "onConfirmLobbyAction"));
     state.lobby.players.find(({ id }) => id === "guest").isHost = true;
     renderApp(root, state, actions, {}, {});
     assert.equal(root.query((element) => element.className.includes("kick-confirmation")), null);
     state.lobby.players.find(({ id }) => id === "guest").isHost = false;
 
-    state.pendingHostTransferId = null;
-    state.pendingKickPlayerId = "guest";
+    state.lobbyConfirmation = { kind: "kick", playerId: "guest" };
     renderApp(root, state, actions, {}, {});
     const removeConfirmation = root.query((element) => element.className.includes("kick-confirmation"));
     assert.equal(removeConfirmation.query((element) => element.tagName === "h2").textContent, "Remove Guest from the room?");
@@ -1268,11 +1265,11 @@ test("lobby offers a room-code chip and invitation dialog while preserving host-
     removeConfirmation.query((element) => element.textContent === "Cancel").dispatch("click");
     removeConfirmation.dispatch("keydown", { key: "Escape" });
     removeConfirmation.query((element) => element.textContent === "Remove player").dispatch("click");
-    assert.equal(calls.some(([name]) => name === "onCancelKickPlayer"), true);
-    assert.equal(calls.some(([name]) => name === "onConfirmKickPlayer"), true);
+    assert.equal(calls.some(([name]) => name === "onCancelLobbyAction"), true);
+    assert.equal(calls.some(([name]) => name === "onConfirmLobbyAction"), true);
 
     state.localPlayerId = "guest";
-    state.pendingKickPlayerId = null;
+    state.lobbyConfirmation = null;
     state.selectedPlayerId = "host";
     renderApp(root, state, actions, {}, {});
     const guestViewCard = root.query((element) => element.className.includes("player-detail-dialog"));
@@ -1623,7 +1620,7 @@ test("room visibility uses accessible radio choices and remains read-only for gu
     );
     assert.equal(root.query((element) => element.className.includes("lobby-settings-panel")), null);
     const hostActions = root.query((element) => element.className.includes("host-lobby-actions"));
-    assert.deepEqual(hostActions.children.map((button) => button.text), [
+    assert.deepEqual(hostActions.children.filter((element) => element.tagName === "button").map((button) => button.text), [
       "Start game", "Leave room", "Ask everyone to return to lobby",
     ]);
     headingBar.children[1].dispatch("click");
@@ -1635,9 +1632,11 @@ test("room visibility uses accessible radio choices and remains read-only for gu
     assert.equal(roomLockFeedback(true), "Room locked. New players cannot join.");
     assert.equal(roomLockFeedback(false), "Room unlocked. New players can join.");
     assert.equal(root.query((element) => element.className.includes("invite-friends-button")).disabled, true);
-    assert.ok(hostActions.parentElement.classList.contains("lobby-player-panel"));
-    assert.ok(hostActions.parentElement.children.indexOf(hostActions) <
-      hostActions.parentElement.children.indexOf(hostActions.parentElement.querySelector(".player-list")));
+    const lobbyContent = hostActions.parentElement.querySelector(".lobby-content-grid");
+    assert.ok(lobbyContent.querySelector(".player-list"));
+    assert.ok(lobbyContent.querySelector(".room-chat"));
+    assert.ok(hostActions.parentElement.children.indexOf(hostActions) >
+      hostActions.parentElement.children.indexOf(lobbyContent));
     assert.equal(root.query((element) => element.className.includes("visibility-field")), null);
 
     state.localPlayerId = "guest";
@@ -1658,7 +1657,7 @@ test("room visibility uses accessible radio choices and remains read-only for gu
     assert.match(root.text, /Number of rounds: 5/u);
     assert.doesNotMatch(root.text, /Rounds\s+5 rounds/u);
     const guestActions = root.query((element) => element.className.includes("lobby-actions"));
-    assert.deepEqual(guestActions.children.map((button) => button.textContent), ["Ready", "Leave room"]);
+    assert.deepEqual(guestActions.children.filter((element) => element.tagName === "button").map((button) => button.textContent), ["Ready", "Leave room"]);
     assert.equal(root.queryAll((element) => element.tagName === "button" && element.textContent === "Ready").length, 1);
 
     state.lobby.visibility = "public";
@@ -2004,13 +2003,15 @@ test("public room browser renders compact cards, accessible refresh, and a conci
       "fact-or-cap", "fact-or-cap-anime", "bruh-wtf", "future-game",
     ]);
     assert.equal(root.text.includes("Anime facts."), false);
-    state.discoveryGame = "bruh-wtf";
+    for (const game of ["fact-or-cap", "fact-or-cap-anime", "bruh-wtf"]) {
+      state.discoveryGames = [game];
+      render();
+      assert.deepEqual(root.query((element) => element.className.includes("public-room-grid")).children.map(card => card.dataset.gameId), [game]);
+    }
+    state.discoveryGames = [];
     render();
-    assert.deepEqual(root.query((element) => element.className.includes("public-room-grid")).children.map(card => card.dataset.gameId), ["bruh-wtf"]);
-    state.discoveryGame = "absent";
-    render();
-    assert.match(root.text, /No open rooms for this game/u);
-    state.discoveryGame = "";
+    assert.match(root.text, /No games selected/u);
+    state.discoveryGames = ["fact-or-cap", "fact-or-cap-anime", "bruh-wtf"];
     const originalArtByRoom = new Map(publicCards.map((card) => [card.dataset.roomId, card.children[0].className]));
     state.publicRooms.reverse();
     render();
@@ -2044,18 +2045,43 @@ test("the game filter can be cleared after the last public room disappears", () 
   withFakeDocument(() => {
     const state = createInitialAppState();
     state.currentView = "public-rooms";
-    state.discoveryGame = "bruh-wtf";
-    const actions = { onDiscoveryGame(value) { state.discoveryGame = value; } };
+    state.discoveryGames = ["bruh-wtf"];
+    const actions = { onApplyDiscoveryGames(ids) { state.discoveryGames = ids; } };
     const root = new FakeElement("root");
     renderApp(root, state, actions, {}, {});
-    assert.match(root.text, /No open rooms for this game/u);
-    const filter = root.query(element => element.tagName === "select");
-    assert.equal(filter.value, "bruh-wtf");
-    filter.value = "";
-    filter.dispatch("change");
+    assert.match(root.text, /No open rooms match your game filter/u);
+    const controls = root.queryAll(element => element.type === "checkbox");
+    assert.deepEqual(controls.map(option => option.checked), [false, false, true]);
+    root.querySelector("#discovery-filter-clear").dispatch("click");
+    assert.deepEqual(controls.map(option => option.checked), [true, true, true]);
+    assert.deepEqual(state.discoveryGames, ["bruh-wtf"]);
+    root.querySelector("#discovery-filter-apply").dispatch("click");
     renderApp(root, state, actions, {}, {});
     assert.match(root.text, /No open rooms yet/u);
   });
+});
+
+test("same-tab discovery preferences recover earlier selections, including an intentional empty filter", (t) => {
+  const storage = new Map();
+  const original = Object.getOwnPropertyDescriptor(globalThis, "sessionStorage");
+  Object.defineProperty(globalThis, "sessionStorage", { configurable: true, value: {
+    getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value),
+  } });
+  t.after(() => {
+    if (original) Object.defineProperty(globalThis, "sessionStorage", original);
+    else delete globalThis.sessionStorage;
+  });
+  const read = () => createInitialAppState().discoveryGames;
+  const all = ["fact-or-cap", "fact-or-cap-anime", "bruh-wtf"];
+  assert.deepEqual(read(), all);
+  storage.set("sussed-discovery-game", "fact-or-cap-anime");
+  assert.deepEqual(read(), ["fact-or-cap-anime"]);
+  for (const ids of [[], ["fact-or-cap", "bruh-wtf"], all]) {
+    persistDiscoveryGames(ids);
+    assert.deepEqual(read(), ids);
+  }
+  storage.set("sussed-discovery-game", "invalid");
+  assert.deepEqual(read(), all);
 });
 
 test("public-room selection is cleared when its room disappears or fills", () => {
@@ -2161,10 +2187,6 @@ test("theme preference persists light, dark, and system choices in the account a
   assert.equal(resolveThemePreference("system", "light"), "light");
   assert.equal(resolveThemePreference("system", "dark"), "dark");
   assert.equal(resolveThemePreference("light", "dark"), "light");
-  assert.equal(toggleThemePreference("dark", "light"), "light");
-  assert.equal(toggleThemePreference("light", "dark"), "dark");
-  assert.equal(toggleThemePreference("system", "dark"), "light");
-  assert.equal(toggleThemePreference("system", "light"), "dark");
   assert.doesNotThrow(() => readThemePreference({ getItem() { throw new Error("storage blocked"); }, setItem() {} }));
 
   withFakeDocument(() => {
@@ -2178,7 +2200,7 @@ test("theme preference persists light, dark, and system choices in the account a
     };
     const root = new FakeElement("root");
     renderApp(root, state, actions, {}, {});
-    assert.ok(root.query((element) => element.className.includes("theme-toggle")));
+    assert.ok(root.query((element) => element.className.includes("theme-control")));
     assert.equal(root.text.includes("Appearance"), false);
     const system = root.query((element) => element.classList.contains("appearance-option") && element.textContent === "System");
     assert.equal(system.attributes["aria-pressed"], "false");
@@ -2190,7 +2212,7 @@ test("theme preference persists light, dark, and system choices in the account a
   });
 });
 
-test("guest theme control is a labelled icon toggle and responds to activation", () => {
+test("guest theme choices expose the active theme and apply explicit preferences", () => {
   withFakeDocument(() => {
     const state = createInitialAppState();
     state.currentView = "home";
@@ -2198,30 +2220,23 @@ test("guest theme control is a labelled icon toggle and responds to activation",
     const calls = [];
     const root = new FakeElement("root");
     const actions = {
-      onToggleTheme() {
-        calls.push("toggle");
-        state.theme = toggleThemePreference(state.theme, "dark");
+      onSetThemePreference(theme) {
+        calls.push(theme);
+        state.theme = theme;
       },
     };
     const authState = { authEnabled: false, isAuthenticated: false };
 
     renderApp(root, state, actions, {}, {}, authState);
-    const toggle = root.query((element) => element.classList.contains("theme-toggle"));
-    assert.ok(toggle);
-    assert.equal(toggle.tagName, "button");
-    assert.equal(toggle.type, "button");
-    assert.equal(toggle.getAttribute("aria-label"), "Switch to light theme");
-    assert.equal(toggle.getAttribute("aria-pressed"), "false");
-    assert.ok(toggle.query((element) => element.classList.contains("theme-toggle-sun")));
-    assert.ok(toggle.query((element) => element.classList.contains("theme-toggle-moon")));
-    toggle.dispatch("click");
-
-    assert.deepEqual(calls, ["toggle"]);
-    assert.equal(state.theme, "light");
+    const choice = theme => root.query(element => element.id === "header-theme-" + theme);
+    assert.equal(choice("dark").checked, true);
+    assert.equal(choice("light").checked, false);
+    assert.equal(choice("light").getAttribute("aria-label"), "Light theme");
+    choice("light").dispatch("click");
+    assert.deepEqual(calls, ["light"]);
     renderApp(root, state, actions, {}, {}, authState);
-    const lightToggle = root.query((element) => element.classList.contains("theme-toggle"));
-    assert.equal(lightToggle.getAttribute("aria-label"), "Switch to dark theme");
-    assert.equal(lightToggle.getAttribute("aria-pressed"), "true");
+    assert.equal(choice("light").checked, true);
+    assert.equal(choice("dark").checked, false);
   });
 });
 
@@ -2254,7 +2269,10 @@ test("results viewers remain marked in-game and can accept or dismiss host retur
     assert.doesNotMatch(root.text, /Join with a room code/u);
     assert.match(root.text, /Viewer.*In-game/u);
     const hostCard = root.query((element) => element.className.includes("player-card") && element.text.includes("Host"));
-    assert.equal(hostCard.children[1].textContent, "Host");
+    assert.equal(hostCard.querySelector(".player-name").textContent, "Host");
+    const identity = hostCard.querySelector(".player-card-identity");
+    assert.deepEqual(identity.children, [hostCard.querySelector(".player-name"), hostCard.querySelector(".host-crown-icon")]);
+    assert.equal(hostCard.querySelector(".player-card-badges").text, "Host");
     assert.equal(hostCard.children.some((element) => element.textContent === "Ready" || element.textContent === "Not ready"), false);
     assert.equal(root.query((element) => element.tagName === "button" && element.textContent === "Ready"), null);
     const reminder = root.query((element) => element.className.includes("reminder-button"));

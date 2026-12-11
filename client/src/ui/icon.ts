@@ -1,4 +1,4 @@
-export type IconName = "clock" | "smile" | "leaf" | "utensils" | "bulb" | "heart" | "flag" | "smile-plus" | "expand" | "collapse" | "unlock" | "send" | "sun" | "moon" | "copy" | "check" | "close" | "users" | "game" | "globe" | "lock" | "crown" | "key" | "refresh" | "chevron" | "switch" | "door" | "user" | "bell";
+export type IconName = "clock" | "smile" | "leaf" | "utensils" | "bulb" | "heart" | "flag" | "smile-plus" | "expand" | "collapse" | "unlock" | "send" | "sun" | "moon" | "copy" | "check" | "close" | "users" | "game" | "globe" | "lock" | "crown" | "key" | "filter" | "refresh" | "chevron" | "switch" | "door" | "user" | "bell";
 
 export function createIcon(name: IconName): SVGSVGElement {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -9,6 +9,7 @@ export function createIcon(name: IconName): SVGSVGElement {
   svg.setAttribute("focusable", "false");
   svg.classList.add(`icon-${name}`);
   const paths: Record<typeof name, string> = {
+    filter: "M3 5h18l-7 8v6l-4 2v-8Z",
     clock: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM12 6v6l4 2",
     smile: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM8 14q4 6 8 0M8 9h.1m7.8 0h.1",
     leaf: "M20 3C8 3 2 8 5 16c7 8 16-1 15-13ZM3 21l12-12",
