@@ -46,17 +46,41 @@ export function resolveInitialAppView(
   return authEnabled ? resolveAuthEntryView(options) : "home";
 }
 
-export function toggleThemePreference(
-  preference: ThemePreference,
-  systemPreference: "dark" | "light",
-): "dark" | "light" {
-  return resolveThemePreference(preference, systemPreference) === "dark"
-    ? "light"
-    : "dark";
-}
-
 export function roomLockFeedback(locked: boolean): string {
   return locked ? "Room locked. New players cannot join." : "Room unlocked. New players can join.";
+}
+
+export const DISCOVERY_GAMES = [
+  ["fact-or-cap", "Fact or Cap"],
+  ["fact-or-cap-anime", "Fact or Cap (Anime)"],
+  ["bruh-wtf", "Bruh WTF"],
+] as const;
+
+const discoveryKey = "sussed-discovery-game";
+function readDiscoveryGames(): string[] {
+  const all = DISCOVERY_GAMES.map(([id]) => id);
+  try {
+    const stored = globalThis.sessionStorage?.getItem(discoveryKey);
+    if (!stored) return all;
+    // Earlier versions saved a single unquoted game ID.
+    const legacy = all.find(id => id === stored);
+    if (legacy) return [legacy];
+    const ids: unknown = JSON.parse(stored);
+    if (Array.isArray(ids) && ids.every(id => all.includes(id))) {
+      return all.filter(id => ids.includes(id));
+    }
+  } catch {
+    // Unavailable storage or an invalid preference falls back to all games.
+  }
+  return all;
+}
+
+export function persistDiscoveryGames(ids: readonly string[]): void {
+  try {
+    globalThis.sessionStorage?.setItem(discoveryKey, JSON.stringify(ids));
+  } catch {
+    // In-memory filtering also works when browser storage is unavailable.
+  }
 }
 
 export const THEME_STORAGE_KEY = "sussed-theme";
@@ -189,6 +213,8 @@ export interface GameSessionState {
   state: unknown;
 }
 
+export type LobbyConfirmation = { kind: "leave" } | { kind: "kick" | "ban" | "transfer"; playerId: string };
+
 export interface AppState {
   libraryError?: string;
   canReviewReports?: boolean;
@@ -218,14 +244,13 @@ export interface AppState {
   availableGames: LobbyGame[];
   pendingGameId: string | null;
   pendingRoomVisibility: "public" | "private";
-  pendingKickPlayerId: string | null;
-  pendingHostTransferId: string | null;
+  lobbyConfirmation: LobbyConfirmation | null;
   playerCardAnchorId?: string;
   selectedPlayerId: string | null;
   kickFeedback: string | null;
   connectionNotice: string | null;
   invitationFeedback: string | null;
-  discoveryGame: string;
+  discoveryGames: string[];
   publicRooms: PublicRoom[];
   isLoadingPublicRooms: boolean;
   publicRoomsError: string | null;
@@ -265,13 +290,12 @@ export function createInitialAppState(): AppState {
     availableGames: [],
     pendingGameId: null,
     pendingRoomVisibility: "private",
-    pendingKickPlayerId: null,
-    pendingHostTransferId: null,
+    lobbyConfirmation: null,
     selectedPlayerId: null,
     kickFeedback: null,
     connectionNotice: null,
     invitationFeedback: null,
-    discoveryGame: "",
+    discoveryGames: readDiscoveryGames(),
     publicRooms: [],
     isLoadingPublicRooms: false,
     publicRoomsError: null,

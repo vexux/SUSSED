@@ -1,9 +1,11 @@
 import { createIcon, type IconName } from "./ui/icon.ts";
 import {
   HOME_TAGLINE,
+  DISCOVERY_GAMES,
   type AppState,
   type AppView,
   type LobbyPlayer,
+  type LobbyConfirmation,
   type LobbyState,
   type ThemePreference,
 } from "./appState.ts";
@@ -29,7 +31,6 @@ export interface AppActions {
   onBackToHome(): void;
   onRetrySessionRestore(): void;
   onChooseAnotherGame(): void;
-  onToggleTheme(): void;
   onSetThemePreference(theme: ThemePreference): void;
   onToggleNotifications(): void;
   onReloadNotifications(): void;
@@ -49,16 +50,13 @@ export interface AppActions {
   onCancelPublicRoomJoin(): void;
   onBackFromPublicRooms(): void;
   onJoinRoom(roomCode: string): void;
-  onLeaveRoom(): void;
+  onRequestLobbyConfirmation(action: LobbyConfirmation): void;
+  onConfirmLobbyAction(): void;
+  onCancelLobbyAction(): void;
   onSetRoomVisibility(visibility: "public" | "private"): void;
-  onRequestKickPlayer(playerId: string): void;
-  onRequestHostTransfer(playerId: string): void;
-  onDiscoveryGame(gameId: string): void;
+  onApplyDiscoveryGames(gameIds: string[]): void;
   onReviewReports(): void;
-  onConfirmKickPlayer(): void;
   onModerate(event: "set-room-lock" | "ban-player", payload: object): void;
-  onConfirmHostTransfer(): void;
-  onCancelKickPlayer(): void;
   onOpenPlayerCard(playerId: string, anchorId?: string): void;
   onClosePlayerCard(): void;
   onCopyRoomCode(): void;
@@ -75,10 +73,10 @@ export interface AppActions {
   onSubmitFakeAnswer(completion: string): void;
   onSubmitBruhAnswer(answer: string): void;
   onBruhAnswerDraftChange(answer: string): void;
-  onSelectBruhVote(optionId: string): void;
+  onSelectBruhVote(optionId: string | null): void;
   onVoteBruhWtf(optionId: string): void;
   onContinueBruhWtf(): void;
-  onSelectVote(optionId: string): void;
+  onSelectVote(optionId: string | null): void;
   onVoteFakeAnswer(optionId: string): void;
   onContinueFakeAnswer(): void;
   onReturnToLobby(): void;
@@ -260,8 +258,9 @@ function createStatus(state: AppState): HTMLElement {
   const status = createElement(
     "span",
     "connection-status",
-    state.connectionStatus,
+    state.connectionStatus === "connected" ? "" : state.connectionStatus,
   );
+  status.setAttribute("role", "status");
   status.dataset.status = state.connectionStatus;
   status.setAttribute("aria-label", `Connection ${state.connectionStatus}`);
   return status;
@@ -298,7 +297,7 @@ function createHeader(
     header.append(brand);
   }
   if (!isEntryView) {
-    controls.append(createStatus(state), createThemeToggle(state, actions));
+    controls.append(createStatus(state), createThemeControl(state, actions));
     if (authEnabled && authState.isAuthenticated) {
       const notificationCenter = createElement("details", "notification-center");
       notificationCenter.open = socialState.notificationPopoverOpen;
@@ -375,25 +374,35 @@ function createHeader(
   return header;
 }
 
-function createThemeToggle(state: AppState, actions: AppActions): HTMLButtonElement {
+function createChoice(
+  group: string, value: string, name: string, checked: boolean, onChoose: () => void, icon?: IconName,
+): HTMLLabelElement {
+  const label = createElement("label", "choice-option");
+  const input = createElement("input", "choice-input");
+  input.type = "radio";
+  input.name = group;
+  input.id = `${group}-${value || "all"}`;
+  input.value = value;
+  input.checked = checked;
+  input.setAttribute("aria-label", name);
+  input.addEventListener("click", onChoose);
+  label.append(input, icon ? createIcon(icon) : createElement("span", undefined, name));
+  if (icon) label.title = name;
+  return label;
+}
+
+function createThemeControl(state: AppState, actions: AppActions): HTMLElement {
   const activeTheme = state.theme === "system"
     ? document.documentElement?.dataset.theme === "light" ? "light" : "dark"
     : state.theme;
-  const targetTheme = activeTheme === "dark" ? "light" : "dark";
-  const button = createElement("button", "theme-toggle");
-  const icons = createElement("span", "theme-toggle-icons");
-  const sunIcon = createIcon("sun");
-  sunIcon.classList.add("theme-toggle-sun");
-  const moonIcon = createIcon("moon");
-  moonIcon.classList.add("theme-toggle-moon");
-  icons.append(sunIcon, moonIcon);
-  button.append(icons);
-  button.type = "button";
-  button.setAttribute("aria-label", `Switch to ${targetTheme} theme`);
-  button.setAttribute("aria-pressed", String(activeTheme === "light"));
-  button.title = `Switch to ${targetTheme} theme`;
-  button.addEventListener("click", actions.onToggleTheme);
-  return button;
+  const group = createElement("div", "theme-control");
+  group.setAttribute("role", "group");
+  group.setAttribute("aria-label", "Color theme");
+  for (const theme of ["light", "dark"] as const) {
+    group.append(createChoice("header-theme", theme, theme === "light" ? "Light theme" : "Dark theme",
+      theme === activeTheme, () => actions.onSetThemePreference(theme), theme === "light" ? "sun" : "moon"));
+  }
+  return group;
 }
 
 function appendAppearanceOptions(
@@ -1107,13 +1116,19 @@ function renderHome(
   roomCodeField.append(joinLabel, roomCodeInput);
   joinPanel.append(roomCodeField, joinButton);
 
-  const browsePanel = createElement("section", "browse-room-ticket");
+  const browsePanel = createElement("section", "landing-action-card browse-room-ticket");
   const browseHeading = createElement("h2", "landing-action-heading");
-  const browseButton = createElement("button", "text-button browse-public-rooms", "Browse public rooms");
+  const browseButton = createElement("button", "browse-public-rooms");
   browseButton.type = "button";
   browseButton.disabled = state.connectionStatus !== "connected" || state.isBusy;
   browseButton.addEventListener("click", actions.onBrowsePublicRooms);
-  browseButton.append(createIcon("globe"));
+  const browseTitle = createElement("span", undefined, "Browse public rooms");
+  browseTitle.id = "browse-public-title";
+  const browseDescription = createElement("span", "browse-public-description", "Find an open game and join the chaos.");
+  browseDescription.id = "browse-public-description";
+  browseButton.setAttribute("aria-labelledby", browseTitle.id);
+  browseButton.setAttribute("aria-describedby", browseDescription.id);
+  browseButton.append(createIcon("globe"), browseTitle, browseDescription, createIcon("chevron"));
   browseHeading.append(browseButton);
   browsePanel.append(browseHeading);
   const actionsPanel = createElement("div", "landing-actions");
@@ -1510,7 +1525,7 @@ function createGameCard(
   if (options.action) {
     const action = createElement(
       "button",
-      options.action.ariaPressed !== undefined ? "outline-button game-card-action"
+      options.action.ariaPressed !== undefined ? "primary-button game-card-action"
         : options.selected ? "secondary-button game-card-action" : "primary-button game-card-action",
       options.action.label,
     );
@@ -1617,7 +1632,70 @@ function renderGameSelection(state: AppState, actions: AppActions): HTMLElement 
   return screen;
 }
 
-function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
+function createDiscoveryFilter(state: AppState, actions: AppActions, draft: string[] | null): HTMLElement {
+  const details = createElement("details", "discovery-filter");
+  details.open = draft !== null;
+  const trigger = createElement("summary", "secondary-button icon-button discovery-filter-trigger");
+  trigger.id = "discovery-filter-trigger";
+  trigger.setAttribute("role", "button");
+  trigger.setAttribute("aria-controls", "discovery-filter-panel");
+  trigger.setAttribute("aria-expanded", String(details.open));
+  details.addEventListener("toggle", () => trigger.setAttribute("aria-expanded", String(details.open)));
+  const active = state.discoveryGames.length < DISCOVERY_GAMES.length;
+  const triggerLabel = active ? `Filter by game (${state.discoveryGames.length} selected)` : "Filter by game";
+  trigger.setAttribute("aria-label", triggerLabel);
+  trigger.title = triggerLabel;
+  trigger.dataset.filtered = String(active);
+  trigger.append(createIcon("filter"));
+  const panel = createElement("section", "discovery-filter-panel");
+  panel.id = "discovery-filter-panel";
+  const title = createElement("h2", "field-label", "Filter by game");
+  title.id = "discovery-filter-title";
+  panel.setAttribute("aria-labelledby", title.id);
+  panel.append(title);
+  const choices = DISCOVERY_GAMES.map(([id, name]) => {
+    const label = createElement("label", "discovery-filter-option");
+    const input = createElement("input", "discovery-filter-control");
+    input.id = `discovery-filter-${id}`;
+    input.type = "checkbox";
+    input.value = id;
+    input.checked = (draft ?? state.discoveryGames).includes(id);
+    label.append(input, createElement("span", undefined, name));
+    panel.append(label);
+    return input;
+  });
+  trigger.addEventListener("click", () => {
+    if (!details.open) choices.forEach(input => { input.checked = state.discoveryGames.includes(input.value); });
+  });
+  const buttons = createElement("div", "discovery-filter-actions");
+  const clear = createElement("button", "secondary-button discovery-filter-control", "Clear");
+  clear.id = "discovery-filter-clear";
+  clear.type = "button";
+  clear.addEventListener("click", () => choices.forEach(input => { input.checked = true; }));
+  const apply = createElement("button", "primary-button discovery-filter-control", "Apply");
+  apply.id = "discovery-filter-apply";
+  apply.type = "button";
+  apply.addEventListener("click", () => {
+    details.open = false;
+    trigger.focus();
+    actions.onApplyDiscoveryGames(choices.filter(input => input.checked).map(input => input.value));
+  });
+  details.addEventListener("keydown", event => {
+    if (event.key !== "Escape" || !details.open) return;
+    event.preventDefault();
+    details.open = false;
+    trigger.focus();
+  });
+  details.addEventListener("focusout", event => {
+    if (event.relatedTarget instanceof Node && !details.contains(event.relatedTarget)) details.open = false;
+  });
+  buttons.append(clear, apply);
+  panel.append(buttons);
+  details.append(trigger, panel);
+  return details;
+}
+
+function renderPublicRooms(state: AppState, actions: AppActions, draft: string[] | null): HTMLElement {
   const screen = createElement("section", "app-screen public-rooms-screen");
   const heading = createElement("div", "discovery-heading");
   heading.append(
@@ -1640,24 +1718,11 @@ function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
   refreshIcon.classList.add("public-room-refresh-icon");
   refresh.append(refreshIcon);
   refresh.addEventListener("click", actions.onRefreshPublicRooms);
-  controls.append(heading, refresh);
+  const toolbar = createElement("div", "discovery-toolbar");
+  toolbar.append(createDiscoveryFilter(state, actions, draft), refresh);
+  controls.append(heading, toolbar);
   screen.append(back, controls);
-  const games = new Map(state.publicRooms.map(room => [room.gameId, room.gameName]));
-  if (state.discoveryGame && !games.has(state.discoveryGame)) games.set(state.discoveryGame, state.availableGames.find(game => game.id === state.discoveryGame)?.displayName ?? state.discoveryGame);
-  if (games.size > 1 || state.discoveryGame) {
-    const field = createElement("label", "field discovery-filter");
-    const filter = createElement("select", "text-input");
-    filter.setAttribute("aria-label", "Filter by game");
-    for (const [id, name] of [["", "All games"], ...games]) {
-      const option = createElement("option", undefined, name);
-      option.value = id;
-      filter.append(option);
-    }
-    filter.value = state.discoveryGame;
-    filter.addEventListener("change", () => actions.onDiscoveryGame(filter.value));
-    field.append(createElement("span", "field-label", "Filter by game"), filter);
-    screen.append(field);
-  }
+  const filtered = state.discoveryGames.length < DISCOVERY_GAMES.length;
   if (state.publicRoomsError) {
     const error = createErrorMessage(state.publicRoomsError);
     if (error) screen.append(error);
@@ -1672,7 +1737,7 @@ function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
     const loading = createElement("p", "status-message loading-indicator", "Finding open rooms…");
     loading.setAttribute("role", "status");
     screen.append(loading);
-  } else if (state.publicRooms.length === 0 && !state.publicRoomsError && !state.discoveryGame) {
+  } else if (state.publicRooms.length === 0 && !state.publicRoomsError && !filtered) {
     const empty = createElement("div", "public-room-empty");
     empty.append(
       createIcon("users"),
@@ -1683,9 +1748,11 @@ function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
     screen.append(empty);
   } else {
     const cards = createElement("div", "public-room-grid");
-    const visible = state.publicRooms.filter(room => !state.discoveryGame || room.gameId === state.discoveryGame);
-    if (!visible.length && state.discoveryGame && !state.publicRoomsError) {
-      const empty = createElement("p", "public-room-empty", "No open rooms for this game.");
+    const visible = state.publicRooms.filter(room => !filtered || state.discoveryGames.includes(room.gameId));
+    if (!visible.length && filtered && !state.publicRoomsError) {
+      const empty = createElement("p", "public-room-empty", state.discoveryGames.length
+        ? "No open rooms match your game filter. Try another selection or refresh."
+        : "No games selected. Choose a game or clear the filter to see rooms.");
       empty.setAttribute("role", "status");
       screen.append(empty);
     }
@@ -1875,7 +1942,9 @@ function renderLobby(
     trigger.addEventListener("click", () => actions.onOpenPlayerCard(player.id));
     const avatar = createElement("span", "player-avatar", getPlayerInitials(player.name));
     avatar.setAttribute("aria-hidden", "true");
+    const identity = createElement("span", "player-card-identity");
     const name = createElement("span", "player-name", player.name);
+    identity.append(name);
     if (player.isHost) {
       const crown = createIcon("crown");
       crown.classList.add("host-crown-icon");
@@ -1883,10 +1952,9 @@ function renderLobby(
       crown.removeAttribute("aria-hidden");
       crown.setAttribute("aria-label", "Current host");
       crown.setAttribute("title", "Current host");
-      name.append(crown);
+      identity.append(crown);
     }
     const badges = createElement("span", "player-card-badges");
-    if (isLocal) badges.append(createElement("span", "player-self-label", "You"));
     if (player.isInGame) {
       badges.append(createElement("span", "in-game-badge", "In-game"));
     } else if (!player.isHost) {
@@ -1900,7 +1968,7 @@ function renderLobby(
     if (player.connected === false) {
       badges.append(createElement("span", "disconnected-badge", "Disconnected"));
     }
-    trigger.append(avatar, name, badges);
+    trigger.append(avatar, identity, badges);
     item.append(trigger);
     playerList.append(item);
   }
@@ -1908,12 +1976,8 @@ function renderLobby(
   const leaveButton = createElement("button", "secondary-button", "Leave room");
   leaveButton.type = "button";
   leaveButton.disabled = state.isBusy;
-  leaveButton.addEventListener("click", () => {
-    const consequence = lobby.players.length === 1
-      ? "Empty rooms close."
-      : isHost ? "Another player will become host." : "You’ll give up your seat.";
-    if (window.confirm(`Leave room ${lobby.roomCode}? ${consequence}`)) actions.onLeaveRoom();
-  });
+  leaveButton.id = "lobby-leave";
+  leaveButton.addEventListener("click", () => actions.onRequestLobbyConfirmation({ kind: "leave" }));
 
   const readyButton = createElement(
     "button",
@@ -1994,7 +2058,7 @@ function renderLobby(
   playersHeading.id = "lobby-players-title";
   const rosterHeading = createElement("div", "roster-heading");
   rosterHeading.append(playersHeading, playerCount);
-  playerSection.append(rosterHeading, readinessMessage);
+  playerSection.append(rosterHeading);
 
   const lobbySettingsRow = createElement("div", "lobby-settings-row");
   const lobbyContent = createElement("div", "lobby-content-grid");
@@ -2005,15 +2069,11 @@ function renderLobby(
   if (supportsRoundSelection) roomTools.append(lobbySettingsRow);
   screen.append(lobbyContent);
 
-  const pendingPlayerId = state.pendingKickPlayerId ?? state.pendingHostTransferId;
-  const pendingPlayer = lobby.players.find(({ id }) => id === pendingPlayerId);
-  if (
-    isHost &&
-    lobby.status === "lobby" &&
-    pendingPlayer &&
-    !pendingPlayer.isHost &&
-    pendingPlayer.id !== state.localPlayerId
-  ) {
+  const pending = state.lobbyConfirmation;
+  const target = pending && pending.kind !== "leave"
+    ? lobby.players.find(player => player.id === pending.playerId)
+    : null;
+  if (pending && (pending.kind === "leave" || (isHost && lobby.status === "lobby" && target && !target.isHost && target.id !== state.localPlayerId))) {
     const backdrop = createElement("div", "kick-confirmation-backdrop");
     const dialog = createElement("section", "kick-confirmation");
     dialog.setAttribute("role", "dialog");
@@ -2023,7 +2083,7 @@ function renderLobby(
     dialog.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         event.preventDefault();
-        actions.onCancelKickPlayer();
+        actions.onCancelLobbyAction();
         return;
       }
       if (event.key !== "Tab") return;
@@ -2040,36 +2100,36 @@ function renderLobby(
       }
     });
     backdrop.addEventListener("click", (event) => {
-      if (event.target === backdrop) actions.onCancelKickPlayer();
+      if (event.target === backdrop) actions.onCancelLobbyAction();
     });
-    const isHostTransfer = state.pendingHostTransferId !== null;
-    const title = createElement("h2", undefined, isHostTransfer ? `Make ${pendingPlayer.name} host?` : `Remove ${pendingPlayer.name} from the room?`);
+    const copy = {
+      leave: ["Leave this room?", "You’ll return to the home screen." + (isHost
+        ? " Host responsibility transfers to another eligible player if one remains." : ""), "Leave room"],
+      ban: ["Ban this player?", `${target?.name} will be removed and won’t be able to rejoin this room.`, "Ban player"],
+      kick: [`Remove ${target?.name} from the room?`, "They can rejoin with the room code.", "Remove player"],
+      transfer: [`Make ${target?.name} host?`, "They'll gain control of this lobby.", "Transfer host"],
+    }[pending.kind];
+    const title = createElement("h2", undefined, copy[0]);
     title.id = "kick-confirmation-title";
-    const description = createElement(
-      "p",
-      "screen-description",
-      isHostTransfer
-        ? "They'll gain control of this lobby."
-        : "They can rejoin with the room code.",
-    );
+    const description = createElement("p", "screen-description", copy[1]);
     description.id = "kick-confirmation-description";
     dialog.append(title, description);
     const confirmationActions = createElement("div", "button-group kick-confirmation-actions");
-    const cancel = createElement("button", "secondary-button", "Cancel");
+    const cancel = createElement("button", "secondary-button", pending.kind === "leave" ? "Stay" : "Cancel");
     cancel.type = "button";
     cancel.disabled = state.isBusy;
     cancel.id = "kick-confirmation-cancel";
-    cancel.addEventListener("click", actions.onCancelKickPlayer);
+    cancel.addEventListener("click", actions.onCancelLobbyAction);
     const confirm = createElement(
       "button",
-      isHostTransfer ? "primary-button" : "destructive-button",
-      isHostTransfer ? "Transfer host" : "Remove player",
+      pending.kind === "transfer" ? "primary-button" : "destructive-button",
+      copy[2],
     );
     confirm.type = "button";
     confirm.disabled = state.isBusy;
     confirm.id = "kick-confirmation-submit";
     confirm.setAttribute("aria-busy", String(state.isBusy));
-    confirm.addEventListener("click", isHostTransfer ? actions.onConfirmHostTransfer : actions.onConfirmKickPlayer);
+    confirm.addEventListener("click", actions.onConfirmLobbyAction);
     confirmationActions.append(cancel, confirm);
     dialog.append(confirmationActions);
     backdrop.append(dialog);
@@ -2083,6 +2143,7 @@ function renderLobby(
     "div",
     `button-group lobby-actions${isHost ? " host-lobby-actions" : ""}`,
   );
+  lobbyActions.append(readinessMessage);
 
   if (!isHost && lobby.status === "lobby") {
     lobbyActions.append(readyButton);
@@ -2121,8 +2182,9 @@ function renderLobby(
 
   lobbyActions.append(leaveButton);
   if (reminderButton) lobbyActions.append(reminderButton);
-  playerSection.append(lobbyActions, playerList);
+  playerSection.append(playerList);
   lobbyContent.append(renderRoomChat(chatState, chatActions));
+  screen.append(lobbyActions);
   if (state.isBusy) {
     screen.append(createElement("p", "status-message", "Updating room…"));
   }
@@ -2308,19 +2370,17 @@ function createPlayerDetailDialog(
     makeHost.setAttribute("aria-label", `Make ${player.name} host`);
     makeHost.setAttribute("data-player-detail-focus", "make-host");
     makeHost.append(createIcon("crown"));
-    makeHost.addEventListener("click", () => actions.onRequestHostTransfer(player.id));
+    makeHost.addEventListener("click", () => actions.onRequestLobbyConfirmation({ kind: "transfer", playerId: player.id }));
     const remove = createElement("button", "destructive-button", "Remove from room");
     remove.type = "button";
     remove.disabled = state.isBusy;
     remove.setAttribute("data-player-detail-focus", "remove");
-    remove.addEventListener("click", () => actions.onRequestKickPlayer(player.id));
+    remove.addEventListener("click", () => actions.onRequestLobbyConfirmation({ kind: "kick", playerId: player.id }));
     const ban = createElement("button", "destructive-button", "Ban from room");
     ban.type = "button";
     ban.disabled = state.isBusy;
     ban.setAttribute("data-player-detail-focus", "ban");
-    ban.addEventListener("click", () => {
-      if (window.confirm("Remove " + player.name + " and prevent this identity from rejoining this room?")) actions.onModerate("ban-player", { targetPlayerId: player.id });
-    });
+    ban.addEventListener("click", () => actions.onRequestLobbyConfirmation({ kind: "ban", playerId: player.id }));
     actionsPanel.append(makeHost, remove, ban);
     dialog.append(actionsPanel);
   }
@@ -2738,6 +2798,10 @@ export function renderApp(
     height: Number(previousChatList.scrollHeight) || 0,
     clientHeight: Number(previousChatList.clientHeight) || 0,
   } : null;
+  const previousFilter = root.querySelector<HTMLDetailsElement>(".discovery-filter");
+  const filterDraft = previousFilter?.open
+    ? Array.from(previousFilter.querySelectorAll<HTMLInputElement>("input:checked"), input => input.value)
+    : null;
   const previousFocus = root.ownerDocument.activeElement;
   const previousFocusKey =
     previousDialog && previousFocus && previousDialog.contains(previousFocus)
@@ -2777,7 +2841,7 @@ export function renderApp(
           : state.currentView === "game-selection"
             ? renderGameSelection(state, actions)
           : state.currentView === "public-rooms"
-            ? renderPublicRooms(state, actions)
+            ? renderPublicRooms(state, actions, filterDraft)
             : renderHome(state, actions);
   screen.dataset.renderScope = getRenderScope(state);
   shell.append(screen);
@@ -2842,6 +2906,13 @@ export function renderApp(
   // round, session, and view changes use the normal replacement path.
   if (!renderPreservingActiveTextEntry(root, shell)) {
     root.replaceChildren(shell);
+  }
+  if (previousFocus?.classList.contains("choice-input") || previousFocus?.id?.startsWith("discovery-filter-")) {
+    root.querySelector<HTMLInputElement>(`#${previousFocus.id}`)?.focus({ preventScroll: true });
+  }
+  if (state.lobbyConfirmation) {
+    const focusId = previousFocus?.id === "kick-confirmation-submit" ? "kick-confirmation-submit" : "kick-confirmation-cancel";
+    root.querySelector<HTMLButtonElement>(`#${focusId}`)?.focus({ preventScroll: true });
   }
   const nextLock = root.querySelector<HTMLButtonElement>(".room-lock");
   if (previousLock && nextLock) {
@@ -2930,6 +3001,10 @@ export function renderApp(
       accountMenu.querySelector<HTMLElement>(".account-menu-trigger")?.focus();
     });
     if (typeof window !== "undefined") {
+      window.addEventListener("pointerdown", event => {
+        const filter = root.querySelector<HTMLDetailsElement>(".discovery-filter");
+        if (filter?.open && event.target instanceof Node && !filter.contains(event.target)) filter.open = false;
+      }, true);
       window.addEventListener("resize", () => positionPlayerDetailDialog(root));
       window.addEventListener("scroll", () => positionPlayerDetailDialog(root), true);
       window.visualViewport?.addEventListener("resize", () => positionPlayerDetailDialog(root));

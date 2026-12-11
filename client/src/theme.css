@@ -11,9 +11,11 @@
   --color-text-muted: #b3afc1;
   --color-border-subtle: #414051;
   --color-control-border: #878397;
-  --color-accent: #ff609a;
+  --brand-pink: #ff609a;
+  --brand-ink: #21121c;
+  --color-accent: var(--brand-pink);
   --color-accent-hover: #ff83b0;
-  --color-accent-contrast: #21121c;
+  --color-accent-contrast: var(--brand-ink);
   --color-accent-light: #ff9bc1;
   --color-selected-surface: #40263a;
   --color-secondary: #d3bef1;
@@ -69,9 +71,9 @@
   --color-local-player-border: var(--color-secondary);
   --color-host-badge-background: var(--color-secondary-surface);
   --color-host-badge-text: var(--color-secondary);
-  --color-in-game-surface: var(--color-surface-alt);
-  --color-in-game-text: var(--color-support);
-  --color-in-game-border: var(--color-control-border);
+  --color-in-game-surface: var(--color-error-surface);
+  --color-in-game-text: var(--color-error);
+  --color-in-game-border: var(--color-error);
   --color-answer-badge-background: var(--color-surface-alt);
   --color-answer-author: var(--color-secondary);
   --color-success-bright: var(--color-success-text);
@@ -88,7 +90,7 @@
   --color-medal-surface: var(--color-warning-surface);
   --color-medal-border: var(--color-warning-border);
   --color-visibility-public: var(--color-support);
-  --color-visibility-private: var(--color-text-secondary);
+  --color-visibility-private: color-mix(in srgb, var(--color-error) 72%, var(--color-error-surface));
   --color-feedback-overlay: var(--color-overlay);
 }
 :root[data-theme="light"] {
