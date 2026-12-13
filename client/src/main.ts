@@ -77,6 +77,7 @@ import {
 } from "./invitations";
 import { validatePlayerName } from "./playerName";
 import {
+  applyPublicJoinError,
   isPublicRoomJoinable,
   reconcilePublicRooms,
 } from "./publicRoomState";
@@ -754,12 +755,6 @@ function unsubscribeFromPublicRooms(): void {
 function clearPublicRoomSelection(): void {
   state.pendingPublicRoomId = null;
   state.nameEntryError = null;
-}
-
-function markPublicRoomUnavailable(roomId: string, message: string): void {
-  state.publicRooms = state.publicRooms.filter(({ roomId: candidateId }) => candidateId !== roomId);
-  clearPublicRoomSelection();
-  state.publicRoomsError = `${message} Refresh the list or choose another room.`;
 }
 
 function showOperationError(response: RoomOperationResponse): void {
@@ -2172,7 +2167,8 @@ const actions: AppActions = {
       focusPlayerName("public-room-player-name");
       return;
     }
-    clearPublicRoomSelection();
+    state.pendingPublicRoomId = roomId;
+    state.nameEntryError = null;
     roomMembershipUnavailable = false;
     roomEntryPending = true;
     state.isBusy = true;
@@ -2182,42 +2178,26 @@ const actions: AppActions = {
       "join-public-room",
       { publicRoomId: roomId, playerName: state.playerName },
       (transportError: Error | null, response?: RoomOperationResponse) => {
-      state.isBusy = false;
-      if (transportError || !response) {
-        roomEntryPending = false;
-        if (!state.roomCode) roomMembershipUnavailable = true;
-        state.publicRoomsError = "The server did not respond. Refresh the list and try again.";
-        render();
-        focusPublicRoomJoin(roomId);
-        return;
-      }
-      if (response.error) {
-        roomEntryPending = false;
-        if (!state.roomCode) roomMembershipUnavailable = true;
-        if (
-          response.error.code === "PUBLIC_ROOM_NOT_FOUND" ||
-          response.error.code === "ROOM_NOT_PUBLIC" ||
-          response.error.code === "ROOM_FULL"
-        ) {
-          markPublicRoomUnavailable(roomId, response.error.message);
-        } else {
-          state.publicRoomsError = response.error.message;
+        state.isBusy = false;
+        if (transportError || !response || response.error || !response.lobby) {
+          roomEntryPending = false;
+          if (!state.roomCode) roomMembershipUnavailable = true;
+          if (!transportError && response?.error) {
+            applyPublicJoinError(state, roomId, response.error);
+          } else {
+            clearPublicRoomSelection();
+            state.publicRoomsError = transportError || !response
+              ? "The server did not respond. Refresh the list and try again."
+              : "The room joined, but its current state could not be loaded. Refresh and try again.";
+          }
+          render();
+          if (state.pendingPublicRoomId === roomId) focusPlayerName("public-room-player-name");
+          else focusPublicRoomJoin(roomId);
+          return;
         }
-        render();
-        focusPublicRoomJoin(roomId);
-        return;
-      }
-      if (!response.lobby) {
-        roomEntryPending = false;
-        if (!state.roomCode) roomMembershipUnavailable = true;
-        state.publicRoomsError = "The room joined, but its current state could not be loaded. Refresh and try again.";
-        render();
-        focusPublicRoomJoin(roomId);
-        return;
-      }
-      unsubscribeFromPublicRooms();
-      state.pendingPublicRoomId = null;
-      applyLobbyState(response.lobby);
+        unsubscribeFromPublicRooms();
+        clearPublicRoomSelection();
+        applyLobbyState(response.lobby);
       },
     );
   },

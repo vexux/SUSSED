@@ -212,12 +212,13 @@ function createGoogleIcon(): SVGSVGElement {
   return svg;
 }
 
-function createNameEntry(state: AppState, inputId: string, actions: AppActions): HTMLElement {
+function createNameEntry(state: AppState, inputId: string, actions: AppActions, disabled = false): HTMLElement {
   const field = createElement("div", "field name-entry-field");
   const label = createElement("label", "field-label", "Player name");
   label.htmlFor = inputId;
   const input = createElement("input", "text-input");
   input.id = inputId;
+  input.disabled = disabled;
   input.name = "playerName";
   input.type = "text";
   input.autocomplete = "name";
@@ -1525,8 +1526,7 @@ function createGameCard(
   if (options.action) {
     const action = createElement(
       "button",
-      options.action.ariaPressed !== undefined ? "primary-button game-card-action"
-        : options.selected ? "secondary-button game-card-action" : "primary-button game-card-action",
+      "primary-button game-card-action",
       options.action.label,
     );
     action.type = "button";
@@ -1780,7 +1780,7 @@ function renderPublicRooms(state: AppState, actions: AppActions, draft: string[]
       progress.append(progressFill);
       occupancy.append(occupancyText, progress);
       const roomIsFull = room.playerCount >= room.maxPlayers;
-      const joinIsExpanded = state.pendingPublicRoomId === room.roomId && !state.isBusy && !roomIsFull;
+      const joinIsExpanded = state.pendingPublicRoomId === room.roomId && !roomIsFull;
       const join = createElement(
         "button",
         "primary-button public-room-join",
@@ -1798,7 +1798,7 @@ function renderPublicRooms(state: AppState, actions: AppActions, draft: string[]
         const nameEntry = createElement("section", "public-room-name-entry");
         nameEntry.id = `public-room-name-entry-${room.roomId}`;
         nameEntry.setAttribute("aria-label", `Join ${roomTitle}`);
-        nameEntry.append(createNameEntry(state, "public-room-player-name", actions));
+        nameEntry.append(createNameEntry(state, "public-room-player-name", actions, state.isBusy));
         const continueJoin = createElement("button", "primary-button public-room-continue-join", "Join room");
         continueJoin.type = "button";
         continueJoin.disabled = state.connectionStatus !== "connected" || state.isBusy;
