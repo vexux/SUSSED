@@ -1,9 +1,11 @@
 import { createIcon, type IconName } from "./ui/icon.ts";
 import {
   HOME_TAGLINE,
+  DISCOVERY_GAMES,
   type AppState,
   type AppView,
   type LobbyPlayer,
+  type LobbyConfirmation,
   type LobbyState,
   type ThemePreference,
 } from "./appState.ts";
@@ -29,7 +31,6 @@ export interface AppActions {
   onBackToHome(): void;
   onRetrySessionRestore(): void;
   onChooseAnotherGame(): void;
-  onToggleTheme(): void;
   onSetThemePreference(theme: ThemePreference): void;
   onToggleNotifications(): void;
   onReloadNotifications(): void;
@@ -49,16 +50,13 @@ export interface AppActions {
   onCancelPublicRoomJoin(): void;
   onBackFromPublicRooms(): void;
   onJoinRoom(roomCode: string): void;
-  onLeaveRoom(): void;
+  onRequestLobbyConfirmation(action: LobbyConfirmation): void;
+  onConfirmLobbyAction(): void;
+  onCancelLobbyAction(): void;
   onSetRoomVisibility(visibility: "public" | "private"): void;
-  onRequestKickPlayer(playerId: string): void;
-  onRequestHostTransfer(playerId: string): void;
-  onDiscoveryGame(gameId: string): void;
+  onApplyDiscoveryGames(gameIds: string[]): void;
   onReviewReports(): void;
-  onConfirmKickPlayer(): void;
   onModerate(event: "set-room-lock" | "ban-player", payload: object): void;
-  onConfirmHostTransfer(): void;
-  onCancelKickPlayer(): void;
   onOpenPlayerCard(playerId: string, anchorId?: string): void;
   onClosePlayerCard(): void;
   onCopyRoomCode(): void;
@@ -75,10 +73,10 @@ export interface AppActions {
   onSubmitFakeAnswer(completion: string): void;
   onSubmitBruhAnswer(answer: string): void;
   onBruhAnswerDraftChange(answer: string): void;
-  onSelectBruhVote(optionId: string): void;
+  onSelectBruhVote(optionId: string | null): void;
   onVoteBruhWtf(optionId: string): void;
   onContinueBruhWtf(): void;
-  onSelectVote(optionId: string): void;
+  onSelectVote(optionId: string | null): void;
   onVoteFakeAnswer(optionId: string): void;
   onContinueFakeAnswer(): void;
   onReturnToLobby(): void;
@@ -214,12 +212,13 @@ function createGoogleIcon(): SVGSVGElement {
   return svg;
 }
 
-function createNameEntry(state: AppState, inputId: string, actions: AppActions): HTMLElement {
+function createNameEntry(state: AppState, inputId: string, actions: AppActions, disabled = false): HTMLElement {
   const field = createElement("div", "field name-entry-field");
   const label = createElement("label", "field-label", "Player name");
   label.htmlFor = inputId;
   const input = createElement("input", "text-input");
   input.id = inputId;
+  input.disabled = disabled;
   input.name = "playerName";
   input.type = "text";
   input.autocomplete = "name";
@@ -243,10 +242,9 @@ function createNameEntry(state: AppState, inputId: string, actions: AppActions):
 
 function appendWordmark(target: HTMLElement): void {
   target.setAttribute("aria-label", "SUSSED!");
-  target.append(
-    createElement("span", undefined, "SUSSED"),
-    createElement("span", "wordmark-exclamation", "!"),
-  );
+  const lettering = createElement("span", "brand-lettering");
+  lettering.append(createElement("span", "brand-name", "SUSSED!"));
+  target.append(lettering);
 }
 
 function getPlayerInitials(name: string): string {
@@ -261,8 +259,9 @@ function createStatus(state: AppState): HTMLElement {
   const status = createElement(
     "span",
     "connection-status",
-    state.connectionStatus,
+    state.connectionStatus === "connected" ? "" : state.connectionStatus,
   );
+  status.setAttribute("role", "status");
   status.dataset.status = state.connectionStatus;
   status.setAttribute("aria-label", `Connection ${state.connectionStatus}`);
   return status;
@@ -294,12 +293,12 @@ function createHeader(
     header.append(backButton);
   }
   if (!isEntryView) {
-    const brand = createElement("span", "brand");
+    const brand = createElement("span", "after-dark-brand");
     appendWordmark(brand);
     header.append(brand);
   }
   if (!isEntryView) {
-    controls.append(createStatus(state), createThemeToggle(state, actions));
+    controls.append(createStatus(state), createThemeControl(state, actions));
     if (authEnabled && authState.isAuthenticated) {
       const notificationCenter = createElement("details", "notification-center");
       notificationCenter.open = socialState.notificationPopoverOpen;
@@ -376,25 +375,35 @@ function createHeader(
   return header;
 }
 
-function createThemeToggle(state: AppState, actions: AppActions): HTMLButtonElement {
+function createChoice(
+  group: string, value: string, name: string, checked: boolean, onChoose: () => void, icon?: IconName,
+): HTMLLabelElement {
+  const label = createElement("label", "choice-option");
+  const input = createElement("input", "choice-input");
+  input.type = "radio";
+  input.name = group;
+  input.id = `${group}-${value || "all"}`;
+  input.value = value;
+  input.checked = checked;
+  input.setAttribute("aria-label", name);
+  input.addEventListener("click", onChoose);
+  label.append(input, icon ? createIcon(icon) : createElement("span", undefined, name));
+  if (icon) label.title = name;
+  return label;
+}
+
+function createThemeControl(state: AppState, actions: AppActions): HTMLElement {
   const activeTheme = state.theme === "system"
     ? document.documentElement?.dataset.theme === "light" ? "light" : "dark"
     : state.theme;
-  const targetTheme = activeTheme === "dark" ? "light" : "dark";
-  const button = createElement("button", "theme-toggle");
-  const icons = createElement("span", "theme-toggle-icons");
-  const sunIcon = createIcon("sun");
-  sunIcon.classList.add("theme-toggle-sun");
-  const moonIcon = createIcon("moon");
-  moonIcon.classList.add("theme-toggle-moon");
-  icons.append(sunIcon, moonIcon);
-  button.append(icons);
-  button.type = "button";
-  button.setAttribute("aria-label", `Switch to ${targetTheme} theme`);
-  button.setAttribute("aria-pressed", String(activeTheme === "light"));
-  button.title = `Switch to ${targetTheme} theme`;
-  button.addEventListener("click", actions.onToggleTheme);
-  return button;
+  const group = createElement("div", "theme-control");
+  group.setAttribute("role", "group");
+  group.setAttribute("aria-label", "Color theme");
+  for (const theme of ["light", "dark"] as const) {
+    group.append(createChoice("header-theme", theme, theme === "light" ? "Light theme" : "Dark theme",
+      theme === activeTheme, () => actions.onSetThemePreference(theme), theme === "light" ? "sun" : "moon"));
+  }
+  return group;
 }
 
 function appendAppearanceOptions(
@@ -436,7 +445,7 @@ function renderNotificationsPopover(
   popover.append(heading);
 
   if (socialState.notificationsLoading && socialState.notifications.length === 0) {
-    const loading = createElement("p", "status-message", "Loading notifications…");
+    const loading = createElement("p", "status-message loading-indicator", "Loading notifications…");
     loading.setAttribute("role", "status");
     popover.append(loading);
   }
@@ -590,7 +599,7 @@ function renderWelcome(
 
     const email = createElement(
       "button",
-      "primary-button welcome-button welcome-email-button",
+      "secondary-button welcome-button welcome-email-button",
       "Continue with email",
     );
     email.type = "button";
@@ -601,7 +610,7 @@ function renderWelcome(
 
   const guest = createElement(
     "button",
-    "secondary-button welcome-button guest-entry-button",
+    "primary-button welcome-button guest-entry-button",
     "Play as a guest",
   );
   guest.type = "button";
@@ -609,7 +618,11 @@ function renderWelcome(
   guest.addEventListener("click", actions.onPlayAsGuest);
 
   buttons.append(guest);
-  content.append(title, tagline, createElement("p", "screen-description", "Play party games with friends in your browser. Guests can create or join a room without an account."), buttons);
+  const intro = createElement("div", "welcome-intro");
+  intro.append(title, tagline);
+  const entry = createElement("div", "welcome-entry");
+  entry.append(createElement("p", "screen-description", "Play party games with friends in your browser. Guests can create or join a room without an account."), buttons);
+  content.append(intro, entry);
   screen.append(content);
   const message = authState.errorMessage ?? state.errorMessage;
   if (message) {
@@ -624,9 +637,7 @@ function renderEmailAuthentication(
   authState: AuthViewState,
 ): HTMLElement {
   const screen = createElement("section", "app-screen email-auth-screen");
-  const title = createElement("h1", "email-auth-title", "Continue with email");
-  title.tabIndex = -1;
-  screen.append(title, renderAuthenticationPanel(authState, actions));
+  screen.append(renderAuthenticationPanel(authState, actions));
   return screen;
 }
 
@@ -635,7 +646,9 @@ function renderAuthLoading(): HTMLElement {
   const message = createElement("p", "auth-loading-message", "Checking your sign-in…");
   message.setAttribute("role", "status");
   message.setAttribute("aria-live", "polite");
-  screen.append(message);
+  const mark = createElement("span", "brand-loading-mark");
+  mark.setAttribute("aria-hidden", "true");
+  screen.append(mark, message);
   return screen;
 }
 
@@ -652,7 +665,7 @@ function renderAccountBackButton(
 
 function appendSocialFeedback(screen: HTMLElement, socialState: SocialViewState): void {
   if (socialState.isLoading) {
-    const loading = createElement("p", "status-message", "Loading…");
+    const loading = createElement("p", "status-message loading-indicator", "Loading…");
     loading.setAttribute("role", "status");
     screen.append(loading);
   }
@@ -1012,7 +1025,14 @@ function renderHome(
     "screen-description landing-tagline",
     HOME_TAGLINE,
   );
-  screen.append(title, tagline);
+  const hero = createElement("div", "brand-hero");
+  const lettering = createElement("div", "brand-hero-copy");
+  lettering.append(title, tagline);
+  const mascot = createElement("img", "brand-mascot-full");
+  mascot.src = "/assets/brand/mascot-full.png";
+  mascot.alt = "";
+  hero.append(lettering, mascot);
+  screen.append(hero);
   if (state.canReviewReports) {
     const review = createElement("button", "secondary-button", "Review player reports");
     review.addEventListener("click", actions.onReviewReports);
@@ -1034,16 +1054,19 @@ function renderHome(
 
   const identityField = createElement("div", "field landing-name-field");
   identityField.append(playerNameLabel, playerNameInput);
-  screen.append(identityField);
+  hero.append(identityField);
   if (state.errorCode === "DUPLICATE_PLAYER_NAME") {
     const duplicateNameError = createErrorMessage(state.errorMessage);
     if (duplicateNameError) {
       duplicateNameError.classList.add("duplicate-name-error");
-      screen.append(duplicateNameError);
+      playerNameInput.setAttribute("aria-invalid", "true");
+      duplicateNameError.id = "home-name-error";
+      playerNameInput.setAttribute("aria-describedby", duplicateNameError.id);
+      identityField.append(duplicateNameError);
     }
   }
 
-  const createPanel = createElement("section", "landing-action-card");
+  const createPanel = createElement("section", "landing-action-card create-room-ticket");
   const createHeading = createElement("h2", "landing-action-heading");
   createHeading.append(createIcon("game"), createElement("span", undefined, "Create a room"));
   const createButton = createElement("button", "primary-button", "Choose a game");
@@ -1052,7 +1075,7 @@ function renderHome(
   createButton.addEventListener("click", actions.onCreateRoom);
   createPanel.append(createHeading, createButton);
 
-  const joinPanel = createElement("section", "landing-action-card");
+  const joinPanel = createElement("section", "landing-action-card join-room-ticket");
   const joinHeading = createElement("h2", "landing-action-heading");
   joinHeading.append(createIcon("key"), createElement("span", undefined, "Join with code"));
   joinPanel.append(joinHeading);
@@ -1094,14 +1117,21 @@ function renderHome(
   roomCodeField.append(joinLabel, roomCodeInput);
   joinPanel.append(roomCodeField, joinButton);
 
-  const browsePanel = createElement("section", "landing-action-card");
+  const browsePanel = createElement("section", "landing-action-card browse-room-ticket");
   const browseHeading = createElement("h2", "landing-action-heading");
-  browseHeading.append(createIcon("users"), createElement("span", undefined, "Browse public rooms"));
-  const browseButton = createElement("button", "secondary-button browse-public-rooms", "Browse public rooms");
+  const browseButton = createElement("button", "browse-public-rooms");
   browseButton.type = "button";
   browseButton.disabled = state.connectionStatus !== "connected" || state.isBusy;
   browseButton.addEventListener("click", actions.onBrowsePublicRooms);
-  browsePanel.append(browseHeading, browseButton);
+  const browseTitle = createElement("span", undefined, "Browse public rooms");
+  browseTitle.id = "browse-public-title";
+  const browseDescription = createElement("span", "browse-public-description", "Find an open game and join the chaos.");
+  browseDescription.id = "browse-public-description";
+  browseButton.setAttribute("aria-labelledby", browseTitle.id);
+  browseButton.setAttribute("aria-describedby", browseDescription.id);
+  browseButton.append(createIcon("globe"), browseTitle, browseDescription, createIcon("chevron"));
+  browseHeading.append(browseButton);
+  browsePanel.append(browseHeading);
   const actionsPanel = createElement("div", "landing-actions");
   actionsPanel.setAttribute("aria-label", "Room actions");
   actionsPanel.append(createPanel, joinPanel, browsePanel);
@@ -1129,13 +1159,14 @@ function renderAuthenticationPanel(
 ): HTMLElement {
   const panel = createElement("section", "auth-panel");
   panel.setAttribute("aria-labelledby", "auth-panel-title");
-  const title = createElement(
-    "h2",
-    "landing-action-heading",
-    "Sign in or create an account",
-  );
+  const brand = createElement("span", "auth-wordmark");
+  appendWordmark(brand);
+  const title = createElement("h1", "email-auth-title",
+    state.mode === "forgot-password" ? "Reset your password" :
+    state.mode === "recovery" ? "Choose a new password" : "Continue with email");
   title.id = "auth-panel-title";
-  panel.append(title);
+  title.tabIndex = -1;
+  panel.append(brand, title);
 
   if (state.configurationError) {
     const error = createErrorMessage(state.configurationError);
@@ -1279,7 +1310,7 @@ function renderAuthenticationPanel(
       }
       if (state.mode !== "forgot-password") {
         const divider = createElement("p", "auth-divider", "or");
-        const google = createElement("button", "secondary-button auth-google-button");
+        const google = createElement("button", "welcome-button auth-google-button");
         google.append(
           createGoogleIcon(),
           createElement("span", undefined, state.isBusy ? "Please wait…" : "Continue with Google"),
@@ -1327,7 +1358,13 @@ function createAuthSubmitButton(label: string, disabled: boolean): HTMLButtonEle
   return button;
 }
 
-function createGameCardArt(gameId: string): HTMLElement {
+function createGameCardArt(gameId: string, artwork?: string): HTMLElement {
+  if (artwork) {
+    const image = createElement("img", "game-card-art");
+    image.alt = "";
+    image.src = artwork;
+    return image;
+  }
   const illustration = {
     "fact-or-cap": "game-art-fact-or-cap",
     "fact-or-cap-anime": "game-art-fact-or-cap-anime",
@@ -1469,12 +1506,7 @@ function createGameCard(
     `game-card${options.selected ? " selected" : ""}${options.className ? ` ${options.className}` : ""}`,
   );
   card.dataset.gameId = game.id;
-  if (game.artwork) {
-    const image = createElement("img", "game-card-art");
-    image.alt = "";
-    image.src = game.artwork;
-    card.append(image);
-  } else card.append(createGameCardArt(game.id));
+  card.append(createGameCardArt(game.id, game.artwork));
   const details = createElement("div", "game-card-details");
   details.append(
     createElement("h2", "game-card-title", game.displayName),
@@ -1494,7 +1526,7 @@ function createGameCard(
   if (options.action) {
     const action = createElement(
       "button",
-      options.selected ? "secondary-button game-card-action" : "primary-button game-card-action",
+      "primary-button game-card-action",
       options.action.label,
     );
     action.type = "button";
@@ -1517,8 +1549,8 @@ function renderGameSelection(state: AppState, actions: AppActions): HTMLElement 
     isLobbySelection && localPlayer?.isHost === true && state.lobby?.status === "lobby";
   const selectedGameId = state.lobby?.selectedGameId ?? state.pendingGameId;
   const screen = createElement("section", "app-screen game-selection-screen");
-  screen.append(
-    createElement("p", "eyebrow", "MAKE IT A GAME NIGHT"),
+  const heading = createElement("div", "library-heading");
+  heading.append(
     createElement("h1", "selection-heading", isLobbySelection ? "Choose another game" : "Choose your game"),
     createElement(
       "p",
@@ -1528,12 +1560,13 @@ function renderGameSelection(state: AppState, actions: AppActions): HTMLElement 
         : "Browse the library, then select a game to create a room.",
     ),
   );
-  if (!isLobbySelection) {
-    screen.append(createNameEntry(state, "selection-player-name", actions));
-  }
+  const header = createElement("div", "library-header");
+  header.append(heading);
+  if (!isLobbySelection) header.append(createNameEntry(state, "selection-player-name", actions));
+  screen.append(header);
 
   const cards = createElement("div", "game-card-grid");
-  if (state.libraryError || !state.availableGames.length) screen.append(createElement("p", "status-message",
+  if (state.libraryError || !state.availableGames.length) screen.append(createElement("p", state.libraryError ? "error-message" : "status-message loading-indicator",
     state.libraryError || "Loading game library..."));
   state.availableGames.forEach((game) => {
     const selected = selectedGameId === game.id;
@@ -1560,6 +1593,7 @@ function renderGameSelection(state: AppState, actions: AppActions): HTMLElement 
   }
   screen.append(cards);
 
+  const footer = createElement("div", "library-footer");
   if (!isLobbySelection) {
     const visibilityField = createVisibilitySelector({
       idPrefix: "create-room-visibility",
@@ -1568,7 +1602,7 @@ function renderGameSelection(state: AppState, actions: AppActions): HTMLElement 
       onChange: actions.onChooseRoomVisibility,
     });
     visibilityField.classList.add("create-visibility-field");
-    screen.append(visibilityField);
+    footer.append(visibilityField);
   }
 
   const actionsPanel = createElement("div", "selection-actions");
@@ -1587,7 +1621,8 @@ function renderGameSelection(state: AppState, actions: AppActions): HTMLElement 
     });
     actionsPanel.append(createButton);
   }
-  screen.append(actionsPanel);
+  footer.append(actionsPanel);
+  screen.append(footer);
 
   if (state.isBusy) {
     screen.append(createElement("p", "status-message", isLobbySelection ? "Updating room…" : "Creating your room…"));
@@ -1597,10 +1632,74 @@ function renderGameSelection(state: AppState, actions: AppActions): HTMLElement 
   return screen;
 }
 
-function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
+function createDiscoveryFilter(state: AppState, actions: AppActions, draft: string[] | null): HTMLElement {
+  const details = createElement("details", "discovery-filter");
+  details.open = draft !== null;
+  const trigger = createElement("summary", "secondary-button icon-button discovery-filter-trigger");
+  trigger.id = "discovery-filter-trigger";
+  trigger.setAttribute("role", "button");
+  trigger.setAttribute("aria-controls", "discovery-filter-panel");
+  trigger.setAttribute("aria-expanded", String(details.open));
+  details.addEventListener("toggle", () => trigger.setAttribute("aria-expanded", String(details.open)));
+  const active = state.discoveryGames.length < DISCOVERY_GAMES.length;
+  const triggerLabel = active ? `Filter by game (${state.discoveryGames.length} selected)` : "Filter by game";
+  trigger.setAttribute("aria-label", triggerLabel);
+  trigger.title = triggerLabel;
+  trigger.dataset.filtered = String(active);
+  trigger.append(createIcon("filter"));
+  const panel = createElement("section", "discovery-filter-panel");
+  panel.id = "discovery-filter-panel";
+  const title = createElement("h2", "field-label", "Filter by game");
+  title.id = "discovery-filter-title";
+  panel.setAttribute("aria-labelledby", title.id);
+  panel.append(title);
+  const choices = DISCOVERY_GAMES.map(([id, name]) => {
+    const label = createElement("label", "discovery-filter-option");
+    const input = createElement("input", "discovery-filter-control");
+    input.id = `discovery-filter-${id}`;
+    input.type = "checkbox";
+    input.value = id;
+    input.checked = (draft ?? state.discoveryGames).includes(id);
+    label.append(input, createElement("span", undefined, name));
+    panel.append(label);
+    return input;
+  });
+  trigger.addEventListener("click", () => {
+    if (!details.open) choices.forEach(input => { input.checked = state.discoveryGames.includes(input.value); });
+  });
+  const buttons = createElement("div", "discovery-filter-actions");
+  const clear = createElement("button", "secondary-button discovery-filter-control", "Clear");
+  clear.id = "discovery-filter-clear";
+  clear.type = "button";
+  clear.addEventListener("click", () => choices.forEach(input => { input.checked = true; }));
+  const apply = createElement("button", "primary-button discovery-filter-control", "Apply");
+  apply.id = "discovery-filter-apply";
+  apply.type = "button";
+  apply.addEventListener("click", () => {
+    details.open = false;
+    trigger.focus();
+    actions.onApplyDiscoveryGames(choices.filter(input => input.checked).map(input => input.value));
+  });
+  details.addEventListener("keydown", event => {
+    if (event.key !== "Escape" || !details.open) return;
+    event.preventDefault();
+    details.open = false;
+    trigger.focus();
+  });
+  details.addEventListener("focusout", event => {
+    if (event.relatedTarget instanceof Node && !details.contains(event.relatedTarget)) details.open = false;
+  });
+  buttons.append(clear, apply);
+  panel.append(buttons);
+  details.append(trigger, panel);
+  return details;
+}
+
+function renderPublicRooms(state: AppState, actions: AppActions, draft: string[] | null): HTMLElement {
   const screen = createElement("section", "app-screen public-rooms-screen");
-  screen.append(
-    createElement("p", "eyebrow", "OPEN TABLES"),
+  const heading = createElement("div", "discovery-heading");
+  heading.append(
+    createElement("p", "eyebrow", "Public rooms"),
     createElement("h1", "selection-heading", "Find a table"),
   );
 
@@ -1619,8 +1718,15 @@ function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
   refreshIcon.classList.add("public-room-refresh-icon");
   refresh.append(refreshIcon);
   refresh.addEventListener("click", actions.onRefreshPublicRooms);
-  controls.append(back, refresh);
-  screen.append(controls);
+  const toolbar = createElement("div", "discovery-toolbar");
+  toolbar.append(createDiscoveryFilter(state, actions, draft), refresh);
+  controls.append(heading, toolbar);
+  screen.append(back, controls);
+  const filtered = state.discoveryGames.length < DISCOVERY_GAMES.length;
+  if (state.publicRoomsError) {
+    const error = createErrorMessage(state.publicRoomsError);
+    if (error) screen.append(error);
+  }
   if (state.isBusy) {
     const status = createElement("p", "status-message", "Joining your selected room…");
     status.setAttribute("role", "status");
@@ -1628,34 +1734,28 @@ function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
   }
 
   if (state.isLoadingPublicRooms && state.publicRooms.length === 0) {
-    const loading = createElement("p", "status-message", "Finding open rooms…");
+    const loading = createElement("p", "status-message loading-indicator", "Finding open rooms…");
     loading.setAttribute("role", "status");
     screen.append(loading);
-  } else if (state.publicRooms.length === 0 && !state.publicRoomsError) {
+  } else if (state.publicRooms.length === 0 && !state.publicRoomsError && !filtered) {
     const empty = createElement("div", "public-room-empty");
     empty.append(
       createIcon("users"),
       createElement("p", undefined, "No open rooms yet"),
+      createElement("span", "screen-description", "Refresh to check again, or go back to create a public room."),
     );
+    empty.setAttribute("role", "status");
     screen.append(empty);
   } else {
     const cards = createElement("div", "public-room-grid");
-    const games = new Map(state.publicRooms.map(room => [room.gameId, room.gameName]));
-    if (state.discoveryGame && !games.has(state.discoveryGame)) games.set(state.discoveryGame, state.availableGames.find(game => game.id === state.discoveryGame)?.displayName ?? state.discoveryGame);
-    if (games.size > 1 || state.discoveryGame) {
-      const filter = createElement("select", "text-input");
-      filter.setAttribute("aria-label", "Filter by game");
-      for (const [id, name] of [["", "All games"], ...games]) {
-        const option = createElement("option", undefined, name);
-        option.value = id;
-        filter.append(option);
-      }
-      filter.value = state.discoveryGame;
-      filter.addEventListener("change", () => actions.onDiscoveryGame(filter.value));
-      screen.append(filter);
+    const visible = state.publicRooms.filter(room => !filtered || state.discoveryGames.includes(room.gameId));
+    if (!visible.length && filtered && !state.publicRoomsError) {
+      const empty = createElement("p", "public-room-empty", state.discoveryGames.length
+        ? "No open rooms match your game filter. Try another selection or refresh."
+        : "No games selected. Choose a game or clear the filter to see rooms.");
+      empty.setAttribute("role", "status");
+      screen.append(empty);
     }
-    const visible = state.publicRooms.filter(room => !state.discoveryGame || room.gameId === state.discoveryGame);
-    if (!visible.length && state.discoveryGame) screen.append(createElement("p", "status-message", "No open rooms for this game."));
     visible.forEach((room) => {
       const card = createElement("article", "public-room-card");
       card.dataset.roomId = room.roomId;
@@ -1680,7 +1780,7 @@ function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
       progress.append(progressFill);
       occupancy.append(occupancyText, progress);
       const roomIsFull = room.playerCount >= room.maxPlayers;
-      const joinIsExpanded = state.pendingPublicRoomId === room.roomId && !state.isBusy && !roomIsFull;
+      const joinIsExpanded = state.pendingPublicRoomId === room.roomId && !roomIsFull;
       const join = createElement(
         "button",
         "primary-button public-room-join",
@@ -1698,7 +1798,7 @@ function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
         const nameEntry = createElement("section", "public-room-name-entry");
         nameEntry.id = `public-room-name-entry-${room.roomId}`;
         nameEntry.setAttribute("aria-label", `Join ${roomTitle}`);
-        nameEntry.append(createNameEntry(state, "public-room-player-name", actions));
+        nameEntry.append(createNameEntry(state, "public-room-player-name", actions, state.isBusy));
         const continueJoin = createElement("button", "primary-button public-room-continue-join", "Join room");
         continueJoin.type = "button";
         continueJoin.disabled = state.connectionStatus !== "connected" || state.isBusy;
@@ -1714,12 +1814,7 @@ function renderPublicRooms(state: AppState, actions: AppActions): HTMLElement {
       }
       cards.append(card);
     });
-    screen.append(cards);
-  }
-
-  if (state.publicRoomsError) {
-    const error = createErrorMessage(state.publicRoomsError);
-    if (error) screen.append(error);
+    if (visible.length) screen.append(cards);
   }
   return screen;
 }
@@ -1806,7 +1901,7 @@ function renderLobby(
       : lobby.readinessStatus === "waiting-for-ready"
         ? "Waiting for everyone to be ready..."
         : lobby.readinessStatus === "ready"
-          ? "Everyone's ready! Start!"
+          ? (isHost ? "Everyone's ready! Start!" : "Everyone's ready. Waiting for the host to start.")
           : "The game is starting...";
   const readinessMessage = createElement(
     "p",
@@ -1842,11 +1937,14 @@ function renderLobby(
     const playerStatus = player.connected === false
       ? `disconnected, ${currentStatus}`
       : currentStatus;
-    trigger.setAttribute("aria-label", `${player.name}, ${playerStatus}. View player card.`);
+    const isLocal = player.id === state.localPlayerId;
+    trigger.setAttribute("aria-label", `${player.name}${isLocal ? " (you)" : ""}, ${playerStatus}. View player card.`);
     trigger.addEventListener("click", () => actions.onOpenPlayerCard(player.id));
     const avatar = createElement("span", "player-avatar", getPlayerInitials(player.name));
     avatar.setAttribute("aria-hidden", "true");
+    const identity = createElement("span", "player-card-identity");
     const name = createElement("span", "player-name", player.name);
+    identity.append(name);
     if (player.isHost) {
       const crown = createIcon("crown");
       crown.classList.add("host-crown-icon");
@@ -1854,7 +1952,7 @@ function renderLobby(
       crown.removeAttribute("aria-hidden");
       crown.setAttribute("aria-label", "Current host");
       crown.setAttribute("title", "Current host");
-      name.append(crown);
+      identity.append(crown);
     }
     const badges = createElement("span", "player-card-badges");
     if (player.isInGame) {
@@ -1870,7 +1968,7 @@ function renderLobby(
     if (player.connected === false) {
       badges.append(createElement("span", "disconnected-badge", "Disconnected"));
     }
-    trigger.append(avatar, name, badges);
+    trigger.append(avatar, identity, badges);
     item.append(trigger);
     playerList.append(item);
   }
@@ -1878,11 +1976,12 @@ function renderLobby(
   const leaveButton = createElement("button", "secondary-button", "Leave room");
   leaveButton.type = "button";
   leaveButton.disabled = state.isBusy;
-  leaveButton.addEventListener("click", actions.onLeaveRoom);
+  leaveButton.id = "lobby-leave";
+  leaveButton.addEventListener("click", () => actions.onRequestLobbyConfirmation({ kind: "leave" }));
 
   const readyButton = createElement(
     "button",
-    "secondary-button",
+    localPlayer?.isReady ? "secondary-button lobby-ready-button" : "primary-button lobby-ready-button",
     localPlayer?.isReady ? "Mark not ready" : "Ready",
   );
   readyButton.type = "button";
@@ -1915,7 +2014,11 @@ function renderLobby(
     headingBar.append(status);
   }
   headingBar.append(visibilityField);
-  screen.append(headingBar, selectedGameCard, roomCodePanel);
+  const roomTools = createElement("div", "lobby-room-tools");
+  roomTools.append(roomCodePanel);
+  const setup = createElement("div", "lobby-setup");
+  setup.append(selectedGameCard, roomTools);
+  screen.append(headingBar, setup);
 
   const roundsField = createElement("div", "round-selector");
   roundsField.setAttribute("role", "group");
@@ -1953,7 +2056,9 @@ function renderLobby(
   playerSection.setAttribute("aria-labelledby", "lobby-players-title");
   const playersHeading = createElement("h2", "lobby-panel-title", "Players");
   playersHeading.id = "lobby-players-title";
-  playerSection.append(playersHeading, playerCount, readinessMessage, playerList);
+  const rosterHeading = createElement("div", "roster-heading");
+  rosterHeading.append(playersHeading, playerCount);
+  playerSection.append(rosterHeading);
 
   const lobbySettingsRow = createElement("div", "lobby-settings-row");
   const lobbyContent = createElement("div", "lobby-content-grid");
@@ -1961,19 +2066,14 @@ function renderLobby(
   if (supportsRoundSelection) {
     lobbySettingsRow.append(roundsField);
   }
-  if (supportsRoundSelection) screen.append(lobbySettingsRow);
-  lobbyContent.append(renderRoomChat(chatState, chatActions));
+  if (supportsRoundSelection) roomTools.append(lobbySettingsRow);
   screen.append(lobbyContent);
 
-  const pendingPlayerId = state.pendingKickPlayerId ?? state.pendingHostTransferId;
-  const pendingPlayer = lobby.players.find(({ id }) => id === pendingPlayerId);
-  if (
-    isHost &&
-    lobby.status === "lobby" &&
-    pendingPlayer &&
-    !pendingPlayer.isHost &&
-    pendingPlayer.id !== state.localPlayerId
-  ) {
+  const pending = state.lobbyConfirmation;
+  const target = pending && pending.kind !== "leave"
+    ? lobby.players.find(player => player.id === pending.playerId)
+    : null;
+  if (pending && (pending.kind === "leave" || (isHost && lobby.status === "lobby" && target && !target.isHost && target.id !== state.localPlayerId))) {
     const backdrop = createElement("div", "kick-confirmation-backdrop");
     const dialog = createElement("section", "kick-confirmation");
     dialog.setAttribute("role", "dialog");
@@ -1983,7 +2083,7 @@ function renderLobby(
     dialog.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         event.preventDefault();
-        actions.onCancelKickPlayer();
+        actions.onCancelLobbyAction();
         return;
       }
       if (event.key !== "Tab") return;
@@ -2000,36 +2100,36 @@ function renderLobby(
       }
     });
     backdrop.addEventListener("click", (event) => {
-      if (event.target === backdrop) actions.onCancelKickPlayer();
+      if (event.target === backdrop) actions.onCancelLobbyAction();
     });
-    const isHostTransfer = state.pendingHostTransferId !== null;
-    const title = createElement("h2", undefined, isHostTransfer ? `Make ${pendingPlayer.name} host?` : `Kick ${pendingPlayer.name}?`);
+    const copy = {
+      leave: ["Leave this room?", "You’ll return to the home screen." + (isHost
+        ? " Host responsibility transfers to another eligible player if one remains." : ""), "Leave room"],
+      ban: ["Ban this player?", `${target?.name} will be removed and won’t be able to rejoin this room.`, "Ban player"],
+      kick: [`Remove ${target?.name} from the room?`, "They can rejoin with the room code.", "Remove player"],
+      transfer: [`Make ${target?.name} host?`, "They'll gain control of this lobby.", "Transfer host"],
+    }[pending.kind];
+    const title = createElement("h2", undefined, copy[0]);
     title.id = "kick-confirmation-title";
-    const description = createElement(
-      "p",
-      "screen-description",
-      isHostTransfer
-        ? "They'll gain control of this lobby."
-        : "They can rejoin with the room code.",
-    );
+    const description = createElement("p", "screen-description", copy[1]);
     description.id = "kick-confirmation-description";
     dialog.append(title, description);
     const confirmationActions = createElement("div", "button-group kick-confirmation-actions");
-    const cancel = createElement("button", "secondary-button", "Cancel");
+    const cancel = createElement("button", "secondary-button", pending.kind === "leave" ? "Stay" : "Cancel");
     cancel.type = "button";
     cancel.disabled = state.isBusy;
     cancel.id = "kick-confirmation-cancel";
-    cancel.addEventListener("click", actions.onCancelKickPlayer);
+    cancel.addEventListener("click", actions.onCancelLobbyAction);
     const confirm = createElement(
       "button",
-      isHostTransfer ? "primary-button" : "destructive-button",
-      isHostTransfer ? "Yes" : "Kick!",
+      pending.kind === "transfer" ? "primary-button" : "destructive-button",
+      copy[2],
     );
     confirm.type = "button";
     confirm.disabled = state.isBusy;
     confirm.id = "kick-confirmation-submit";
     confirm.setAttribute("aria-busy", String(state.isBusy));
-    confirm.addEventListener("click", isHostTransfer ? actions.onConfirmHostTransfer : actions.onConfirmKickPlayer);
+    confirm.addEventListener("click", actions.onConfirmLobbyAction);
     confirmationActions.append(cancel, confirm);
     dialog.append(confirmationActions);
     backdrop.append(dialog);
@@ -2043,6 +2143,7 @@ function renderLobby(
     "div",
     `button-group lobby-actions${isHost ? " host-lobby-actions" : ""}`,
   );
+  lobbyActions.append(readinessMessage);
 
   if (!isHost && lobby.status === "lobby") {
     lobbyActions.append(readyButton);
@@ -2081,7 +2182,9 @@ function renderLobby(
 
   lobbyActions.append(leaveButton);
   if (reminderButton) lobbyActions.append(reminderButton);
-  lobbyContent.append(lobbyActions);
+  playerSection.append(playerList);
+  lobbyContent.append(renderRoomChat(chatState, chatActions));
+  screen.append(lobbyActions);
   if (state.isBusy) {
     screen.append(createElement("p", "status-message", "Updating room…"));
   }
@@ -2164,7 +2267,7 @@ function createInvitationDialog(
   } else if (!authState.isAuthenticated) {
     friendSection.append(createElement("p", "empty-state", "Sign in to choose a friend, or share this room link."));
   } else if (socialState.isLoading) {
-    friendSection.append(createElement("p", "status-message", "Loading friends…"));
+    friendSection.append(createElement("p", "status-message loading-indicator", "Loading friends…"));
   } else if (socialState.errorMessage) {
     const error = createErrorMessage(socialState.errorMessage);
     if (error) friendSection.append(error);
@@ -2267,16 +2370,17 @@ function createPlayerDetailDialog(
     makeHost.setAttribute("aria-label", `Make ${player.name} host`);
     makeHost.setAttribute("data-player-detail-focus", "make-host");
     makeHost.append(createIcon("crown"));
-    makeHost.addEventListener("click", () => actions.onRequestHostTransfer(player.id));
+    makeHost.addEventListener("click", () => actions.onRequestLobbyConfirmation({ kind: "transfer", playerId: player.id }));
     const remove = createElement("button", "destructive-button", "Remove from room");
     remove.type = "button";
     remove.disabled = state.isBusy;
     remove.setAttribute("data-player-detail-focus", "remove");
-    remove.addEventListener("click", () => actions.onRequestKickPlayer(player.id));
+    remove.addEventListener("click", () => actions.onRequestLobbyConfirmation({ kind: "kick", playerId: player.id }));
     const ban = createElement("button", "destructive-button", "Ban from room");
-    ban.addEventListener("click", () => {
-      if (window.confirm("Remove " + player.name + " and prevent this identity from rejoining this room?")) actions.onModerate("ban-player", { targetPlayerId: player.id });
-    });
+    ban.type = "button";
+    ban.disabled = state.isBusy;
+    ban.setAttribute("data-player-detail-focus", "ban");
+    ban.addEventListener("click", () => actions.onRequestLobbyConfirmation({ kind: "ban", playerId: player.id }));
     actionsPanel.append(makeHost, remove, ban);
     dialog.append(actionsPanel);
   }
@@ -2299,9 +2403,11 @@ function createPlayerDetailDialog(
 
 function renderStarting(state: AppState): HTMLElement {
   const screen = createElement("section", "app-screen starting-screen");
+  const status = createElement("p", "screen-description loading-indicator", "The host has started the game.");
+  status.setAttribute("role", "status");
   screen.append(
     createElement("h1", undefined, "Game starting"),
-    createElement("p", "screen-description", "The host has started the game."),
+    status,
   );
   if (state.roomCode) {
     screen.append(createElement("p", "lobby-room-code", state.roomCode));
@@ -2315,7 +2421,7 @@ function renderSessionRestoring(state: AppState, actions: AppActions): HTMLEleme
     createElement("h1", undefined, "Restoring your session"),
     createElement(
       "p",
-      "screen-description",
+      state.errorMessage ? "screen-description" : "screen-description loading-indicator",
       state.connectionStatus === "connected"
         ? "Checking your current room and game…"
         : state.errorCode === "RECONNECT_EXHAUSTED" ? "Reconnect when you are ready to try again."
@@ -2401,6 +2507,11 @@ function renderGame(
       );
       return screen;
     }
+  }
+  const gameHeading = screen.querySelector<HTMLElement>(".round-heading");
+  if (gameHeading) {
+    const artwork = state.availableGames.find(entry => entry.id === game.gameId)?.artwork;
+    gameHeading.append(createGameCardArt(game.gameId, artwork));
   }
   const gameState = game.state;
   if (authState.isAuthenticated &&
@@ -2687,6 +2798,10 @@ export function renderApp(
     height: Number(previousChatList.scrollHeight) || 0,
     clientHeight: Number(previousChatList.clientHeight) || 0,
   } : null;
+  const previousFilter = root.querySelector<HTMLDetailsElement>(".discovery-filter");
+  const filterDraft = previousFilter?.open
+    ? Array.from(previousFilter.querySelectorAll<HTMLInputElement>("input:checked"), input => input.value)
+    : null;
   const previousFocus = root.ownerDocument.activeElement;
   const previousFocusKey =
     previousDialog && previousFocus && previousDialog.contains(previousFocus)
@@ -2726,7 +2841,7 @@ export function renderApp(
           : state.currentView === "game-selection"
             ? renderGameSelection(state, actions)
           : state.currentView === "public-rooms"
-            ? renderPublicRooms(state, actions)
+            ? renderPublicRooms(state, actions, filterDraft)
             : renderHome(state, actions);
   screen.dataset.renderScope = getRenderScope(state);
   shell.append(screen);
@@ -2791,6 +2906,13 @@ export function renderApp(
   // round, session, and view changes use the normal replacement path.
   if (!renderPreservingActiveTextEntry(root, shell)) {
     root.replaceChildren(shell);
+  }
+  if (previousFocus?.classList.contains("choice-input") || previousFocus?.id?.startsWith("discovery-filter-")) {
+    root.querySelector<HTMLInputElement>(`#${previousFocus.id}`)?.focus({ preventScroll: true });
+  }
+  if (state.lobbyConfirmation) {
+    const focusId = previousFocus?.id === "kick-confirmation-submit" ? "kick-confirmation-submit" : "kick-confirmation-cancel";
+    root.querySelector<HTMLButtonElement>(`#${focusId}`)?.focus({ preventScroll: true });
   }
   const nextLock = root.querySelector<HTMLButtonElement>(".room-lock");
   if (previousLock && nextLock) {
@@ -2879,6 +3001,10 @@ export function renderApp(
       accountMenu.querySelector<HTMLElement>(".account-menu-trigger")?.focus();
     });
     if (typeof window !== "undefined") {
+      window.addEventListener("pointerdown", event => {
+        const filter = root.querySelector<HTMLDetailsElement>(".discovery-filter");
+        if (filter?.open && event.target instanceof Node && !filter.contains(event.target)) filter.open = false;
+      }, true);
       window.addEventListener("resize", () => positionPlayerDetailDialog(root));
       window.addEventListener("scroll", () => positionPlayerDetailDialog(root), true);
       window.visualViewport?.addEventListener("resize", () => positionPlayerDetailDialog(root));
@@ -2931,14 +3057,9 @@ export function renderApp(
 
     const below = anchor.bottom + gap;
     const above = anchor.top - card.height - gap;
-    const top = below + card.height <= viewportTop + viewportHeight - margin
-      ? below
-      : above >= viewportTop + margin
-        ? above
-        : Math.max(viewportTop + margin, Math.min(
-          below,
-          viewportTop + viewportHeight - card.height - margin,
-        ));
+    const maxTop = viewportTop + viewportHeight - card.height - margin;
+    const preferredTop = below <= maxTop || above < viewportTop + margin ? below : above;
+    const top = Math.max(viewportTop + margin, Math.min(preferredTop, maxTop));
     dialog.style.left = `${left}px`;
     dialog.style.top = `${top}px`;
   }

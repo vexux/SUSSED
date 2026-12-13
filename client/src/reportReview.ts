@@ -12,6 +12,7 @@ export function openReportReview(socket: Socket): void {
   const title = document.createElement("h2");
   title.textContent = "Player reports";
   const close = document.createElement("button");
+  close.className = "secondary-button";
   close.textContent = "Close";
   close.onclick = () => dialog.close();
   const content = document.createElement("section");
@@ -33,6 +34,7 @@ export function openReportReview(socket: Socket): void {
         if (report.decision) row.append(document.createTextNode(` · ${report.decision} by ${report.reviewer} · ${new Date(report.reviewedAt!).toLocaleString()}`));
         else for (const [decision, label] of [["dismiss", "Dismiss"], ["room-ban", "Ban from this room"]]) {
           const button = document.createElement("button");
+          button.className = decision === "room-ban" ? "destructive-button" : "secondary-button";
           button.textContent = label;
           button.onclick = () => {
             if (decision === "room-ban" && !window.confirm("Ban this identity from the reported room?")) return;

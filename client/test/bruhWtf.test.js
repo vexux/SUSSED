@@ -309,9 +309,12 @@ test("Bruh round results show answer details and authoritative round deltas in t
       isContinuing: false, continueError: null, isHost: false,
       isReturningToLobby: false, returnToLobbyError: null,
     }, () => {}, () => {}, () => {}, () => {}, () => {}, () => {}, "Bruh wtf?", false);
-    assert.equal(root.queryAll((node) => node.className.split(" ").includes("result-card")).length, 5);
+    assert.equal(root.queryAll((node) => node.tagName === "li" && node.className.split(" ").includes("result-card")).length, 5);
     assert.match(root.text, /Alex\|/u);
     assert.match(root.text, /Voted by: Alex/u);
+    const fooled = root.query((node) => node.className === "fooled-players");
+    assert.equal(fooled.text, "You Siked!Nobody LOL");
+    assert.equal(fooled.query((node) => node.tagName === "li"), null);
     assert.match(root.text, /1 vote/u);
     assert.match(root.text, /No votes/u);
     assert.doesNotMatch(root.text, /points this round/u);
@@ -556,10 +559,9 @@ test("Bruh wtf voting matches Fact-or-Cap labels and shows own answer in the sam
     const submit = root.query((element) => element.tagName === "button");
     assert.equal(heading.textContent, "Voting Round");
     assert.match(root.text, /Alex answer/u);
-    assert.equal(ownInput.attributes["aria-disabled"], "true");
-    assert.equal(ownInput.tabIndex, -1);
+    assert.equal(otherInput.disabled, false);
     assert.equal(ownInput.className, otherInput.className);
-    assert.equal(ownInput.disabled, false);
+    assert.equal(ownInput.disabled, true);
     assert.equal(submit.textContent, "Submit");
     assert.equal(submit.disabled, true);
   });
@@ -577,9 +579,18 @@ test("selecting another answer enables Submit and submits the selected opaque op
     const otherInput = root.query((element) => element.tagName === "input" && element.value === "other-2");
     const submit = root.query((element) => element.tagName === "button");
     const form = root.query((element) => element.tagName === "form");
+    otherInput.checked = true;
     otherInput.dispatch("change");
     assert.equal(selectedOptionId, "other-2");
     assert.equal(submit.disabled, false);
+    otherInput.dispatch("click");
+    assert.equal(selectedOptionId, null);
+    assert.equal(otherInput.checked, false);
+    assert.equal(submit.disabled, true);
+    form.dispatch("submit");
+    assert.equal(submittedOptionId, null);
+    otherInput.checked = true;
+    otherInput.dispatch("change");
     form.dispatch("submit");
     assert.equal(submittedOptionId, "other-2");
   });

@@ -3,6 +3,7 @@ import {
   appendGameHeader,
   appendWinnerPresentation,
   createAnswerResultCard,
+  createFooledPlayers,
   createQuestionText,
   createRoundHistorySection,
   createStandingsList,
@@ -651,6 +652,7 @@ function createFinalResultsScreen(
       gameName: gameDisplayName,
       round: round.round,
       prompt: round.prompt,
+      fooledVoterNames: fakeOptions.find(option => option.authorId === submission.currentPlayerId)?.voters.map(({ name }) => name) ?? [],
       sections: [
         { heading: "Correct Answer", voterPrefix: "Chosen by", noVotesText: "No one chose this answer.", formatAnswer: formatAnswerForDisplay, answers: realOption ? [{
           completion: realOption.completion,
@@ -729,7 +731,7 @@ export function renderFakeAnswerGame(
   publicState: unknown,
   submission: FakeAnswerViewState,
   onSubmit: (completion: string) => void,
-  onSelectVote: (optionId: string) => void,
+  onSelectVote: (optionId: string | null) => void,
   onVote: (optionId: string) => void,
   onContinue: () => void,
   onReturnToLobby: () => void,
@@ -791,9 +793,6 @@ export function renderFakeAnswerGame(
     const { realOption, fakeOptions } = getRevealAnswerGroups(
       publicState.results.options,
     );
-    const realHeading = document.createElement("h2");
-    realHeading.className = "results-section-heading";
-    realHeading.textContent = "Correct Answer";
     const realVoters = realOption?.voters ?? [];
     const realOptions = document.createElement("ul");
     realOptions.className = "result-card-list";
@@ -805,7 +804,11 @@ export function renderFakeAnswerGame(
         true,
       ),
     );
-    screen.append(realHeading, realOptions);
+    const ownBluff = fakeOptions.find(option => option.authorId === submission.currentPlayerId);
+    const correctHeading = document.createElement("h2");
+    correctHeading.className = "results-section-heading";
+    correctHeading.textContent = "Correct Answer";
+    screen.append(createFooledPlayers(ownBluff?.voters.map(({ name }) => name) ?? []), correctHeading, realOptions);
 
     const optionsHeading = document.createElement("h2");
     optionsHeading.className = "results-section-heading";
@@ -889,23 +892,22 @@ export function renderFakeAnswerGame(
       return screen;
     }
     if (viewerHasSubmitted) {
-      screen.append(progress, playerList);
-      updateFakeAnswerProgress(screen, publicState, submission.currentPlayerId);
       const submitted = document.createElement("p");
       submitted.className = "status-message";
+      submitted.setAttribute("role", "status");
       const waitingCount = publicState.playerCount - publicState.submissionCount;
       submitted.textContent = waitingCount > 0
         ? `Answer submitted. Waiting for ${waitingCount} ${waitingCount === 1 ? "player" : "players"}...`
         : "Answer submitted. Preparing the answers…";
-      screen.append(submitted);
+      screen.append(submitted, progress, playerList);
+      updateFakeAnswerProgress(screen, publicState, submission.currentPlayerId);
       return screen;
     }
 
     const waiting = document.createElement("p");
     waiting.className = "status-message";
     waiting.textContent = "Write a believable fake completion. Other players will try to spot the real one.";
-    screen.append(waiting, progress, playerList);
-    updateFakeAnswerProgress(screen, publicState, submission.currentPlayerId);
+    screen.append(waiting);
     if (submission.submissionError) {
       const error = document.createElement("p");
       error.className = "error-message";
@@ -922,7 +924,8 @@ export function renderFakeAnswerGame(
       isSubmitting: submission.isSubmitting,
       onSubmit,
     });
-    screen.append(form);
+    screen.append(form, progress, playerList);
+    updateFakeAnswerProgress(screen, publicState, submission.currentPlayerId);
   }
 
   if (publicState.phase === "reveal") {
@@ -945,24 +948,23 @@ export function renderFakeAnswerGame(
       ({ playerId, voted }) =>
         playerId === submission.currentPlayerId && voted,
     ) === true;
-    screen.append(instructions);
+    if (!viewerHasVoted && !publicState.viewerIsSpectator) screen.append(instructions);
 
     const voteProgress = createVoteProgress(
       publicState.voteCount ?? 0,
       publicState.playerCount,
       publicState.voteProgress ?? [],
     );
-    screen.append(...voteProgress);
-
     if (viewerHasVoted) {
-      updateFakeAnswerVoteProgress(screen, publicState);
       const waiting = document.createElement("p");
       waiting.className = "status-message";
+      waiting.setAttribute("role", "status");
       const waitingCount = publicState.playerCount - (publicState.voteCount ?? 0);
       waiting.textContent = waitingCount > 0
         ? `Vote submitted. Waiting for ${waitingCount} ${waitingCount === 1 ? "player" : "players"}…`
         : "Vote submitted. Preparing results…";
-      screen.append(waiting);
+      screen.append(waiting, ...voteProgress);
+      updateFakeAnswerVoteProgress(screen, publicState);
       return screen;
     }
     if (publicState.viewerIsSpectator) {
@@ -973,7 +975,7 @@ export function renderFakeAnswerGame(
         item.textContent = formatAnswerForDisplay(option.completion);
         options.append(item);
       }
-      screen.append(options);
+      screen.append(options, ...voteProgress);
       return screen;
     }
 
@@ -986,7 +988,7 @@ export function renderFakeAnswerGame(
       onSelect: onSelectVote,
       onSubmit: onVote,
     });
-    screen.append(form);
+    screen.append(form, ...voteProgress);
   }
 
   if (submission.voteError) {

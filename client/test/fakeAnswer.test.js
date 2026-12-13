@@ -539,12 +539,13 @@ test("Fact-or-Cap voting renderer retains shared voting labels, option markup, a
     const form = screen.query((node) => node.tagName === "form");
     assert.equal(heading.textContent, "Voting Round");
     assert.equal(screen.query((node) => node.className === "round-counter").textContent, "Round 1 of 5");
-    assert.equal(ownRadio.attributes["aria-disabled"], "true");
+    assert.equal(ownRadio.disabled, true);
     assert.equal(ownRadio.className, validRadio.className);
     assert.match(screen.text, /my answer/u);
     assert.doesNotMatch(screen.text, /Your answer/u);
     assert.equal(button.textContent, "Submit");
     assert.equal(button.disabled, true);
+    validRadio.checked = true;
     validRadio.dispatch("change");
     assert.equal(selected, "fake-2");
     assert.equal(button.disabled, false);
@@ -842,6 +843,7 @@ test("all-round history opens on the final round and supports bounded page navig
   const originalDocument = globalThis.document;
   globalThis.document = {
     createElement: (tagName) => new FakeElement(tagName),
+    createElementNS: (_namespace, tagName) => new FakeElement(tagName),
     createTextNode: (text) => {
       const node = new FakeElement("#text");
       node.isTextNode = true;
@@ -885,9 +887,12 @@ test("all-round history opens on the final round and supports bounded page navig
     assert.equal(next.disabled, true);
     previous.dispatch("click");
     assert.equal(selectedPage, 1);
-    const pageOne = section.query((node) => node.attributes?.["aria-label"] === "Round 1");
-    pageOne.dispatch("click");
+    assert.match(section.text, /Round 3 of 3/u);
+    const pageTwo = createRoundHistorySection(history, selectedPage, true, () => {}, (page) => { selectedPage = page; });
+    pageTwo.query((node) => node.attributes?.["aria-label"] === "Previous round").dispatch("click");
     assert.equal(selectedPage, 0);
+    const firstPage = createRoundHistorySection(history, selectedPage, true, () => {}, () => {});
+    assert.equal(firstPage.query((node) => node.attributes?.["aria-label"] === "Previous round").disabled, true);
     section.query((node) => node.textContent === "Hide All Round Results").dispatch("click");
     assert.equal(toggleCount, 1);
     const malformedHistory = createRoundHistorySection([{
@@ -979,7 +984,9 @@ test("shared result cards and standings preserve Fact-or-Cap result presentation
     assert.match(card.text, /Player Two\|real answer/u);
     assert.match(card.text, /Chosen by: Player One/u);
     assert.equal(correct.className, "result-card result-card-correct real-answer-card");
-    assert.match(correct.text, /2 votes/u);
+    const [answerRow, attribution] = correct.children;
+    assert.deepEqual(answerRow.children.map(child => child.text), ["real answer", "2 votes"]);
+    assert.equal(attribution.text, "Chosen by: Player One, Player Two");
     assert.equal(standings.className, "result-card-list standings-list");
     assert.match(standings.text, /\+3/u);
     assert.match(standings.text, /-1/u);

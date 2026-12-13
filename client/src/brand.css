@@ -1,0 +1,80 @@
+/* Separate assets let the header, hero and browser tab use the same identity at different sizes. */
+:root {
+  --brand-lettering: url("/assets/brand/wordmark.svg");
+}
+:root[data-theme="light"] {
+  --brand-lettering: url("/assets/brand/wordmark.svg#light");
+}
+
+.brand-lettering {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 338 / 68;
+  background: var(--brand-lettering) center / contain no-repeat;
+}
+.brand-name {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.after-dark-brand { display: inline-flex; align-items: center; gap: 7px; flex: 0 1 127px; min-width: 48px; }
+.after-dark-brand .brand-lettering { flex: 1; }
+.after-dark-brand::before {
+  content: "";
+  flex: 0 0 32px;
+  aspect-ratio: 1;
+  background: url("/assets/brand/mascot-head.png") center / contain no-repeat;
+}
+.welcome-content .welcome-wordmark { width: min(100%, 310px); }
+.brand-loading-mark {
+  display: block;
+  width: 38px;
+  aspect-ratio: 1;
+  margin: 0 auto 12px;
+  background-color: var(--color-text-secondary);
+  mask: url("/assets/brand/mascot-mono.png") center / contain no-repeat;
+}
+
+.brand-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .55fr);
+  grid-template-areas: "copy mascot" "name mascot";
+  align-items: center;
+  gap: var(--space-5) var(--space-6);
+  padding: clamp(20px, 4vw, 54px);
+  border-radius: 24px;
+  background: var(--color-brand-surface);
+  text-align: left;
+}
+.brand-hero-copy { min-width: 0; grid-area: copy; }
+.brand-hero .landing-name-field { grid-area: name; width: min(100%, 22rem); margin: 0; }
+.brand-hero .brand-mascot-full { grid-area: mascot; }
+.home-screen .brand-hero h1.landing-wordmark {
+  display: block;
+  width: min(100%, 490px);
+  margin: 0;
+  transform: none;
+}
+.brand-hero .landing-tagline {
+  margin: 16px 0 0;
+  padding: 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(.95rem, 2vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.4;
+}
+.brand-mascot-full { display: block; width: min(100%, 206px); height: auto; aspect-ratio: 512 / 624; justify-self: center; pointer-events: none; }
+@media (max-width: 480px) {
+  .brand-hero { grid-template-columns: minmax(0, 1fr) 27%; grid-template-areas: "copy mascot" "name name"; padding: var(--space-4); gap: var(--space-4); }
+  .brand-hero .landing-tagline { margin-top: 10px; }
+  .after-dark-brand { flex-basis: 101px; gap: 5px; }
+  .after-dark-brand::before { flex-basis: 26px; }
+}
+@media (forced-colors: active) {
+  .brand-lettering { background: none; aspect-ratio: auto; }
+  .brand-lettering .brand-name { position: static; width: auto; height: auto; clip-path: none; font: bold 1em/1 system-ui; }
+  .brand-loading-mark { background: CanvasText; forced-color-adjust: none; }
+}

@@ -1,4 +1,4 @@
-import "./style.css";
+import "./application.css";
 import { openReportReview } from "./reportReview";
 import { onIdTokenChanged } from "firebase/auth";
 import {
@@ -9,7 +9,7 @@ import {
   roomLockFeedback,
   resolveAuthEntryView,
   resolveInitialAppView,
-  toggleThemePreference,
+  persistDiscoveryGames,
   type AppView,
   type GameSessionState,
   type LobbyGame,
@@ -77,6 +77,7 @@ import {
 } from "./invitations";
 import { validatePlayerName } from "./playerName";
 import {
+  applyPublicJoinError,
   isPublicRoomJoinable,
   reconcilePublicRooms,
 } from "./publicRoomState";
@@ -756,12 +757,6 @@ function clearPublicRoomSelection(): void {
   state.nameEntryError = null;
 }
 
-function markPublicRoomUnavailable(roomId: string, message: string): void {
-  state.publicRooms = state.publicRooms.filter(({ roomId: candidateId }) => candidateId !== roomId);
-  clearPublicRoomSelection();
-  state.publicRoomsError = `${message} Refresh the list or choose another room.`;
-}
-
 function showOperationError(response: RoomOperationResponse): void {
   state.isBusy = false;
   state.errorCode = response.error?.code ?? null;
@@ -773,7 +768,6 @@ function showOperationError(response: RoomOperationResponse): void {
     roomEntryPending = false;
     state.currentView = "home";
     state.roomCode = null;
-    state.localPlayerId = null;
     state.lobby = null;
     state.game = null;
     resetFakeAnswerViewState();
@@ -921,7 +915,8 @@ function applyLobbyState(lobby: LobbyState, shouldRender = true): void {
     clearResultsReminderSuccess();
   }
   const targetIds = new Set(lobby.players.map(({ id }) => id));
-  const pendingPlayerId = state.pendingKickPlayerId ?? state.pendingHostTransferId;
+  const confirmation = state.lobbyConfirmation;
+  const pendingPlayerId = confirmation && confirmation.kind !== "leave" ? confirmation.playerId : null;
   const pendingPlayer = lobby.players.find(({ id }) => id === pendingPlayerId);
   const invalidatedPlayerActionId =
     pendingPlayerId &&
@@ -971,28 +966,9 @@ function applyLobbyState(lobby: LobbyState, shouldRender = true): void {
   state.playerName = localPlayer.name;
   state.lobby = lobby;
   state.invitationMessage = null;
-  if (
-    state.pendingKickPlayerId &&
-    (!pendingPlayer || pendingPlayer.isHost || lobby.status !== "lobby" || !localPlayer.isHost)
-  ) {
-    state.pendingKickPlayerId = null;
-  }
-  if (
-    state.pendingHostTransferId &&
-    (!pendingPlayer || pendingPlayer.isHost || lobby.status !== "lobby" || !localPlayer.isHost)
-  ) {
-    state.pendingHostTransferId = null;
-  }
-  if (invalidatedCardId) {
-    state.selectedPlayerId = null;
-  }
-  if (lobby.status !== "lobby") {
-    state.pendingKickPlayerId = null;
-    state.pendingHostTransferId = null;
-  }
-  if (!localPlayer.isHost) {
-    state.pendingKickPlayerId = null;
-    state.pendingHostTransferId = null;
+  if (invalidatedCardId) state.selectedPlayerId = null;
+  if (invalidatedPlayerActionId || lobby.status !== "lobby" || previousRoomCode !== lobby.roomCode) {
+    state.lobbyConfirmation = null;
   }
   state.availableGames = lobby.availableGames;
   state.pendingGameId = null;
@@ -1063,9 +1039,10 @@ function isCurrentBruhIdentity(identity: { sessionId: string; roundId: string })
 }
 
 function recoverFromUnavailableGame(): void {
+  roomMembershipUnavailable = true;
+  roomEntryPending = false;
   state.currentView = "home";
   state.roomCode = null;
-  state.localPlayerId = null;
   state.lobby = null;
   state.game = null;
   resetFakeAnswerViewState();
@@ -1365,8 +1342,7 @@ function hydrateRestoredSession(lobby: LobbyState, game: GameSessionState | null
       : "lobby";
   state.availableGames = lobby.availableGames;
   state.pendingGameId = null;
-  state.pendingKickPlayerId = null;
-  state.pendingHostTransferId = null;
+  state.lobbyConfirmation = null;
   state.selectedPlayerId = null;
   state.resultsReminderSessionId =
     localPlayer.isInGame &&
@@ -1682,6 +1658,38 @@ function markNotificationReadInBackground(notificationId: string): void {
 }
 
 let notificationFocusRequestId: string | null = null;
+
+function leaveRoom(): void {
+  state.errorMessage = null;
+  state.errorCode = null;
+  state.isBusy = true;
+  render();
+  emitRoomOperation("leave-room", undefined, (response) => {
+    if (response.error) {
+      showOperationError(response);
+      return;
+    }
+    if (!response.left) {
+      showOperationError(response);
+      return;
+    }
+    state.currentView = "home";
+    state.roomCode = null;
+    roomMembershipUnavailable = true;
+    roomEntryPending = false;
+    state.lobby = null;
+    state.game = null;
+    state.isSendingResultsReminder = false;
+    clearResultsReminderSuccess();
+    clearInvitationFeedback();
+    clearPlayerActionFeedback();
+    resetFakeAnswerViewState();
+    state.isBusy = false;
+    state.errorMessage = null;
+    state.errorCode = null;
+    render();
+  });
+}
 
 const actions: AppActions = {
   onPlayerNameChange(name) {
@@ -2041,14 +2049,6 @@ const actions: AppActions = {
     state.errorCode = null;
     render();
   },
-  onToggleTheme() {
-    const prefersLight = typeof window.matchMedia === "function" &&
-      window.matchMedia("(prefers-color-scheme: light)").matches;
-    state.theme = toggleThemePreference(state.theme, prefersLight ? "light" : "dark");
-    persistThemePreference(state.theme);
-    applyThemePreference();
-    render();
-  },
   onSetThemePreference(theme: ThemePreference) {
     state.theme = theme;
     persistThemePreference(theme);
@@ -2167,7 +2167,8 @@ const actions: AppActions = {
       focusPlayerName("public-room-player-name");
       return;
     }
-    clearPublicRoomSelection();
+    state.pendingPublicRoomId = roomId;
+    state.nameEntryError = null;
     roomMembershipUnavailable = false;
     roomEntryPending = true;
     state.isBusy = true;
@@ -2177,42 +2178,26 @@ const actions: AppActions = {
       "join-public-room",
       { publicRoomId: roomId, playerName: state.playerName },
       (transportError: Error | null, response?: RoomOperationResponse) => {
-      state.isBusy = false;
-      if (transportError || !response) {
-        roomEntryPending = false;
-        if (!state.roomCode) roomMembershipUnavailable = true;
-        state.publicRoomsError = "The server did not respond. Refresh the list and try again.";
-        render();
-        focusPublicRoomJoin(roomId);
-        return;
-      }
-      if (response.error) {
-        roomEntryPending = false;
-        if (!state.roomCode) roomMembershipUnavailable = true;
-        if (
-          response.error.code === "PUBLIC_ROOM_NOT_FOUND" ||
-          response.error.code === "ROOM_NOT_PUBLIC" ||
-          response.error.code === "ROOM_FULL"
-        ) {
-          markPublicRoomUnavailable(roomId, response.error.message);
-        } else {
-          state.publicRoomsError = response.error.message;
+        state.isBusy = false;
+        if (transportError || !response || response.error || !response.lobby) {
+          roomEntryPending = false;
+          if (!state.roomCode) roomMembershipUnavailable = true;
+          if (!transportError && response?.error) {
+            applyPublicJoinError(state, roomId, response.error);
+          } else {
+            clearPublicRoomSelection();
+            state.publicRoomsError = transportError || !response
+              ? "The server did not respond. Refresh the list and try again."
+              : "The room joined, but its current state could not be loaded. Refresh and try again.";
+          }
+          render();
+          if (state.pendingPublicRoomId === roomId) focusPlayerName("public-room-player-name");
+          else focusPublicRoomJoin(roomId);
+          return;
         }
-        render();
-        focusPublicRoomJoin(roomId);
-        return;
-      }
-      if (!response.lobby) {
-        roomEntryPending = false;
-        if (!state.roomCode) roomMembershipUnavailable = true;
-        state.publicRoomsError = "The room joined, but its current state could not be loaded. Refresh and try again.";
-        render();
-        focusPublicRoomJoin(roomId);
-        return;
-      }
-      unsubscribeFromPublicRooms();
-      state.pendingPublicRoomId = null;
-      applyLobbyState(response.lobby);
+        unsubscribeFromPublicRooms();
+        clearPublicRoomSelection();
+        applyLobbyState(response.lobby);
       },
     );
   },
@@ -2286,40 +2271,10 @@ const actions: AppActions = {
       },
     );
   },
-  onLeaveRoom() {
-    state.errorMessage = null;
-    state.errorCode = null;
-    state.isBusy = true;
-    render();
-    emitRoomOperation("leave-room", undefined, (response) => {
-      if (response.error) {
-        showOperationError(response);
-        return;
-      }
-      if (!response.left) {
-        showOperationError(response);
-        return;
-      }
-      state.currentView = "home";
-      state.roomCode = null;
-      roomMembershipUnavailable = true;
-      roomEntryPending = false;
-      state.localPlayerId = null;
-      state.lobby = null;
-      state.game = null;
-      state.isSendingResultsReminder = false;
-      clearResultsReminderSuccess();
-      clearInvitationFeedback();
-      clearPlayerActionFeedback();
-      resetFakeAnswerViewState();
-      state.isBusy = false;
-      state.errorMessage = null;
-      state.errorCode = null;
-      render();
-    });
-  },
-  onDiscoveryGame(gameId) {
-    state.discoveryGame = gameId;
+  onApplyDiscoveryGames(gameIds) {
+    if (state.discoveryGames.length === gameIds.length && gameIds.every(id => state.discoveryGames.includes(id))) return;
+    state.discoveryGames = gameIds;
+    persistDiscoveryGames(gameIds);
     state.pendingPublicRoomId = null;
     render();
   },
@@ -2376,99 +2331,61 @@ const actions: AppActions = {
     render();
     focusPlayerCardTrigger(playerId);
   },
-  onRequestKickPlayer(playerId) {
-    const localPlayer = state.lobby?.players.find(({ id }) => id === state.localPlayerId);
-    if (state.isBusy || !state.lobby || state.lobby.status !== "lobby" || !localPlayer?.isHost || playerId === state.localPlayerId) return;
-    const target = state.lobby.players.find(({ id }) => id === playerId);
-    if (!target || target.isHost) return;
-    state.pendingKickPlayerId = playerId;
-    state.pendingHostTransferId = null;
+  onRequestLobbyConfirmation(action) {
+    const lobby = state.lobby;
+    if (state.isBusy || !lobby || lobby.status !== "lobby") return;
+    if (action.kind !== "leave") {
+      const target = lobby.players.find(player => player.id === action.playerId);
+      if (!lobby.players.some(player => player.id === state.localPlayerId && player.isHost) || !target || target.isHost) return;
+    }
+    state.lobbyConfirmation = action;
     state.selectedPlayerId = null;
     state.kickFeedback = null;
     state.errorMessage = null;
     state.errorCode = null;
     render();
-    appRoot.querySelector<HTMLButtonElement>("#kick-confirmation-cancel")?.focus();
   },
-  onRequestHostTransfer(playerId) {
-    const localPlayer = state.lobby?.players.find(({ id }) => id === state.localPlayerId);
-    const target = state.lobby?.players.find(({ id }) => id === playerId);
-    if (!state.lobby || state.lobby.status !== "lobby" || !localPlayer?.isHost || !target || target.isHost || playerId === state.localPlayerId || state.isBusy) return;
-    state.pendingHostTransferId = playerId;
-    state.pendingKickPlayerId = null;
-    state.selectedPlayerId = null;
-    state.kickFeedback = null;
-    state.errorMessage = null;
-    state.errorCode = null;
-    render();
-    appRoot.querySelector<HTMLButtonElement>("#kick-confirmation-cancel")?.focus();
-  },
-  onConfirmKickPlayer() {
-    const playerId = state.pendingKickPlayerId;
+  onConfirmLobbyAction() {
+    const action = state.lobbyConfirmation;
     const lobby = state.lobby;
-    const localPlayer = lobby?.players.find(({ id }) => id === state.localPlayerId);
-    if (!playerId || !lobby || lobby.status !== "lobby" || !localPlayer?.isHost || state.isBusy) return;
-    const player = lobby.players.find(({ id }) => id === playerId);
-    if (!player || player.isHost) {
-      state.pendingKickPlayerId = null;
-      render();
-      focusPlayerCardTrigger(playerId);
+    if (state.isBusy || !action || !lobby || lobby.status !== "lobby") return;
+    state.lobbyConfirmation = null;
+    if (action.kind === "leave") {
+      leaveRoom();
       return;
     }
-    state.isBusy = true;
-    state.errorMessage = null;
-    state.kickFeedback = null;
-    render();
-    emitRoomOperation("kick-player", { targetPlayerId: playerId }, (response) => {
-      state.isBusy = false;
-      state.pendingKickPlayerId = null;
-      if (response.error) {
-        showOperationError(response);
-        focusPlayerCardTrigger(playerId);
-        return;
-      }
-      showPlayerActionFeedback(`${player.name} was removed from the room.`);
+    const player = lobby.players.find(player => player.id === action.playerId);
+    if (!player || player.isHost || !lobby.players.some(member => member.id === state.localPlayerId && member.isHost)) {
       render();
-    });
-  },
-  onConfirmHostTransfer() {
-    const playerId = state.pendingHostTransferId;
-    const lobby = state.lobby;
-    const localPlayer = lobby?.players.find(({ id }) => id === state.localPlayerId);
-    const player = lobby?.players.find(({ id }) => id === playerId);
-    if (!playerId || !lobby || lobby.status !== "lobby" || !localPlayer?.isHost || state.isBusy) return;
-    if (!player || player.isHost) {
-      state.pendingHostTransferId = null;
-      render();
-      focusPlayerCardTrigger(playerId);
       return;
     }
+    if (action.kind === "ban") {
+      actions.onModerate("ban-player", { targetPlayerId: player.id });
+      return;
+    }
+    const transfer = action.kind === "transfer";
     state.isBusy = true;
-    state.errorMessage = null;
-    state.kickFeedback = null;
     render();
-    emitRoomOperation("transfer-host", { targetPlayerId: playerId }, (response) => {
+    emitRoomOperation(transfer ? "transfer-host" : "kick-player", { targetPlayerId: player.id }, (response) => {
       state.isBusy = false;
-      state.pendingHostTransferId = null;
       if (response.error) {
         showOperationError(response);
-        focusPlayerCardTrigger(playerId);
+        focusPlayerCardTrigger(player.id);
         return;
       }
-      state.selectedPlayerId = null;
-      if (response.lobby) applyLobbyState(response.lobby);
-      showPlayerActionFeedback(`${player.name} is now the host.`);
+      if (transfer && response.lobby) applyLobbyState(response.lobby);
+      showPlayerActionFeedback(transfer ? `${player.name} is now the host.` : `${player.name} was removed from the room.`);
       render();
-      focusPlayerCardTrigger(playerId);
+      if (transfer) focusPlayerCardTrigger(player.id);
     });
   },
-  onCancelKickPlayer() {
-    if (state.isBusy) return;
-    const cancelledPlayerId = state.pendingKickPlayerId ?? state.pendingHostTransferId;
-    state.pendingKickPlayerId = null;
-    state.pendingHostTransferId = null;
+  onCancelLobbyAction() {
+    const action = state.lobbyConfirmation;
+    if (state.isBusy || !action) return;
+    state.lobbyConfirmation = null;
     render();
-    if (cancelledPlayerId) focusPlayerCardTrigger(cancelledPlayerId);
+    if (action.kind === "leave") appRoot.querySelector<HTMLButtonElement>("#lobby-leave")?.focus();
+    else focusPlayerCardTrigger(action.playerId);
   },
   onCopyRoomCode() {
     const roomCode = state.lobby?.roomCode;
@@ -2921,6 +2838,7 @@ const actions: AppActions = {
   onResultsHistoryPage(page: number) {
     allRoundHistoryPage = page;
     render();
+    appRoot.querySelector<HTMLElement>(".history-round-label")?.focus({ preventScroll: true });
   },
   onAskResultsViewersToReturn() {
     const roomCode = state.lobby?.roomCode;
@@ -3510,11 +3428,9 @@ function applyRemovedFromRoom(payload: {
   if (state.game) retiredGameSessionIds.add(state.game.sessionId);
   state.currentView = "home";
   state.roomCode = null;
-  state.localPlayerId = null;
   state.lobby = null;
   state.game = null;
-  state.pendingKickPlayerId = null;
-  state.pendingHostTransferId = null;
+  state.lobbyConfirmation = null;
   state.selectedPlayerId = null;
   state.invitationMessage = null;
   state.isBusy = false;

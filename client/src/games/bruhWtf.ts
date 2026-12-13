@@ -3,6 +3,7 @@ import {
   appendGameHeader,
   appendWinnerPresentation,
   createAnswerResultCard,
+  createFooledPlayers,
   createQuestionText,
   createRoundHistorySection,
   createStandingsList,
@@ -172,7 +173,7 @@ export function renderBruhWtfGame(
   view: BruhWtfViewState,
   onSubmit: (answer: string) => void,
   onDraftChange: (answer: string) => void,
-  onSelectVote: (optionId: string) => void,
+  onSelectVote: (optionId: string | null) => void,
   onVote: (optionId: string) => void,
   onContinue: () => void,
   onReturnToLobby: () => void,
@@ -191,6 +192,7 @@ export function renderBruhWtfGame(
   if (state.viewerIsSpectator) appendSpectatorNotice(screen);
   const isFinalRound = state.currentRound === state.totalRounds;
   if (state.phase === "results" && state.results && isFinalRound) {
+    screen.classList.add("final-results-screen");
     const { results } = state;
     const finalLeaderboard = results.activeLeaderboard ?? results.leaderboard;
     const winners = results.activeWinners?.length
@@ -222,6 +224,7 @@ export function renderBruhWtfGame(
         gameName: gameDisplayName,
         round: round.round,
         prompt: round.prompt,
+        fooledVoterNames: round.answers.find(answer => answer.authorId === view.currentPlayerId)?.voterNames ?? [],
         sections: [{
           heading: "Answers",
           voterPrefix: "Voted by",
@@ -278,9 +281,8 @@ export function renderBruhWtfGame(
   if (state.phase === "answer-submission") {
     const submitted = state.submissionProgress?.some(({ playerId, submitted: done }) => playerId === view.currentPlayerId && done) === true;
     const [progress, list] = createSubmissionProgress(state.submissionCount ?? 0, state.playerCount, state.submissionProgress ?? []);
+    progress.classList.add("bruh-submission-progress");
     list.classList.add("bruh-submission-player-list");
-    screen.append(progress, list);
-    updateBruhSubmissionProgress(screen, state, view.currentPlayerId);
     if (state.viewerIsSpectator) {
       screen.append(createStatusMessage("Watch this round. You’ll play again at the next question."));
     } else if (submitted) {
@@ -305,24 +307,27 @@ export function renderBruhWtfGame(
         onDraftChange,
       }));
     }
+    screen.append(progress, list);
+    updateBruhSubmissionProgress(screen, state, view.currentPlayerId);
   } else if (state.phase === "voting") {
     const viewerVoted = view.hasVoted || state.voteProgress?.some(({ playerId, voted }) => playerId === view.currentPlayerId && voted) === true;
-    screen.append(createStatusMessage("Answers are anonymous. Choose another player’s answer.", "screen-description"));
+    if (!viewerVoted && !state.viewerIsSpectator) {
+      screen.append(createStatusMessage("Answers are anonymous. Choose another player’s answer.", "screen-description"));
+    }
     const voteProgress = createVoteProgress(state.voteCount ?? 0, state.playerCount, state.voteProgress ?? []);
     voteProgress[0].classList.add("bruh-vote-progress");
     voteProgress[1].classList.add("bruh-vote-player-list");
     if (viewerVoted) {
-      screen.append(...voteProgress);
       const waitingCount = state.playerCount - (state.voteCount ?? 0);
       screen.append(createStatusMessage(waitingCount > 0
         ? `Vote submitted. Waiting for ${waitingCount} ${waitingCount === 1 ? "player" : "players"}…`
-        : "Vote submitted. Preparing results…"));
+        : "Vote submitted. Preparing results…"), ...voteProgress);
     } else if (state.viewerIsSpectator) {
       const options = element("ul", "revealed-options");
       for (const option of state.options ?? []) {
         options.append(element("li", undefined, option.completion));
       }
-      screen.append(...voteProgress, options);
+      screen.append(options, ...voteProgress);
     } else {
       screen.append(createVotingForm({
         answers: state.options ?? [],
@@ -356,7 +361,8 @@ export function renderBruhWtfGame(
         noVotesText: "No votes",
       }));
     }
-    screen.append(answersHeading, answers);
+    const ownAnswer = results.answers.find(answer => answer.authorId === view.currentPlayerId);
+    screen.append(createFooledPlayers(ownAnswer?.voterNames ?? []), answersHeading, answers);
     const presentationStandings = (results.activeLeaderboard ?? results.leaderboard).map(({ playerId, name, score, rank }) => ({
       playerId,
       name,
