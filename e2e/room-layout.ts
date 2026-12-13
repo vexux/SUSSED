@@ -84,6 +84,13 @@ async function checkCorrectAnswer(card: Locator, expectWrap = false) {
   if (expectWrap) expect(layout.wrapped).toBe(true);
 }
 
+async function showLayoutSection(section: Locator) {
+  // Expiring reconnect and host-transfer notices replace the whole app shell.
+  await expect(section.page().locator(".connection-toast, .player-action-toast")).toHaveCount(0);
+  await section.evaluate(node => node.scrollIntoView({ block: "center", behavior: "instant" }));
+  await expect(section).toBeInViewport({ ratio: 1 });
+}
+
 export async function checkRoomLayout(page: Page, screen: Screen) {
   const originalViewport = page.viewportSize();
   const originalTheme = await page.locator("html").getAttribute("data-theme");
@@ -103,7 +110,7 @@ export async function checkRoomLayout(page: Page, screen: Screen) {
         expect(panelRect.y).toBeGreaterThanOrEqual(triggerRect.y + triggerRect.height);
       } else if (screen === "fooled" || screen === "nobody" || screen === "archived-voters") {
         const section = page.locator(".fooled-players");
-        await section.scrollIntoViewIfNeeded();
+        await showLayoutSection(section);
         if (screen === "nobody") {
           const empty = section.locator(".result-card");
           await expect(empty).toHaveText("Nobody LOL");
@@ -139,7 +146,7 @@ export async function checkRoomLayout(page: Page, screen: Screen) {
         }
       } else {
         const roster = page.locator(".lobby-player-panel");
-        await roster.scrollIntoViewIfNeeded();
+        await showLayoutSection(roster);
         await expect(roster).toHaveCSS("padding", "14px");
         await expect(roster.locator(".player-list")).toHaveCSS("row-gap", "10px");
         const rows = await roster.locator(".player-card").evaluateAll(cards => cards.map(card => {
