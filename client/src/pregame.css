@@ -1,19 +1,12 @@
 /* Existing pre-game composition, breakpoints and game-cover illustrations. */
-.app-shell:has(> :is(.home-screen, .game-selection-screen, .lobby-screen)) {
-  width: min(calc(100% - 40px), 1040px);
-}
-.app-shell:has(> :is(.home-screen, .game-selection-screen, .lobby-screen)) .app-header {
-  min-height: 64px;
-  padding-block: 12px;
-}
 :is(.home-screen, .game-selection-screen, .lobby-screen) .text-input {
   min-height: 46px;
 }
 .home-screen {
   align-items: stretch;
-  justify-content: flex-start;
-  gap: 18px;
-  padding: 24px 0 48px;
+  justify-content: safe center;
+  gap: var(--space-5);
+  padding: var(--space-4) 0 var(--space-6);
 }
 .home-screen .landing-actions {
   display: grid;
@@ -45,7 +38,6 @@
 .home-screen .create-room-ticket .primary-button {
   position: static;
   width: auto;
-  min-height: 44px;
 }
 .home-screen .join-room-ticket {
   grid-area: join;
@@ -58,7 +50,6 @@
 .join-room-ticket .landing-action-heading { grid-column: 1 / -1; }
 .home-screen .join-room-ticket .secondary-button {
   width: auto;
-  min-height: 46px;
 }
 .home-screen .browse-room-ticket { grid-area: browse; }
 .browse-public-rooms::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
@@ -259,8 +250,7 @@
   .lobby-screen .selected-lobby-game .game-card-action { min-width: 0; grid-area: 1 / 2 / span 3; align-self: center; }
 }
 @media (max-width: 719px) {
-  .app-shell:has(> :is(.home-screen, .game-selection-screen, .lobby-screen)) { width: calc(100% - 32px); }
-  .home-screen { gap: 16px; padding-top: 16px; }
+  .home-screen { justify-content: flex-start; gap: var(--space-4); }
   .home-screen .landing-actions { grid-template-columns: 1fr; grid-template-areas: "create" "join" "browse"; gap: 12px; }
   .home-screen .landing-action-card { padding: var(--space-4); }
   .home-screen .create-room-ticket { display: flex; flex-flow: row wrap; align-items: center; justify-content: space-between; gap: var(--space-2); }

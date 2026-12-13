@@ -44,7 +44,7 @@
   grid-template-areas: "copy mascot" "name mascot";
   align-items: center;
   gap: var(--space-5) var(--space-6);
-  padding: clamp(20px, 4vw, 54px);
+  padding: clamp(20px, min(4vw, 5vh), 54px) clamp(20px, 4vw, 54px);
   border-radius: 24px;
   background: var(--color-brand-surface);
   text-align: left;
@@ -59,6 +59,7 @@
   transform: none;
 }
 .brand-hero .landing-tagline {
+  text-wrap: balance;
   margin: 16px 0 0;
   padding: 0;
   color: var(--color-text-secondary);
@@ -72,6 +73,9 @@
   .brand-hero .landing-tagline { margin-top: 10px; }
   .after-dark-brand { flex-basis: 101px; gap: 5px; }
   .after-dark-brand::before { flex-basis: 26px; }
+}
+@media (max-width: 350px) {
+  .app-header:has(.account-menu) .after-dark-brand::before { content: none; }
 }
 @media (forced-colors: active) {
   .brand-lettering { background: none; aspect-ratio: auto; }
