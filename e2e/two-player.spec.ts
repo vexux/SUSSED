@@ -236,6 +236,59 @@ test("two guests finish a match and restore live and archived results", async ({
   }
 });
 
+test("a public room keeps its duplicate-name error inline and accepts a corrected name", async ({ page: guest, browser, baseURL }) => {
+  const context = await browser.newContext({ baseURL });
+  try {
+    const host = await context.newPage();
+    await host.goto("/");
+    await host.getByLabel("Player name").fill("Robin");
+    await host.getByRole("button", { name: "Choose a game" }).click();
+    await host.locator('.game-card[data-game-id="fact-or-cap"] .game-card-action').click();
+    await host.getByRole("button", { name: "Create room" }).click();
+    const code = await host.locator(".room-code-chip-value").innerText();
+    await host.locator(".room-visibility-pill").click();
+    await host.getByRole("menuitem", { name: "Make public" }).click();
+
+    await guest.goto("/");
+    await guest.getByRole("button", { name: "Browse public rooms" }).click();
+    const card = guest.locator(".public-room-card").filter({ hasText: "Robin's room" });
+    const join = card.getByRole("button", { name: "Join", exact: true });
+    await join.click();
+    const name = card.getByLabel("Player name");
+    const submit = card.getByRole("button", { name: "Join room", exact: true });
+    const error = card.getByRole("alert");
+    await submit.click();
+    await expect(error).toHaveText("Enter a player name between 1 and 20 characters.");
+    await name.fill("rOBin");
+    await submit.click();
+    await expect(error).toHaveText("That name is already used in this room. Choose another name.");
+    await expect(name).toHaveAccessibleDescription(await error.innerText());
+    await expect(name).toHaveValue("rOBin");
+    await expect(name).toBeFocused();
+    await expect(join).toHaveAttribute("aria-expanded", "true");
+    await expect(guest.locator(".public-rooms-screen > [role=alert]")).toHaveCount(0);
+    await expect(host.locator(".player-card")).toHaveCount(1);
+
+    await name.fill("W");
+    await expect(error).toHaveCount(0);
+    await expect(name).not.toHaveAttribute("aria-invalid", "true");
+    await name.pressSequentially("ren");
+    await expect(join).toHaveAttribute("aria-expanded", "true");
+    await submit.click();
+    await expect(guest.locator(".room-code-chip-value")).toHaveText(code);
+    await expect(guest.locator(".local-player .player-name")).toHaveText("Wren");
+    await expect(host.locator(".player-card .player-name")).toHaveText(["Robin", "Wren"]);
+
+    await guest.getByRole("button", { name: "Leave room", exact: true }).click();
+    await guest.getByRole("dialog").getByRole("button", { name: "Leave room" }).click();
+    await guest.getByRole("button", { name: "Browse public rooms" }).click();
+    await join.click();
+    await expect(guest.locator(".local-player .player-name")).toHaveText("Wren");
+  } finally {
+    await context.close();
+  }
+});
+
 test("public discovery keeps its selected game through a refresh", async ({ page, browser, baseURL }) => {
   const context = await browser.newContext({ baseURL });
   try {

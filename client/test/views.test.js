@@ -15,7 +15,7 @@ import {
   THEME_STORAGE_KEY,
 } from "../src/appState.ts";
 import { validatePlayerName } from "../src/playerName.ts";
-import { reconcilePublicRooms } from "../src/publicRoomState.ts";
+import { applyPublicJoinError, reconcilePublicRooms } from "../src/publicRoomState.ts";
 import { resolveAuthFeatureFlag } from "../src/authFeatureFlag.ts";
 import { shouldConnectSocket } from "../src/socketConfig.ts";
 import { renderApp } from "../src/views.ts";
@@ -1505,7 +1505,7 @@ test("lobby game card shows authoritative metadata and only hosts can open game 
       assert.match(card.text, /3–6 players/u);
       assert.ok(root.query((element) => element.className.includes("lobby-room-code-panel")));
       const choose = root.query((element) => element.tagName === "button" && element.textContent === "Switch game");
-      assert.ok(choose);
+      assert.ok(choose.classList.contains("primary-button"));
       assert.ok(choose.query((element) => element.className.includes("icon-switch")));
       choose.dispatch("click");
       assert.deepEqual(calls, [["onChooseAnotherGame"]]);
@@ -1781,6 +1781,11 @@ test("public-room name entry retains the selected room until the user continues"
       "onCancelPublicRoomJoin",
     ]);
     assert.equal(state.pendingPublicRoomId, "public-room-1");
+    state.isBusy = true;
+    renderApp(root, state, actions, {}, {});
+    assert.equal(root.querySelector("#public-room-player-name").disabled, true);
+    assert.equal(root.querySelector(".public-room-continue-join").disabled, true);
+    assert.equal(root.querySelector(".public-room-join").getAttribute("aria-expanded"), "true");
   });
 });
 
@@ -2084,6 +2089,35 @@ test("same-tab discovery preferences recover earlier selections, including an in
   assert.deepEqual(read(), all);
 });
 
+for (const [code, message] of [
+  ["PUBLIC_ROOM_NOT_FOUND", "That public room is no longer available."],
+  ["ROOM_NOT_PUBLIC", "That room is no longer public."],
+  ["ROOM_FULL", "That room is full."],
+]) {
+  test(`a ${code} acknowledgement clears the public join form and explains the unavailable room`, () => {
+    const state = createInitialAppState();
+    state.publicRooms = [{ roomId: "gone" }, { roomId: "other" }];
+    state.pendingPublicRoomId = "gone";
+    state.nameEntryError = "Old error";
+    applyPublicJoinError(state, "gone", { code, message });
+    assert.equal(state.pendingPublicRoomId, null);
+    assert.equal(state.nameEntryError, null);
+    assert.equal(state.publicRoomsError, `${message} Refresh the list or choose another room.`);
+    assert.deepEqual(state.publicRooms, [{ roomId: "other" }]);
+  });
+}
+
+test("a session rejection closes the public join form without removing the listing", () => {
+  const state = createInitialAppState();
+  state.pendingPublicRoomId = "room";
+  state.publicRooms = [{ roomId: "room" }];
+  applyPublicJoinError(state, "room", { code: "ALREADY_IN_ROOM", message: "You are already in a room." });
+  assert.equal(state.pendingPublicRoomId, null);
+  assert.equal(state.publicRoomsError, "You are already in a room.");
+  assert.equal(state.nameEntryError, null);
+  assert.equal(state.publicRooms.length, 1);
+});
+
 test("public-room selection is cleared when its room disappears or fills", () => {
   const state = createInitialAppState();
   const room = {
@@ -2115,6 +2149,9 @@ test("public-room selection is cleared when its room disappears or fills", () =>
   assert.equal(state.pendingPublicRoomId, null);
   assert.equal(state.nameEntryError, null);
   assert.deepEqual(state.publicRooms, []);
+  applyPublicJoinError(state, room.roomId, { code: "DUPLICATE_PLAYER_NAME", message: "Duplicate name" });
+  assert.equal(state.nameEntryError, null);
+  assert.equal(state.pendingPublicRoomId, null);
   withFakeDocument(() => {
     state.currentView = "public-rooms";
     const root = new FakeElement("root");
