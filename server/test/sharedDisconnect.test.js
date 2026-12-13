@@ -1,6 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const registry = require("../gameRegistry");
+const { normalizeCompletion } = require("../games/fact-or-cap/game");
 
 for (const { id } of registry.list()) {
     for (const phase of ["answer-submission", "voting", "results"]) {
@@ -9,7 +10,12 @@ for (const { id } of registry.list()) {
             const players = ["a","b","c"].map(id => ({ id, name: id }));
             const state = game.start(game.createInitialState(players));
             if (state.phase === "question") game.handleAction(state, "open-submissions", null, {roundId: state.roundId});
-            const submit = player => game.handleAction(state, id === "bruh-wtf" ? "submit-answer" : "submit-completion", player, player);
+            const correct = id === "bruh-wtf" ? null : normalizeCompletion(state.currentQuestion.correctCompletion);
+            const submit = player => {
+                const bluff = `shared disconnect bluff ${player}`;
+                const answer = normalizeCompletion(bluff) === correct ? `${bluff} alternate` : bluff;
+                game.handleAction(state, id === "bruh-wtf" ? "submit-answer" : "submit-completion", player, answer);
+            };
             submit("a");
             if (phase !== "answer-submission") {
                 submit("b"); submit("c");
