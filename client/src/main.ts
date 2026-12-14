@@ -1,4 +1,3 @@
-import "./application.css";
 import { openReportReview } from "./reportReview";
 import { onIdTokenChanged } from "firebase/auth";
 import {

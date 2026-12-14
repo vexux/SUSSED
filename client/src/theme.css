@@ -1,6 +1,7 @@
 /* One semantic contract for every view, including portaled dialogs. */
 :root {
-  color-scheme: dark;
+  /* Keep browser auto-darkening from recoloring the selected palette. */
+  color-scheme: only dark;
   --color-background: #171825;
   --color-surface: #202230;
   --color-surface-raised: #292b3c;
@@ -94,7 +95,7 @@
   --color-feedback-overlay: var(--color-overlay);
 }
 :root[data-theme="light"] {
-  color-scheme: light;
+  color-scheme: only light;
   --color-background: #f7f3ed;
   --color-surface: #fffdf9;
   --color-surface-raised: #ffffff;

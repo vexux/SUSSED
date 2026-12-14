@@ -3,7 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#171825" />
+    <meta name="theme-color" />
+    <script>
+      // Mirror appState's dark fallback before the first stylesheet paints.
+      try {
+        const theme = localStorage.getItem("sussed-theme");
+        if (theme === "light" || (theme === "system" && matchMedia("(prefers-color-scheme: light)").matches)) {
+          document.documentElement.dataset.theme = "light";
+        }
+      } catch {
+        // Storage can be unavailable in private browsing.
+      }
+    </script>
+    <link rel="stylesheet" href="/src/application.css" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-16.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="64x64" href="/assets/brand/favicon.png" />

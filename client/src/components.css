@@ -57,6 +57,7 @@ input[type="radio"], input[type="checkbox"] { accent-color: var(--color-accent);
 .room-code-chip:is(:hover, :focus-visible):not(:disabled) { background: var(--color-secondary-hover); }
 .room-code-chip svg, .room-code-label, .invite-friends-button svg { color: currentColor; }
 .create-room-ticket .primary-button { padding-inline: var(--space-3); }
+.landing-actions :is(.primary-button, .secondary-button) { min-height: 46px; }
 .choice-option {
   position: relative; display: inline-flex; align-items: center; justify-content: center;
   flex: none; cursor: pointer;
@@ -69,7 +70,10 @@ input[type="radio"], input[type="checkbox"] { accent-color: var(--color-accent);
   display: inline-flex; align-items: center; gap: 2px; padding: 2px;
   border: 1px solid var(--color-border-subtle); border-radius: var(--radius-sm); background: var(--color-surface);
 }
-.theme-control .choice-option { width: 30px; height: 30px; border-radius: 6px; color: var(--color-text-muted); }
+.theme-control .choice-option { width: 36px; height: 36px; border-radius: 6px; color: var(--color-text-muted); }
+@media (pointer: coarse) {
+  .theme-control .choice-option { width: var(--control-touch-size); height: var(--control-touch-size); }
+}
 .theme-control svg { width: 16px; height: 16px; }
 .theme-control .choice-option:has(:checked) {
   background: var(--color-selected-surface); color: var(--color-accent-light);
