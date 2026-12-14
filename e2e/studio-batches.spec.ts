@@ -7,11 +7,12 @@ import path from "node:path";
 
 const { fixture, pack } = require("../studio/test/batchFixture.cjs");
 const { createServer: studioApi } = require("../studio/server/index");
+const { createLocalAI } = require("../studio/server/ai/service");
 
-async function withStudio(page: Page, run: () => Promise<void>) {
+async function withStudio(page: Page, run: () => Promise<void>, ai?: unknown) {
   const workspace = fixture();
   const output = path.join(workspace.root, "ui");
-  const api = studioApi(workspace.root).listeners("request")[0];
+  const api = studioApi(workspace.root, { ai }).listeners("request")[0];
   const server = createServer((req, res) => {
     if (req.url?.startsWith("/api/")) return api(req, res);
     const name = req.url === "/" ? "/index.html" : req.url ?? "";
@@ -37,6 +38,48 @@ async function withStudio(page: Page, run: () => Promise<void>) {
     workspace.close();
   }
 }
+
+test("local model diagnostics are opt-in and independent of the question queue", async ({ page }) => {
+  const GiB = 1024 ** 3;
+  const calls: string[] = [];
+  let online = false;
+  const ai = createLocalAI({
+    name: "Fixture",
+    async discover() {
+      calls.push("discover");
+      if (!online) throw Error("private diagnostic detail");
+      return { version: "1.0", models: [2, 4, 8].map(n => ({
+        id: "example:" + n + "b", completion: true, local: true, bytes: n * GiB / 2, parameters: n * 1e9,
+      })) };
+    },
+    async generate({ model }: { model: string }) {
+      calls.push(model);
+      return '{"first":"lime","last":"pear"}';
+    },
+  }, { memory: { totalmem: () => 16 * GiB, freemem: () => 6 * GiB } });
+  await withStudio(page, async () => {
+    await page.getByRole("button", { name: /Batch review/ }).click();
+    await page.getByText("Local AI · Runtime check").click();
+    const check = page.getByRole("button", { name: "Check local models" });
+    const run = page.getByRole("button", { name: "Test inference" });
+    await expect(run).toBeDisabled();
+    expect(calls).toEqual([]);
+    await check.click();
+    await expect(page.getByText(/Local AI is unavailable/)).toBeVisible();
+    await expect(page.getByLabel("Choose or drop JSON files")).toBeEnabled();
+    online = true;
+    await check.click();
+    const model = page.getByLabel("Local model", { exact: true });
+    await expect(model.locator("option:checked")).toHaveText("Automatic · example:4b");
+    await expect(model.locator('option[value="example:8b"]')).toBeDisabled();
+    await run.click();
+    await expect(page.getByText(/example:4b returned the expected JSON/)).toBeVisible();
+    await model.selectOption("example:2b");
+    await run.click();
+    await expect(page.getByText(/example:2b returned the expected JSON/)).toBeVisible();
+    expect(calls.filter(value => value !== "discover")).toEqual(["example:4b", "example:2b"]);
+  }, ai);
+});
 
 test("an editor uploads a batch, independently approves a row and restores its review", async ({ page }) => {
   await withStudio(page, async () => {

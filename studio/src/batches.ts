@@ -2,6 +2,7 @@ import { base, el, label, select, button, request, change } from "./batchControl
 import { reviewEvidence, type MatchGroup, type Review } from "./reviewEvidence";
 import { bulkActions } from "./bulkActions";
 import { generationPanel } from "./generations";
+import { localAIPanel } from "./localAI";
 import { questionEditor, type PublicationReadiness } from "./questionEditor";
 const games = ["unassigned", "general", "anime", "bruh"];
 const states = ["unreviewed", "approved", "needs-changes", "deferred", "rejected", "stale-approval"];
@@ -207,6 +208,6 @@ export function batchWorkspace(root: HTMLElement, refreshInventory: () => void) 
   }
   queue.append(el("h2", "Question queue"), approvedInfo, controls, context, chosenTools, operations,
     generationPanel(chosen, refreshInventory), message, items, pager);
-  root.append(upload, queue); void refresh();
+  root.append(upload, localAIPanel(), queue); void refresh();
   return refresh;
 }

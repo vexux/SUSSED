@@ -85,7 +85,7 @@ function questions(game, query) {
   };
 }
 
-function createServer(repository = root) {
+function createServer(repository = root, { ai } = {}) {
   let current;
   return http.createServer(async (req, res) => {
     const host = "127.0.0.1:" + req.socket.localPort;
@@ -105,6 +105,8 @@ function createServer(repository = root) {
     )
       return reply(403, { error: "Local access only" });
     if (origin) res.setHeader("Access-Control-Allow-Origin", origin);
+    if (req.url.startsWith("/api/ai/"))
+      return require("./ai/api").aiApi(req, res, reply, ai);
     if (/^\/api\/import-batches(?:[/?]|$)/.test(req.url))
       return require("./batchApi").batchApi(repository, req, res, reply);
     const draft =
