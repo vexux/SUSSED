@@ -245,4 +245,10 @@ function inspectBatch({ target, inputPath, fileSystem = fs, contentDirectories =
     };
 }
 
-module.exports = { CONTENT_ROOT, TARGETS, collectDuplicates, inspectBatch };
+// Studio owns this incoming namespace. Standalone writers cannot verify its
+// live workspace approvals or hold that workspace through installation.
+function studioGenerationId(inputPath) {
+    return /^studio-generated-([a-f0-9]{64})\.json$/iu.exec(path.basename(inputPath ?? ""))?.[1].toLowerCase();
+}
+
+module.exports = { CONTENT_ROOT, TARGETS, collectDuplicates, inspectBatch, studioGenerationId };

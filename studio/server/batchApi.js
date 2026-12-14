@@ -3,6 +3,12 @@ const { analyse } = require("./batchValidation");
 
 const { queue, queryKeys } = require("./batchQueue");
 const { bulkOperation } = require("./batchBulk");
+const { generateCandidate, inspectSelection, listGenerations, loadGeneration } = require("./candidateGeneration");
+const { handoff } = require("./generationHandoff");
+
+function describe({ id, requestId, createdAt, manifest }) {
+  return { id, requestId, createdAt, manifest };
+}
 
 const base = "/api/import-batches";
 const { uuid, record, fields, saveDraft, recordReview } = require("./batchWrites");
@@ -67,13 +73,19 @@ async function batchApi(repository, req, res, reply) {
     const list = pathname === base;
     const matches = pathname === base + "/targets";
     const bulk = pathname === base + "/bulk";
+    const generations = pathname === base + "/generations";
+    const inspect = pathname === base + "/generations/inspect";
+    const generation = /^\/api\/import-batches\/generations\/([a-f0-9]{64})(\/handoff)?$/.exec(pathname);
     const isOriginal = parts.length === 2 && uuid.test(parts[0]) && parts[1] === "original";
     const context = parts.length === 2 && uuid.test(parts[0]) && parts[1] === "context";
     const row = parts[0] === "rows" && uuid.test(parts[1]) &&
       (parts.length === 2 || (parts.length === 3 && ["edit", "review", "check", "save"].includes(parts[2])));
-    if (!bulk && !matches && !list && !isOriginal && !context && !row) fail("Unknown batch resource.", 404);
+    if (!bulk && !matches && !list && !isOriginal && !context && !row && !generations && !inspect && !generation)
+      fail("Unknown batch resource.", 404);
     if (req.method === "GET") {
       if (!list && !matches) queryKeys(query, []);
+      if (generations) return reply(200, listGenerations(repository));
+      if (generation && !generation[2]) return reply(200, describe(loadGeneration(repository, generation[1])));
       if (isOriginal) {
         const buffer = transaction(repository, false, db => original(db, parts[0]));
         res.writeHead(200, { "Content-Type": "application/octet-stream", "Cache-Control": "no-store",
@@ -92,7 +104,8 @@ async function batchApi(repository, req, res, reply) {
       res.writeHead(204);
       return res.end();
     }
-    if (req.method !== "POST" || matches || isOriginal || (row && !parts[2])) fail("Unsupported method.", 405);
+    if (req.method !== "POST" || matches || isOriginal || (row && !parts[2]) || (generation && !generation[2]))
+      fail("Unsupported method.", 405);
     const type = req.headers["content-type"]?.split(";")[0];
     if (type !== (list ? "application/octet-stream" : "application/json")) fail("Unexpected content type.", 415);
     if (list) {
@@ -103,7 +116,13 @@ async function batchApi(repository, req, res, reply) {
       return reply(result.repeated ? 200 : 201, result);
     }
     queryKeys(query, []);
-    const body = JSON.parse((await bytes(req, bulk ? 8 * 1024 * 1024 : 256 * 1024)).toString("utf8"));
+    const body = JSON.parse((await bytes(req, bulk || generations || inspect ? 8 * 1024 * 1024 : 256 * 1024)).toString("utf8"));
+    if (inspect) return reply(200, inspectSelection(repository, body));
+    if (generations) return reply(200, describe(generateCandidate(repository, body)));
+    if (generation) {
+      fields(body, []);
+      return reply(200, handoff(repository, generation[1]));
+    }
     if (bulk) return reply(200, transaction(repository, true, db => bulkOperation(db, repository, body)));
     return reply(200, transaction(repository, parts[2] !== "check", db => context ? updateContext(db, parts[0], body) :
       rowOperation(db, repository, parts[1], parts[2], body)));

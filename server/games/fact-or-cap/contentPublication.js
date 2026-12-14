@@ -5,6 +5,7 @@ const { validateQuestionPack } = require("./questionLibrary");
 const { APPROVAL_VERSION, DEFAULT_PATHS, REPORT_VERSION, TARGETS, ID_PATTERN, createReview, validateApproval, planPublication, sameIdContent, loadPublished, makeAnimeLedgerUpdate, readJson, packQuestions, sha256, isRecord } = require("./publicationPlan");
 
 const { applyTransaction, recoverPublication } = require("./publicationTransaction");
+const { studioGenerationId } = require("./questionBatchInspection");
 
 function isInside(parent, child) {
     const relative = path.relative(path.resolve(parent), path.resolve(child));
@@ -12,6 +13,9 @@ function isInside(parent, child) {
 }
 
 function publishBatch({ tracked, check, checkApplied, sourcePath, review, approval, classificationManifest, animeFranchiseManifest, receiptPath: requestedReceiptPath, paths = DEFAULT_PATHS, fileSystem = fs, contentDirectories = TARGETS }) {
+    const generationId = studioGenerationId(review?.report?.inputPath);
+    if (generationId && (tracked?.generationId !== generationId || typeof check !== "function" || typeof checkApplied !== "function"))
+        throw new Error("Generated candidates require Studio editorial review and publication.");
     const { selected, candidates, pack, destination, ledgerPath, ledgerRead, updatedLedger, ledgerReconciliation, ledgerBytes, packBytes } = planPublication({ review, approval, classificationManifest, animeFranchiseManifest, paths, fileSystem, contentDirectories });
     const approvalHash = sha256(Buffer.from(JSON.stringify(approval)));
     const receiptPath = path.resolve(requestedReceiptPath ?? path.join(paths.temporaryEvidenceDirectory, `${review.report.contentPackId}.json`));

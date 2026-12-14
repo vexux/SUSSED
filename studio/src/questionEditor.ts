@@ -17,11 +17,17 @@ export function questionEditor(row: RecordDetail, route: string, saved: () => Pr
   const pane = el("section"), toolbar = el("div"), form = el("div"), validation = el("ul"), state = el("p");
   const fields = new Map<string, HTMLElement>();
   const readiness = el("section"), readinessStatus = el("p"), requirements = el("ul");
+  const preview = el("p");
+  preview.setAttribute("aria-label", "Local prompt preview");
   readiness.setAttribute("aria-label", "Publication readiness");
   readiness.append(el("h3", "Publication readiness"), readinessStatus, requirements);
   function showReadiness(result?: PublicationReadiness, pending = "Awaiting draft validation") {
     readinessStatus.textContent = result ? (result.ready ? "Publication-ready" : "Not publication-ready") : pending;
     requirements.replaceChildren(...(result?.reasons ?? []).map(reason => el("li", reason)));
+    if (row.game === "bruh") {
+      preview.textContent = result && object(draft) && typeof draft.prompt === "string" && !syntax && !errors.length
+        ? draft.prompt.replace(/\{\{player([1-8])\}\}/g, "Player $1") : "";
+    }
   }
   let draft: unknown = structuredClone(row.draft), metadata = structuredClone(row.metadata);
   let raw = !object(draft), source = pretty(draft), syntax = "", generation = 0, busy = false;
@@ -62,8 +68,8 @@ export function questionEditor(row: RecordDetail, route: string, saved: () => Pr
         const report = await change<Report>(route + "/check", { draft, metadata, token: row.token });
         if (seq === generation) {
           invalidDraft = report.errors.length > 0;
-          showReadiness(report.publicationReadiness);
           errors = [...report.approvalErrors, ...report.warnings]; display(errors); update();
+          showReadiness(report.publicationReadiness);
         }
       } catch (e) {
         if (seq === generation) { showReadiness(undefined, "Publication readiness could not be checked."); display([String(e)]); }
@@ -158,6 +164,7 @@ export function questionEditor(row: RecordDetail, route: string, saved: () => Pr
   state.setAttribute("aria-live", "polite"); state.setAttribute("aria-label", "Draft status");
   validation.setAttribute("aria-live", "polite"); form.className = "editor-fields"; toolbar.className = "editor-actions";
   toolbar.append(visual, json, state); pane.append(toolbar, form, validation, readiness, save, cancel);
+  if (row.game === "bruh") readiness.append(el("h3", "Local prompt preview"), preview);
   showReadiness(row.publicationReadiness);
   render(); display([...row.errors, ...row.warnings]);
   return { pane, dirty, dispose, canClose: () => !busy && (!dirty() || window.confirm("Discard unsaved question edits?")) };

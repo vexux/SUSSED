@@ -35,7 +35,8 @@ function queue(snapshot, query, targetsOnly = false) {
     if (needle && ![text, questionId, r.id, r.batchId, parent.packId, parent.filename, r.pointer].some(v => v?.toLowerCase().includes(needle))) continue;
     matching.push({ id: r.id, batchId: r.batchId, sourceIndex: r.sourceIndex, questionId, text,
       game: r.game, status: r.status, invalid: !!r.errors.length, duplicates: !!r.duplicates.length,
-      modifiedAt: r.modifiedAt, token: r.actionToken, selection: r.selection, eligible: r.eligible });
+      modifiedAt: r.modifiedAt, token: r.actionToken, selection: r.selection, eligible: r.eligible,
+      publicationReadiness: r.publicationReadiness });
   }
   if (targetsOnly) return { targets: matching.map(({ id, token }) => ({ id, token })) };
   const importOrder = new Map(snapshot.batches.map((b, index) => [b.id, index]));

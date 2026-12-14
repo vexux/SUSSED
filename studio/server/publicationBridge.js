@@ -11,6 +11,8 @@ const {
 const { calculate, capture } = require("./publicationPreview");
 const { directories, ledgers, incoming, read } = require("./inventory");
 const { digest } = require("./drafts");
+const { transaction } = require("./batchStore");
+const { studioGenerationId } = require("../../server/games/fact-or-cap/questionBatchInspection");
 const {
   publishBatch,
 } = require("../../server/games/fact-or-cap/contentPublication");
@@ -55,6 +57,8 @@ function readReceipt(root, id) {
   if (
     receipt.schema !== 1 ||
     receipt.transactionId !== id ||
+    receipt.generationId !== studioGenerationId(receipt.filename) ||
+    (receipt.generationId && digest(receipt.filename) !== receipt.draftId) ||
     !["anime", "general"].includes(target) ||
     !/^[a-z0-9][a-z0-9-]{0,63}$/.test(receipt.packId) ||
     !Array.isArray(receipt.selected) ||
@@ -133,6 +137,7 @@ function publish(repository, id, body) {
   const evidence = result.evidence;
   const tracked = {
     schema: 1,
+    ...(evidence.generationId && { generationId: evidence.generationId }),
     transactionId: expectedPreviewId,
     draftId: id,
     version,
@@ -156,13 +161,14 @@ function publish(repository, id, body) {
     ledgerSha256: plan.ledgerSha256,
     previousLedgerSha256: digest(plan.ledgerRead.bytes),
   };
-  const check = () => {
-    const fresh = capture(repository, id, version, { locked: true });
+  const check = (db) => {
+    const fresh = capture(repository, id, version, { locked: true, db });
     if (fresh.base?.root !== base.root || fresh.stamp !== snapshot.stamp)
       fail("Publication inputs changed.");
   };
-  const checkApplied = () => {
+  const checkApplied = (db) => {
     const fresh = capture(repository, id, version, {
+      db,
       locked: true,
       applied: true,
     });
@@ -178,23 +184,28 @@ function publish(repository, id, body) {
         (item) => inputs.get(item.path) !== item.sha256,
       ) ||
       fresh.binding.version !== snapshot.binding.version ||
+      fresh.binding.generationId !== snapshot.binding.generationId ||
       JSON.stringify(fresh.binding.baseline) !==
         JSON.stringify(snapshot.binding.baseline)
     )
       fail("Inputs changed while installing the publication.");
   };
-  publishBatch({
+  const install = (db) => publishBatch({
     review,
     approval,
-    checkApplied,
+    checkApplied: () => checkApplied(db),
     classificationManifest: snapshot.v.metadata,
     animeFranchiseManifest: snapshot.v.metadata,
     contentDirectories: snapshot.args.contentDirectories,
     paths,
     tracked,
-    check,
+    check: () => check(db),
     sourcePath: path.join(repository, incoming, snapshot.v.filename),
   });
+  // Exclude concurrent review/selection writers from the final checks through
+  // journal commit. Both native pre-install checks rebuild the live generation.
+  if (evidence.generationId) transaction(repository, true, install);
+  else install();
   return { status: "published", receipt: tracked };
 }
 module.exports = { pathsFor, readReceipt, publish, safeFile };

@@ -267,7 +267,56 @@ test("Anime and Bruh drafts use native game fields and taxonomy, including malfo
   await f.change("/rows/" + b.id + "/save", payload, 422);
   payload.draft.prompt = "Can {{player1}} teach {{player2}}?";
   await f.change("/rows/" + b.id + "/save", payload);
-  assert.equal((await f.detail(b.id)).draft.requiredPlayers, 2);
+  const valid = await f.detail(b.id);
+  assert.equal(valid.draft.requiredPlayers, 2);
+  assert.equal(valid.publicationReadiness.ready, false);
+  await f.edit(valid, { ...valid.draft, tags: ["unsupported"] }, {}, 422);
+  await f.edit(valid, valid.draft, { franchiseId: "moon" }, 422);
+  await f.decide(valid);
+  const { targets } = await f.request("/targets?game=bruh");
+  await f.change("/bulk", { action: "select", confirmed: true, targets });
+  const request = { requestId: require("node:crypto").randomUUID(), game: "bruh", packId: "local",
+    targets: (await f.request("/targets?game=bruh")).targets };
+  await f.change("/generations", request, 400);
+  await f.change("/generations/inspect", { ...request, game: "anime" }, 409);
+  assert.deepEqual(await f.request("/generations"), []);
+});
+
+test("generation HTTP routes inspect, seal and hand off only an explicit selection with server-owned paths", async t => {
+  const f = await api(t);
+  assert.deepEqual(await f.request("/generations"), []);
+  await f.send("source.json", JSON.stringify(pack("source", 2)));
+  const row = await f.detail((await f.request()).rows[1].id);
+  await f.edit(row, row.draft, { topicId: "space", subtopicId: "moon", questionType: "identification",
+    underlyingClaimSummary: "Reviewed claim", repetitionReview: { outcome: "flagged", note: "See related claim" } });
+  await f.decide(await f.detail(row.id));
+  const { targets } = await f.request("/targets?approval=eligible");
+  await f.change("/bulk", { action: "select", confirmed: true, targets });
+  const request = { requestId: require("node:crypto").randomUUID(), game: "general", packId: "sealed",
+    targets: (await f.request("/targets?approval=selected")).targets };
+  await f.request("/generations", { method: "POST" }, 403);
+  for (const extra of [{ path: "../file" }, { manifest: {} }, { approved: true }, { filename: "other" }])
+    await f.change("/generations", { ...request, ...extra }, 400);
+  await f.change("/generations", { ...request, targets: [{ ...request.targets[0], approved: true }] }, 400);
+  const inspected = await f.change("/generations/inspect", request);
+  assert.deepEqual(await f.request("/generations"), []);
+  const saved = await f.change("/generations", request);
+  assert.equal(saved.id, inspected.id);
+  assert.deepEqual(saved.manifest, inspected.manifest);
+  assert.deepEqual(saved.manifest.members.map(m => m.sourceIndex), [1]);
+  assert.deepEqual(await f.change("/generations", request), saved);
+  const route = "/generations/" + saved.id;
+  assert.deepEqual(await f.request(route), saved);
+  await f.change(route + "/handoff", { path: "other" }, 400);
+  await f.change(route + "/handoff?approved=true", {}, 400);
+  const transfer = await f.change(route + "/handoff", {});
+  assert.deepEqual(await f.change(route + "/handoff", {}), transfer);
+  const draft = await (await fetch(f.origin + "/api/drafts/" + transfer.draftId)).json();
+  assert.equal(draft.generated, true);
+  assert.equal(draft.target, "general");
+  assert.equal(draft.candidateHash, saved.manifest.candidateSha256);
+  assert.equal(draft.metadataHash, saved.manifest.sidecarSha256);
+  assert.deepEqual(draft.history, []);
 });
 
 test("bulk commands enforce explicit current targets, duplicate policy, partial outcomes and history", async t => {
@@ -495,7 +544,7 @@ test("v1 migration preserves the original and review history, and flags legacy a
   const oldClean = (await f.detail(clean.id)).history[0];
   const db = new DatabaseSync(path.join(f.root, "studio/.local/import-batches/workspace.sqlite"));
   try {
-    db.exec("DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
+    db.exec("DROP TABLE handoffs; DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
     db.prepare("INSERT INTO reviews(rowId,revision,binding,decision,reviewer,reason,at,snapshot) VALUES(?,?,?,?,?,?,?,?)")
       .run(matched.id, matched.revision, matched.binding, "approved", "Legacy editor", "Prior decision", "2026-01-01", '{"legacy":true}');
   } finally { db.close(); }
@@ -524,7 +573,7 @@ test("v2 upgrade preserves review tokens and bytes, and a failed v3 migration ro
   const file = path.join(f.root, "studio/.local/import-batches/workspace.sqlite");
   const previous = new DatabaseSync(file);
   try {
-    previous.exec("DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; PRAGMA user_version=2");
+    previous.exec("DROP TABLE handoffs; DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; PRAGMA user_version=2");
     previous.exec("CREATE TABLE approvedSelection(operatorNote TEXT); INSERT INTO approvedSelection VALUES('keep me')");
   } finally { previous.close(); }
   assert.throws(() => transaction(f.root, true, () => {}), /already exists/);
@@ -549,7 +598,7 @@ test("schema initialization, repeated opens, foreign keys and unsupported versio
   assert.throws(() => transaction(f.root, false, () => {}), /does not exist/);
   assert.equal(fs.existsSync(path.join(f.root, "studio/.local")), false);
   for (const write of [true, true, false]) transaction(f.root, write, db => {
-    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 4);
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 5);
     assert.equal(db.prepare("PRAGMA foreign_keys").get().foreign_keys, 1);
     if (!write) {
       assert.throws(() => db.exec("INSERT INTO originals VALUES('absent',X'00')"), /readonly/);

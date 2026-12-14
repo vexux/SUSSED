@@ -512,5 +512,10 @@ summary {
 .editor-fields label:has(textarea) { grid-column: 1 / -1; }
 .editor-fields small { color: #873216; }
 .batch-detail pre { max-height: 18rem; overflow: auto; }
+.candidates { min-width: 0; overflow-wrap: anywhere; }
+.candidates pre, .candidates ol { max-height: 18rem; overflow: auto; white-space: pre-wrap; }
+.candidates section { grid-template-columns: minmax(0, 1fr); }
+.candidates li { margin-block: .4rem; }
+.candidates .batch-filters { align-items: center; }
 .batch-detail textarea:focus-visible, .workspace-row input:focus-visible { outline: 3px solid #be7525; }
 @media(max-width: 700px) { .editor-fields { grid-template-columns: 1fr; } }

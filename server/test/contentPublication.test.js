@@ -145,6 +145,16 @@ test("valid new General batch reports destination, question IDs, and required le
     assert.equal(result.report.ledger.status, "valid-current-snapshot");
 });
 
+test("standalone import and publication refuse Studio-generated paths without live provenance checks", (t) => {
+    const data = setup(t);
+    const inputPath = path.join(data.incoming, "studio-generated-" + "a".repeat(64) + ".json");
+    fs.renameSync(data.inputPath, inputPath);
+    const { importBatch } = require("../games/fact-or-cap/scripts/manage-question-batch");
+    assert.throws(() => importBatch({ inputPath, target: "fact-or-cap", contentDirectories: data.contentDirectories }), /require Studio/);
+    assert.throws(() => data.publish(data.review({ inputPath })), /require Studio/);
+    assert.equal(fs.existsSync(path.join(data.generalDirectory, data.contentPackId + ".json")), false);
+});
+
 test("missing required question fields block publication with question context", (t) => {
     const data = setup(t);
     replaceCandidate(data, { ...data.candidate, questions: [{ id: "broken", text: "Missing answer ____?" }] });
@@ -293,6 +303,29 @@ test("Anime publication writes a pack and explicitly reconciled franchise ledger
     assert.equal(ledger.bankSnapshot.questionCount, 1);
     assert.deepEqual(ledger.franchises[0].packMemberships[0].questionIds, ["new-one"]);
     assert.equal(JSON.parse(fs.readFileSync(result.receipt.destination, "utf8")).questions.length, 1);
+});
+
+test("Anime exclusions retain whole-sidecar validation and install only approved assignments", (t) => {
+    const data = setup(t, { target: "fact-or-cap-anime" });
+    replaceCandidate(data, { ...data.candidate, questions: [question("new-one"), question("new-two")] });
+    const manifest = {
+        manifestVersion: 1,
+        franchises: [{ franchiseId: "series", displayName: "Series", aliases: [] }],
+        entries: data.candidate.questions.map(q => ({ questionId: q.id, franchiseId: "series" }))
+    };
+    const run = () => {
+        fs.writeFileSync(data.franchisePath, JSON.stringify(manifest));
+        const review = data.review();
+        const approval = data.approvalFor(review, { "new-two": "exclude" });
+        approval.decisions[1].rationale = "Hold for further review.";
+        return data.publish(review, approval, { animeFranchiseManifest: manifest });
+    };
+    manifest.entries.push({ questionId: "foreign", franchiseId: "series" });
+    assert.throws(run, /not being published/);
+    manifest.entries.pop();
+    assert.deepEqual(run().pack.questions.map(q => q.id), ["new-one"]);
+    const ledger = JSON.parse(fs.readFileSync(data.animeLedgerPath));
+    assert.deepEqual(ledger.franchises[0].packMemberships[0].questionIds, ["new-one"]);
 });
 
 test("unresolved same-ID conflict cannot be cleared by an approval file", (t) => {

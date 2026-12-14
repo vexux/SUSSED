@@ -1,6 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { load, digest } = require("./drafts");
+const { verifyDraft } = require("./generationHandoff");
 const {
   incoming,
   directories,
@@ -30,6 +31,10 @@ const implementationFiles = [
   require.resolve("./drafts"),
   require.resolve("./publicationWorktree"),
   require.resolve("./inventory"),
+  require.resolve("./generationHandoff"),
+  require.resolve("./candidateGeneration"),
+  require.resolve("./batchValidation"),
+  require.resolve("./batchStore"),
   ...[
     "publicationPlan",
     "questionBatchInspection",
@@ -74,6 +79,7 @@ function capture(repository, id, version, options = {}) {
     );
   if (!draft.sideBytes || v.metadataIssue)
     blockers.push(v.metadataIssue || "Missing metadata sidecar.");
+  const generationId = verifyDraft(repository, v, options.db);
   if (!options.locked && fs.existsSync(transactionDir(base.root)))
     blockers.push(
       "Publication recovery directory exists; inspect recovery status.",
@@ -149,6 +155,7 @@ function capture(repository, id, version, options = {}) {
     .sort((a, b) => a.path.localeCompare(b.path));
   const binding = {
     schema: 1,
+    ...(generationId && { generationId }),
     draftId: id,
     version,
     baseline: summary,

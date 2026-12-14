@@ -338,7 +338,18 @@ function planPublication({ review, approval, classificationManifest, animeFranch
         if (!animeFranchiseManifest) throw new Error("Anime publication requires a franchise manifest.");
         if (sha256(Buffer.from(JSON.stringify(animeFranchiseManifest))) !== review.report.ledgerMetadataSha256) throw new Error("Anime franchise manifest changed after review.");
         const existingPacks = loadPublished(contentDirectories[review.report.target], fileSystem).packs;
-        const result = makeAnimeLedgerUpdate(ledgerRead.value, animeFranchiseManifest, pack, existingPacks);
+        // Approval covers the full sidecar. Validate it before projecting an
+        // explicitly excluded question out of the published memberships.
+        const excluded = new Set(approvalRows.filter(d => d.outcome === "exclude").map(d => d.questionId));
+        let assignments = animeFranchiseManifest;
+        if (Array.isArray(assignments.entries) && assignments.entries.some(entry => excluded.has(entry?.questionId))) {
+            const full = makeAnimeLedgerUpdate(ledgerRead.value, assignments, review.input, existingPacks);
+            if (!full.valid) throw new Error(`Anime ledger update is invalid:\n${full.errors.join("\n")}`);
+            const entries = assignments.entries.filter(entry => !excluded.has(entry.questionId));
+            const used = new Set(entries.map(entry => entry.franchiseId));
+            assignments = { ...assignments, entries, franchises: (assignments.franchises ?? []).filter(f => used.has(f.franchiseId)) };
+        }
+        const result = makeAnimeLedgerUpdate(ledgerRead.value, assignments, pack, existingPacks);
         if (!result.valid || !result.updatedLedger) throw new Error(`Anime ledger update is invalid:\n${result.errors.join("\n")}`);
         updatedLedger = result.updatedLedger;
         const postPublicationPacks = [...existingPacks, { fileName: `${pack.contentPackId}.json`, contentPackId: pack.contentPackId, questions: pack.questions }];

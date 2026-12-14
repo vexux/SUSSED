@@ -470,7 +470,7 @@ function render() {
             : overview()) +
     "</main>";
   if (view === "incoming") $("main").append(promotionPanel());
-  $("#refresh").onclick = view === "batches" ? batchWorkspace($("#batch-workspace")) : refresh;
+  $("#refresh").onclick = view === "batches" ? batchWorkspace($("#batch-workspace"), refresh) : refresh;
   if (g && tab === "Questions") {
     $("#search").oninput = (e) =>
       filter("search", (e.target as HTMLInputElement).value);

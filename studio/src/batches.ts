@@ -1,19 +1,20 @@
 import { base, el, label, select, button, request, change } from "./batchControls";
 import { reviewEvidence, type MatchGroup, type Review } from "./reviewEvidence";
 import { bulkActions } from "./bulkActions";
+import { generationPanel } from "./generations";
 import { questionEditor, type PublicationReadiness } from "./questionEditor";
 const games = ["unassigned", "general", "anime", "bruh"];
 const states = ["unreviewed", "approved", "needs-changes", "deferred", "rejected", "stale-approval"];
 type Batch = { id: string; filename: string; total: number; progress: Record<string, number>; revision: number;
   nativeGame: string; target: string; note: string; issue: string | null; sha256: string; importedAt: string;
   packId: string | null; method: string; processingStatus: string; importStatus: string };
-type Item = { id: string; batchId: string; sourceIndex: number; questionId: string; text: string; game: string; status: string; invalid: boolean; duplicates: boolean; token: string; eligible: boolean; selection: string; modifiedAt: string };
+type Item = { id: string; batchId: string; sourceIndex: number; questionId: string; text: string; game: string; status: string; invalid: boolean; duplicates: boolean; token: string; eligible: boolean; selection: string; modifiedAt: string; publicationReadiness: PublicationReadiness };
 type Detail = { id: string; pointer: string; draft: unknown; revision: number; metadata: Record<string, unknown>;
   token: string; game: string; status: string; errors: string[]; warnings: string[]; duplicates: MatchGroup[]; history: Review[];
   requiresDuplicateAcknowledgement: boolean; actionToken: string; eligible: boolean; selection: string; choices: Record<string, string[]>;
   publicationReadiness: PublicationReadiness };
 
-export function batchWorkspace(root: HTMLElement) {
+export function batchWorkspace(root: HTMLElement, refreshInventory: () => void) {
   const upload = el("section"), queue = el("section"), controls = el("div"), context = el("div");
   const message = el("p"), outcomes = el("ul"), items = el("div"), pager = el("footer");
   const batch = select([], "All batches"), game = select(games, "All games"), validation = select(["valid", "invalid"], "Any"),
@@ -129,6 +130,8 @@ export function batchWorkspace(root: HTMLElement) {
         check.setAttribute("aria-label", "Check " + (row.questionId || row.id));
         check.onchange = () => { if (check.checked) chosen.set(row.id, row.token); else chosen.delete(row.id); showSelection(); };
         b.append(el("small", [batches.find(batch => batch.id === row.batchId)?.filename, row.selection !== "none" && row.selection].filter(Boolean).join(" · ")));
+        b.append(el("small", row.publicationReadiness.ready ? "Publication-ready" :
+          row.game === "bruh" ? "Local preview only" : row.publicationReadiness.reasons[0]));
         line.append(check, b); items.append(line);
       }
       showSelection();
@@ -202,7 +205,8 @@ export function batchWorkspace(root: HTMLElement) {
     }
     await read();
   }
-  queue.append(el("h2", "Question queue"), approvedInfo, controls, context, chosenTools, operations, message, items, pager);
+  queue.append(el("h2", "Question queue"), approvedInfo, controls, context, chosenTools, operations,
+    generationPanel(chosen, refreshInventory), message, items, pager);
   root.append(upload, queue); void refresh();
   return refresh;
 }

@@ -83,8 +83,8 @@ function transaction(repository, write, operation, onMissing) {
         fail("Batch workspace does not exist.", 404);
       }
       schema.forEach(statement => db.exec(statement));
-    } else if (![1, 2, 3, 4].includes(version)) fail("Unsupported Studio batch workspace version.", 409);
-    if (version < 4 && db.prepare("PRAGMA foreign_key_check").get())
+    } else if (![1, 2, 3, 4, 5].includes(version)) fail("Unsupported Studio batch workspace version.", 409);
+    if (version < 5 && db.prepare("PRAGMA foreign_key_check").get())
       fail("Workspace contains orphan records. Inspect before migrating.", 409);
     if (write && version < 2) {
       db.exec("ALTER TABLE reviews ADD COLUMN duplicateAcknowledgement TEXT; PRAGMA user_version=2");
@@ -114,6 +114,21 @@ function transaction(repository, write, operation, onMissing) {
           WHEN EXISTS (SELECT 1 FROM generations WHERE id=NEW.id OR requestId=NEW.requestId OR packId=NEW.packId)
           BEGIN SELECT RAISE(ABORT,'Immutable generation'); END;
         PRAGMA user_version=4;
+      `);
+    }
+    if (write && version < 5) {
+      // Only a checked, complete pair gets a receipt. Its names and bytes are
+      // derived from the sealed generation, never from a second manifest.
+      db.exec(`
+        CREATE TABLE handoffs (
+          generationId TEXT PRIMARY KEY REFERENCES generations(id), installedAt TEXT NOT NULL
+        ) WITHOUT ROWID;
+        CREATE TRIGGER preserve_handoff BEFORE UPDATE ON handoffs BEGIN SELECT RAISE(ABORT,'Immutable handoff'); END;
+        CREATE TRIGGER retain_handoff BEFORE DELETE ON handoffs BEGIN SELECT RAISE(ABORT,'Immutable handoff'); END;
+        CREATE TRIGGER prevent_handoff_replacement BEFORE INSERT ON handoffs
+          WHEN EXISTS (SELECT 1 FROM handoffs WHERE generationId=NEW.generationId)
+          BEGIN SELECT RAISE(ABORT,'Immutable handoff'); END;
+        PRAGMA user_version=5;
       `);
     }
     const value = operation(db);

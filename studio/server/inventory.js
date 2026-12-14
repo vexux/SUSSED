@@ -78,6 +78,22 @@ function names(root, directory, optional = false) {
     throw error;
   }
 }
+// Reserve the native pack and both possible sidecar names. An existing
+// manual draft must remain publishable even if generation is attempted.
+function checkIncomingDestination(root, packId, ownFiles = new Set()) {
+  for (const name of names(root, incoming, true)) {
+    if (!name.endsWith(".json") || ownFiles.has(name)) continue;
+    if ([packId + "-classifications.json", packId + "-franchises.json"].includes(name))
+      throw Object.assign(Error("Conflicting incoming sidecar for " + packId), { status: 409 });
+    const bytes = read(root, incoming + "/" + name);
+    let data;
+    try { data = JSON.parse(decodeUtf8(bytes, name)); }
+    catch { continue; } // Malformed JSON cannot be a draft or a sidecar.
+    if (data?.contentPackId === packId ||
+        (Array.isArray(data?.classifications) && data.classifications.some(c => c?.contentPackId === packId)))
+      throw Object.assign(Error("Ambiguous incoming candidate or classification for " + packId), { status: 409 });
+  }
+}
 function buckets(values) {
   const counts = new Map();
   for (const value of values) counts.set(value, (counts.get(value) || 0) + 1);
@@ -320,4 +336,4 @@ function scanInbox(root, games) {
   }
   return batches;
 }
-module.exports = { scan, safePath, read, incoming, directories, ledgers };
+module.exports = { scan, safePath, read, incoming, directories, ledgers, checkIncomingDestination };

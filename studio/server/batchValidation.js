@@ -73,12 +73,19 @@ function analyse(db, repository, inspectedId, proposed, factBanks) {
   if (games.has("general")) {
     const ledger = reference(root, "general", ledgers.general);
     taxonomy.topics = new Map(ledger.taxonomy.map(t => [t.topicId, t]));
-    taxonomy.types = new Set(ledger.classificationConventions.questionTypes);
+    const types = ledger.classificationConventions.questionTypes;
+    if (taxonomy.topics.size !== ledger.taxonomy.length || !Array.isArray(types) ||
+        new Set(types).size !== types.length || ledger.taxonomy.some(t => t.subtopics !== undefined &&
+          (!Array.isArray(t.subtopics) || new Set(t.subtopics).size !== t.subtopics.length)))
+      fail("Malformed or ambiguous General taxonomy.", 503);
+    taxonomy.types = new Set(types);
   }
   if (games.has("anime")) {
-    taxonomy.franchises = new Map(reference(root, "anime", ledgers.anime).franchises.map(f => [
+    const { franchises } = reference(root, "anime", ledgers.anime);
+    taxonomy.franchises = new Map(franchises.map(f => [
       f.franchiseId, { displayName: f.displayName, aliases: f.aliases },
     ]));
+    if (taxonomy.franchises.size !== franchises.length) fail("Ambiguous Anime franchise taxonomy.", 503);
   }
   for (const row of rows) {
     const batch = byId.get(row.batchId);
@@ -148,7 +155,7 @@ function analyse(db, repository, inspectedId, proposed, factBanks) {
       token: digest([binding, last?.sequence ?? null]) });
     const entry = selections.get(row.id);
     row.eligible = status === "approved" && !errors.length;
-    if (row.id === inspectedId) row.publicationReadiness = publicationReadiness(game, row.metadata, status, errors);
+    row.publicationReadiness = publicationReadiness(game, row.metadata, status, errors);
     row.selection = entry?.reviewSequence == null ? "none" :
       row.eligible && entry.reviewSequence === last?.sequence ? "selected" : "outdated";
     row.approvalSequence = row.eligible ? last.sequence : null;
@@ -180,7 +187,7 @@ function validateMetadata(game, meta, taxonomy, errors) {
   }
   const topic = taxonomy.topics?.get(meta.topicId);
   if (meta.topicId && !topic) errors.push("Unknown General topic.");
-  if (meta.subtopicId && !topic?.subtopics.includes(meta.subtopicId)) errors.push("Unknown subtopic for this topic.");
+  if (meta.subtopicId && !topic?.subtopics?.includes(meta.subtopicId)) errors.push("Unknown subtopic for this topic.");
   if (meta.questionType && !taxonomy.types?.has(meta.questionType)) errors.push("Unknown question type.");
   const franchise = taxonomy.franchises?.get(meta.franchiseId);
   if (meta.franchiseId && !franchise) errors.push("Unknown Anime franchise.");
@@ -200,7 +207,11 @@ function publicationReadiness(game, meta, status, errors) {
     for (const field of generalFields) requireField(field, meta[field]);
     requireField("repetitionReview.outcome", meta.repetitionReview?.outcome);
     requireField("repetitionReview.note", meta.repetitionReview?.note);
-  } else requireField("franchiseId", meta.franchiseId);
+  } else {
+    requireField("franchiseId", meta.franchiseId);
+    if (nonblank(meta.franchiseId) && !/^[a-z0-9][a-z0-9-]{0,95}$/u.test(meta.franchiseId))
+      reasons.push("Invalid native franchise ID: " + meta.franchiseId);
+  }
   if (status !== "approved") reasons.push("This revision needs a current editorial approval.");
   return { ready: reasons.length === 0, reasons };
 }

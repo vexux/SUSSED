@@ -6,7 +6,7 @@ const { DatabaseSync } = require("node:sqlite");
 const path = require("node:path");
 const { Worker } = require("node:worker_threads");
 const { fixture, pack } = require("./batchFixture.cjs");
-const { directories, ledgers } = require("../server/inventory");
+const { directories, ledgers, incoming } = require("../server/inventory");
 const { transaction, original, importFile, hash } = require("../server/batchStore");
 const { analyse } = require("../server/batchValidation");
 const { recordReview, saveDraft } = require("../server/batchWrites");
@@ -166,6 +166,7 @@ test("Anime generation refuses missing, removed and malformed franchise assignme
     recordReview(db, row, batches.find(b => b.id === row.batchId), { decision: "approved", reviewer: "Editor", reason: "Checked the row." });
   });
   f.select(r => r.draft.id === "malformed-0");
+  assert.equal(f.read(db => f.snapshot(db).rows.find(r => r.draft.id === "malformed-0").publicationReadiness.ready), false);
   assert.throws(() => f.generate(requestFor("malformed-0")), /Invalid native franchise ID/);
   assert.equal(f.count(), 0);
 });
@@ -192,6 +193,20 @@ test("generation rejects invalid destinations, mixed games, incomplete evidence 
   f.select(r => r.id === good.id);
   f.write(ledgers.general, { taxonomy: [], classificationConventions: { questionTypes: [] } });
   reject({ targets: [by("good-0")] }, /current selected approval/);
+  assert.equal(f.count(), 0);
+});
+
+test("generation cannot claim an existing manual draft or use ambiguous taxonomy definitions", t => {
+  const f = workspace(t);
+  f.add(pack("source", 1)); f.approve();
+  const targets = f.select();
+  f.write(incoming + "/manual.json", pack("manual-draft", 1));
+  assert.throws(() => f.generate(f.request(targets, "general", "manual-draft")), /Ambiguous incoming/);
+  f.write(incoming + "/other-classifications.json", {});
+  assert.throws(() => f.generate(f.request(targets, "general", "other")), /Conflicting incoming/);
+  const topic = { topicId: "space", subtopics: ["moon"] };
+  f.write(ledgers.general, { taxonomy: [topic, topic], classificationConventions: { questionTypes: ["identification"] } });
+  assert.throws(() => f.generate(f.request(targets)), /ambiguous General taxonomy/);
   assert.equal(f.count(), 0);
 });
 
@@ -272,10 +287,45 @@ test("two independent SQLite writers racing the same generation return one commi
   } finally { await Promise.all(workers.map(w => w.terminate())); }
 });
 
+test("v4 generation bytes survive v5 migration and corrupted manifests or outputs fail verification", t => {
+  const f = workspace(t);
+  f.add(pack("upgrade", 1)); f.approve();
+  const sealed = f.generate(f.request(f.select()));
+  f.tx(db => db.exec("DROP TABLE handoffs; PRAGMA user_version=4"));
+  assert.deepEqual(loadGeneration(f.root, sealed.id), sealed);
+  assert.equal(f.read(db => db.prepare("PRAGMA user_version").get().user_version), 4);
+  const { handoff } = require("../server/generationHandoff");
+  const prior = new DatabaseSync(path.join(f.root, "studio/.local/import-batches/workspace.sqlite"));
+  try {
+    prior.exec("CREATE TABLE handoffs(operatorNote TEXT)");
+    assert.throws(() => handoff(f.root, sealed.id), /already exists/);
+    assert.equal(prior.prepare("PRAGMA user_version").get().user_version, 4);
+    prior.exec("ALTER TABLE handoffs RENAME TO operatorNotes");
+  } finally { prior.close(); }
+  handoff(f.root, sealed.id);
+  assert.deepEqual(loadGeneration(f.root, sealed.id), sealed);
+  f.tx(db => {
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 5);
+    assert.deepEqual(db.prepare("PRAGMA foreign_key_check").all(), []);
+    for (const command of ["DELETE FROM handoffs", "UPDATE handoffs SET installedAt='other'", "INSERT OR REPLACE INTO handoffs SELECT * FROM handoffs"])
+      assert.throws(() => db.exec(command), /Immutable handoff/);
+    db.exec("DROP TRIGGER preserve_generation");
+  });
+  for (const field of ["manifest", "candidate", "sidecar"]) {
+    const previous = f.tx(db => {
+      const old = db.prepare("SELECT * FROM generations").get()[field];
+      db.exec("UPDATE generations SET " + field + "='{}'");
+      return old;
+    });
+    assert.throws(() => handoff(f.root, sealed.id), /integrity verification/);
+    f.tx(db => db.prepare("UPDATE generations SET " + field + "=?").run(previous));
+  }
+});
+
 test("schema v3 reads stay read-only; v4 migration rolls back without changing prior data on collision", t => {
   const f = workspace(t); const batch = f.add(pack("migrate", 1)); f.approve();
   const targets = f.select(), request = f.request(targets);
-  f.tx(db => db.exec("DROP TABLE generations; PRAGMA user_version=3; CREATE TABLE generations(operatorNote TEXT)"));
+  f.tx(db => db.exec("DROP TABLE handoffs; DROP TABLE generations; PRAGMA user_version=3; CREATE TABLE generations(operatorNote TEXT)"));
   assert.throws(() => loadGeneration(f.root, "a".repeat(64)), /Unknown generation/);
   assert.equal(f.read(db => db.prepare("PRAGMA user_version").get().user_version), 3);
   assert.throws(() => f.generate(request), /already exists/);
@@ -290,7 +340,7 @@ test("schema v3 reads stay read-only; v4 migration rolls back without changing p
   finally { fixtureDb.close(); }
   const committed = f.generate(request);
   f.read(db => {
-    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 4);
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 5);
     assert.equal(f.snapshot(db).rows[0].actionToken, targets[0].token);
     assert.deepEqual(original(db, batch.id), batch.bytes);
     assert.equal(db.prepare("SELECT id FROM generations").get().id, committed.id);

@@ -1,7 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { randomUUID } = require("node:crypto");
-const { CONTENT_ROOT, TARGETS, collectDuplicates, inspectBatch } = require("../questionBatchInspection");
+const { CONTENT_ROOT, TARGETS, collectDuplicates, inspectBatch, studioGenerationId } = require("../questionBatchInspection");
 
 function writeNewPackAtomically(destination, contents, fileSystem = fs) {
     const temporaryPath = path.join(
@@ -59,6 +59,7 @@ function importBatch({
     fileSystem = fs,
     contentDirectories = TARGETS
 }) {
+    if (studioGenerationId(inputPath)) throw new Error("Generated candidates require Studio editorial review and publication.");
     const report = inspectBatch({ target, inputPath, fileSystem, contentDirectories });
     if (!report.canImport) {
         throw new Error(formatReport(report));

@@ -4,6 +4,7 @@ const { createHash, randomUUID } = require("node:crypto");
 const { decodeUtf8 } = require("../../server/content/textIntegrity");
 const { safePath, read, incoming, ledgers } = require("./inventory");
 const { structure, validate } = require("./draftValidation");
+const { reserved, verifyDraft } = require("./generationHandoff");
 const digest = (value) => createHash("sha256").update(value).digest("hex");
 const checklist = [
   "Factual accuracy",
@@ -195,6 +196,7 @@ function load(repository, id, proposedTarget) {
     samePack,
     view: {
       ...binding,
+      generated: reserved(file),
       id,
       version,
       pack,
@@ -254,6 +256,9 @@ function operation(repository, id, action, body) {
     return loaded;
   };
   const { root, dir, stateFile, state, stateHash, samePack, view } = check();
+  if (view.generated && !["validate", "review"].includes(action))
+    reject("Generated files are immutable. Edit and approve the source questions, then generate a new pack.", 409);
+  if (view.generated && action === "review") verifyDraft(root, view);
   if (action === "validate") {
     const report = validate(
       root,

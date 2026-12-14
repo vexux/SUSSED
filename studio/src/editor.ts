@@ -16,6 +16,7 @@ type Review = {
   current: boolean;
 };
 type Draft = {
+  generated: boolean;
   filename: string;
   packId: string;
   target: Target | null;
@@ -278,7 +279,7 @@ export async function openEditor(id: string, closed: () => void) {
     for (const k of saved.target === "bruh" ? ["bruh"] : ["anime", "general"])
       target.add(new Option(k, k));
     target.value = saved.target ?? "";
-    target.disabled = saved.target === "bruh";
+    target.disabled = saved.generated || saved.target === "bruh";
     target.onchange = () => {
       const value = target.value;
       target.value = saved.target ?? "";
@@ -296,6 +297,8 @@ export async function openEditor(id: string, closed: () => void) {
       dirty,
       element("span", "Pack: " + saved.packId),
     );
+    if (saved.generated)
+      status.append(element("p", "Immutable candidate. Make changes in Batch review and generate a new pack."));
     const pane = element("div");
     pane.className = "draft-columns";
     const list = element("select");
@@ -374,7 +377,7 @@ export async function openEditor(id: string, closed: () => void) {
           key === "tags" && Array.isArray(q[key])
             ? (q[key] as string[]).join(", ")
             : String(q[key] ?? "");
-        if (key === "contentPackId") input.readOnly = true;
+        if (saved.generated || key === "contentPackId") input.readOnly = true;
         input.oninput = () => {
           if (
             !input.value &&
@@ -405,12 +408,15 @@ export async function openEditor(id: string, closed: () => void) {
         }),
       );
     pane.append(left, right);
+    if (saved.generated)
+      for (const action of pane.querySelectorAll("button")) action.remove();
     const meta = element("section");
     meta.append(element("h3", "Metadata sidecar"));
     if (saved.sideName) {
       const input = element("textarea");
       input.className = "json-editor";
       input.value = metadataText;
+      input.readOnly = saved.generated;
       if (saved.metadataIssue) {
         input.readOnly = true;
         meta.append(element("p", saved.metadataIssue));
@@ -431,7 +437,7 @@ export async function openEditor(id: string, closed: () => void) {
             : "Each classification needs contentPackId, questionId, topicId, subtopicId, questionType, underlyingClaimSummary and repetitionReview with outcome and note.",
         ),
       );
-      meta.append(
+      if (!saved.generated) meta.append(
         button("Add missing question rows", () => {
           if (saved.metadataIssue) {
             notice.textContent = saved.metadataIssue;
@@ -517,8 +523,8 @@ export async function openEditor(id: string, closed: () => void) {
         notice.textContent = String(e);
       }
     };
-    changePanel.append(button("Save candidate", () => save("candidate")));
-    if (saved.sideName && !saved.metadataIssue)
+    if (!saved.generated) changePanel.append(button("Save candidate", () => save("candidate")));
+    if (!saved.generated && saved.sideName && !saved.metadataIssue)
       changePanel.append(button("Save metadata", () => save("metadata")));
     changePanel.append(
       button("Discard edits / reload", async () => {
