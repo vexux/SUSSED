@@ -81,6 +81,140 @@ test("local model diagnostics are opt-in and independent of the question queue",
   }, ai);
 });
 
+test("offline proofreading resumes after a model failure and keeps correction decisions separate from approval", async ({ page }) => {
+  const GiB = 1024 ** 3;
+  let online = false, calls = 0;
+  const ai = createLocalAI({
+    name: "LocalFixture",
+    async discover() {
+      if (!online) throw Error("runtime down");
+      return { version: "1", models: [{ id: "proof:3b", completion: true, local: true, bytes: GiB, parameters: 3e9 }] };
+    },
+    async generate({ prompt }: { prompt: string }) {
+      calls++;
+      if (!prompt.includes("plannet")) return JSON.stringify({ issues: [
+        { field: "text", category: "none", original: "Question", replacement: "Question", explanation: "No issues." },
+      ] });
+      return JSON.stringify({ issues: [
+        { field: "text", original: "plannet", replacement: "planet", category: "spelling", explanation: "Missing t." },
+        { field: "text", original: "!!", replacement: ".", category: "punctuation", explanation: "End with one period." },
+      ] });
+    },
+  }, { memory: { totalmem: () => 16 * GiB, freemem: () => 6 * GiB } });
+  const remote: string[] = [];
+  await page.route("**/*", route => {
+    const url = new URL(route.request().url());
+    if (url.hostname === "127.0.0.1") return route.continue();
+    remote.push(url.hostname);
+    return route.abort();
+  });
+  await withStudio(page, async () => {
+    const open = async () => {
+      await page.getByRole("button", { name: /Batch review/ }).click();
+      await page.getByText("AI Quality Lab · Proofreading").click();
+    };
+    await open();
+    const data = pack("offline", 2);
+    data.questions[0].text = "The largest plannet is ____!!";
+    await page.getByLabel("Import target").selectOption("general");
+    await page.getByLabel("Choose or drop JSON files").setInputFiles({
+      name: "offline.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(data)),
+    });
+    const lab = page.locator(".proof-lab");
+    await lab.getByRole("button", { name: "Run proofreading" }).click();
+    await expect(lab.getByRole("status")).toContainText("Local AI is unavailable");
+    await page.getByRole("button", { name: /offline-1/ }).click();
+    const dialog = page.getByRole("dialog");
+    await dialog.getByLabel("Question text").fill("Edited while offline ____.");
+    await dialog.getByRole("button", { name: "Save question", exact: true }).click();
+    await expect(dialog.getByText(/revision 2 · unreviewed/)).toBeVisible();
+    await dialog.getByRole("button", { name: "Close", exact: true }).click();
+    online = true;
+    await lab.getByRole("button", { name: "Retry failed" }).click();
+    await expect(lab.getByText(/2 awaiting a decision/)).toBeVisible();
+    await expect(lab.getByText(/offline-1 .*stale/)).toBeVisible();
+    await lab.getByText(/offline-0 .*2 to review/).click();
+    const spelling = lab.locator("article").filter({ hasText: "Remove the extra “n”." });
+    await expect(lab.getByText(/Missing t\./)).toHaveCount(0);
+    await expect(spelling.locator("mark")).toHaveText(["plannet", "planet"]);
+    await spelling.getByRole("button", { name: "Accept correction" }).click();
+    await expect(lab.getByRole("status")).toContainText("Saved revision 2");
+    await lab.getByRole("button", { name: "Reject suggestion" }).click();
+    await expect(lab.getByRole("status")).toContainText("Suggestion rejected");
+    await page.reload(); await open();
+    await lab.getByText(/offline-0 .*reviewed/).click();
+    await expect(lab.getByText(/accepted · saved revision 2/)).toBeVisible();
+    await expect(lab.getByText(/rejected ·/)).toBeVisible();
+    await lab.getByRole("button", { name: "Open question review" }).click();
+    await expect(dialog.getByLabel("Question text")).toHaveValue("The largest planet is ____!!");
+    await expect(dialog.getByText(/revision 2 · unreviewed/)).toBeVisible();
+    expect(calls).toBe(1);
+    expect(remote).toEqual([]);
+  }, ai);
+});
+
+test("a cancelled Bruh run keeps clean checks private and resumes only unfinished questions", async ({ page }) => {
+  const GiB = 1024 ** 3;
+  const calls: string[] = [];
+  let interrupted = false;
+  const ai = createLocalAI({
+    name: "LocalFixture",
+    async discover() {
+      return { version: "1", models: [{ id: "fixture:2b", completion: true, local: true, bytes: GiB, parameters: 2e9 }] };
+    },
+    async generate({ prompt, signal }: { prompt: string; signal: AbortSignal }) {
+      const source = JSON.parse(prompt.split("\n").at(-1)!).prompt;
+      calls.push(source);
+      if (calls.length === 2) {
+        await new Promise<void>(resolve => signal.addEventListener("abort", () => {
+          interrupted = true;
+          resolve();
+        }, { once: true }));
+      }
+      return JSON.stringify({ issues: [source.includes("brign") ?
+        { field: "prompt", original: "brign", replacement: "bring", category: "spelling", explanation: "Transpose the final letters." } :
+        { field: "prompt", category: "none", original: "Can", replacement: "Can", explanation: "Clean quote." }] });
+    },
+  }, { memory: { totalmem: () => 16 * GiB, freemem: () => 6 * GiB } });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await withStudio(page, async () => {
+    const open = async () => {
+      await page.getByRole("button", { name: /Batch review/ }).click();
+      await page.getByText("AI Quality Lab · Proofreading").click();
+    };
+    await open();
+    const prompts = ["Can {{player1}} dance?", "Why did {{player1}} brign a spoon?", "Can {{player1}} sing?"];
+    const pack = { formatVersion: 1, packType: "production", contentPackId: "party-review",
+      questions: prompts.map((prompt, i) => ({ id: "party-review-" + i, prompt, requiredPlayers: 1,
+        category: "ordinary-life", contentPackId: "party-review" })) };
+    await page.getByLabel("Import target").selectOption("bruh");
+    await page.getByLabel("Choose or drop JSON files").setInputFiles({
+      name: "party.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(pack)),
+    });
+    const lab = page.locator(".proof-lab");
+    await lab.getByRole("button", { name: "Run proofreading" }).click();
+    await expect.poll(() => calls.length, { timeout: 25000 }).toBe(2);
+    await expect(lab.getByRole("progressbar")).toHaveJSProperty("value", 1);
+    await lab.getByRole("button", { name: "Cancel run" }).click();
+    await expect.poll(() => interrupted).toBe(true);
+    await expect(lab.getByRole("status")).toContainText("Run cancelled");
+    await page.reload(); await open();
+    await lab.getByRole("button", { name: "Resume remaining" }).click();
+    await lab.getByRole("button", { name: "Retry failed" }).click();
+    await expect(lab.getByText("2 no issues", { exact: true })).toBeVisible({ timeout: 20000 });
+    await expect(lab.getByText("1 awaiting a decision", { exact: false })).toBeVisible();
+    await lab.getByRole("checkbox").check();
+    await expect(lab.locator(".proof-list details")).toHaveCount(1);
+    await lab.getByText(/party-review-1 .*1 to review/).click();
+    await expect(lab.locator("mark")).toHaveText(["brign", "bring"]);
+    await expect(lab.getByText(/Clean quote/)).toHaveCount(0);
+    expect(await lab.evaluate(node => node.scrollWidth <= node.clientWidth + 1)).toBe(true);
+    await lab.getByRole("button", { name: "Accept correction" }).click();
+    await expect(lab.getByText("No questions match this filter.")).toBeVisible();
+    expect(calls).toEqual([prompts[0], prompts[1], prompts[2], prompts[1]]);
+  }, ai);
+});
+
 test("an editor uploads a batch, independently approves a row and restores its review", async ({ page }) => {
   await withStudio(page, async () => {
     const navigate = () => page.getByRole("button", { name: /Batch review/ }).click();

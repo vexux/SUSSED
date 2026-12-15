@@ -25,4 +25,5 @@ function fixture() {
   write(ledgers.anime, { franchises: [] });
   return { root, write, close: () => fs.rmSync(root, { recursive: true, force: true }) };
 }
-module.exports = { fixture, pack };
+const removeProofreading = "DROP TABLE proofSuggestions; DROP TABLE proofItems; DROP TABLE proofRuns; ";
+module.exports = { fixture, pack, removeProofreading };

@@ -67,10 +67,10 @@ function createOllama(request = http.request) {
     return { version, models };
   }
 
-  async function generate({ model, prompt, schema, signal }) {
+  async function generate({ model, prompt, schema, signal, outputTokens = 128 }) {
     const result = await api("generate", {
       model, prompt, format: schema, stream: false, think: false, keep_alive: 0,
-      options: { temperature: 0, num_ctx: 2048, num_predict: 128 },
+      options: { temperature: 0, num_ctx: 2048, num_predict: Math.min(384, outputTokens) },
     }, signal);
     if (remote(result) || result.model !== model || result.done !== true ||
         result.done_reason !== "stop" || typeof result.response !== "string")

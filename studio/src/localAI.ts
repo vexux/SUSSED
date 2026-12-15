@@ -8,7 +8,7 @@ type Runtime = {
 type Diagnostic = { model: string; verified: true; elapsedMs: number };
 const size = (bytes: number) => (bytes / 1024 ** 3).toFixed(2) + " GiB";
 
-export function localAIPanel() {
+export function localAIPanel(changed: (choice: string | null, title: string) => void) {
   const panel = el("details"), state = el("p"), details = el("p"), actions = el("div");
   const model = select([], "Automatic");
   const check = button("Check local models", () => void run(false));
@@ -21,6 +21,7 @@ export function localAIPanel() {
     test.disabled = model.disabled = !ready || !!pending;
     check.disabled = !!pending;
     cancel.hidden = !pending;
+    changed(model.value || null, model.selectedOptions[0]?.text ?? "Automatic");
   }
 
   function show(data: Runtime) {
@@ -69,12 +70,12 @@ export function localAIPanel() {
   panel.className = "bulk-panel";
   actions.className = "editor-actions";
   state.setAttribute("role", "status");
-  model.onchange = () => { state.textContent = "Ready to test."; };
+  model.onchange = () => { state.textContent = "Ready to test."; controls(); };
   panel.ontoggle = () => { if (!panel.open) pending?.abort(); };
   actions.append(check, test, cancel);
   panel.append(el("summary", "Local AI · Runtime check"),
     el("p", "This optional test uses a built-in sample. Your questions stay untouched. Studio never downloads models."),
     details, label("Local model", model), actions, state);
   controls();
-  return panel;
+  return { panel, choose() { panel.open = true; (model.disabled ? check : model).focus(); } };
 }

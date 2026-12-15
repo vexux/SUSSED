@@ -2,7 +2,7 @@ import { base, el, label, select, button, request, change } from "./batchControl
 import { reviewEvidence, type MatchGroup, type Review } from "./reviewEvidence";
 import { bulkActions } from "./bulkActions";
 import { generationPanel } from "./generations";
-import { localAIPanel } from "./localAI";
+import { qualityLab } from "./qualityLab";
 import { questionEditor, type PublicationReadiness } from "./questionEditor";
 const games = ["unassigned", "general", "anime", "bruh"];
 const states = ["unreviewed", "approved", "needs-changes", "deferred", "rejected", "stale-approval"];
@@ -71,6 +71,7 @@ export function batchWorkspace(root: HTMLElement, refreshInventory: () => void) 
     return query;
   }
   const operations = bulkActions(chosen, refresh);
+  const lab = qualityLab(refresh, (id, batchId) => void inspect({ id, batchId }));
   let lastCount = 0;
   function showSelection() {
     if (!lastCount && chosen.size) operations.open = true;
@@ -118,6 +119,7 @@ export function batchWorkspace(root: HTMLElement, refreshInventory: () => void) 
       batch.value = selected;
       context.replaceChildren();
       const active = batches.find(b => b.id === selected);
+      lab.update(batches, selected);
       if (active) showBatch(active);
       if (!r.rows.length && page > 1) { page--; return void refresh(); }
       message.textContent = r.total ? r.total + (r.total === 1 ? " matching question" : " matching questions") : "No questions match this view.";
@@ -141,7 +143,7 @@ export function batchWorkspace(root: HTMLElement, refreshInventory: () => void) 
       pager.replaceChildren(prev, el("span", "Page " + page + " of " + Math.max(1, Math.ceil(r.total / 25))), next);
     } catch (e) { if (seq === generation) message.textContent = String(e); }
   }
-  async function inspect(item: Item) {
+  async function inspect(item: Pick<Item, "id" | "batchId">) {
     const dialog = el("dialog"), content = el("section"), feedback = el("p");
     dialog.className = "batch-detail"; dialog.setAttribute("aria-label", "Question review");
     feedback.setAttribute("role", "status");
@@ -208,6 +210,6 @@ export function batchWorkspace(root: HTMLElement, refreshInventory: () => void) 
   }
   queue.append(el("h2", "Question queue"), approvedInfo, controls, context, chosenTools, operations,
     generationPanel(chosen, refreshInventory), message, items, pager);
-  root.append(upload, localAIPanel(), queue); void refresh();
+  root.append(upload, lab.panel, lab.runtime, queue); void refresh();
   return refresh;
 }

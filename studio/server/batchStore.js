@@ -83,8 +83,8 @@ function transaction(repository, write, operation, onMissing) {
         fail("Batch workspace does not exist.", 404);
       }
       schema.forEach(statement => db.exec(statement));
-    } else if (![1, 2, 3, 4, 5].includes(version)) fail("Unsupported Studio batch workspace version.", 409);
-    if (version < 5 && db.prepare("PRAGMA foreign_key_check").get())
+    } else if (![1, 2, 3, 4, 5, 6].includes(version)) fail("Unsupported Studio batch workspace version.", 409);
+    if (version < 6 && db.prepare("PRAGMA foreign_key_check").get())
       fail("Workspace contains orphan records. Inspect before migrating.", 409);
     if (write && version < 2) {
       db.exec("ALTER TABLE reviews ADD COLUMN duplicateAcknowledgement TEXT; PRAGMA user_version=2");
@@ -129,6 +129,34 @@ function transaction(repository, write, operation, onMissing) {
           WHEN EXISTS (SELECT 1 FROM handoffs WHERE generationId=NEW.generationId)
           BEGIN SELECT RAISE(ABORT,'Immutable handoff'); END;
         PRAGMA user_version=5;
+      `);
+    }
+    if (write && version < 6) {
+      db.exec(`
+        CREATE TABLE proofRuns (
+          id TEXT PRIMARY KEY NOT NULL, batchId TEXT NOT NULL REFERENCES batches(id),
+          game TEXT NOT NULL, provider TEXT NOT NULL, requestedModel TEXT, model TEXT,
+          createdAt TEXT NOT NULL
+        );
+        CREATE INDEX batch_proof_runs ON proofRuns(batchId,createdAt);
+        CREATE TABLE proofItems (
+          runId TEXT NOT NULL REFERENCES proofRuns(id), rowId TEXT NOT NULL REFERENCES rows(id),
+          revision INTEGER NOT NULL, token TEXT NOT NULL, questionId TEXT,
+          state TEXT NOT NULL CHECK(state IN ('pending','checked','failed','skipped','stale')),
+          attempts INTEGER NOT NULL DEFAULT 0, message TEXT, updatedAt TEXT NOT NULL,
+          PRIMARY KEY(runId,rowId)
+        ) WITHOUT ROWID;
+        CREATE TABLE proofSuggestions (
+          id TEXT PRIMARY KEY NOT NULL, runId TEXT NOT NULL, rowId TEXT NOT NULL,
+          revision INTEGER NOT NULL, token TEXT NOT NULL, issue TEXT NOT NULL,
+          beforeText TEXT NOT NULL, afterText TEXT NOT NULL, createdAt TEXT NOT NULL,
+          parentId TEXT UNIQUE REFERENCES proofSuggestions(id),
+          decision TEXT CHECK(decision IN ('accepted','rejected','superseded')),
+          decidedAt TEXT, resultRevision INTEGER, priorSnapshot TEXT,
+          FOREIGN KEY(runId,rowId) REFERENCES proofItems(runId,rowId),
+          UNIQUE(runId,rowId,revision,issue)
+        );
+        PRAGMA user_version=6;
       `);
     }
     const value = operation(db);

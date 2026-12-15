@@ -5,6 +5,8 @@ const { queue, queryKeys } = require("./batchQueue");
 const { bulkOperation } = require("./batchBulk");
 const { generateCandidate, inspectSelection, listGenerations, loadGeneration } = require("./candidateGeneration");
 const { handoff } = require("./generationHandoff");
+const proof = require("./ai/proofRuns");
+const { localAI } = require("./ai/api");
 
 function describe({ id, requestId, createdAt, manifest }) {
   return { id, requestId, createdAt, manifest };
@@ -65,7 +67,7 @@ async function bytes(req, limit) {
   return Buffer.concat(chunks);
 }
 
-async function batchApi(repository, req, res, reply) {
+async function batchApi(repository, req, res, reply, ai = localAI) {
   try {
     const [pathname, search = ""] = req.url.split("?");
     const query = new URLSearchParams(search);
@@ -75,14 +77,20 @@ async function batchApi(repository, req, res, reply) {
     const bulk = pathname === base + "/bulk";
     const generations = pathname === base + "/generations";
     const inspect = pathname === base + "/generations/inspect";
+    const proofreading = /^\/api\/import-batches\/proofreading(?:\/(step|decision))?$/.exec(pathname);
     const generation = /^\/api\/import-batches\/generations\/([a-f0-9]{64})(\/handoff)?$/.exec(pathname);
     const isOriginal = parts.length === 2 && uuid.test(parts[0]) && parts[1] === "original";
     const context = parts.length === 2 && uuid.test(parts[0]) && parts[1] === "context";
     const row = parts[0] === "rows" && uuid.test(parts[1]) &&
       (parts.length === 2 || (parts.length === 3 && ["edit", "review", "check", "save"].includes(parts[2])));
-    if (!bulk && !matches && !list && !isOriginal && !context && !row && !generations && !inspect && !generation)
+    if (!bulk && !matches && !list && !isOriginal && !context && !row && !generations && !inspect && !generation && !proofreading)
       fail("Unknown batch resource.", 404);
     if (req.method === "GET") {
+      if (proofreading && !proofreading[1]) {
+        queryKeys(query, ["batch", "run"]);
+        return reply(200, transaction(repository, false, db =>
+          proof.report(db, repository, query.get("batch"), query.get("run"))));
+      }
       if (!list && !matches) queryKeys(query, []);
       if (generations) return reply(200, listGenerations(repository));
       if (generation && !generation[2]) return reply(200, describe(loadGeneration(repository, generation[1])));
@@ -116,6 +124,18 @@ async function batchApi(repository, req, res, reply) {
       return reply(result.repeated ? 200 : 201, result);
     }
     queryKeys(query, []);
+    if (proofreading) {
+      const body = JSON.parse((await bytes(req, 1024)).toString("utf8"));
+      if (proofreading[1] === "step") {
+        const caller = new AbortController();
+        res.once("close", () => caller.abort());
+        const result = await proof.step(repository, body, ai, caller.signal);
+        if (!res.destroyed) reply(200, result);
+        return;
+      }
+      return reply(200, transaction(repository, true, db => proofreading[1] === "decision"
+        ? proof.decide(db, repository, body) : proof.start(db, repository, body, ai)));
+    }
     const body = JSON.parse((await bytes(req, bulk || generations || inspect ? 8 * 1024 * 1024 : 256 * 1024)).toString("utf8"));
     if (inspect) return reply(200, inspectSelection(repository, body));
     if (generations) return reply(200, describe(generateCandidate(repository, body)));

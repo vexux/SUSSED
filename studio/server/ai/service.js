@@ -87,7 +87,7 @@ function createLocalAI(provider, { discoveryMs = 15000, inferenceMs = 150000, me
     return { provider: provider.name, busy, ...inventory(result, memory.totalmem()) };
   }
 
-  async function infer(task, override = null, caller) {
+  async function infer(task, override = null, caller, onSelected) {
     if (override !== null && !validName(override)) throw new AIError("invalid");
     if (busy) throw new AIError("busy");
     busy = true;
@@ -98,8 +98,9 @@ function createLocalAI(provider, { discoveryMs = 15000, inferenceMs = 150000, me
       if (!model) throw new AIError(override ? "missing" : "empty");
       if (model.reason) throw new AIError("unsuitable");
       if (memory.freemem() < 2 * GiB) throw new AIError("memory");
+      onSelected?.(model.id);
       const output = await bounded(inferenceMs, caller, signal => provider.generate({
-        model: model.id, prompt: task.prompt, schema: task.schema, signal,
+        model: model.id, prompt: task.prompt, schema: task.schema, signal, outputTokens: task.outputTokens,
       }));
       if (typeof output !== "string" || Buffer.byteLength(output) > 16384) throw new AIError("output");
       let value;
@@ -116,7 +117,7 @@ function createLocalAI(provider, { discoveryMs = 15000, inferenceMs = 150000, me
     const result = await infer(diagnostic, model, caller);
     return { model: result.model, elapsedMs: Date.now() - start, verified: true };
   }
-  return { status, infer, test };
+  return { provider: provider.name, status, infer, test };
 }
 
 module.exports = { createLocalAI, AIError, validName };

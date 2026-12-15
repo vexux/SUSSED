@@ -46,4 +46,4 @@ async function aiApi(req, res, reply, ai = localAI) {
   }
 }
 
-module.exports = { aiApi };
+module.exports = { aiApi, localAI };

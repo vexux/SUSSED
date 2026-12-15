@@ -519,3 +519,21 @@ summary {
 .candidates .batch-filters { align-items: center; }
 .batch-detail textarea:focus-visible, .workspace-row input:focus-visible { outline: 3px solid #be7525; }
 @media(max-width: 700px) { .editor-fields { grid-template-columns: 1fr; } }
+
+.proof-lab { min-width: 0; overflow-wrap: anywhere; }
+.proof-lab summary { font-weight: 650; padding: .65rem 0; }
+.proof-lab button { min-height: 44px; }
+.proof-lab .editor-actions { margin-block: .6rem; }
+.proof-lab progress { width: 100%; accent-color: #205e48; }
+.proof-lab [role=status] { font-weight: 600; }
+#batch-workspace .proof-filter:not([hidden]) { display: flex; align-items: center; gap: .55rem; cursor: pointer; }
+.proof-filter input { width: 1.15rem; height: 1.15rem; accent-color: #205e48; }
+.proof-stats { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+.proof-stats strong { color: #195441; font-size: 1.15rem; }
+.proof-list { max-height: 38rem; overflow-y: auto; }
+.proof-list details { border-top: 1px solid #c4d6ca; padding: .2rem .5rem; margin: 0; }
+.proof-list article { margin-bottom: .8rem; padding: 1rem; background: white; border: 1px solid #c4d6ca; border-radius: 8px; }
+.proof-compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; margin-top: .65rem; }
+.proof-compare p { white-space: pre-wrap; margin: .25rem 0; }
+.proof-compare mark { color: #502009; background: #ffdfce; }
+.proof-compare div + div mark { color: #133c2d; background: #c2ecb1; }

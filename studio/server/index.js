@@ -108,7 +108,7 @@ function createServer(repository = root, { ai } = {}) {
     if (req.url.startsWith("/api/ai/"))
       return require("./ai/api").aiApi(req, res, reply, ai);
     if (/^\/api\/import-batches(?:[/?]|$)/.test(req.url))
-      return require("./batchApi").batchApi(repository, req, res, reply);
+      return require("./batchApi").batchApi(repository, req, res, reply, ai);
     const draft =
       /^\/api\/drafts\/([a-f0-9]{64})(?:\/(target|candidate|metadata|validate|review|publication-preview|publish))?$/.exec(
         req.url,

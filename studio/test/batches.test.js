@@ -5,7 +5,7 @@ const http = require("node:http");
 const path = require("node:path");
 const { spawnSync } = require("node:child_process");
 const { DatabaseSync } = require("node:sqlite");
-const { fixture, pack } = require("./batchFixture.cjs");
+const { fixture, pack, removeProofreading } = require("./batchFixture.cjs");
 const { createServer } = require("../server/index");
 const { transaction, importFile, original, MAX_BYTES } = require("../server/batchStore");
 const { ledgers, directories, incoming } = require("../server/inventory");
@@ -544,7 +544,7 @@ test("v1 migration preserves the original and review history, and flags legacy a
   const oldClean = (await f.detail(clean.id)).history[0];
   const db = new DatabaseSync(path.join(f.root, "studio/.local/import-batches/workspace.sqlite"));
   try {
-    db.exec("DROP TABLE handoffs; DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
+    db.exec(removeProofreading + "DROP TABLE handoffs; DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; ALTER TABLE reviews DROP COLUMN duplicateAcknowledgement; PRAGMA user_version=1");
     db.prepare("INSERT INTO reviews(rowId,revision,binding,decision,reviewer,reason,at,snapshot) VALUES(?,?,?,?,?,?,?,?)")
       .run(matched.id, matched.revision, matched.binding, "approved", "Legacy editor", "Prior decision", "2026-01-01", '{"legacy":true}');
   } finally { db.close(); }
@@ -573,7 +573,7 @@ test("v2 upgrade preserves review tokens and bytes, and a failed v3 migration ro
   const file = path.join(f.root, "studio/.local/import-batches/workspace.sqlite");
   const previous = new DatabaseSync(file);
   try {
-    previous.exec("DROP TABLE handoffs; DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; PRAGMA user_version=2");
+    previous.exec(removeProofreading + "DROP TABLE handoffs; DROP TABLE generations; DROP TABLE approvedSelection; ALTER TABLE rows DROP COLUMN modifiedAt; PRAGMA user_version=2");
     previous.exec("CREATE TABLE approvedSelection(operatorNote TEXT); INSERT INTO approvedSelection VALUES('keep me')");
   } finally { previous.close(); }
   assert.throws(() => transaction(f.root, true, () => {}), /already exists/);
@@ -598,7 +598,7 @@ test("schema initialization, repeated opens, foreign keys and unsupported versio
   assert.throws(() => transaction(f.root, false, () => {}), /does not exist/);
   assert.equal(fs.existsSync(path.join(f.root, "studio/.local")), false);
   for (const write of [true, true, false]) transaction(f.root, write, db => {
-    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 5);
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 6);
     assert.equal(db.prepare("PRAGMA foreign_keys").get().foreign_keys, 1);
     if (!write) {
       assert.throws(() => db.exec("INSERT INTO originals VALUES('absent',X'00')"), /readonly/);

@@ -5,7 +5,7 @@ const { once } = require("node:events");
 const { DatabaseSync } = require("node:sqlite");
 const path = require("node:path");
 const { Worker } = require("node:worker_threads");
-const { fixture, pack } = require("./batchFixture.cjs");
+const { fixture, pack, removeProofreading } = require("./batchFixture.cjs");
 const { directories, ledgers, incoming } = require("../server/inventory");
 const { transaction, original, importFile, hash } = require("../server/batchStore");
 const { analyse } = require("../server/batchValidation");
@@ -291,7 +291,7 @@ test("v4 generation bytes survive v5 migration and corrupted manifests or output
   const f = workspace(t);
   f.add(pack("upgrade", 1)); f.approve();
   const sealed = f.generate(f.request(f.select()));
-  f.tx(db => db.exec("DROP TABLE handoffs; PRAGMA user_version=4"));
+  f.tx(db => db.exec(removeProofreading + "DROP TABLE handoffs; PRAGMA user_version=4"));
   assert.deepEqual(loadGeneration(f.root, sealed.id), sealed);
   assert.equal(f.read(db => db.prepare("PRAGMA user_version").get().user_version), 4);
   const { handoff } = require("../server/generationHandoff");
@@ -305,7 +305,7 @@ test("v4 generation bytes survive v5 migration and corrupted manifests or output
   handoff(f.root, sealed.id);
   assert.deepEqual(loadGeneration(f.root, sealed.id), sealed);
   f.tx(db => {
-    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 5);
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 6);
     assert.deepEqual(db.prepare("PRAGMA foreign_key_check").all(), []);
     for (const command of ["DELETE FROM handoffs", "UPDATE handoffs SET installedAt='other'", "INSERT OR REPLACE INTO handoffs SELECT * FROM handoffs"])
       assert.throws(() => db.exec(command), /Immutable handoff/);
@@ -325,7 +325,7 @@ test("v4 generation bytes survive v5 migration and corrupted manifests or output
 test("schema v3 reads stay read-only; v4 migration rolls back without changing prior data on collision", t => {
   const f = workspace(t); const batch = f.add(pack("migrate", 1)); f.approve();
   const targets = f.select(), request = f.request(targets);
-  f.tx(db => db.exec("DROP TABLE handoffs; DROP TABLE generations; PRAGMA user_version=3; CREATE TABLE generations(operatorNote TEXT)"));
+  f.tx(db => db.exec(removeProofreading + "DROP TABLE handoffs; DROP TABLE generations; PRAGMA user_version=3; CREATE TABLE generations(operatorNote TEXT)"));
   assert.throws(() => loadGeneration(f.root, "a".repeat(64)), /Unknown generation/);
   assert.equal(f.read(db => db.prepare("PRAGMA user_version").get().user_version), 3);
   assert.throws(() => f.generate(request), /already exists/);
@@ -340,7 +340,7 @@ test("schema v3 reads stay read-only; v4 migration rolls back without changing p
   finally { fixtureDb.close(); }
   const committed = f.generate(request);
   f.read(db => {
-    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 5);
+    assert.equal(db.prepare("PRAGMA user_version").get().user_version, 6);
     assert.equal(f.snapshot(db).rows[0].actionToken, targets[0].token);
     assert.deepEqual(original(db, batch.id), batch.bytes);
     assert.equal(db.prepare("SELECT id FROM generations").get().id, committed.id);
