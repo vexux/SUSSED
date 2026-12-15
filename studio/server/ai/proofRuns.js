@@ -52,6 +52,27 @@ function report(db, root, batchId, runId) {
   if (!run && runId !== null) fail("Unknown proofreading run.", 404);
   if (!run) return { runs };
   const rows = new Map(analyse(db, root).rows.map(r => [r.id, r]));
+  return { runs, run, ...results(db, run, rows) };
+}
+
+// The dashboard and run detail must agree on stale evidence and superseded decisions.
+function recent(db, snapshot) {
+  if (db.prepare("PRAGMA user_version").get().user_version < 6) return [];
+  const rows = new Map(snapshot.rows.map(r => [r.id, r]));
+  const runs = db.prepare("SELECT id,batchId,createdAt,model FROM proofRuns ORDER BY createdAt DESC,rowid DESC LIMIT 3").all();
+  return runs.map(run => {
+    const { items } = results(db, run, rows);
+    const counts = { checked: 0, pending: 0, stale: 0, skipped: 0, failed: 0, awaiting: 0 };
+    for (const item of items) {
+      counts[item.state]++;
+      if (item.state === "checked" && item.suggestions.some(s => s.stale)) counts.stale++;
+      counts.awaiting += item.suggestions.filter(s => !s.decision && !s.stale).length;
+    }
+    return { ...run, ...counts };
+  });
+}
+
+function results(db, run, rows) {
   const items = db.prepare(`SELECT p.*,r.sourceIndex FROM proofItems p JOIN rows r ON r.id=p.rowId
     WHERE runId=? ORDER BY r.sourceIndex`).all(run.id);
   const byId = new Map(items.map(item => [item.rowId, item]));
@@ -80,7 +101,7 @@ function report(db, root, batchId, runId) {
       item.message = stale;
     }
   }
-  return { runs, run, items, counts };
+  return { items, counts };
 }
 
 function insertSuggestion(db, runId, row, issue, edit, parentId = null) {
@@ -199,4 +220,4 @@ function decide(db, root, body) {
   return { decision, revision };
 }
 
-module.exports = { start, report, step, decide };
+module.exports = { start, report, recent, step, decide };

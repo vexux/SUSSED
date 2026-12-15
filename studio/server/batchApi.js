@@ -20,7 +20,10 @@ function rowOperation(db, repository, id, action, body) {
   if (!row) fail("Unknown question.", 404);
   if (!action) {
     const history = db.prepare("SELECT * FROM reviews WHERE rowId=? ORDER BY sequence").all(id);
-    return { ...row, history: history.map(entry => ({ ...entry, duplicateAcknowledgement: entry.duplicateAcknowledgement ?? null,
+    const parent = batches.find(b => b.id === row.batchId);
+    const related = new Set(row.duplicates.flatMap(group => group.matches.map(m => m.batchId)));
+    const sources = Object.fromEntries(batches.filter(b => related.has(b.id)).map(b => [b.id,b.filename]));
+    return { ...row, parent: { filename: parent.filename, note: parent.note }, sources, history: history.map(entry => ({ ...entry, duplicateAcknowledgement: entry.duplicateAcknowledgement ?? null,
       snapshot: JSON.parse(entry.snapshot) })) };
   }
   const editing = ["edit", "check", "save"].includes(action);
@@ -101,7 +104,12 @@ async function batchApi(repository, req, res, reply, ai = localAI) {
         return res.end(buffer);
       }
       if (list || matches) return reply(200, transaction(repository, false,
-        db => queue(analyse(db, repository), query, matches), () => queue({ batches: [], rows: [] }, query, matches)));
+        db => {
+          const snapshot = analyse(db, repository);
+          const page = queue(snapshot, query, matches);
+          if (page.totals) page.runs = proof.recent(db, snapshot);
+          return page;
+        }, () => queue({ batches: [], rows: [] }, query, matches)));
       if (row && !parts[2]) return reply(200, transaction(repository, false, db => rowOperation(db, repository, parts[1])));
       fail("POST required.", 405);
     }

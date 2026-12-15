@@ -77,5 +77,5 @@ export function localAIPanel(changed: (choice: string | null, title: string) => 
     el("p", "This optional test uses a built-in sample. Your questions stay untouched. Studio never downloads models."),
     details, label("Local model", model), actions, state);
   controls();
-  return { panel, choose() { panel.open = true; (model.disabled ? check : model).focus(); } };
+  return { panel, dispose(){pending?.abort()}, choose() { panel.open = true; (model.disabled ? check : model).focus(); } };
 }

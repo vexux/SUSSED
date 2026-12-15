@@ -1,0 +1,63 @@
+export type Batch = {
+  id: string;
+  filename: string;
+  total: number;
+  progress: Record<string, number>;
+  revision: number;
+  nativeGame: string;
+  target: string;
+  note: string;
+  issue: string | null;
+  sha256: string;
+  importedAt: string;
+  packId: string | null;
+  method: string;
+  processingStatus: string;
+  importStatus: string;
+};
+export type Row = {
+  id: string;
+  questionId: string;
+  batchId: string;
+  sourceIndex: number;
+  revision: number;
+  game: string;
+  text: string;
+  status: string;
+  token: string;
+  invalid: boolean;
+  duplicates: boolean;
+  warning: boolean;
+  selection: string;
+  eligible: boolean;
+  publicationReadiness: { ready: boolean; reasons: string[] };
+  category: string | null;
+};
+export type Queue = {
+  matchHash: string;
+  batches: Batch[];
+  rows: Row[];
+  total: number;
+  selectedCount: number;
+  outdatedCount: number;
+  missing: boolean;
+  categories: string[];
+};
+export type Overview = Queue & {
+  totals: Record<string, number>;
+  runs?: {
+    id: string;
+    batchId: string;
+    createdAt: string;
+    model: string | null;
+    checked: number;
+    failed: number;
+    pending: number;
+    awaiting: number;
+    stale: number;
+    skipped: number;
+  }[];
+};
+export type Target = Pick<Row, "batchId" | "game" | "questionId" | "sourceIndex" | "revision">;
+export type Checked = Map<string, Target & { token: string; filename: string }>;
+export type Saved = { id: string; packId: string; createdAt: string };

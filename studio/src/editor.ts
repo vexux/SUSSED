@@ -71,9 +71,11 @@ async function request<T>(id: string, action = "", body?: unknown): Promise<T> {
   return result;
 }
 
-export async function openEditor(id: string, closed: () => void) {
+export async function openEditor(id: string, closed: () => void, signal?: AbortSignal) {
   let saved = await request<Draft>(id);
+  if (signal?.aborted) return;
   const dialog = element("dialog");
+  dialog.setAttribute("aria-label", "Candidate editorial review");
   dialog.className = "draft-workspace";
   document.body.append(dialog);
   let pack = structuredClone(saved.pack),
@@ -273,7 +275,7 @@ export async function openEditor(id: string, closed: () => void) {
     controls.className = "draft-controls";
     const top = element("div");
     top.className = "heading";
-    top.append(element("h2", saved.filename), button("Close workspace", leave));
+    top.append(element("h2", saved.generated ? saved.packId + " · Immutable candidate" : saved.filename), button("Close workspace", leave));
     const target = element("select");
     target.add(new Option("Choose target", ""));
     for (const k of saved.target === "bruh" ? ["bruh"] : ["anime", "general"])

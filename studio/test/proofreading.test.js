@@ -117,6 +117,10 @@ test("individual decisions preserve upload, previous revision and review, invali
   assert.equal((await f.advance(item)).attempts, 1);
   f.tx(db => {
     const { run, items, counts } = f.view(db);
+    const latest = require("../server/ai/proofRuns").recent(db,analyse(db,f.root))[0];
+    assert.equal(latest.awaiting,3);
+    assert.equal(latest.checked,1);
+    assert.equal("items" in latest,false);
     assert.equal(run.model, "test:3b");
     assert.equal(counts.spelling, 2);
     const [a,b,c] = [typo, answer, punctuation].map(issue =>
@@ -166,6 +170,9 @@ test("manual edits during and after inference invalidate results without blockin
     edit(db);
     const suggestion = f.view(db).items[0].suggestions[0];
     assert.equal(suggestion.stale, true);
+    const latest = require("../server/ai/proofRuns").recent(db, analyse(db, f.root))[0];
+    assert.equal(latest.stale, 1);
+    assert.equal(latest.awaiting, 0);
     assert.throws(() => decide(db, f.root, { id: suggestion.id, decision: "accepted" }), /changed/);
     assert.equal(f.row(db).revision, 3);
   });

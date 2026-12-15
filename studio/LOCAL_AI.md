@@ -2,8 +2,8 @@
 
 ## Proofread a batch
 
-1. Open **Batch review**. Import a native General, Anime or Bruh WTF pack and assign its game. Save any edits before running a check.
-2. Expand **AI Quality Lab · Proofreading** and choose the batch. **Run proofreading** checks every saved question in that batch, regardless of the queue filters. **Choose model** opens the optional runtime check below.
+1. Open **Review → Import batch**. Import a native General, Anime or Bruh WTF pack and assign its game. Save any edits before running a check.
+2. Open **AI Quality Lab** and choose the batch, or use **Proofread batch** from a batch in Review. Opening the Lab or Overview does not start inference. **Run proofreading** checks every saved question in that batch, regardless of the queue filters. **Choose model** opens the optional runtime check below.
 3. Open a question in the report to compare the original and proposed text. Check the highlighted change, names, answer meaning and model explanation yourself. Models can miss errors or give inaccurate explanations. Studio does no factual verification and displays no uncalibrated confidence scores.
 4. **Accept correction** saves one new revision. Any previous approval and approved selection become outdated. **Reject suggestion** only records your decision. Use **Open question review** for manual editing, editorial approval and reselection.
 
@@ -13,7 +13,7 @@ Only the question text and completion or the party prompt go to the local model.
 
 ## Local runtime check
 
-Start Ollama on this machine, then open **Batch review → Local AI · Runtime check** in Studio.
+Start Ollama on this machine, then open **AI Quality Lab → Local AI · Runtime check** in Studio.
 Click **Check local models** to see installed models. Leave **Automatic** selected or choose an eligible model for this view, then click **Test inference**.
 The test asks for the first and last words of a fixed three-word list as JSON. It uses no uploads, drafts or question text. A pass confirms this one structured response. It does not measure proofreading quality.
 

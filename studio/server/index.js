@@ -39,6 +39,7 @@ function questions(game, query) {
     "category",
     "difficulty",
     "franchise",
+    "sort",
   ];
   for (const [key, value] of query) {
     if (
@@ -64,6 +65,8 @@ function questions(game, query) {
     if (query.has(key) && !choices.includes(query.get(key)))
       throw new Error("Unknown " + key);
   }
+  const sort = query.get("sort") ?? "source";
+  if (!["source", "id", "pack"].includes(sort)) throw Error("Invalid sort");
   const search = (query.get("search") ?? "").trim().toLowerCase();
   const rows = game.rows.filter(
     ({ pack, record, franchise }) =>
@@ -72,15 +75,21 @@ function questions(game, query) {
       ["category", "difficulty"].every(
         (k) => !query.has(k) || query.get(k) === (record?.[k] ?? "Unspecified"),
       ) &&
-      [record?.text, record?.prompt, record?.id].some((value) =>
+      [record?.text, record?.prompt, record?.id, pack].some((value) =>
         String(value ?? "")
           .toLowerCase()
           .includes(search),
       ),
   );
+  // Stable sort retains the scan order for ties (filename and native index).
+  const collator = new Intl.Collator("en", { numeric: true });
+  if (sort === "id") rows.sort((a,b) => collator.compare(String(a.record?.id ?? ""), String(b.record?.id ?? "")));
+  if (sort === "pack") rows.sort((a,b) => collator.compare(a.pack, b.pack));
   return {
     total: rows.length,
-    rows: rows.slice((page - 1) * 25, page * 25),
+    rows: rows.slice((page - 1) * 25, page * 25).map(row => ({
+      ...row, identity: digest(JSON.stringify([game.id, game.rows.indexOf(row), row])),
+    })),
     page,
   };
 }

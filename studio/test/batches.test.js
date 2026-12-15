@@ -805,3 +805,36 @@ test("batch endpoints enforce local origin, containment, size, exact contracts a
   assert.deepEqual(before, protectedPaths.map(p => fs.readFileSync(path.join(f.root, p))));
   assert.equal(Object.keys(require.cache).some(p => /(?:publicationBridge|publicationTransaction|promotionGit|contentPublication)\.js$/u.test(p)), false);
 });
+
+test("queue facets, status counts and named targets agree before pagination", async t => {
+  const f = await api(t);
+  const data = pack("facets", 64);
+  for (const [i,q] of data.questions.entries()) if (i % 2) q.category = "space";
+  await f.send("science.json", JSON.stringify(data));
+  const query = "?game=general&category=space&pack=facets&sort=id&readiness=blocked";
+  const first = await f.request(query), last = await f.request(query + "&page=2");
+  assert.equal(first.total,32);
+  assert.equal(last.rows.length,7);
+  assert.deepEqual(first.categories,["space"]);
+  const rows = first.rows.concat(last.rows);
+  const {targets,labels,matchHash} = await f.request("/targets"+query);
+  assert.equal(first.matchHash, matchHash);
+  assert.equal(last.matchHash, matchHash);
+  assert.deepEqual(targets,rows.map(({id, token})=>({id,token})));
+  assert.deepEqual(labels.map(l=>l.questionId), rows.map(r=>r.questionId));
+  assert.equal((await f.request("?missingCategory=yes")).total,32);
+  assert.equal((await f.request("?readiness=ready")).total,0);
+  const summary = await f.request("?summary=overview");
+  assert.deepEqual(summary.runs,[]);
+  assert.equal(summary.totals.invalid,0);
+  assert.equal(summary.batches[0].progress.unreviewed,64);
+  const edited = await f.detail(rows.at(-1).id);
+  await f.change("/rows/" + edited.id + "/save", {
+    token: edited.token, draft: { ...edited.draft, text: "Updated question ____?" }, metadata: {},
+  });
+  const changed = await f.request("/targets"+query);
+  assert.equal(changed.targets.length, targets.length);
+  assert.notEqual(changed.matchHash, matchHash);
+  for(const q of ["readiness=no","category=x&category=y","missingCategory=no","pack=unknown","summary=overview&game=general"])
+    await f.request("?"+q,{},400);
+});

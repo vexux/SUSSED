@@ -99,6 +99,10 @@ test("filters, paginates and rejects invalid or unsupported parameters", (t) => 
   const g = scan(fixture(t).root).games.general;
   const ask = (q) => questions(g, new URLSearchParams(q));
   assert.equal(ask("page=2").rows.length, 2);
+  assert.equal(ask("sort=pack&search=test.json").total, 27);
+  assert.equal(ask("sort=id&page=2").rows.at(-1).record.id, "q-26");
+  assert.equal(ask("sort=id").rows[0].identity,ask("sort=pack").rows[0].identity);
+  assert.throws(()=>ask("sort=unavailable"));
   assert.equal(
     ask("search=Q-26&difficulty=easy&category=space&pack=test.json").total,
     1,
