@@ -1,0 +1,2197 @@
+{
+  "contentPackId": "general-s5k-001-395-02",
+  "questions": [
+    {
+      "id": "general-s5k-001-002",
+      "text": "Football referee Ken Aston got the idea for yellow and red cards by looking at something on his drive from Wembley. What was it?",
+      "correctCompletion": "Traffic lights",
+      "category": "culture-society",
+      "tags": [
+        "football",
+        "officiating",
+        "origins"
+      ],
+      "difficulty": "easy",
+      "sourceName": "International Football Association Board — Red and Yellow Cards",
+      "sourceUrl": "https://www.theifab.com/history/milestones/red-and-yellow-cards/"
+    },
+    {
+      "id": "general-s5k-002-002",
+      "text": "On a live Apollo 7 broadcast, Walter Schirra steered a floating pen around the capsule without touching it. What did he use to push it?",
+      "correctCompletion": "His breath",
+      "category": "space-astronomy",
+      "tags": [
+        "apollo",
+        "television",
+        "weightlessness"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA — Space Pens, Pencils, and How NASA Takes Notes in Space",
+      "sourceUrl": "https://www.nasa.gov/technology/tech-transfer-spinoffs/space-pens-pencils-and-how-nasa-takes-notes-in-space/"
+    },
+    {
+      "id": "general-s5k-003-003",
+      "text": "A Florence museum displays a piece of Galileo that was removed when his body was moved to a new tomb. Which finger is it?",
+      "correctCompletion": "His right middle finger",
+      "category": "history-civilizations",
+      "tags": [
+        "galileo",
+        "museums",
+        "relics"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Museo Galileo — Middle Finger of Galileo’s Right Hand",
+      "sourceUrl": "https://catalogue.museogalileo.it/object/MiddleFingerGalileosRightHand.html"
+    },
+    {
+      "id": "general-s5k-004-003",
+      "text": "When frozen foods were new to grocery stores, what piece of equipment did Clarence Birdseye lease to stores to help them sell it?",
+      "correctCompletion": "Freezer display cases",
+      "category": "technology-engineering",
+      "tags": [
+        "frozen-food",
+        "grocery",
+        "history"
+      ],
+      "difficulty": "easy",
+      "sourceName": "National Inventors Hall of Fame — Clarence Birdseye",
+      "sourceUrl": "https://www.invent.org/inductees/clarence-birdseye"
+    },
+    {
+      "id": "general-s5k-005-004",
+      "text": "The gold coating over all the big mirrors on the James Webb Space Telescope weighs roughly as much as what small piece of sports equipment?",
+      "correctCompletion": "A golf ball",
+      "category": "space-astronomy",
+      "tags": [
+        "webb",
+        "telescope",
+        "gold",
+        "mass"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA Science — Webb FAQs",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/faqs-full/"
+    },
+    {
+      "id": "general-s5k-006-006",
+      "text": "A thick black line crosses the floor under the shelves of the Haskell Free Library. What real-world line is it marking?",
+      "correctCompletion": "The U.S.–Canada border",
+      "category": "geography",
+      "tags": [
+        "libraries",
+        "international-borders"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Parks Canada — Haskell Free Library and Opera House",
+      "sourceUrl": "https://parks.canada.ca/culture/cseh-twih/202446"
+    },
+    {
+      "id": "general-s5k-007-007",
+      "text": "Cacao pods don’t only hang from twigs like many fruits. What large part of the tree can they grow directly from?",
+      "correctCompletion": "The trunk",
+      "category": "life-sciences",
+      "tags": [
+        "cacao",
+        "chocolate",
+        "botany"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Royal Botanic Gardens, Kew — Pollinators of the Palm House Audio Tour Transcript",
+      "sourceUrl": "https://www.kew.org/sites/default/files/2023-06/15141_Pollinators%20of%20the%20Palm%20House_Audio%20tour%20transcript_V2_KB_AC.pdf#page=13"
+    },
+    {
+      "id": "general-s5k-008-007",
+      "text": "The Great Clock at Big Ben can be fine-tuned with an ordinary British coin. What did engineers traditionally add to its pendulum to speed it up slightly?",
+      "correctCompletion": "An old penny",
+      "category": "technology-engineering",
+      "tags": [
+        "big-ben",
+        "clocks",
+        "precision"
+      ],
+      "difficulty": "easy",
+      "sourceName": "UK Parliament — Great Clock Facts",
+      "sourceUrl": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/great-clock-facts/"
+    },
+    {
+      "id": "general-s5k-009-008",
+      "text": "Romans used cork long before the modern wine stopper. What did they make for fishing nets with it?",
+      "correctCompletion": "Floats",
+      "category": "history-civilizations",
+      "tags": [
+        "rome",
+        "cork",
+        "fishing"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Royal Botanic Gardens, Kew — Quercus suber",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1/general-information"
+    },
+    {
+      "id": "general-s5k-010-010",
+      "text": "The Cupnoodles Museum didn’t draw a bowl of ramen for its logo. Instead it lined up three of what punctuation mark?",
+      "correctCompletion": "Exclamation marks",
+      "category": "culture-society",
+      "tags": [
+        "cup-noodles",
+        "museum",
+        "logos"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Cupnoodles Museum Yokohama — About",
+      "sourceUrl": "https://www.cupnoodles-museum.jp/en/yokohama/about/"
+    },
+    {
+      "id": "general-s5k-011-011",
+      "text": "The invention that helped revive skateboarding in the 1970s replaced hard metal or clay-type wheels with what kind of plastic?",
+      "correctCompletion": "Polyurethane",
+      "category": "culture-society",
+      "tags": [
+        "skateboarding",
+        "wheels",
+        "inventions"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Guinness World Records — First Polyurethane Skateboard Wheel",
+      "sourceUrl": "https://www.guinnessworldrecords.com/world-records/107006-first-polyurethane-skateboard-wheel"
+    },
+    {
+      "id": "general-s5k-013-001",
+      "text": "A vampire squid casts out a long filament to feed. What is it mostly trying to catch?",
+      "correctCompletion": "Sinking scraps of organic matter",
+      "category": "life-sciences",
+      "tags": [
+        "vampire-squid",
+        "marine-snow",
+        "feeding"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/news/mbari-researchers-discover-what-vampire-squids-eat-its-not-what-you-think/"
+    },
+    {
+      "id": "general-s5k-014-003",
+      "text": "Soviet controllers steered Lunokhod 2 from Earth. What did the rover send back so they could see where they were driving?",
+      "correctCompletion": "Pictures from its TV cameras",
+      "category": "space-astronomy",
+      "tags": [
+        "lunokhod",
+        "moon",
+        "lunar-rover"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA",
+      "sourceUrl": "https://solarsystem.nasa.gov/system/downloadable_items/159_Technology_Reports_-EE-Report_FINAL_20072.pdf#page=87"
+    },
+    {
+      "id": "general-s5k-015-006",
+      "text": "To make a long-keeping Andean food called chuño, producers traditionally leave what crop out to freeze at night?",
+      "correctCompletion": "Potatoes",
+      "category": "culture-society",
+      "tags": [
+        "chuno",
+        "andes",
+        "food-preservation"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Food and Agriculture Organization",
+      "sourceUrl": "https://www.fao.org/4/i1466e/i1466e.pdf#page=214"
+    },
+    {
+      "id": "general-s5k-016-009",
+      "text": "In a vintage San Francisco cable car, what did the hand brake press directly against the rails to slow it?",
+      "correctCompletion": "Wooden blocks",
+      "category": "technology-engineering",
+      "tags": [
+        "san-francisco",
+        "cable-car",
+        "track-brake"
+      ],
+      "difficulty": "medium",
+      "sourceName": "San Francisco Cable Car Museum archive",
+      "sourceUrl": "https://www.cablecarmuseum.org/road-track.html"
+    },
+    {
+      "id": "general-s5k-018-003",
+      "text": "An Ethiopian amole could be traded as money or shaved down to flavour dinner. What was the bar made of?",
+      "correctCompletion": "Rock salt",
+      "category": "culture-society",
+      "tags": [
+        "ethiopia",
+        "amole",
+        "currency"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Cambridge Museum of Archaeology and Anthropology",
+      "sourceUrl": "https://collections.maa.cam.ac.uk/objects/549731/?query=ethiopia"
+    },
+    {
+      "id": "general-s5k-019-006",
+      "text": "What does a common tailorbird sew together to make the cup that holds its nest?",
+      "correctCompletion": "Leaves",
+      "category": "life-sciences",
+      "tags": [
+        "tailorbird",
+        "nest",
+        "sewing"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/the-bird-that-stitches-its-home.html"
+    },
+    {
+      "id": "general-s5k-021-001",
+      "text": "Canada simplified its original 13-point maple leaf design so it would be easier to recognise on a windy day. How many points did it keep?",
+      "correctCompletion": "11",
+      "category": "culture-society",
+      "tags": [
+        "canada",
+        "maple-leaf",
+        "flag-design"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Canadian Heritage",
+      "sourceUrl": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html"
+    },
+    {
+      "id": "general-s5k-022-003",
+      "text": "Floating discs of pancake ice have raised rims. What repeatedly happens to the discs that builds up those rims?",
+      "correctCompletion": "They collide with one another",
+      "category": "earth-environment",
+      "tags": [
+        "pancake-ice",
+        "sea-ice",
+        "collisions"
+      ],
+      "difficulty": "medium",
+      "sourceName": "NOAA Pacific Marine Environmental Laboratory",
+      "sourceUrl": "https://www.pmel.noaa.gov/arctic-zone/essay_wadhams.html"
+    },
+    {
+      "id": "general-s5k-024-002",
+      "text": "What animal supplied the ivory for the medieval Lewis Chessmen shown in the Met’s Game of Kings exhibition?",
+      "correctCompletion": "Walrus",
+      "category": "history-civilizations",
+      "tags": [
+        "lewis-chessmen",
+        "walrus",
+        "ivory"
+      ],
+      "difficulty": "medium",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2011/the-game-of-kings-medieval-ivory-chessmen-from-the-isle-of-lewis?exhshow=art&pg=1&rpp=6"
+    },
+    {
+      "id": "general-s5k-025-006",
+      "text": "George Nissen’s early trampoline combined canvas and ropes with what repurposed rubber parts from vehicle tyres?",
+      "correctCompletion": "Inner tubes",
+      "category": "culture-society",
+      "tags": [
+        "george-nissen",
+        "trampoline",
+        "prototype"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Pi Kappa Alpha archive",
+      "sourceUrl": "https://www.pikearchive.org/wp-content/uploads/2017/11/PKA_SD_1957_DEC.pdf#page=6"
+    },
+    {
+      "id": "general-s5k-027-001",
+      "text": "In an E. Dent clock, the timekeeper rolls down a zigzag track that tips at the end. What rolls down the track?",
+      "correctCompletion": "A ball",
+      "category": "technology-engineering",
+      "tags": [
+        "dent",
+        "congreve",
+        "rolling-ball-clock"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8558099/rolling-ball-clock-by-e-dent-and-co"
+    },
+    {
+      "id": "general-s5k-028-004",
+      "text": "The woolly mammoth’s long coat wasn’t just one shaggy layer. How many main layers did it have?",
+      "correctCompletion": "Three",
+      "category": "life-sciences",
+      "tags": [
+        "woolly-mammoth",
+        "coat",
+        "insulation"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Bavarian State Collection for Palaeontology and Geology",
+      "sourceUrl": "https://bspg.snsb.de/march-2026-mummified-woolly-mammoth-skin-with-hair/?lang=en"
+    },
+    {
+      "id": "general-s5k-029-007",
+      "text": "When researchers identify a wild giraffe’s deep-sleep posture, what does it do with that long neck?",
+      "correctCompletion": "Arches it backward to rest its head",
+      "category": "life-sciences",
+      "tags": [
+        "giraffe",
+        "rem-sleep",
+        "posture"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Frontiers in Mammal Science research article",
+      "sourceUrl": "https://www.frontiersin.org/journals/mammal-science/articles/10.3389/fmamm.2023.1243883/full"
+    },
+    {
+      "id": "general-s5k-031-005",
+      "text": "In Ethiopia’s Konso highlands, what do hillside stone terraces keep from washing downhill while they collect water for crops?",
+      "correctCompletion": "Topsoil",
+      "category": "geography",
+      "tags": [
+        "konso",
+        "stone-terraces",
+        "agriculture"
+      ],
+      "difficulty": "easy",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/1333/"
+    },
+    {
+      "id": "general-s5k-033-001",
+      "text": "Marshallese navigators used stick-and-shell charts to learn the sea. Where were the charts while a navigator was steering a canoe on a voyage?",
+      "correctCompletion": "Back on land",
+      "category": "technology-engineering",
+      "tags": [
+        "marshall-islands",
+        "stick-chart",
+        "wayfinding"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Library of Congress exhibition",
+      "sourceUrl": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/navigating-the-pacific-ocean/"
+    },
+    {
+      "id": "general-s5k-034-005",
+      "text": "A rattlesnake adds a rattle segment when it sheds. Why can’t you reliably age it by counting the segments?",
+      "correctCompletion": "Older segments can break off",
+      "category": "life-sciences",
+      "tags": [
+        "rattlesnake",
+        "rattle",
+        "age"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Los Angeles Zoo",
+      "sourceUrl": "https://lazoo.org/explore-your-zoo/our-animals/reptiles/rattlesnake"
+    },
+    {
+      "id": "general-s5k-036-002",
+      "text": "Some of the oldest musical instruments excavated in Vietnam worked like a xylophone, but the notes came from plates made of what?",
+      "correctCompletion": "Stone",
+      "category": "culture-society",
+      "tags": [
+        "vietnam",
+        "lithophone",
+        "percussion"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Antiquity archaeological research article",
+      "sourceUrl": "https://www.cambridge.org/core/journals/antiquity/article/in-search-of-a-musical-past-evidence-for-early-chordophones-from-vietnam/7A195B3ACFA44E291A9DF2B8EDFFD03A"
+    },
+    {
+      "id": "general-s5k-037-006",
+      "text": "What spilled from a cargo ship into the Pacific in 1992, leaving about 29,000 floating objects that people could recognise when they washed ashore?",
+      "correctCompletion": "Floating bath toys",
+      "category": "earth-environment",
+      "tags": [
+        "friendly-floatees",
+        "ocean-currents",
+        "cargo-spill"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NOAA Office of National Marine Sanctuaries",
+      "sourceUrl": "https://sanctuaries.noaa.gov/media/docs/20231129-mapping-friendly-floatees-lesson-plan.pdf#page=2"
+    },
+    {
+      "id": "general-s5k-039-005",
+      "text": "Alvar Aalto gave the lecture hall ceiling at Vyborg Library an undulating wooden shape. What was that shape intended to improve?",
+      "correctCompletion": "How sound carries through the hall",
+      "category": "technology-engineering",
+      "tags": [
+        "aalto",
+        "library",
+        "vyborg",
+        "acoustics"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Alvar Aalto Foundation",
+      "sourceUrl": "https://www.alvaraalto.fi/en/architecture/alvar-aalto-library/"
+    },
+    {
+      "id": "general-s5k-040-008",
+      "text": "Tourists can collect Japanese cards that celebrate small works of public art under their feet. What objects appear on them?",
+      "correctCompletion": "Decorated manhole covers",
+      "category": "culture-society",
+      "tags": [
+        "japan",
+        "manhole-cards",
+        "street-design"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Government of Japan public relations publication",
+      "sourceUrl": "https://www.gov-online.go.jp/en/assets/hj_october_2025_all.pdf#page=22"
+    },
+    {
+      "id": "general-s5k-042-004",
+      "text": "Tilt a 12-sided British £1 coin and its little security image changes from a pound sign into what?",
+      "correctCompletion": "The number 1",
+      "category": "culture-society",
+      "tags": [
+        "pound-coin",
+        "security-image",
+        "royal-mint"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Royal Mint",
+      "sourceUrl": "https://www.royalmint.com/corporate/circulating-coin/newonepoundcoin/"
+    },
+    {
+      "id": "general-s5k-044-002",
+      "text": "Oregon’s Crater Lake gets roughly twice as much precipitation as it loses to evaporation. Why doesn’t it overflow?",
+      "correctCompletion": "Water seeps out through porous rock",
+      "category": "earth-environment",
+      "tags": [
+        "crater-lake",
+        "seepage",
+        "water-balance"
+      ],
+      "difficulty": "medium",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/crla/faqs.htm?fullweb=1"
+    },
+    {
+      "id": "general-s5k-046-001",
+      "text": "Alfred Ely Beach’s experimental subway station in 1870 New York had a grand piano and chandeliers. What creatures lived in its fountain?",
+      "correctCompletion": "Goldfish",
+      "category": "history-civilizations",
+      "tags": [
+        "alfred-ely-beach",
+        "pneumatic-subway",
+        "fountain"
+      ],
+      "difficulty": "easy",
+      "sourceName": "PBS American Experience historical archive",
+      "sourceUrl": "https://www.pbs.org/wgbh/americanexperience/features/nyunderground-secret-subway/"
+    },
+    {
+      "id": "general-s5k-047-006",
+      "text": "In tests with patterned horse coats, zebra-like stripes made a real difference to which insects trying to land?",
+      "correctCompletion": "Biting horseflies",
+      "category": "life-sciences",
+      "tags": [
+        "zebra",
+        "stripes",
+        "horsefly-avoidance"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Journal of Experimental Biology research article",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10088525/"
+    },
+    {
+      "id": "general-s5k-049-002",
+      "text": "What does an ‘orrery’, the brass model named for an Irish earl, demonstrate when its mechanism is turned?",
+      "correctCompletion": "The motions of planets and moons",
+      "category": "space-astronomy",
+      "tags": [
+        "orrery",
+        "planetary-model",
+        "clockwork"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co56970/orrery-made-by-john-rowley-for-the-earl-of-orrery"
+    },
+    {
+      "id": "general-s5k-050-008",
+      "text": "Before it became a modelling toy, Play-Doh’s soft compound was sold to clean what surface?",
+      "correctCompletion": "Wallpaper",
+      "category": "culture-society",
+      "tags": [
+        "play-doh",
+        "wallpaper-cleaner",
+        "toy"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Hasbro record in U.S. Patent and Trademark Office proceeding",
+      "sourceUrl": "https://ttabvue.uspto.gov/ttabvue/ttabvue-91267954-OPP-1.pdf#page=82"
+    },
+    {
+      "id": "general-s5k-052-005",
+      "text": "Burrowing owls sometimes leave mammal dung at the entrance to the burrow. What snack does that attract?",
+      "correctCompletion": "Dung beetles",
+      "category": "life-sciences",
+      "tags": [
+        "burrowing-owl",
+        "dung-bait"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Nature research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15343324/"
+    },
+    {
+      "id": "general-s5k-054-002",
+      "text": "What moves inside a Table Mountain cable car in Cape Town so passengers get a panoramic view without changing places?",
+      "correctCompletion": "The floor rotates",
+      "category": "technology-engineering",
+      "tags": [
+        "table-mountain",
+        "cableway",
+        "rotating-floor"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Table Mountain Aerial Cableway Company",
+      "sourceUrl": "https://cms.tablemountain.net/uploads/documents/TMACC-Annual-Report-2025.pdf#page=9"
+    },
+    {
+      "id": "general-s5k-055-006",
+      "text": "The Ethiopian calendar adds a short final month after its twelve 30-day months. How long is that extra month?",
+      "correctCompletion": "Five or six days",
+      "category": "culture-society",
+      "tags": [
+        "ethiopian-calendar",
+        "geez",
+        "pagumen"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Embassy of Ethiopia",
+      "sourceUrl": "https://ethiopianembassy.org/ethiopian-time/"
+    },
+    {
+      "id": "general-s5k-057-005",
+      "text": "Engineers put trees through wind-tunnel tests for Milan’s Bosco Verticale towers. Where did the finished building put those trees?",
+      "correctCompletion": "On apartment balconies",
+      "category": "technology-engineering",
+      "tags": [
+        "bosco-verticale",
+        "trees",
+        "wind-testing"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Arup engineering project record",
+      "sourceUrl": "https://www.arup.com/en-us/projects/bosco-verticale/"
+    },
+    {
+      "id": "general-s5k-059-004",
+      "text": "New York Harbor’s Billion Oyster Project embeds leftovers from previous oysters into concrete reef balls. What leftovers does it use?",
+      "correctCompletion": "Oyster shells",
+      "category": "life-sciences",
+      "tags": [
+        "billion-oyster-project",
+        "reef-balls",
+        "shells"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Billion Oyster Project",
+      "sourceUrl": "https://www.billionoysterproject.org/restoration"
+    },
+    {
+      "id": "general-s5k-061-001",
+      "text": "The giant mirror in William Herschel’s forty-foot telescope was polished metal rather than coated glass. Which two metals made up the reflective alloy?",
+      "correctCompletion": "Copper and tin",
+      "category": "space-astronomy",
+      "tags": [
+        "herschel",
+        "forty-foot-telescope",
+        "speculum"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co56770/original-mirror-for-william-herschels-forty-foot-telescope-1785"
+    },
+    {
+      "id": "general-s5k-062-006",
+      "text": "When a hagfish gets coated in its own slime, what unusual shape does it make to scrape itself clean?",
+      "correctCompletion": "It ties itself in a knot",
+      "category": "life-sciences",
+      "tags": [
+        "hagfish",
+        "slime",
+        "knot"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html"
+    },
+    {
+      "id": "general-s5k-064-003",
+      "text": "The Bayeux Tapestry has a misleading name. If its pictures were stitched onto cloth already woven, what kind of textile is it technically?",
+      "correctCompletion": "Embroidery",
+      "category": "culture-society",
+      "tags": [
+        "bayeux",
+        "tapestry",
+        "embroidery"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Bayeux Museum",
+      "sourceUrl": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/tapestry-or-embroidery/"
+    },
+    {
+      "id": "general-s5k-066-003",
+      "text": "In the Sonoran Desert, a ‘saguaro boot’ starts with a hole that a bird drills into a cactus. What kind of birds make those original holes?",
+      "correctCompletion": "Woodpeckers",
+      "category": "life-sciences",
+      "tags": [
+        "saguaro",
+        "boot",
+        "cavity",
+        "woodpecker"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Arizona-Sonora Desert Museum",
+      "sourceUrl": "https://www.desertmuseum.org/books/nhsd_insects_saguaro.php?print=y"
+    },
+    {
+      "id": "general-s5k-068-004",
+      "text": "What now-standard state name appears with one fewer ‘n’ on Philadelphia’s Liberty Bell?",
+      "correctCompletion": "Pennsylvania",
+      "category": "culture-society",
+      "tags": [
+        "liberty-bell",
+        "pensylvania",
+        "spelling"
+      ],
+      "difficulty": "easy",
+      "sourceName": "National Park Service teaching packet",
+      "sourceUrl": "https://www.nps.gov/teachers/classrooms/upload/TwHP-Lessons_36libertybell.pdf#page=9"
+    },
+    {
+      "id": "general-s5k-070-004",
+      "text": "A stretch of Route 66 in New Mexico had a rumble strip installed to play a tune through the tyres. What song did it play?",
+      "correctCompletion": "America the Beautiful",
+      "category": "technology-engineering",
+      "tags": [
+        "route-66",
+        "musical-highway",
+        "tijeras"
+      ],
+      "difficulty": "easy",
+      "sourceName": "New Mexico Legislature",
+      "sourceUrl": "https://www.nmlegis.gov/sessions/25%20Regular/final/HM038.PDF#page=1"
+    },
+    {
+      "id": "general-s5k-072-005",
+      "text": "In 1982 the U.S. penny changed composition even though it kept a copper colour. What metal then made up most of it?",
+      "correctCompletion": "Zinc",
+      "category": "physical-sciences-mathematics",
+      "tags": [
+        "united-states",
+        "penny",
+        "zinc",
+        "core"
+      ],
+      "difficulty": "easy",
+      "sourceName": "United States Mint",
+      "sourceUrl": "https://www.usmint.gov/learn/history/historic-coin-production"
+    },
+    {
+      "id": "general-s5k-075-001",
+      "text": "Hungary’s Alfréd Hajós won two Olympic swimming golds in 1896. What did he design to win a silver medal at the 1924 Games?",
+      "correctCompletion": "A stadium",
+      "category": "culture-society",
+      "tags": [
+        "alfred-hajos",
+        "olympic-art",
+        "architecture"
+      ],
+      "difficulty": "medium",
+      "sourceName": "International Olympic Committee",
+      "sourceUrl": "https://www.olympics.com/ioc/news/art-and-sport-pierre-de-coubertin-s-vision-is-just-as-relevant-today"
+    },
+    {
+      "id": "general-s5k-077-002",
+      "text": "The eighteenth-century Jaquet-Droz automaton known as the Writer starts work much like a person at a desk. What does it do before writing?",
+      "correctCompletion": "Dips its pen in an inkwell",
+      "category": "culture-society",
+      "tags": [
+        "jaquet-droz",
+        "writer",
+        "automaton"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Museum of Modern Art exhibition catalogue",
+      "sourceUrl": "https://assets.moma.org/documents/moma_catalogue_2776_300292931.pdf#page=27"
+    },
+    {
+      "id": "general-s5k-079-003",
+      "text": "Which finger does Madagascar's aye-aye use to tap rotten wood and pick the grubs out?",
+      "correctCompletion": "Its middle finger",
+      "category": "life-sciences",
+      "tags": [
+        "lemurs",
+        "madagascar",
+        "anatomy",
+        "foraging"
+      ],
+      "difficulty": "easy",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/explore/ology/ology-cards/131-aye-aye"
+    },
+    {
+      "id": "general-s5k-081-005",
+      "text": "On a Soviet test flight before Yuri Gagarin's, what voices were played from orbit so listeners wouldn't mistake the test mannequin for a lone cosmonaut?",
+      "correctCompletion": "A choir",
+      "category": "space-astronomy",
+      "tags": [
+        "space",
+        "history",
+        "soviet",
+        "radio"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA History, Challenge to Apollo",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-NAS-PURL-gpo156748/pdf/GOVPUB-NAS-PURL-gpo156748.pdf#page=283"
+    },
+    {
+      "id": "general-s5k-083-005",
+      "text": "What animals walked on an endless belt to power the circa-1900 Heebner farm treadmill?",
+      "correctCompletion": "Horses",
+      "category": "technology-engineering",
+      "tags": [
+        "farm",
+        "machinery",
+        "animals",
+        "power"
+      ],
+      "difficulty": "easy",
+      "sourceName": "The Henry Ford",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/120664"
+    },
+    {
+      "id": "general-s5k-085-005",
+      "text": "A patchwork child's coat from Penjikent in Tajikistan has a shoulder pocket. What could go inside for protection?",
+      "correctCompletion": "A verse from the Qur'an",
+      "category": "culture-society",
+      "tags": [
+        "tajikistan",
+        "clothing",
+        "textiles",
+        "beliefs"
+      ],
+      "difficulty": "medium",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2024-05/Middle_East_Newsletter_Issue_8.pdf#page=20"
+    },
+    {
+      "id": "general-s5k-088-002",
+      "text": "Why can high, wispy noctilucent clouds still glow when the Sun has already set for people watching from the ground?",
+      "correctCompletion": "Sunlight still reaches their altitude",
+      "category": "earth-environment",
+      "tags": [
+        "clouds",
+        "night",
+        "weather",
+        "light"
+      ],
+      "difficulty": "easy",
+      "sourceName": "UK Met Office",
+      "sourceUrl": "https://www.metoffice.gov.uk/blog/2026/weird-weather-nine-unusual-phenomena-explained-"
+    },
+    {
+      "id": "general-s5k-090-003",
+      "text": "An ancient Egyptian game at the Met has five pieces with hound heads. What animal heads top the other five?",
+      "correctCompletion": "Jackals",
+      "category": "history-civilizations",
+      "tags": [
+        "egypt",
+        "archaeology",
+        "board",
+        "games"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/543867"
+    },
+    {
+      "id": "general-s5k-092-004",
+      "text": "On many early Remingtons, what extra key let one metal typebar print a capital instead of its lowercase letter?",
+      "correctCompletion": "Shift",
+      "category": "technology-engineering",
+      "tags": [
+        "typewriter",
+        "keyboard",
+        "shift",
+        "letters"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Library of Congress, Evolution of the Typewriter",
+      "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/evolutionoftypew00oden/evolutionoftypew00oden.pdf#page=34"
+    },
+    {
+      "id": "general-s5k-095-001",
+      "text": "How many separate pours of concrete did Thomas Edison's experimental method call for to cast an entire house in its molds?",
+      "correctCompletion": "One",
+      "category": "technology-engineering",
+      "tags": [
+        "building",
+        "concrete",
+        "edison",
+        "patents"
+      ],
+      "difficulty": "easy",
+      "sourceName": "U.S. National Park Service historic register nomination",
+      "sourceUrl": "https://npgallery.nps.gov/GetAsset/7093003e-7d08-4f2d-b0c8-78771302fbe8/#page=11"
+    },
+    {
+      "id": "general-s5k-097-002",
+      "text": "Why did pieces get cut off the sides of Rembrandt's Night Watch when it moved to Amsterdam Town Hall in 1715?",
+      "correctCompletion": "To fit between two doors",
+      "category": "culture-society",
+      "tags": [
+        "rembrandt",
+        "paintings",
+        "museum",
+        "restoration"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Rijksmuseum",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Copy-of-The-Night-Watch--262d52558e31de3e998f1d79cadc035f"
+    },
+    {
+      "id": "general-s5k-099-003",
+      "text": "A Renaissance wedding ring at the Met opens to reveal a tiny baby in one compartment. What is hidden in the other?",
+      "correctCompletion": "A tiny skeleton",
+      "category": "culture-society",
+      "tags": [
+        "jewelry",
+        "renaissance",
+        "wedding",
+        "museums"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/es/perspectives/celebrating-life-and-death-with-rubies"
+    },
+    {
+      "id": "general-s5k-102-001",
+      "text": "The Royal Albert Hall tested objects nicknamed 'mushrooms' during a 1969 concert. What were they meant to improve?",
+      "correctCompletion": "The hall's acoustics",
+      "category": "culture-society",
+      "tags": [
+        "music",
+        "concerts",
+        "architecture",
+        "sound"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Royal Albert Hall Archives",
+      "sourceUrl": "https://catalogue.royalalberthall.com/Record.aspx?id=Ehabowvien_Rih&pos=6&src=CalmView.Performance"
+    },
+    {
+      "id": "general-s5k-104-002",
+      "text": "A ceremonial Māori cloak called a tōpuni at Auckland Museum is covered in strips with the hair still attached. What animal supplied them?",
+      "correctCompletion": "Dogs",
+      "category": "culture-society",
+      "tags": [
+        "maori",
+        "cloaks",
+        "clothing",
+        "museum"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Auckland War Memorial Museum",
+      "sourceUrl": "https://www.aucklandmuseum.com/discover/collections/record/620692?returnUrl=%2Fdiscover%2Fcollections%2Fsearch%3Ff%3Ddepartment%253AM%25C4%2581ori%26k%3DCollection%2Band"
+    },
+    {
+      "id": "general-s5k-106-003",
+      "text": "The 1904 St. Louis Olympics included roque, an American version of what lawn game played with mallets?",
+      "correctCompletion": "Croquet",
+      "category": "culture-society",
+      "tags": [
+        "olympics",
+        "mallets",
+        "st-louis",
+        "sports"
+      ],
+      "difficulty": "easy",
+      "sourceName": "IOC venue overview and Olympic Studies Centre archive",
+      "sourceUrl": "https://www.olympics.com/ioc/news/st-louis-1904-olympic-venues-overview"
+    },
+    {
+      "id": "general-s5k-108-005",
+      "text": "When a tire presses a traditional depressible 'cat's eye' road stud down, what common source of water can help clean its reflectors?",
+      "correctCompletion": "Rainwater",
+      "category": "technology-engineering",
+      "tags": [
+        "roads",
+        "reflectors",
+        "engineering",
+        "safety"
+      ],
+      "difficulty": "easy",
+      "sourceName": "European Patent Office, EP3543404A1",
+      "sourceUrl": "https://data.epo.org/publication-server/rest/v1.0/publication-dates/20190925/patents/EP3543404NWA1/document.pdf#page=2"
+    },
+    {
+      "id": "general-s5k-111-001",
+      "text": "What did a clockwork Polyphon play in place of a grooved vinyl record to make music?",
+      "correctCompletion": "A punched steel disc",
+      "category": "technology-engineering",
+      "tags": [
+        "music",
+        "music-box",
+        "mechanical",
+        "audio"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co430038"
+    },
+    {
+      "id": "general-s5k-113-002",
+      "text": "What do honey hunters in Mozambique do to get a wild greater honeyguide's attention and improve their chances of being led to a bees' nest?",
+      "correctCompletion": "Make a special call",
+      "category": "life-sciences",
+      "tags": [
+        "honeyguides",
+        "human",
+        "cooperation",
+        "mozambique"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Spottiswoode, Begg and Begg, Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27463674/"
+    },
+    {
+      "id": "general-s5k-115-003",
+      "text": "UNESCO describes Fujian tulou that could house hundreds of people. How many entrances did their defensive design typically provide?",
+      "correctCompletion": "One",
+      "category": "technology-engineering",
+      "tags": [
+        "china",
+        "fujian",
+        "houses",
+        "community"
+      ],
+      "difficulty": "easy",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/1113/"
+    },
+    {
+      "id": "general-s5k-118-001",
+      "text": "The Great Mosque of Djenné has rows of wooden posts sticking out of its walls. What do people use them as when renewing the mud plaster?",
+      "correctCompletion": "Scaffolding",
+      "category": "technology-engineering",
+      "tags": [
+        "mali",
+        "mud",
+        "architecture",
+        "conservation"
+      ],
+      "difficulty": "easy",
+      "sourceName": "UNESCO World Heritage Centre, NHK documentary transcript",
+      "sourceUrl": "https://whc.unesco.org/en/documents/6413"
+    },
+    {
+      "id": "general-s5k-120-004",
+      "text": "How did a household load credit for gas into the 1953 Parkinson & Cowan prepayment meter in the Science Museum's collection?",
+      "correctCompletion": "It inserted a shilling coin",
+      "category": "technology-engineering",
+      "tags": [
+        "gas",
+        "utility",
+        "meters",
+        "household",
+        "history"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co418565/dry-prepayment-gas-meter-made-by-parkinson-cowan-gas-meters-ltd-in-1953-gas-meter-dry-prepayment"
+    },
+    {
+      "id": "general-s5k-123-002",
+      "text": "On Salvador Dalí's Surrealist telephone sculpture in Tate's collection, what animal is perched across the handset?",
+      "correctCompletion": "A lobster",
+      "category": "culture-society",
+      "tags": [
+        "dali",
+        "art",
+        "sculpture",
+        "surrealism"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Tate",
+      "sourceUrl": "https://shop.tate.org.uk/salvador-dal%C3%AD-lobster-telephone/border2206.html"
+    },
+    {
+      "id": "general-s5k-125-003",
+      "text": "A Japanese lacquer writing box at the Met has a carriage wheel motif. What iridescent material accents the edges of the spokes?",
+      "correctCompletion": "Mother-of-pearl",
+      "category": "culture-society",
+      "tags": [
+        "japan",
+        "lacquer",
+        "art",
+        "shells"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2006/mother-of-pearl/photo-gallery"
+    },
+    {
+      "id": "general-s5k-127-005",
+      "text": "In a field experiment, what did a lone orchid mantis attract in even greater numbers than the flowers it resembled?",
+      "correctCompletion": "Pollinating insects",
+      "category": "life-sciences",
+      "tags": [
+        "orchid",
+        "mantis",
+        "mimicry",
+        "camouflage"
+      ],
+      "difficulty": "easy",
+      "sourceName": "O'Hanlon, Holwell and Herberstein, American Naturalist",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24334741/"
+    },
+    {
+      "id": "general-s5k-130-001",
+      "text": "The giant joints on the Netherlands’ Maeslant flood barrier resemble which joint in the human body?",
+      "correctCompletion": "A hip",
+      "category": "technology-engineering",
+      "tags": [
+        "netherlands",
+        "flood",
+        "engineering",
+        "anatomy"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Rijkswaterstaat",
+      "sourceUrl": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/maeslant-barrier"
+    },
+    {
+      "id": "general-s5k-132-002",
+      "text": "At the start of a lake-effect snow event around the Great Lakes, what provides a relatively warm surface beneath the cold air?",
+      "correctCompletion": "Open lake water",
+      "category": "earth-environment",
+      "tags": [
+        "great",
+        "lakes",
+        "snow",
+        "weather",
+        "physics"
+      ],
+      "difficulty": "easy",
+      "sourceName": "U.S. National Weather Service",
+      "sourceUrl": "https://www.weather.gov/safety/winter-lake-effect-snow"
+    },
+    {
+      "id": "general-s5k-134-004",
+      "text": "On an Islamic calligraphic panel described as musanna at the Met, what visual trick is used to pair the writing on either side?",
+      "correctCompletion": "Mirror-image lettering",
+      "category": "culture-society",
+      "tags": [
+        "islamic",
+        "calligraphy",
+        "art",
+        "symmetry"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/935833"
+    },
+    {
+      "id": "general-s5k-137-001",
+      "text": "Why can gypsum build up into a vast dunefield at New Mexico's White Sands instead of being washed downstream and out to sea?",
+      "correctCompletion": "The basin has no outlet",
+      "category": "earth-environment",
+      "tags": [
+        "white-sands",
+        "gypsum",
+        "new-mexico",
+        "geology"
+      ],
+      "difficulty": "medium",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/im/chdn/dune-dynamics.htm"
+    },
+    {
+      "id": "general-s5k-139-004",
+      "text": "What part of the deep-sea jelly Deepstaria closes around prey like a big flexible bag?",
+      "correctCompletion": "Its bell",
+      "category": "life-sciences",
+      "tags": [
+        "jellyfish",
+        "deep-sea",
+        "feeding"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/news/gulf-of-california-2015-leg-2-midwater-ecology-log-6/"
+    },
+    {
+      "id": "general-s5k-142-002",
+      "text": "ESA's GOCE 'geoid' shows what kind of surface Earth would have if there were no tides or currents and gravity alone set the shape?",
+      "correctCompletion": "A global ocean surface",
+      "category": "earth-environment",
+      "tags": [
+        "esa",
+        "geoid",
+        "gravity",
+        "oceangeography"
+      ],
+      "difficulty": "medium",
+      "sourceName": "European Space Agency",
+      "sourceUrl": "https://www.esa.int/media/goce-geoid"
+    },
+    {
+      "id": "general-s5k-144-004",
+      "text": "What material forms the canopy of Gifu's traditional wagasa umbrellas?",
+      "correctCompletion": "Local handmade washi paper",
+      "category": "culture-society",
+      "tags": [
+        "gifu",
+        "japan",
+        "crafts",
+        "umbrellas"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Gifu tourism authority",
+      "sourceUrl": "https://visitgifu.com/see-do/gifu-japanese-umbrella/"
+    },
+    {
+      "id": "general-s5k-147-002",
+      "text": "When a bird wipes sticky European mistletoe pulp off its bill on a tree branch, what does it sometimes leave there to start a new plant?",
+      "correctCompletion": "A mistletoe seed",
+      "category": "life-sciences",
+      "tags": [
+        "mistletoe",
+        "plants",
+        "birds",
+        "seed",
+        "dispersal"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A300881-2/general-information"
+    },
+    {
+      "id": "general-s5k-150-002",
+      "text": "A 1930s Aeolian harp was meant to sit under a partly open window, so what actually made its strings sound?",
+      "correctCompletion": "The wind",
+      "category": "culture-society",
+      "tags": [
+        "music",
+        "instruments",
+        "sound"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Smithsonian National Museum of American History, Aeolian Harp",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_608142"
+    },
+    {
+      "id": "general-s5k-154-001",
+      "text": "What gradually pushed a wall at California Memorial Stadium out of alignment even without a big earthquake?",
+      "correctCompletion": "Slow creep along the Hayward Fault",
+      "category": "earth-environment",
+      "tags": [
+        "geology",
+        "stadiums",
+        "earthquakes"
+      ],
+      "difficulty": "medium",
+      "sourceName": "U.S. Geological Survey, Open-File Report 2008–1135",
+      "sourceUrl": "https://pubs.usgs.gov/of/2008/1135/of2008-1135.pdf#page=34"
+    },
+    {
+      "id": "general-s5k-157-003",
+      "text": "Under the IHF indoor handball rules, how many court players can a team use at once if it takes off its goalkeeper?",
+      "correctCompletion": "Seven",
+      "category": "culture-society",
+      "tags": [
+        "handball",
+        "official-rules",
+        "sports"
+      ],
+      "difficulty": "easy",
+      "sourceName": "International Handball Federation, Rules of the Game: Indoor Handball",
+      "sourceUrl": "https://www.ihf.info/sites/default/files/2025-07/09A%20-%20Rules%20of%20the%20Game_Indoor%20Handball_E.pdf#page=13"
+    },
+    {
+      "id": "general-s5k-161-002",
+      "text": "In traditional water gilding, what could a craftsperson use as a polishing tool besides a smooth agate stone?",
+      "correctCompletion": "An animal tooth",
+      "category": "culture-society",
+      "tags": [
+        "gilding",
+        "restoration",
+        "craft"
+      ],
+      "difficulty": "medium",
+      "sourceName": "The Metropolitan Museum of Art, Bernini: Sculpting in Clay",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Bernini_Sculpting_in_Clay.pdf#page=120"
+    },
+    {
+      "id": "general-s5k-165-001",
+      "text": "What color do classic uranium-glass serving pieces often glow under ultraviolet light?",
+      "correctCompletion": "Bright green",
+      "category": "physical-sciences-mathematics",
+      "tags": [
+        "glass",
+        "fluorescence",
+        "household-history"
+      ],
+      "difficulty": "easy",
+      "sourceName": "ORAU Museum of Radiation and Radioactivity, Vaseline and Uranium Glass",
+      "sourceUrl": "https://www.orau.org/health-physics-museum/collection/consumer/glass/vaseline-uranium-glass.html"
+    },
+    {
+      "id": "general-s5k-168-003",
+      "text": "At Indonesia’s Borobudur, what subject is depicted on the carved panels hidden behind the stonework at its base?",
+      "correctCompletion": "Karma and its consequences",
+      "category": "culture-society",
+      "tags": [
+        "borobudur",
+        "java",
+        "buddhist-art"
+      ],
+      "difficulty": "medium",
+      "sourceName": "UNESCO, The Restoration of Borobudur",
+      "sourceUrl": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_ffec47eb-2d1c-4634-b30b-e0d81b1d7f4e?_=143333eng.pdf#page=32"
+    },
+    {
+      "id": "general-s5k-172-001",
+      "text": "In a traditional Mongolian game where players flick marble pieces across wood, what are the targets made from?",
+      "correctCompletion": "Sheep knuckle bones",
+      "category": "culture-society",
+      "tags": [
+        "mongolia",
+        "traditional-games",
+        "pastimes"
+      ],
+      "difficulty": "easy",
+      "sourceName": "UNESCO, Decision 9.COM 10.29, Mongolian knuckle-bone shooting",
+      "sourceUrl": "https://ich.unesco.org/en/decisions/9.COM/10.29"
+    },
+    {
+      "id": "general-s5k-175-003",
+      "text": "In 1876, Francis Galton introduced a high-pitched whistle to test the upper hearing limits of which species?",
+      "correctCompletion": "Humans",
+      "category": "technology-engineering",
+      "tags": [
+        "acoustics",
+        "hearing",
+        "instrument-history"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Smithsonian National Museum of American History, Galton Whistle",
+      "sourceUrl": "https://www.si.edu/object/galton-whistle%3Anmah_727660"
+    },
+    {
+      "id": "general-s5k-179-002",
+      "text": "What can an octopus detect with the suckers on its arms besides how an object feels?",
+      "correctCompletion": "How it tastes",
+      "category": "life-sciences",
+      "tags": [
+        "octopus",
+        "senses",
+        "marine-life"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Harvard University, Octopus suction cups hold its taste and touch sensors",
+      "sourceUrl": "https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/"
+    },
+    {
+      "id": "general-s5k-183-001",
+      "text": "What musical-instrument material was woven into the wheels of Apollo 15’s lunar rover instead of using inflated rubber tires?",
+      "correctCompletion": "Piano wire",
+      "category": "technology-engineering",
+      "tags": [
+        "apollo",
+        "moon",
+        "engineering"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA, Apollo 15 lunar rover wheel–soil interaction report",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/19730008090_1973008090.pdf#page=11"
+    },
+    {
+      "id": "general-s5k-187-001",
+      "text": "Navigation distances on the Danube are counted upstream. Which Romanian town marks kilometre zero?",
+      "correctCompletion": "Sulina",
+      "category": "geography",
+      "tags": [
+        "danube",
+        "nautical-charts",
+        "rivers"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Danube Commission, Statistical Yearbook 2022",
+      "sourceUrl": "https://www.danubecommission.org/uploads/doc/2025/Stat_2022/en_stat_2022.pdf#page=8"
+    },
+    {
+      "id": "general-s5k-190-003",
+      "text": "In 2019 the kilogram stopped being defined by a metal cylinder; what constant from physics replaced it as the reference?",
+      "correctCompletion": "The Planck constant",
+      "category": "physical-sciences-mathematics",
+      "tags": [
+        "measurement",
+        "kilogram",
+        "physics"
+      ],
+      "difficulty": "medium",
+      "sourceName": "National Institute of Standards and Technology, Tabletop Kibble Balance",
+      "sourceUrl": "https://www.nist.gov/noac/technology/mass-force-and-acceleration/tabletop-kibble-balance-gram-level-mass-realization"
+    },
+    {
+      "id": "general-s5k-194-002",
+      "text": "What makes up the ‘tablecloth’ that sometimes spills over the sides of Cape Town’s Table Mountain?",
+      "correctCompletion": "Clouds",
+      "category": "earth-environment",
+      "tags": [
+        "cape-town",
+        "mountains",
+        "weather"
+      ],
+      "difficulty": "easy",
+      "sourceName": "South African National Parks, Table Mountain",
+      "sourceUrl": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/table-mountain"
+    },
+    {
+      "id": "general-s5k-198-001",
+      "text": "The Philae lander bounced on comet 67P instead of stopping immediately. Counting the final landing, how many times did it touch down?",
+      "correctCompletion": "Three",
+      "category": "space-astronomy",
+      "tags": [
+        "comets",
+        "spacecraft",
+        "landings"
+      ],
+      "difficulty": "easy",
+      "sourceName": "European Space Agency Operations, Rosetta",
+      "sourceUrl": "https://esoc.esa.int/index.php/content/rosetta"
+    },
+    {
+      "id": "general-s5k-201-003",
+      "text": "What instrument did Wilson ‘Snowflake’ Bentley attach to his camera to capture his first successful snow-crystal photographs in 1885?",
+      "correctCompletion": "A microscope",
+      "category": "technology-engineering",
+      "tags": [
+        "photography",
+        "snow",
+        "instruments"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Smithsonian, Wilson Bentley Photomicrograph of Stellar Snowflake No. 1205",
+      "sourceUrl": "https://www.si.edu/object/wilson-bentley-photomicrograph-stellar-snowflake-no-1205%3Asiris_arc_308063"
+    },
+    {
+      "id": "general-s5k-205-003",
+      "text": "In an experiment, how did archerfish learn to hit fast-moving targets without taking practice shots of their own?",
+      "correctCompletion": "By watching another fish shoot",
+      "category": "life-sciences",
+      "tags": [
+        "fish",
+        "animal-learning",
+        "behavior"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Schuster et al., Current Biology, Animal cognition: how archer fish learn to down rapidly moving targets",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16488871/"
+    },
+    {
+      "id": "general-s5k-209-002",
+      "text": "About how many times does the neutron star in the Crab Nebula spin each second?",
+      "correctCompletion": "Thirty times",
+      "category": "space-astronomy",
+      "tags": [
+        "pulsars",
+        "rotation",
+        "astronomy"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA Science, The Crab Nebula",
+      "sourceUrl": "https://science.nasa.gov/missions/hubble/the-crab-nebula/"
+    },
+    {
+      "id": "general-s5k-213-001",
+      "text": "What did the print head in Hewlett-Packard’s early Redeye calculator printer use to mark special paper without depositing ink?",
+      "correctCompletion": "Heat",
+      "category": "technology-engineering",
+      "tags": [
+        "printers",
+        "calculators",
+        "electronics"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Smithsonian National Museum of American History, HP 82240A Redeye B Printer",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1276236"
+    },
+    {
+      "id": "general-s5k-215-003",
+      "text": "When Māori weavers harvest harakeke leaves, which part of the flax plant do they take special care not to cut?",
+      "correctCompletion": "The central shoot",
+      "category": "culture-society",
+      "tags": [
+        "maori",
+        "weaving",
+        "flax"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Te Ara, Māori weaving and tukutuku",
+      "sourceUrl": "https://teara.govt.nz/en/maori-weaving-and-tukutuku-te-raranga-me-te-whatu/print"
+    },
+    {
+      "id": "general-s5k-219-001",
+      "text": "In 1994 telescopes watched the broken-up comet Shoemaker–Levy 9 strike which planet in a series of impacts?",
+      "correctCompletion": "Jupiter",
+      "category": "space-astronomy",
+      "tags": [
+        "comets",
+        "jupiter",
+        "astronomy"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA, Hubble Science Highlights",
+      "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/multimedia/e-books/hubble-science-highlights-20250124-v14.pdf#page=5"
+    },
+    {
+      "id": "general-s5k-223-002",
+      "text": "Before astronomers settled on the name Uranus, William Herschel tried to name it after which British monarch?",
+      "correctCompletion": "King George III",
+      "category": "space-astronomy",
+      "tags": [
+        "uranus",
+        "astronomy",
+        "discoveries"
+      ],
+      "difficulty": "medium",
+      "sourceName": "NASA Science, Uranus Facts",
+      "sourceUrl": "https://science.nasa.gov/Uranus/facts/"
+    },
+    {
+      "id": "general-s5k-226-002",
+      "text": "What force from its nearby star stretches the exoplanet WASP-103b into a shape like a rugby ball?",
+      "correctCompletion": "Tidal forces",
+      "category": "space-astronomy",
+      "tags": [
+        "exoplanets",
+        "tides",
+        "planet-shapes"
+      ],
+      "difficulty": "easy",
+      "sourceName": "European Space Agency, Cheops reveals a rugby ball-shaped exoplanet",
+      "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/Cheops/Cheops_reveals_a_rugby_ball-shaped_exoplanet"
+    },
+    {
+      "id": "general-s5k-230-002",
+      "text": "The Grand Canyon began forming about five to six million years ago. About how old is the Kaibab Formation at the top of its main rock layers?",
+      "correctCompletion": "About 270 million years",
+      "category": "earth-environment",
+      "tags": [
+        "grand-canyon",
+        "deep-time",
+        "geology"
+      ],
+      "difficulty": "easy",
+      "sourceName": "National Park Service, Grand Canyon Geology",
+      "sourceUrl": "https://www.nps.gov/grca/learn/nature/grca-geology.htm"
+    },
+    {
+      "id": "general-s5k-233-003",
+      "text": "Through which part of a dolphin’s head can special fat channel returning echoes toward its ear bones?",
+      "correctCompletion": "The lower jaw",
+      "category": "life-sciences",
+      "tags": [
+        "dolphins",
+        "echolocation",
+        "anatomy"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Te Papa, Whale Lab: Whale sounds",
+      "sourceUrl": "https://www.tepapa.govt.nz/about/touring-exhibitions/whales-tohora/whale-lab/whale-sounds"
+    },
+    {
+      "id": "general-s5k-237-001",
+      "text": "NASA compares the size of Sputnik 1’s silver sphere to what piece of seaside sporting equipment?",
+      "correctCompletion": "A beach ball",
+      "category": "space-astronomy",
+      "tags": [
+        "sputnik",
+        "satellites",
+        "scale"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA Science, Hubble History Timeline",
+      "sourceUrl": "https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/"
+    },
+    {
+      "id": "general-s5k-240-001",
+      "text": "During Apollo 13, what shape were the spare carbon dioxide filters that didn’t fit the lunar module’s round openings?",
+      "correctCompletion": "Square",
+      "category": "space-astronomy",
+      "tags": [
+        "apollo-13",
+        "spaceflight",
+        "problem-solving"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA, Apollo 13 Mission Details",
+      "sourceUrl": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+    },
+    {
+      "id": "general-s5k-243-002",
+      "text": "Venetian lace called punto in aria, or ‘stitches in air,’ was actually worked on what temporary backing?",
+      "correctCompletion": "Parchment",
+      "category": "culture-society",
+      "tags": [
+        "venice",
+        "lace",
+        "textiles"
+      ],
+      "difficulty": "medium",
+      "sourceName": "The Metropolitan Museum of Art, Chasuble of needle lace",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/218985"
+    },
+    {
+      "id": "general-s5k-246-003",
+      "text": "Why did Charles Babbage want his calculating engine to make printing impressions automatically instead of having people set the numbers in type?",
+      "correctCompletion": "To avoid copying and typesetting errors",
+      "category": "technology-engineering",
+      "tags": [
+        "babbage",
+        "computing",
+        "printing"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Computer History Museum, Babbage Engine: A Brief History",
+      "sourceUrl": "https://www.computerhistory.org/babbage/history"
+    },
+    {
+      "id": "general-s5k-250-003",
+      "text": "What onboard instrument supplied the sound samples used to reconstruct the noise of Huygens descending through Titan’s haze?",
+      "correctCompletion": "A microphone",
+      "category": "space-astronomy",
+      "tags": [
+        "titan",
+        "huygens",
+        "planetary-atmosphere"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA Science, Titan, Here We Come",
+      "sourceUrl": "https://science.nasa.gov/resource/titan-here-we-come/"
+    },
+    {
+      "id": "general-s5k-254-002",
+      "text": "Under Charles II, what animals supplied the power to run the Royal Mint’s rolling mills?",
+      "correctCompletion": "Horses",
+      "category": "history-civilizations",
+      "tags": [
+        "royal-mint",
+        "animal-power",
+        "manufacturing"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Royal Mint Museum, Charles II",
+      "sourceUrl": "https://www.royalmintmuseum.org.uk/journal/british-monarchs/charles-ii/"
+    },
+    {
+      "id": "general-s5k-258-001",
+      "text": "How are the hull planks arranged on a traditional Nordic clinker-built boat?",
+      "correctCompletion": "They overlap like roof tiles",
+      "category": "technology-engineering",
+      "tags": [
+        "nordic",
+        "shipbuilding",
+        "wooden-boats"
+      ],
+      "difficulty": "easy",
+      "sourceName": "UNESCO, Nordic clinker boat traditions",
+      "sourceUrl": "https://ich.unesco.org/en/RL/nordic-clinker-boat-traditions-01686?RL=01686"
+    },
+    {
+      "id": "general-s5k-261-003",
+      "text": "Which New Zealand shellfish supplied the shell decorating a nineteenth-century Māori door lintel in Te Papa’s collection?",
+      "correctCompletion": "Pāua, a New Zealand abalone",
+      "category": "culture-society",
+      "tags": [
+        "maori",
+        "carving",
+        "shell-inlay"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Te Papa, Pare (door lintel)",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/213055"
+    },
+    {
+      "id": "general-s5k-265-001",
+      "text": "When researchers played recordings of kea play calls to wild kea, what did the listening parrots do more of?",
+      "correctCompletion": "Playing",
+      "category": "life-sciences",
+      "tags": [
+        "kea",
+        "parrots",
+        "behavior"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Schwing et al., Current Biology, Positive emotional contagion in a New Zealand parrot",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28324733/"
+    },
+    {
+      "id": "general-s5k-268-003",
+      "text": "What instrument traditionally leads the circle of people in the Bulgarian Nestinarstvo rite before the dancers enter the embers?",
+      "correctCompletion": "A drum",
+      "category": "culture-society",
+      "tags": [
+        "bulgaria",
+        "rites",
+        "music"
+      ],
+      "difficulty": "easy",
+      "sourceName": "UNESCO, Decision 4.COM 13.05",
+      "sourceUrl": "https://ich.unesco.org/en/Decisions/4.COM/13.05"
+    },
+    {
+      "id": "general-s5k-272-002",
+      "text": "What did closer analysis find in the strange orange soil collected by Apollo 17?",
+      "correctCompletion": "Tiny glass beads",
+      "category": "space-astronomy",
+      "tags": [
+        "apollo",
+        "moon",
+        "geology"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA, 50 Years Ago: Apollo 17 Astronauts Return to Houston",
+      "sourceUrl": "https://www.nasa.gov/history/50-years-ago-apollo-17-astronauts-return-to-houston/"
+    },
+    {
+      "id": "general-s5k-276-001",
+      "text": "What kind of ice turns directly into gas and helps carve spider-like ground patterns near Mars’s south pole?",
+      "correctCompletion": "Carbon dioxide ice",
+      "category": "space-astronomy",
+      "tags": [
+        "mars",
+        "dry-ice",
+        "south-pole"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NASA Science, Jamming with the Spiders from Mars",
+      "sourceUrl": "https://science.nasa.gov/resource/jamming-with-the-spiders-from-mars/"
+    },
+    {
+      "id": "general-s5k-279-003",
+      "text": "Why could a Lear 8-track cartridge continue playing without the listener turning it over or rewinding it?",
+      "correctCompletion": "Its tape ran in a loop",
+      "category": "technology-engineering",
+      "tags": [
+        "music",
+        "playback",
+        "8-track",
+        "tape"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Library of Congress, Interview with R. J. King",
+      "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-plan/tools-and-resources/documents/Interview_RJ-King.pdf#page=1"
+    },
+    {
+      "id": "general-s5k-283-002",
+      "text": "Shipworms used to bore holes in wooden ships. What are they actually related to?",
+      "correctCompletion": "Clams",
+      "category": "life-sciences",
+      "tags": [
+        "wood",
+        "ocean",
+        "molluscs",
+        "maritime"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/news/2023/february/boring-bivalves-much-more-diverse-than-non-boring-molluscs.html"
+    },
+    {
+      "id": "general-s5k-286-004",
+      "text": "At the Shakers’ Round Stone Barn, what awkward manoeuvre did the circular floor let wagon drivers avoid?",
+      "correctCompletion": "Backing the wagon out",
+      "category": "culture-society",
+      "tags": [
+        "shakers",
+        "architecture",
+        "agriculture",
+        "transport"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Hancock Shaker Village",
+      "sourceUrl": "https://hancockshakervillage.org/shakers/museum/historic-architecture/1826-stone-barn/"
+    },
+    {
+      "id": "general-s5k-289-002",
+      "text": "Which part of a paper mulberry tree is pounded into the soft cloth known as tapa?",
+      "correctCompletion": "The inner bark",
+      "category": "culture-society",
+      "tags": [
+        "polynesia",
+        "tapa",
+        "textiles",
+        "mulberry"
+      ],
+      "difficulty": "medium",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/313991"
+    },
+    {
+      "id": "general-s5k-292-002",
+      "text": "Some feather stars can leave the seabed and swim. What do they move to do it?",
+      "correctCompletion": "Their arms",
+      "category": "life-sciences",
+      "tags": [
+        "feather",
+        "star",
+        "swimming",
+        "echinoderm",
+        "marine"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Smithsonian Ocean",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sea-stars-urchins-and-relatives"
+    },
+    {
+      "id": "general-s5k-295-002",
+      "text": "What soft sound did researchers record zoo giraffes making at night?",
+      "correctCompletion": "A low hum",
+      "category": "life-sciences",
+      "tags": [
+        "giraffes",
+        "animal",
+        "sounds",
+        "night",
+        "zoology"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Baotic et al., BMC Research Notes",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26353836/"
+    },
+    {
+      "id": "general-s5k-298-004",
+      "text": "On a USGS topographic map, what landform does a closed contour with little ticks pointing inward represent?",
+      "correctCompletion": "A hollow",
+      "category": "geography",
+      "tags": [
+        "topographic",
+        "maps",
+        "hachures",
+        "terrain",
+        "symbols"
+      ],
+      "difficulty": "medium",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://pubs.usgs.gov/tm/2006/11A02/FGDCgeostdTM11A2_web_allnocharts.pdf#page=154"
+    },
+    {
+      "id": "general-s5k-302-002",
+      "text": "On the final leg home, what sense helps Pacific salmon find the stream they grew up in?",
+      "correctCompletion": "Smell",
+      "category": "life-sciences",
+      "tags": [
+        "salmon",
+        "navigation",
+        "sense",
+        "rivers"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NOAA Fisheries",
+      "sourceUrl": "https://www.fisheries.noaa.gov/west-coast/science-data/fish-olfaction-and-homing-research"
+    },
+    {
+      "id": "general-s5k-305-003",
+      "text": "How did British Museum conservators dry the bog body Lindow Man without letting air-drying collapse its tissues?",
+      "correctCompletion": "They freeze-dried it",
+      "category": "history-civilizations",
+      "tags": [
+        "bog",
+        "body",
+        "conservation",
+        "museum",
+        "uk"
+      ],
+      "difficulty": "medium",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2019-11/Regarding-the-Dead_02102015.pdf#page=21"
+    },
+    {
+      "id": "general-s5k-309-002",
+      "text": "A Leyden jar looks like a glass container with a metal knob. What did experimenters use it to store?",
+      "correctCompletion": "Static electric charge",
+      "category": "physical-sciences-mathematics",
+      "tags": [
+        "leyden",
+        "jar",
+        "early",
+        "electricity",
+        "physics"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co1580/leyden-jar-early-19th-century"
+    },
+    {
+      "id": "general-s5k-312-004",
+      "text": "Glacier ice worms spend the warmer part of the day inside the ice. When do they typically come up to the surface?",
+      "correctCompletion": "In the evening",
+      "category": "life-sciences",
+      "tags": [
+        "glacier",
+        "ice",
+        "worms",
+        "invertebrates",
+        "alaska"
+      ],
+      "difficulty": "easy",
+      "sourceName": "University of Alaska Fairbanks Geophysical Institute",
+      "sourceUrl": "https://www.gi.alaska.edu/alaska-science-forum/search-coldest-ice-worm"
+    },
+    {
+      "id": "general-s5k-315-003",
+      "text": "The Penny Black stamp copied Queen Victoria’s portrait from what kind of object designed by William Wyon?",
+      "correctCompletion": "A medal",
+      "category": "history-civilizations",
+      "tags": [
+        "penny",
+        "black",
+        "postage",
+        "portrait",
+        "victoria"
+      ],
+      "difficulty": "medium",
+      "sourceName": "The Postal Museum",
+      "sourceUrl": "https://staging1.postalmuseum.org/collections/highlights/philatelic-collection/designing-a-royal-stamp/"
+    },
+    {
+      "id": "general-s5k-319-002",
+      "text": "What cargo’s barrels determined the spacing between support columns under London’s St Pancras station?",
+      "correctCompletion": "Beer",
+      "category": "technology-engineering",
+      "tags": [
+        "st",
+        "pancras",
+        "rail",
+        "station",
+        "beer",
+        "architecture"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Network Rail",
+      "sourceUrl": "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-london-st-pancras-international-station"
+    },
+    {
+      "id": "general-s5k-323-001",
+      "text": "Apart from paper tubes, what repurposed transport objects helped form the structure of Christchurch’s Cardboard Cathedral?",
+      "correctCompletion": "Shipping containers",
+      "category": "technology-engineering",
+      "tags": [
+        "christchurch",
+        "cardboard",
+        "cathedral",
+        "shipping",
+        "design"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Shigeru Ban Architects",
+      "sourceUrl": "https://shigerubanarchitects.com/works/cultural/cardboard-cathedral/"
+    },
+    {
+      "id": "general-s5k-326-003",
+      "text": "Aquafaba can be whipped into foam like an egg white. Which legume’s cooking water is commonly used for it?",
+      "correctCompletion": "Chickpeas",
+      "category": "culture-society",
+      "tags": [
+        "aquafaba",
+        "chickpeas",
+        "egg",
+        "replacer",
+        "food"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Sala et al., LWT",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0023643825015051"
+    },
+    {
+      "id": "general-s5k-330-002",
+      "text": "Why do many residents of the Australian desert town of Coober Pedy live in underground ‘dugouts’?",
+      "correctCompletion": "To escape the temperature extremes",
+      "category": "geography",
+      "tags": [
+        "coober",
+        "pedy",
+        "australia",
+        "desert",
+        "architecture"
+      ],
+      "difficulty": "easy",
+      "sourceName": "District Council of Coober Pedy",
+      "sourceUrl": "https://www.cooberpedy.sa.gov.au/community"
+    },
+    {
+      "id": "general-s5k-334-001",
+      "text": "Trace the outline of an oddly shaped field on a map with a planimeter. What does the instrument read out?",
+      "correctCompletion": "The area inside the outline",
+      "category": "physical-sciences-mathematics",
+      "tags": [
+        "planimeter",
+        "maps",
+        "area",
+        "measurement"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://www.si.edu/spotlight/planimeters/introduction"
+    },
+    {
+      "id": "general-s5k-337-001",
+      "text": "Why do fork-tailed drongos sometimes copy another animal’s alarm call when there’s no danger?",
+      "correctCompletion": "To steal its food",
+      "category": "life-sciences",
+      "tags": [
+        "drongos",
+        "birds",
+        "mimicry",
+        "alarm",
+        "calls"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Flower, Gribble and Ridley, Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24786078/"
+    },
+    {
+      "id": "general-s5k-340-003",
+      "text": "What tree-derived material made up 19th-century ‘guttie’ golf balls?",
+      "correctCompletion": "Gutta-percha",
+      "category": "culture-society",
+      "tags": [
+        "golf",
+        "gutta",
+        "percha",
+        "sports",
+        "history"
+      ],
+      "difficulty": "medium",
+      "sourceName": "United States Golf Association",
+      "sourceUrl": "https://www.usga.org/content/dam/usga/pdf/science-of-golf/high-school/The-Ball/aerodynamics_facilitator_guide_HS.pdf#page=26"
+    },
+    {
+      "id": "general-s5k-344-001",
+      "text": "The tips of an atlas moth’s wings resemble the head of what animal?",
+      "correctCompletion": "A cobra",
+      "category": "life-sciences",
+      "tags": [
+        "atlas",
+        "moth",
+        "wing",
+        "markings",
+        "mimicry"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/spotlight-the-atlas-moth.html"
+    },
+    {
+      "id": "general-s5k-347-003",
+      "text": "The mysterious London Stone can be seen behind a grille in Cannon Street. What kind of rock is the surviving block?",
+      "correctCompletion": "Limestone",
+      "category": "history-civilizations",
+      "tags": [
+        "london",
+        "stone",
+        "rock",
+        "city",
+        "history"
+      ],
+      "difficulty": "medium",
+      "sourceName": "London Museum",
+      "sourceUrl": "https://www.londonmuseum.org.uk/collections/v/object-491286/london-stone/"
+    },
+    {
+      "id": "general-s5k-351-002",
+      "text": "On a traditional papermaking mould, what is bent into a design to make a watermark in the sheet itself?",
+      "correctCompletion": "Wire",
+      "category": "culture-society",
+      "tags": [
+        "papermaking",
+        "watermark",
+        "wire",
+        "conservation"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Library of Congress preservation proceedings",
+      "sourceUrl": "https://loc.gov/preservation/resources/iphpub/IPHCongressBookHQ.pdf#page=80"
+    },
+    {
+      "id": "general-s5k-355-001",
+      "text": "What do periodical cicadas feed on during the years they spend as nymphs underground?",
+      "correctCompletion": "Sap from tree roots",
+      "category": "life-sciences",
+      "tags": [
+        "periodical",
+        "cicadas",
+        "feeding",
+        "roots",
+        "insects"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources/life-science/periodical-cicadas"
+    },
+    {
+      "id": "general-s5k-358-003",
+      "text": "What is the metal tube through the middle of a Bundt pan meant to help with?",
+      "correctCompletion": "Baking the cake more evenly",
+      "category": "culture-society",
+      "tags": [
+        "bundt",
+        "baking",
+        "cookware",
+        "heat",
+        "distribution"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Nordic Ware",
+      "sourceUrl": "https://www.nordicware.com/about-us/"
+    },
+    {
+      "id": "general-s5k-362-003",
+      "text": "Adult giant tubeworms at deep-sea vents have no mouth or gut. What living partners provide their food from inside their bodies?",
+      "correctCompletion": "Bacteria",
+      "category": "life-sciences",
+      "tags": [
+        "tubeworm",
+        "bacteria",
+        "hydrothermal",
+        "vent",
+        "symbiosis"
+      ],
+      "difficulty": "easy",
+      "sourceName": "NOAA Ocean Exploration",
+      "sourceUrl": "https://origin.oceanexplorer.noaa.gov/edu/materials/vent-food-web.pdf#page=10"
+    },
+    {
+      "id": "general-s5k-366-002",
+      "text": "Why did Nicolas Bion’s brass set square have a little weight dangling on a string from its corner?",
+      "correctCompletion": "To show which way is vertical",
+      "category": "technology-engineering",
+      "tags": [
+        "set",
+        "square",
+        "plumb",
+        "bob",
+        "architecture"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/set-square-signed-nicolas-bion%3Anmah_1215154"
+    },
+    {
+      "id": "general-s5k-370-001",
+      "text": "Hold the bowl of a polished spoon far enough from your face. What happens to your reflection in that concave side?",
+      "correctCompletion": "It appears upside down",
+      "category": "physical-sciences-mathematics",
+      "tags": [
+        "spoon",
+        "mirror",
+        "optics",
+        "reflection"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Exploratorium",
+      "sourceUrl": "https://www.exploratorium.edu/sites/default/files/pdfs/facets_of_light1980.pdf#page=135"
+    },
+    {
+      "id": "general-s5k-373-003",
+      "text": "A historic springhouse had stone shelves underwater. What farm products sat on those shelves in crocks to keep cool?",
+      "correctCompletion": "Milk and cream",
+      "category": "history-civilizations",
+      "tags": [
+        "springhouse",
+        "dairy",
+        "historic",
+        "refrigeration"
+      ],
+      "difficulty": "easy",
+      "sourceName": "U.S. National Register of Historic Places",
+      "sourceUrl": "https://npgallery.nps.gov/GetAsset/50fbf6ee-918b-425f-bf9d-880ab61c8fb7#page=2"
+    },
+    {
+      "id": "general-s5k-377-002",
+      "text": "In one 3D study of starling murmurations, roughly how many neighbouring birds influenced each bird’s movement?",
+      "correctCompletion": "Six or seven",
+      "category": "life-sciences",
+      "tags": [
+        "starlings",
+        "flocking",
+        "murmuration",
+        "collective",
+        "behaviour"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Ballerini et al., PNAS",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18227508/"
+    },
+    {
+      "id": "general-s5k-381-002",
+      "text": "Despite its nickname ‘Old Ironsides’, what wood made up the dense ribs under USS Constitution’s oak planking?",
+      "correctCompletion": "Live oak",
+      "category": "technology-engineering",
+      "tags": [
+        "uss",
+        "constitution",
+        "live",
+        "oak",
+        "timber",
+        "ship"
+      ],
+      "difficulty": "medium",
+      "sourceName": "U.S. Naval History and Heritage Command",
+      "sourceUrl": "https://www.history.navy.mil/content/history/nhhc/browse-by-topic/ships/original-frigates/uss-constitution-americas-ship-of-state/background-for-media/brief-history.html"
+    },
+    {
+      "id": "general-s5k-385-001",
+      "text": "What do bar-headed geese do after each climb as they cross the Himalayas, even though it means climbing again?",
+      "correctCompletion": "Descend to follow the terrain",
+      "category": "life-sciences",
+      "tags": [
+        "bar-headed",
+        "geese",
+        "himalaya",
+        "altitude",
+        "migration"
+      ],
+      "difficulty": "medium",
+      "sourceName": "Bishop et al., Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25593180/"
+    },
+    {
+      "id": "general-s5k-388-003",
+      "text": "A whale tracked by Woods Hole scientists had a call unusually high for a blue or fin whale. What frequency gave it its nickname?",
+      "correctCompletion": "52 hertz",
+      "category": "life-sciences",
+      "tags": [
+        "whale",
+        "calling",
+        "acoustics",
+        "frequency"
+      ],
+      "difficulty": "easy",
+      "sourceName": "Woods Hole Oceanographic Institution",
+      "sourceUrl": "https://www.whoi.edu/oceanus/feature/a-lone-voice-crying-in-the-watery-wilderness/"
+    },
+    {
+      "id": "general-s5k-392-002",
+      "text": "To make an impression with a cylinder seal such as the one depicting Darius I, what did a user do across wet clay?",
+      "correctCompletion": "Roll the seal",
+      "category": "history-civilizations",
+      "tags": [
+        "cylinder",
+        "seal",
+        "wet",
+        "clay",
+        "achaemenid"
+      ],
+      "difficulty": "easy",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2023-04/Luxury_and_power_large_print_guide.pdf#page=9"
+    }
+  ]
+}
