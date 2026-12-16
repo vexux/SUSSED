@@ -3,8 +3,8 @@
   "purpose": "Authoritative inventory of franchises represented by accepted playable Anime questions. Derived by reconciling all JSON question packs under content/anime.",
   "bankSnapshot": {
     "branch": "dev",
-    "questionCount": 637,
-    "contentPackCount": 11
+    "questionCount": 677,
+    "contentPackCount": 12
   },
   "franchises": [
     {
@@ -246,7 +246,7 @@
     {
       "franchiseId": "beastars",
       "displayName": "BEASTARS",
-      "questionCount": 3,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -254,6 +254,13 @@
             "anime-b003-beastars-author",
             "anime-b003-beastars-legoshi-species",
             "anime-b003-beastars-studio"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-025",
+            "anime-s5k-002-005"
           ]
         }
       ],
@@ -463,12 +470,18 @@
     {
       "franchiseId": "bocchi-the-rock",
       "displayName": "Bocchi the Rock!",
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
           "questionIds": [
             "bocchi-hitori-lead-guitar"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-036"
           ]
         }
       ],
@@ -607,7 +620,7 @@
     {
       "franchiseId": "cyberpunk-edgerunners",
       "displayName": "Cyberpunk: Edgerunners",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -615,6 +628,12 @@
             "anime-b005-cyberpunk-edgerunners-david",
             "anime-b005-cyberpunk-edgerunners-job",
             "anime-b005-cyberpunk-edgerunners-lucy"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-006"
           ]
         }
       ],
@@ -639,7 +658,7 @@
     {
       "franchiseId": "dandadan",
       "displayName": "DANDADAN",
-      "questionCount": 29,
+      "questionCount": 30,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-001",
@@ -689,6 +708,12 @@
             "anime-b009-dandadan-temperature",
             "anime-b009-dandadan-yuasa"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-031"
+          ]
         }
       ],
       "aliases": [
@@ -714,7 +739,7 @@
     {
       "franchiseId": "delicious-in-dungeon",
       "displayName": "Delicious in Dungeon",
-      "questionCount": 3,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -722,6 +747,13 @@
             "anime-b003-delicious-in-dungeon-author",
             "anime-b003-delicious-in-dungeon-studio",
             "anime-b003-delicious-in-dungeon-survival-plan"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-010",
+            "anime-s5k-001-045"
           ]
         }
       ],
@@ -812,12 +844,19 @@
     {
       "franchiseId": "dorohedoro",
       "displayName": "Dorohedoro",
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
           "questionIds": [
             "anime-b004-dorohedoro-01"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-024",
+            "anime-s5k-002-027"
           ]
         }
       ],
@@ -1160,13 +1199,21 @@
     {
       "franchiseId": "haikyu",
       "displayName": "Haikyu!!",
-      "questionCount": 2,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
           "questionIds": [
             "anime-b004-haikyu-01",
             "anime-b004-haikyu-02"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-001",
+            "anime-s5k-002-004",
+            "anime-s5k-002-007"
           ]
         }
       ],
@@ -1289,7 +1336,7 @@
     {
       "franchiseId": "jojos-bizarre-adventure",
       "displayName": "JoJo's Bizarre Adventure",
-      "questionCount": 13,
+      "questionCount": 14,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-001",
@@ -1313,6 +1360,12 @@
             "anime-b006-jojo-producer-approval",
             "anime-b006-jojo-scientific-study"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-016"
+          ]
         }
       ],
       "aliases": []
@@ -1320,7 +1373,7 @@
     {
       "franchiseId": "jujutsu-kaisen",
       "displayName": "Jujutsu Kaisen",
-      "questionCount": 18,
+      "questionCount": 19,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-001",
@@ -1353,6 +1406,12 @@
             "jujutsu-kaisen-nobara",
             "jujutsu-kaisen-school",
             "jujutsu-kaisen-yuji"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-010"
           ]
         }
       ],
@@ -1482,12 +1541,18 @@
     {
       "franchiseId": "laid-back-camp",
       "displayName": "Laid-Back Camp",
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
           "questionIds": [
             "yuru-camp-nadeshiko"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-034"
           ]
         }
       ],
@@ -1622,7 +1687,7 @@
     {
       "franchiseId": "mob-psycho-100",
       "displayName": "Mob Psycho 100",
-      "questionCount": 15,
+      "questionCount": 16,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-001",
@@ -1657,6 +1722,12 @@
             "mob-psycho-main-character",
             "mob-psycho-powers",
             "mob-psycho-reigen"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-001"
           ]
         }
       ],
@@ -1812,7 +1883,7 @@
     {
       "franchiseId": "naruto",
       "displayName": "Naruto",
-      "questionCount": 6,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -1828,6 +1899,12 @@
             "anime-b009-naruto-parent-inspiration",
             "anime-b009-naruto-poop-wall",
             "anime-b009-naruto-sad-music"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-015"
           ]
         }
       ],
@@ -1887,7 +1964,7 @@
     {
       "franchiseId": "odd-taxi",
       "displayName": "Odd Taxi",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -1895,6 +1972,12 @@
             "anime-b003-odd-taxi-director",
             "anime-b003-odd-taxi-driver",
             "anime-b003-odd-taxi-screenwriter"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-027"
           ]
         }
       ],
@@ -2027,7 +2110,7 @@
     {
       "franchiseId": "ping-pong",
       "displayName": "Ping Pong",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -2035,6 +2118,12 @@
             "anime-b003-ping-pong-author",
             "anime-b003-ping-pong-director",
             "anime-b003-ping-pong-studio"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-008"
           ]
         }
       ],
@@ -2358,7 +2447,7 @@
     {
       "franchiseId": "sound-euphonium",
       "displayName": "Sound! Euphonium",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -2366,6 +2455,12 @@
             "anime-b005-sound-euphonium-hazuki",
             "anime-b005-sound-euphonium-kumiko",
             "anime-b005-sound-euphonium-reina"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-044"
           ]
         }
       ],
@@ -2440,7 +2535,7 @@
     {
       "franchiseId": "studio-ghibli",
       "displayName": "Studio Ghibli films",
-      "questionCount": 10,
+      "questionCount": 12,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -2455,6 +2550,13 @@
             "ponyo-director",
             "poppy-hill-composer",
             "poppy-hill-director"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-008",
+            "anime-s5k-002-011"
           ]
         }
       ],
@@ -2899,12 +3001,20 @@
       "franchiseId": "konosuba",
       "displayName": "KonoSuba",
       "aliases": [],
-      "questionCount": 1,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-007",
           "questionIds": [
             "anime-b007-konosuba-darkness-delusions"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-037",
+            "anime-s5k-001-040",
+            "anime-s5k-001-043"
           ]
         }
       ]
@@ -3094,12 +3204,18 @@
       "franchiseId": "the-disastrous-life-of-saiki-k",
       "displayName": "The Disastrous Life of Saiki K.",
       "aliases": [],
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-008",
           "questionIds": [
             "anime-b008-saiki-nendo-unreadable"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-034"
           ]
         }
       ]
@@ -3457,6 +3573,202 @@
           "questionIds": [
             "anime-b009-yourforma-alternative-present",
             "anime-b009-yourforma-brain-phone"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "a-silent-voice",
+      "displayName": "A Silent Voice",
+      "aliases": [
+        "Koe no Katachi",
+        "The Shape of Voice"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-021",
+            "anime-s5k-001-024"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "akira",
+      "displayName": "Akira",
+      "aliases": [
+        "AKIRA"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-023"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "assassination-classroom",
+      "displayName": "Assassination Classroom",
+      "aliases": [
+        "Ansatsu Kyōshitsu"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-038"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "bungo-stray-dogs",
+      "displayName": "Bungo Stray Dogs",
+      "aliases": [
+        "Bungō Stray Dogs"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-012"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "cowboy-bebop",
+      "displayName": "Cowboy Bebop",
+      "aliases": [
+        "Kaubōi Bibappu"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-018"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "look-back",
+      "displayName": "Look Back",
+      "aliases": [
+        "Rukku Bakku"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-020"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "paprika",
+      "displayName": "Paprika",
+      "aliases": [
+        "Papurika"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-014"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "romantic-killer",
+      "displayName": "Romantic Killer",
+      "aliases": [
+        "Romantikku Kirā"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-044"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "scott-pilgrim",
+      "displayName": "Scott Pilgrim",
+      "aliases": [
+        "Scott Pilgrim Takes Off"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-050"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-colors-within",
+      "displayName": "The Colors Within",
+      "aliases": [
+        "Kimi no Iro",
+        "Your Colors"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-032"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-way-of-the-househusband",
+      "displayName": "The Way of the Househusband",
+      "aliases": [
+        "Gokushufudō"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-002-026",
+            "anime-s5k-002-032"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "yuri-on-ice",
+      "displayName": "Yuri!!! on Ice",
+      "aliases": [
+        "Yuri on Ice"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-001-002-reviewed",
+          "questionIds": [
+            "anime-s5k-001-042"
           ]
         }
       ]

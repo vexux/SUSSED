@@ -1,0 +1,525 @@
+{
+  "contentPackId": "anime-s5k-001-002-reviewed",
+  "questions": [
+    {
+      "id": "anime-s5k-001-001",
+      "text": "For the first Mob Psycho 100 ending, the animator worked under an overhead camera, painting each frame on ____.",
+      "correctCompletion": "glass",
+      "sourceName": "Anime! Anime!: Miyo Sato on the Mob Psycho 100 Ending",
+      "sourceUrl": "https://s.animeanime.jp/article/2016/08/30/30246.html",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "opening-and-ending",
+        "animation-technique"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-008",
+      "text": "The director of Ping Pong the Animation liked one feature of the manga so much he could practically copy and paste it. What was it?",
+      "correctCompletion": "the panel layouts",
+      "sourceName": "Psychocinematography: Talks With Directors: Masaaki Yuasa",
+      "sourceUrl": "https://psychocinematography.com/2017/08/25/talks-with-directors-masaaki-yuasa/",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "visual-layout"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-010",
+      "text": "In an early plan for the Delicious in Dungeon manga, switching fonts would tell readers that a character had switched ____.",
+      "correctCompletion": "languages",
+      "sourceName": "Anime Trending: Exploring Delicious in Dungeon With Manga Author Ryoko Kui",
+      "sourceUrl": "https://anitrendz.net/news/2024/06/29/exploring-delicious-in-dungeon-with-manga-author-ryoko-kui/",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "discarded-idea",
+        "lettering"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-014",
+      "text": "Satoshi Kon wanted Paprika’s nightmare parade to start somewhere far from city life. Where does it begin?",
+      "correctCompletion": "in a desert",
+      "sourceName": "Mark Slutsky: Satoshi Kon — The Lost Interview",
+      "sourceUrl": "https://www.markslutsky.com/archive/something-good-28-satoshi-kon/",
+      "category": "paprika",
+      "difficulty": "medium",
+      "tags": [
+        "setting-design",
+        "visual-storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-015",
+      "text": "In Naruto Shippuden, a runaway named Condor trains himself to be a ninja. What kind of animal is he?",
+      "correctCompletion": "an ostrich",
+      "sourceName": "Naruto Official Site: Animal District",
+      "sourceUrl": "https://naruto-official.com/en/anime/naruto2/list/01_629",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "animal-gag",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-018",
+      "text": "Yoko Kanno wrote music for individual members of the Cowboy Bebop crew. Ed ended up singing the piece meant for ____.",
+      "correctCompletion": "the crew’s dog",
+      "sourceName": "Forbes: Yoko Kanno on Escaflowne, Cowboy Bebop and Letting Her Imagination Run Free",
+      "sourceUrl": "https://www.forbes.com/sites/olliebarder/2023/07/06/yoko-kanno-on-her-music-for-escaflowne-cowboy-bebop-and-letting-her-imagination-run-free/",
+      "category": "cowboy-bebop",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "musical-reassignment"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-021",
+      "text": "The soundtrack of A Silent Voice includes a squeak that comes from a musical instrument. Which one?",
+      "correctCompletion": "an upright piano",
+      "sourceName": "Cartoon Brew: Director Naoko Yamada on A Silent Voice",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/director-naoko-yamada-silent-voice-now-u-s-theaters-154199.html",
+      "category": "a-silent-voice",
+      "difficulty": "medium",
+      "tags": [
+        "sound-design",
+        "recording-artifact"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-023",
+      "text": "Katsuhiro Otomo started designing Kaneda’s motorcycle in Akira by halving the width of a vehicle from another film. Which vehicle?",
+      "correctCompletion": "a light cycle from Tron",
+      "sourceName": "Tripwire: Katsuhiro Otomo on Akira and More",
+      "sourceUrl": "https://tripwiremagazine.co.uk/headlines/katsushiro-otomo-akira/",
+      "category": "akira",
+      "difficulty": "medium",
+      "tags": [
+        "vehicle-design",
+        "film-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-024",
+      "text": "Reading the manga for A Silent Voice reminded its director of a kind of religious art. What kind?",
+      "correctCompletion": "icon paintings",
+      "sourceName": "Cartoon Brew: Director Naoko Yamada on A Silent Voice",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/director-naoko-yamada-silent-voice-now-u-s-theaters-154199.html",
+      "category": "a-silent-voice",
+      "difficulty": "hard",
+      "tags": [
+        "visual-reference",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-025",
+      "text": "BEASTARS recorded dialogue first. Who then acted out the scenes in motion capture for the animal characters?",
+      "correctCompletion": "the studio’s animators",
+      "sourceName": "scrmbl: Interview With the Creators Behind BEASTARS From Studio Orange",
+      "sourceUrl": "https://scrmbl.com/post/studio-orange-beastars-interview",
+      "category": "beastars",
+      "difficulty": "medium",
+      "tags": [
+        "motion-capture",
+        "animation-workflow"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-027",
+      "text": "Before ODD TAXI put its walrus cabbie on the streets of Japan, which country was the story supposed to take place in?",
+      "correctCompletion": "the United States",
+      "sourceName": "Anime Trending: Interview With ODD TAXI Director Baku Kinoshita",
+      "sourceUrl": "https://anitrendz.net/news/2022/08/31/interview-odd-taxi-director-baku-kinoshita/",
+      "category": "odd-taxi",
+      "difficulty": "medium",
+      "tags": [
+        "discarded-idea",
+        "setting-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-031",
+      "text": "In Dan Da Dan, the gang can reshape the material that makes up Momo’s house. What do they build to fight a space monster?",
+      "correctCompletion": "a giant Buddha robot",
+      "sourceName": "Dan Da Dan Official Anime Site: Season 2 Finale Story Guide",
+      "sourceUrl": "https://anime-dandadan.com/story/24-2/",
+      "category": "dandadan",
+      "difficulty": "medium",
+      "tags": [
+        "comic-transformation",
+        "fictional-material"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-032",
+      "text": "In The Colors Within, a teenage band travels to a remote island to rehearse. What building doubles as their practice room?",
+      "correctCompletion": "an old church",
+      "sourceName": "GKIDS: The Colors Within",
+      "sourceUrl": "https://gkids.com/films/the-colors-within/",
+      "category": "the-colors-within",
+      "difficulty": "medium",
+      "tags": [
+        "practice-space",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-034",
+      "text": "In The Disastrous Life of Saiki K.: Reawakened, Saiki slips away from his friends before a group outing. Where were they headed?",
+      "correctCompletion": "an escape room",
+      "sourceName": "Netflix: The Disastrous Life of Saiki K.: Reawakened – Episode Guide",
+      "sourceUrl": "https://www.netflix.com/title/81054849",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "comic-wordplay",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-037",
+      "text": "In KonoSuba, some monsters charge at hard objects for fun. When they target the stagecoach carrying Darkness, what game are they playing?",
+      "correctCompletion": "chicken",
+      "sourceName": "KonoSuba Official Anime Site: Season 2 Story Guide",
+      "sourceUrl": "https://konosuba.com/2nd/story/",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "monster-behavior",
+        "comic-rule"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-040",
+      "text": "When Aqua tries to clean up the hot springs in KonoSuba, her own worshippers chase her away. What do they call their goddess?",
+      "correctCompletion": "a witch",
+      "sourceName": "KonoSuba Official Anime Site: Season 2 Story Guide",
+      "sourceUrl": "https://konosuba.com/2nd/story/",
+      "category": "konosuba",
+      "difficulty": "easy",
+      "tags": [
+        "mistaken-identity",
+        "comic-backfire"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-042",
+      "text": "Tracing real skaters made the motion look weak in Yuri!!! on Ice. What did an animator secretly do to the skaters’ limbs?",
+      "correctCompletion": "stretch them slightly",
+      "sourceName": "Ani-Gamers: Yuri!!! on Ice Staff Discuss Sayo Yamamoto and Skating Animation",
+      "sourceUrl": "https://anigamers.com/interviews/yuri-on-ice-staff-discuss-sayo-yamamoto-skating-animation/",
+      "category": "yuri-on-ice",
+      "difficulty": "medium",
+      "tags": [
+        "sports-animation",
+        "motion-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-043",
+      "text": "In KonoSuba’s Bonus Stage, a stranger asks Kazuma for help finding Kazuma. What does Kazuma ask for in exchange for telling his own legend?",
+      "correctCompletion": "a free dinner",
+      "sourceName": "KonoSuba Official Anime Site: Season 3 Bonus Stage Story Guide",
+      "sourceUrl": "https://konosuba.com/3rd/ova/story/",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "mistaken-identity",
+        "comic-bargain"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-044",
+      "text": "The score for Liz and the Blue Bird hides sounds recorded at a real school. What pieces of lab equipment did the composer’s team rub together?",
+      "correctCompletion": "beakers",
+      "sourceName": "Anime Trending: Liz and the Blue Bird Composer Kensuke Ushio",
+      "sourceUrl": "https://anitrendz.net/news/2018/10/25/interview-liz-and-the-blue-bird-composer-kensuke-ushio/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "found-sound",
+        "music-production"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-045",
+      "text": "In Delicious in Dungeon, a monster disguises itself as a pearl necklace. What kind of creature is it?",
+      "correctCompletion": "a centipede",
+      "sourceName": "Delicious in Dungeon Official Anime Site: Monster Encyclopedia, Treasure Insects",
+      "sourceUrl": "https://delicious-in-dungeon.com/monster.html",
+      "category": "delicious-in-dungeon",
+      "difficulty": "easy",
+      "tags": [
+        "monster-mimicry",
+        "fictional-rule"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-050",
+      "text": "The team behind Scott Pilgrim Takes Off referenced sketches that never made it into the books. Where had the creator shared them years earlier?",
+      "correctCompletion": "Instagram",
+      "sourceName": "Netflix Tudum: How a Legendary Anime Team Reinvented Scott Pilgrim in Scott Pilgrim Takes Off",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-animation?inapp=trueOs",
+      "category": "scott-pilgrim",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "unpublished-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-001",
+      "text": "Kenma spends much of Haikyu!! The Dumpster Battle out of breath. What did his voice actor volunteer to do before recording, only to be talked out of it?",
+      "correctCompletion": "run around the recording venue",
+      "sourceName": "Animate Times: Haikyu!! The Dumpster Battle Director Susumu Mitsunaka, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1707793814&p=2",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "voice-recording",
+        "unused-idea"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-004",
+      "text": "Haikyu!! The Dumpster Battle shows Kenma learning volleyball. The director joked that no textbook teaches you how to ____ badly.",
+      "correctCompletion": "receive the ball",
+      "sourceName": "Animate Times: Haikyu!! The Dumpster Battle Director Susumu Mitsunaka, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1707793814&p=2",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "sports-animation",
+        "character-movement"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-005",
+      "text": "The BEASTARS sound crew moved the microphones to fit the actors. In what unusual position did the cast record some of their lines?",
+      "correctCompletion": "lying on the studio floor",
+      "sourceName": "MANTANWEB: BEASTARS Special Recording Interview With Kobayashi and Sembongi",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250214dog00m200081000c.html",
+      "category": "beastars",
+      "difficulty": "medium",
+      "tags": [
+        "voice-recording",
+        "physical-performance"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-006",
+      "text": "A Polish rap track in Cyberpunk: Edgerunners came from a former CD Projekt Red employee. What was his job at the game studio?",
+      "correctCompletion": "lawyer",
+      "sourceName": "DBLTAP: CD Projekt Red on the Making of Cyberpunk: Edgerunners",
+      "sourceUrl": "https://www.dbltap.com/features/interview-studio-trigger-cd-projekt-red-cyberpunk-edgerunners",
+      "category": "cyberpunk-edgerunners",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "unexpected-contributor"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-007",
+      "text": "To make one of Oikawa’s sets look lightning fast in Haikyu!!, the animators drew something about three times its real size. What was it?",
+      "correctCompletion": "the width of the court",
+      "sourceName": "MANTANWEB: Susumu Mitsunaka on Haikyu!! The Dumpster Battle",
+      "sourceUrl": "https://mantan-web.jp/article/20240216dog00m200029000c.html",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "forced-perspective",
+        "sports-animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-008",
+      "text": "Just before the first test screening of Spirited Away, Miyazaki wanted the film recorded again. What did he think looked too intensely colored?",
+      "correctCompletion": "the sea",
+      "sourceName": "Studio Ghibli: June 2001 Production Diary for Spirited Away",
+      "sourceUrl": "https://www.ghibli.jp/storage/diary/000083/",
+      "category": "studio-ghibli",
+      "difficulty": "medium",
+      "tags": [
+        "color-correction",
+        "production-diary"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-010",
+      "text": "Panda’s voice actor in Jujutsu Kaisen started out going for cute. The sound director asked him to sound more like ____.",
+      "correctCompletion": "a dad",
+      "sourceName": "Animate Times: Jujutsu Kaisen Interview With Tomokazu Seki and Yoshitsugu Matsuoka",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1611898603",
+      "category": "jujutsu-kaisen",
+      "difficulty": "medium",
+      "tags": [
+        "voice-direction",
+        "unexpected-note"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-011",
+      "text": "A Spirited Away staffer heading out to replace some film had to turn back. What couldn’t he afford?",
+      "correctCompletion": "the train fare",
+      "sourceName": "Studio Ghibli: June 2001 Production Diary for Spirited Away",
+      "sourceUrl": "https://www.ghibli.jp/storage/diary/000083/",
+      "category": "studio-ghibli",
+      "difficulty": "medium",
+      "tags": [
+        "production-diary",
+        "logistical-mishap"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-012",
+      "text": "When Bungo Stray Dogs creator Kafka Asagiri gets writer’s block, which superhero movie does he put on?",
+      "correctCompletion": "The Avengers",
+      "sourceName": "Anime Trending: Bungo Stray Dogs Creator Kafka Asagiri Shares Creative Philosophy and Insights",
+      "sourceUrl": "https://anitrendz.net/news/2023/10/17/interview-bungo-stray-dogs-creator-kafka-asagiri-shares-creative-philosophy-and-insights/",
+      "category": "bungo-stray-dogs",
+      "difficulty": "medium",
+      "tags": [
+        "writing-ritual",
+        "film-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-016",
+      "text": "At Tonio’s Italian restaurant in JoJo’s Bizarre Adventure, the first thing Okuyasu tastes is so good he cries. What is it?",
+      "correctCompletion": "a glass of water",
+      "sourceName": "JoJo Official Portal: Diamond Is Unbreakable Story Guide",
+      "sourceUrl": "https://jojo-portal.com/anime/du/story/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "food-gag",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-020",
+      "text": "The Look Back team liked Kyomoto’s audition tape better than her voice in the studio. What did they ask the actor to stop doing?",
+      "correctCompletion": "practicing",
+      "sourceName": "Animate Times: Look Back Cast Interview With Yuumi Kawai and Mizuki Yoshida, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1719967624&p=2",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "audition",
+        "odd-direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-024",
+      "text": "For Dorohedoro’s second-season ending, the songwriter was asked to picture a club performance. Who was supposed to be singing onstage?",
+      "correctCompletion": "a female demon",
+      "sourceName": "Anime Atelier: NIKIIE and Dorohedoro’s Chaotic Music",
+      "sourceUrl": "https://www.anime-atelier.com/interview-nikiie-dorohedoros/",
+      "category": "dorohedoro",
+      "difficulty": "medium",
+      "tags": [
+        "songwriting",
+        "imagined-performer"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-026",
+      "text": "In The Way of the Househusband, the police get suspicious of an ex-gangster’s balcony garden. What’s Tatsu actually growing?",
+      "correctCompletion": "herbs",
+      "sourceName": "Netflix: The Way of the Househusband Episode Guide",
+      "sourceUrl": "https://www.netflix.com/title/81261669",
+      "category": "the-way-of-the-househusband",
+      "difficulty": "medium",
+      "tags": [
+        "comic-misunderstanding",
+        "gardening"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-027",
+      "text": "In Dorohedoro’s “Return to Head” ending, Chidarma finally gets up and stretches. What prank has he been pulling for most of the song?",
+      "correctCompletion": "playing dead",
+      "sourceName": "Anime Atelier: NIKIIE and Dorohedoro’s Chaotic Music",
+      "sourceUrl": "https://www.anime-atelier.com/interview-nikiie-dorohedoros/",
+      "category": "dorohedoro",
+      "difficulty": "easy",
+      "tags": [
+        "opening-and-ending",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-032",
+      "text": "In The Way of the Househusband, Tatsu can get a discount on a limited-edition DVD if he memorizes what?",
+      "correctCompletion": "a complicated catchphrase",
+      "sourceName": "Netflix: The Way of the Househusband Episode Guide",
+      "sourceUrl": "https://www.netflix.com/title/81261669",
+      "category": "the-way-of-the-househusband",
+      "difficulty": "medium",
+      "tags": [
+        "shopping-gag",
+        "fictional-merchandise"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-034",
+      "text": "During a Laid-Back Camp recording session, the cast smelled food through the studio door. What dish from the episode was the staff cooking nearby?",
+      "correctCompletion": "hamburger steaks",
+      "sourceName": "Animate Times: Laid-Back Camp Season 3 Cast Interview, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1713835595&p=2",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "recording-studio",
+        "food-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-036",
+      "text": "In one Bocchi the Rock! gag, Bocchi breaks up into tiny particles that leave her bandmates struggling. What does she turn into?",
+      "correctCompletion": "spores",
+      "sourceName": "Animate Times: Bocchi the Rock! Kessoku Band Album Interview With Ikumi Hasegawa",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1672128816",
+      "category": "bocchi-the-rock",
+      "difficulty": "medium",
+      "tags": [
+        "surreal-gag",
+        "visual-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-038",
+      "text": "In Assassination Classroom, Kaede builds an entire plan to take out her teacher around one dessert. Which dessert?",
+      "correctCompletion": "pudding",
+      "sourceName": "Assassination Classroom Official Anime Site: Kaede Time",
+      "sourceUrl": "https://www.ansatsu-anime.com/2014-2016/story/detail.php?id=1000731",
+      "category": "assassination-classroom",
+      "difficulty": "easy",
+      "tags": [
+        "episode-incident",
+        "food-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-044",
+      "text": "In Romantic Killer, Anzu flees her house and ends up bumping into Tsukasa in the rain. What drove her out in the first place?",
+      "correctCompletion": "a cockroach",
+      "sourceName": "Netflix: Romantic Killer Episode Guide",
+      "sourceUrl": "https://www.netflix.com/title/81318888",
+      "category": "romantic-killer",
+      "difficulty": "medium",
+      "tags": [
+        "comic-setup",
+        "episode-incident"
+      ]
+    }
+  ]
+}
