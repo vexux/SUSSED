@@ -1,0 +1,579 @@
+{
+  "contentPackId": "anime-s5k-073-125-03",
+  "questions": [
+    {
+      "category": "zombie-land-saga",
+      "correctCompletion": "Their promotional T-shirts",
+      "difficulty": "medium",
+      "id": "anime-s5k-073-003",
+      "sourceName": "Apple TV: Zombie Land Saga season 1 episode guide",
+      "sourceUrl": "https://tv.apple.com/in/show/zombie-land-saga/umc.cmc.5hvu6qhffnjk4w6wnl71fi0uk",
+      "tags": [
+        "comedy",
+        "costume",
+        "disguise"
+      ],
+      "text": "The idols in Zombie Land Saga get muddy at a competition and can’t wash off without blowing their cover. What bit of advertising does the mud end up hiding?"
+    },
+    {
+      "category": "penguin-highway",
+      "correctCompletion": "Draw them cross-eyed",
+      "difficulty": "medium",
+      "id": "anime-s5k-077-001",
+      "sourceName": "ecrit-o: Penguin Highway interview with Hiroyasu Ishida and Yojiro Arai",
+      "sourceUrl": "https://ecrito.fever.jp/20180817215959",
+      "tags": [
+        "animal-design",
+        "animation",
+        "visual-storytelling"
+      ],
+      "text": "The director of Penguin Highway didn’t want his mysterious penguins looking too expressive. What did he ask the designer not to do with their eyes?"
+    },
+    {
+      "category": "gintama",
+      "correctCompletion": "A reclining office chair",
+      "difficulty": "medium",
+      "id": "anime-s5k-078-002",
+      "sourceName": "Animage: Looking Back and Thanks, Chizuru Miyawaki interview (Wave Motion Cannon translation)",
+      "sourceUrl": "https://wavemotioncannon.com/2017/07/16/looking-back-and-thanks-chizuru-miyawaki-animage-july-2017/",
+      "tags": [
+        "production",
+        "workplace",
+        "humor"
+      ],
+      "text": "When Chizuru Miyawaki became Gintama’s director, she bought something she thought would let her nap at the studio and work there for days. What was it?"
+    },
+    {
+      "category": "tokyo-magnitude-8-0",
+      "correctCompletion": "sewer",
+      "difficulty": "medium",
+      "id": "anime-s5k-083-001",
+      "sourceName": "Animate Times: Interview with Tokyo Magnitude 8.0 director Masaki Tachibana",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1241742683",
+      "tags": [
+        "location-scouting",
+        "infrastructure",
+        "production"
+      ],
+      "text": "The director of Tokyo Magnitude 8.0 walked the route his characters would take after the earthquake. In a park, he learned that some emergency toilets connect straight to the ____ below."
+    },
+    {
+      "category": "princess-principal",
+      "correctCompletion": "they already know each other",
+      "difficulty": "easy",
+      "id": "anime-s5k-084-002",
+      "sourceName": "Akiba Souken: Interview with Princess Principal director Masaki Tachibana",
+      "sourceUrl": "https://bukuro-souken.com/en/article/18990/",
+      "tags": [
+        "visual-storytelling",
+        "relationships",
+        "direction"
+      ],
+      "text": "In Princess Principal, Ange and the princess greet each other politely at a party. What are they hiding behind those formal introductions?"
+    },
+    {
+      "category": "pui-pui-molcar",
+      "correctCompletion": "A mobile game",
+      "difficulty": "medium",
+      "id": "anime-s5k-091-001",
+      "sourceName": "CGWORLD: Interview with MOLMAX director Mankyu",
+      "sourceUrl": "https://cgworld.jp/article/2411-molcarmovie.html",
+      "tags": [
+        "production",
+        "animation",
+        "adaptation"
+      ],
+      "text": "Before animating the guinea pig cars for the Pui Pui Molcar movie MOLMAX, the studio already had 3D models of them. What had it built those models for?"
+    },
+    {
+      "category": "space-brothers",
+      "correctCompletion": "Rock, paper, scissors",
+      "difficulty": "easy",
+      "id": "anime-s5k-091-003",
+      "sourceName": "Prime Video: Space Brothers episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0N2G22R59AWAPGY3GDEBXZTJ7W?tr=in",
+      "tags": [
+        "space",
+        "competitions",
+        "comedy"
+      ],
+      "text": "Two Space Brothers candidates take a step toward astronaut training in Houston by winning what familiar hand game?"
+    },
+    {
+      "category": "natsume-yuujinchou",
+      "correctCompletion": "An abandoned village",
+      "difficulty": "medium",
+      "id": "anime-s5k-094-004",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends season 1 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/natsume/episodes/episodes01/index.html",
+      "tags": [
+        "story",
+        "yokai",
+        "locations"
+      ],
+      "text": "In Natsume’s Book of Friends, Natsume goes fishing at a reservoir and finds a spirit waiting for the water to rise again. What has resurfaced in the meantime?"
+    },
+    {
+      "category": "the-disastrous-life-of-saiki-k",
+      "correctCompletion": "A coffin",
+      "difficulty": "easy",
+      "id": "anime-s5k-094-005",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. 2016 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo2016/episodes/index.html",
+      "tags": [
+        "story",
+        "comedy",
+        "holiday"
+      ],
+      "text": "In The Disastrous Life of Saiki K., Kaido puts a lot of work into his Halloween party. When his guests show up in bad costumes or ordinary clothes, what prop does he shut himself inside?"
+    },
+    {
+      "category": "the-fable",
+      "correctCompletion": "A solo comedian",
+      "difficulty": "easy",
+      "id": "anime-s5k-094-007",
+      "sourceName": "VAP: The Fable official character guide",
+      "sourceUrl": "https://www.vap.co.jp/the-fable-anime/character/",
+      "tags": [
+        "characters",
+        "comedy"
+      ],
+      "text": "In The Fable, the hitman Akira genuinely looks up to a TV personality named Jackal Tomioka. What kind of entertainer is Jackal?"
+    },
+    {
+      "category": "the-night-is-short-walk-on-girl",
+      "correctCompletion": "Grilled meat",
+      "difficulty": "medium",
+      "id": "anime-s5k-096-004",
+      "sourceName": "Gigazine: Masaaki Yuasa on Night Is Short, Walk on Girl and Lu Over the Wall",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20170417-masaaki-yuasa-interview",
+      "tags": [
+        "animation",
+        "production",
+        "food"
+      ],
+      "text": "The huge animated gulps in Night Is Short, Walk on Girl came from a gag in The Tatami Galaxy. What was Akashi swallowing in the earlier show?"
+    },
+    {
+      "category": "the-last-blossom",
+      "correctCompletion": "Bursts and scatters its seeds",
+      "difficulty": "easy",
+      "id": "anime-s5k-098-001",
+      "sourceName": "Tokyo International Film Festival: Baku Kinoshita on The Last Blossom",
+      "sourceUrl": "https://2025.tiff-jp.net/news/en/?p=19950",
+      "tags": [
+        "production",
+        "plants",
+        "inspiration"
+      ],
+      "text": "The talking flower in The Last Blossom is a garden balsam. What does a balsam’s ripe seed pod do when touched, the quirk that made the director pick it?"
+    },
+    {
+      "category": "frieren",
+      "correctCompletion": "The main theme",
+      "difficulty": "easy",
+      "id": "anime-s5k-098-008",
+      "sourceName": "Anime Trending: Evan Call and Yuichiro Fukushi on Frieren",
+      "sourceUrl": "https://anitrendz.net/news/2025/07/10/frieren-interview/",
+      "tags": [
+        "music",
+        "production",
+        "composition"
+      ],
+      "text": "Frieren composer Evan Call showed up to his first meeting with the production team with a demo. What had he written before they’d told him what music they wanted?"
+    },
+    {
+      "category": "tekkonkinkreet",
+      "correctCompletion": "Sri Lanka",
+      "difficulty": "medium",
+      "id": "anime-s5k-099-001",
+      "sourceName": "Anime Trending: Michael Arias and Anthony Weintraub on Tekkonkinkreet",
+      "sourceUrl": "https://anitrendz.net/news/2026/05/30/the-return-of-tekkonkinkreet-michael-arias-anthony-weintraub-on-the-films-lasting-message-4k-revival-two-decades-later/",
+      "tags": [
+        "production",
+        "locations",
+        "research"
+      ],
+      "text": "The director of Tekkonkinkreet drew on his photos of Hong Kong and Taiwan for Treasure Town. Which South Asian island nation was also in his reference notebooks?"
+    },
+    {
+      "category": "a-letter-to-momo",
+      "correctCompletion": "He quit smoking",
+      "difficulty": "easy",
+      "id": "anime-s5k-099-005",
+      "sourceName": "A Letter to Momo press material: Hiroyuki Okiura interview",
+      "sourceUrl": "https://static1.squarespace.com/static/55d442e3e4b0d06bf5f85305/t/56b33374d51cd4b0a9d1ab03/1454584696920/Pressemateriale_Brevet_til_Momo.pdf#page=10",
+      "tags": [
+        "production",
+        "inspiration",
+        "comedy"
+      ],
+      "text": "In A Letter to Momo, the uncle keeps trying and failing to light a cigarette. What change in the director’s own life inspired that running gag?"
+    },
+    {
+      "category": "the-vampire-dies-in-no-time",
+      "correctCompletion": "Their game console",
+      "difficulty": "easy",
+      "id": "anime-s5k-100-003",
+      "sourceName": "Prime Video: The Vampire Dies in No Time season 1 episode guide",
+      "sourceUrl": "https://www.primevideo.com/-/ja/detail/0IFR5IK76DL8LC001OYSUS540U?tr=jp",
+      "tags": [
+        "story",
+        "comedy",
+        "games"
+      ],
+      "text": "The vampire and the vampire hunter in The Vampire Dies in No Time settle who has to pay for a replacement by drawing lots for five contests. What broke?"
+    },
+    {
+      "category": "gridman-universe",
+      "correctCompletion": "radio dramas",
+      "difficulty": "medium",
+      "id": "anime-s5k-101-003",
+      "sourceName": "Anime Trending: Akira Amemiya on Gridman Universe",
+      "sourceUrl": "https://anitrendz.net/news/2025/07/01/studio-triggers-akira-amemiya-it-was-the-heisei-gamera-series-that-made-me-truly-aware-of-my-interest-in-visual-storytelling/",
+      "tags": [
+        "production",
+        "dialogue",
+        "influence"
+      ],
+      "text": "Which audio-only form of storytelling did Gridman Universe’s director credit with shaping the rhythm of his characters’ conversations?"
+    },
+    {
+      "category": "scott-pilgrim",
+      "correctCompletion": "Hot Fuzz",
+      "difficulty": "medium",
+      "id": "anime-s5k-101-006",
+      "sourceName": "Netflix Tudum: Scott Pilgrim Takes Off cast and characters",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-cast-and-characters",
+      "tags": [
+        "casting",
+        "crossover",
+        "comedy"
+      ],
+      "text": "The security guards in Scott Pilgrim Takes Off are a cameo by Simon Pegg and Nick Frost, reprising their roles from what movie?"
+    },
+    {
+      "category": "mob-psycho-100",
+      "correctCompletion": "a Rubik’s Cube",
+      "difficulty": "medium",
+      "id": "anime-s5k-102-003",
+      "sourceName": "Mob Psycho 100 official site: second opening staff interview",
+      "sourceUrl": "https://mobpsycho100.com/2nd/special/index00880000.html",
+      "tags": [
+        "opening",
+        "animation",
+        "objects"
+      ],
+      "text": "Mob Psycho 100’s second opening puts Mob and Reigen on a toy. The designer drew three extra characters in case more faces rotated into view. What toy was it?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "Pikachu’s",
+      "difficulty": "easy",
+      "id": "anime-s5k-103-005",
+      "sourceName": "Game Informer: Junichi Masuda on the Pokémon anime",
+      "sourceUrl": "https://gameinformer.com/b/features/archive/2017/08/17/pokemons-creators-on-the-anime-we-werent-really-sure-about-it",
+      "tags": [
+        "production",
+        "voice-acting",
+        "adaptation"
+      ],
+      "text": "Game Freak was skeptical about Pokémon saying their own names in the anime. Whose voice did the team play on repeat to sell the idea?"
+    },
+    {
+      "category": "hunter-x-hunter",
+      "correctCompletion": "Dodgeball",
+      "difficulty": "easy",
+      "id": "anime-s5k-104-004",
+      "sourceName": "Nippon TV: Hunter × Hunter episode 69",
+      "sourceUrl": "https://www.ntv.co.jp/hunterhunter/story/069.html",
+      "tags": [
+        "story",
+        "games",
+        "sports"
+      ],
+      "text": "In Hunter × Hunter’s Greed Island game, Gon and his teammates clear several sporting challenges. What schoolyard game do they finally have to beat Razor at?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "Slowed it down",
+      "difficulty": "easy",
+      "id": "anime-s5k-105-003",
+      "sourceName": "Full Frontal: Akihiko Yamashita on The Boy and the Heron",
+      "sourceUrl": "https://fullfrontal.moe/akihiko-yamashita/",
+      "tags": [
+        "animation",
+        "animals",
+        "movement"
+      ],
+      "text": "For the scene where frogs and fish swarm Mahito in The Boy and the Heron, what did the animator deliberately do to their movement so the creatures wouldn’t look weightless?"
+    },
+    {
+      "category": "chainsaw-man",
+      "correctCompletion": "About 150",
+      "difficulty": "medium",
+      "id": "anime-s5k-108-002",
+      "sourceName": "Audio-Technica Always Listening: Yuki Kamiya on directing anime openings",
+      "sourceUrl": "https://www.audio-technica.co.jp/always-listening/articles/kamiya-yuki-interview/",
+      "tags": [
+        "production",
+        "film",
+        "research",
+        "opening"
+      ],
+      "text": "Before storyboarding the Chainsaw Man: Reze Arc opening, its title director went on a viewing marathon. Roughly how many movies did he watch in under two months?"
+    },
+    {
+      "category": "violet-evergarden",
+      "correctCompletion": "Genoa",
+      "difficulty": "medium",
+      "id": "anime-s5k-108-004",
+      "sourceName": "Violet Evergarden official film site: Kyoto Animation production talk",
+      "sourceUrl": "https://violet-evergarden.jp/special/greeting03/",
+      "tags": [
+        "design",
+        "production",
+        "locations"
+      ],
+      "text": "The capital in Violet Evergarden looks out toward the sea from the hills. Which real Italian port did the world designer picture while making it?"
+    },
+    {
+      "category": "belle",
+      "correctCompletion": "A missing paw",
+      "difficulty": "easy",
+      "id": "anime-s5k-109-003",
+      "sourceName": "ScreenAnarchy: Mamoru Hosoda on Belle",
+      "sourceUrl": "https://screenanarchy.com/amp/2022/01/belle-interview-director-hosoda-mamoru-provides-hope.html",
+      "tags": [
+        "production",
+        "characters",
+        "animals"
+      ],
+      "text": "In Belle, one of the dogs is modeled after a real shelter dog the director knew. What unusual physical detail did he keep in the design?"
+    },
+    {
+      "category": "monthly-girls-nozaki-kun",
+      "correctCompletion": "A recording of someone singing",
+      "difficulty": "easy",
+      "id": "anime-s5k-109-006",
+      "sourceName": "TV Tokyo: Monthly Girls’ Nozaki-kun episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/episodes/",
+      "tags": [
+        "story",
+        "music",
+        "comedy"
+      ],
+      "text": "In Monthly Girls’ Nozaki-kun, a basketball player turns up too sleep-deprived to focus. What does Nozaki accidentally play that puts him right to sleep?"
+    },
+    {
+      "category": "wind-breaker",
+      "correctCompletion": "Growing vegetables",
+      "difficulty": "easy",
+      "id": "anime-s5k-110-007",
+      "sourceName": "WIND BREAKER official English website: character profiles",
+      "sourceUrl": "https://windbreaker-anime.com/?id=ep01",
+      "tags": [
+        "characters",
+        "hobbies",
+        "contrast"
+      ],
+      "text": "In WIND BREAKER, Umemiya leads the toughest students at Furin High. What quiet hobby does he have outside of looking after the town?"
+    },
+    {
+      "category": "apothecary-diaries",
+      "correctCompletion": "the pleasure district",
+      "difficulty": "easy",
+      "id": "anime-s5k-111-005",
+      "sourceName": "Oricon: The Apothecary Diaries director Norihiro Naganuma",
+      "sourceUrl": "https://us.oricon-group.com/news/2371/3/",
+      "tags": [
+        "adaptation",
+        "story",
+        "introduction"
+      ],
+      "text": "The Apothecary Diaries novel opens in the palace. Which district does the anime introduce after showing Maomao at work and before taking us to the palace?"
+    },
+    {
+      "category": "sound-euphonium",
+      "correctCompletion": "the third valve",
+      "difficulty": "hard",
+      "id": "anime-s5k-113-004",
+      "sourceName": "Animestyle interview with Tatsuya Ishihara and Naoko Yamada, part two (translated)",
+      "sourceUrl": "https://ultimatemegax.wordpress.com/2016/01/26/animestyle-007-sound-euphonium-interview-director-tatsuya-ishihara-series-director-naoko-yamada-part-2/",
+      "tags": [
+        "animation",
+        "instruments"
+      ],
+      "text": "In the Sound! Euphonium opening, an animator with concert band experience added a tiny movement to match particular notes. What does Yuuko press on her trumpet?"
+    },
+    {
+      "category": "nichijou",
+      "correctCompletion": "Hyadain himself",
+      "difficulty": "medium",
+      "id": "anime-s5k-113-005",
+      "sourceName": "Hyadain’s original music video, creator’s description",
+      "sourceUrl": "https://www.youtube.com/watch?v=osWXbe7MbGE",
+      "tags": [
+        "theme-song",
+        "vocals"
+      ],
+      "text": "Nichijou’s first opening sounds like a duet, and a different person plays each singer in the music video. Who actually sang both parts?"
+    },
+    {
+      "category": "patlabor",
+      "correctCompletion": "The kitchen",
+      "difficulty": "medium",
+      "id": "anime-s5k-114-004",
+      "sourceName": "Production I.G MiniPato official film overview",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/12_/index.html",
+      "tags": [
+        "parody",
+        "food"
+      ],
+      "text": "A MiniPato short promises to expose the secrets of Patlabor’s robot police unit. Which very ordinary facility does the captain talk about instead?"
+    },
+    {
+      "category": "made-in-abyss",
+      "correctCompletion": "After drawing the storyboard",
+      "difficulty": "medium",
+      "id": "anime-s5k-115-003",
+      "sourceName": "Made in Abyss official bilingual staff and cast Q&A",
+      "sourceUrl": "https://miabyss.com/images/special/001/qa01.pdf",
+      "tags": [
+        "storyboards",
+        "film"
+      ],
+      "text": "The director of Made in Abyss was asked why he added white fog to a scene in Dawn of the Deep Soul. When did he actually decide what it meant?"
+    },
+    {
+      "category": "tower-of-god",
+      "correctCompletion": "a shop’s summoning station",
+      "difficulty": "hard",
+      "id": "anime-s5k-115-006",
+      "sourceName": "Tower of God official Workshop Battle episode 23 synopsis",
+      "sourceUrl": "https://tog-anime.com/story/23.html",
+      "tags": [
+        "plot",
+        "games"
+      ],
+      "text": "In Tower of God’s Workshop Battle, Viole gets classified as an item. Where do his pursuers try to retrieve him?"
+    },
+    {
+      "category": "maquia",
+      "correctCompletion": "Mari Okada herself",
+      "difficulty": "easy",
+      "id": "anime-s5k-116-002",
+      "sourceName": "Cartoon Brew interview with Mari Okada on Maquia",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/maquia-director-mari-okada-on-the-challenges-of-being-a-first-time-animation-director-162083.html",
+      "tags": [
+        "writing",
+        "storyboards"
+      ],
+      "text": "When Mari Okada began storyboarding Maquia, she found herself wondering why the writer had given a character a particular line. Who was that writer?"
+    },
+    {
+      "category": "restaurant-to-another-world",
+      "correctCompletion": "Cheesecake",
+      "difficulty": "medium",
+      "id": "anime-s5k-117-005",
+      "sourceName": "Restaurant to Another World 2 official Story & Menu guide",
+      "sourceUrl": "https://isekai-shokudo2.com/story.html",
+      "tags": [
+        "food",
+        "plot"
+      ],
+      "text": "Hilda takes mercenary jobs in a remote forest just to get to the restaurant in Restaurant to Another World. What dessert makes the work worthwhile?"
+    },
+    {
+      "category": "kaiju-no-8",
+      "correctCompletion": "names",
+      "difficulty": "medium",
+      "id": "anime-s5k-118-005",
+      "sourceName": "Real Sound film interview with Kaiju No. 8 producer Naoki Takei",
+      "sourceUrl": "https://realsound.jp/movie/2024/04/post-1629985_2.html",
+      "tags": [
+        "creature-design",
+        "adaptation"
+      ],
+      "text": "Besides designing creatures for Kaiju No. 8, what did Mahiro Maeda give some monsters that they lacked in the original manga?"
+    },
+    {
+      "category": "bungo-stray-dogs",
+      "correctCompletion": "A doughnut",
+      "difficulty": "easy",
+      "id": "anime-s5k-119-004",
+      "sourceName": "Anime Expo 2023 Kafka Asagiri panel, reported by Anime Corner",
+      "sourceUrl": "https://animecorner.me/bungo-stray-dogs-author-kafka-asagiri-attends-anime-expo-2023-explains-why-dazai-is-a-donut/",
+      "tags": [
+        "character-writing",
+        "food"
+      ],
+      "text": "Kafka Asagiri compared Bungo Stray Dogs’ Dazai to a food with nothing in the middle, because even his actor doesn’t know what’s at his core. What food?"
+    },
+    {
+      "category": "nier-automata",
+      "correctCompletion": "the proposal",
+      "difficulty": "medium",
+      "id": "anime-s5k-120-003",
+      "sourceName": "Cocotame Sony Music Group interview with the NieR:Automata anime producer, part 1",
+      "sourceUrl": "https://cocotame.jp/en/series/101755/",
+      "tags": [
+        "production",
+        "pitching"
+      ],
+      "text": "When the producer first pitched a NieR:Automata anime to Yoko Taro, what piece of paperwork did she wait until after the meeting to write?"
+    },
+    {
+      "category": "god-eater",
+      "correctCompletion": "Their skin",
+      "difficulty": "medium",
+      "id": "anime-s5k-120-006",
+      "sourceName": "Dengeki PlayStation GOD EATER staff stage report",
+      "sourceUrl": "https://dengekionline.com/elem/000/001/047/1047872/",
+      "tags": [
+        "color-design",
+        "adaptation"
+      ],
+      "text": "To make God Eater look painted even in fast action, the crew built up shades of one part of its characters. What did they give up to four tones?"
+    },
+    {
+      "category": "zom-100",
+      "correctCompletion": "An aquarium",
+      "difficulty": "medium",
+      "id": "anime-s5k-123-006",
+      "sourceName": "Official Zom 100 anime story and episode guide",
+      "sourceUrl": "https://zom100.com/",
+      "tags": [
+        "plot",
+        "locations"
+      ],
+      "text": "To get what he needs to try being a superhero in Zom 100, Akira raids an unusual place. What kind of attraction does he visit?"
+    },
+    {
+      "category": "the-vision-of-escaflowne",
+      "correctCompletion": "Conducting the orchestra",
+      "difficulty": "medium",
+      "id": "anime-s5k-124-004",
+      "sourceName": "Ollie Barder’s Yoko Kanno interview (republished by THE ISNN)",
+      "sourceUrl": "https://theisnn.com/yoko-kanno-on-her-music-for-escaflowne-cowboy-bebop-and-letting-her-imagination-run-free/",
+      "tags": [
+        "music",
+        "film"
+      ],
+      "text": "When the Escaflowne movie score didn’t quite sound the way Yoko Kanno wanted, what extra job did she take on for part of the recording?"
+    },
+    {
+      "category": "blue-giant",
+      "correctCompletion": "Saxophone",
+      "difficulty": "easy",
+      "id": "anime-s5k-125-003",
+      "sourceName": "Anime Corner interview with Blue Giant director Yuzuru Tachikawa",
+      "sourceUrl": "https://animecorner.me/interview-director-yuzuru-tachikawa-talks-blue-giant/",
+      "tags": [
+        "music",
+        "research"
+      ],
+      "text": "The director of Blue Giant started out as a casual jazz listener. Before making the film got too busy, what instrument did he take lessons on?"
+    }
+  ]
+}
