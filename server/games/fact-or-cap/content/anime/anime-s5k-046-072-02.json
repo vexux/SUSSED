@@ -1,0 +1,677 @@
+{
+  "contentPackId": "anime-s5k-046-072-02",
+  "questions": [
+    {
+      "category": "gintama",
+      "correctCompletion": "A unibrow",
+      "difficulty": "medium",
+      "id": "anime-s5k-046-006",
+      "sourceName": "TV Tokyo: Gintama Episode 74, The Mangaka's Best Friend Is His Stock of Manuscripts",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gintama/episodes/index_32.html",
+      "tags": [
+        "comedy",
+        "outbreak",
+        "appearance"
+      ],
+      "text": "In Gintama, an emergency alert tells the city to avoid people with a weird new facial feature. What feature gives them away?"
+    },
+    {
+      "category": "scott-pilgrim",
+      "correctCompletion": "From kids at primary school",
+      "difficulty": "medium",
+      "id": "anime-s5k-046-008",
+      "sourceName": "Netflix Tudum: All the Pop Culture Easter Eggs We Found in Scott Pilgrim Takes Off",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-easter-eggs?inapp=true%25",
+      "tags": [
+        "comedy",
+        "childhood",
+        "props"
+      ],
+      "text": "Edgar Wright suggested the name ‘Edgar Wrong’ for the director of a movie-within-the-anime in Scott Pilgrim Takes Off. Where had he heard the joke before?"
+    },
+    {
+      "category": "on-gaku",
+      "correctCompletion": "live concert",
+      "difficulty": "medium",
+      "id": "anime-s5k-047-001",
+      "sourceName": "Japan Media Arts Festival: Expanded Animation, Kenji Iwaisawa",
+      "sourceUrl": "https://www.bunka.go.jp/j-mediaarts/animation2021/creators_file_2021/iwaisawa/index.html",
+      "tags": [
+        "music",
+        "reference",
+        "production"
+      ],
+      "text": "To get footage he could draw over for the climax of On-Gaku: Our Sound, the director organized a real ____."
+    },
+    {
+      "category": "mirai",
+      "correctCompletion": "picture books",
+      "difficulty": "medium",
+      "id": "anime-s5k-047-002",
+      "sourceName": "Anime News Network: Interview with Mirai Director Mamoru Hosoda",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-11-28/mirai-director-mamoru-hosoda/.139998",
+      "tags": [
+        "props",
+        "childhood",
+        "design"
+      ],
+      "text": "The director of Mirai asked real-world specialists to design things for the animated family. Besides the house and vehicles, he also hired specialists to design the kids’ ____."
+    },
+    {
+      "category": "belle",
+      "correctCompletion": "kindergarten",
+      "difficulty": "medium",
+      "id": "anime-s5k-047-005",
+      "sourceName": "Anime Trending: Interview with Director Mamoru Hosoda on Belle",
+      "sourceUrl": "https://www.animetrending.com/news/2022/01/14/interview-director-mamoru-hosoda-on-his-new-film-belle",
+      "tags": [
+        "childhood",
+        "character",
+        "inspiration"
+      ],
+      "text": "In Belle, a shy student becomes a confident singer online. Hosoda saw that kind of personality switch in his own daughter, who was bold at home but became shy at ____."
+    },
+    {
+      "category": "the-disastrous-life-of-saiki-k",
+      "correctCompletion": "His pet hamster",
+      "difficulty": "medium",
+      "id": "anime-s5k-048-004",
+      "sourceName": "Saiki K. official guide: Season 2, episodes 13–16",
+      "sourceUrl": "https://www.saikikusuo.com/story/backnumber4.html",
+      "tags": [
+        "animals",
+        "rescue",
+        "school"
+      ],
+      "text": "Locked inside the school equipment shed in The Disastrous Life of Saiki K., Nendo announces he knows who can open the door. Who does he expect to rescue them?"
+    },
+    {
+      "category": "ranma-1-2",
+      "correctCompletion": "A trip to China",
+      "difficulty": "medium",
+      "id": "anime-s5k-048-006",
+      "sourceName": "Ranma ½ official guide: Not Your Typical Juliet",
+      "sourceUrl": "https://ranma-pr.com/en/episode/22/",
+      "tags": [
+        "theater",
+        "contest",
+        "prizes"
+      ],
+      "text": "Ranma joins a battle royale for the part of Romeo in the 2024 Ranma ½. He isn’t after Juliet. What prize does he want?"
+    },
+    {
+      "category": "hinamatsuri",
+      "correctCompletion": "A TV",
+      "difficulty": "medium",
+      "id": "anime-s5k-048-007",
+      "sourceName": "Hulu Japan: Hinamatsuri episode guide",
+      "sourceUrl": "https://www.hulu.jp/hinamatsuri/assets",
+      "tags": [
+        "shopping",
+        "misunderstanding",
+        "electronics"
+      ],
+      "text": "In Hinamatsuri, Anzu learns she can sell unwanted electronics. What does Hina buy brand-new because she doesn’t understand the plan?"
+    },
+    {
+      "category": "urusei-yatsura",
+      "correctCompletion": "Their robot teacher",
+      "difficulty": "medium",
+      "id": "anime-s5k-048-008",
+      "sourceName": "Urusei Yatsura 2022 official guide: Episode 21, The Unstoppable Trio",
+      "sourceUrl": "https://uy-allstars.com/story/21/",
+      "tags": [
+        "school",
+        "revenge",
+        "robots"
+      ],
+      "text": "In the 2022 Urusei Yatsura, three former schoolmates remember leaving someone stuck on a spike on a distant planet after being told off. Who did they strand?"
+    },
+    {
+      "category": "bullet-bullet",
+      "correctCompletion": "Keys",
+      "difficulty": "medium",
+      "id": "anime-s5k-049-003",
+      "sourceName": "Anime News Network: Car Chases, Analog Technology, and Social Commentary, interview with Sunghoo Park",
+      "sourceUrl": "https://my.worldacg.com/interview/2025-07-16/car-chases-analog-technology-and-social-commentary-an-with-bullet-bullet-director-sunghoo-park/.226561",
+      "tags": [
+        "props",
+        "retro-technology",
+        "worldbuilding"
+      ],
+      "text": "In the future of BULLET/BULLET, floppy disks are still useful, but you don’t save files on them. What do people use them as?"
+    },
+    {
+      "category": "witch-hat-atelier",
+      "correctCompletion": "He was her real-life mentor",
+      "difficulty": "medium",
+      "id": "anime-s5k-049-006",
+      "sourceName": "Anime Atelier: Interview with Rena Motomura on Witch Hat Atelier",
+      "sourceUrl": "https://www.anime-atelier.com/interview-rena-motomura-coco-witch-hat-atelier/",
+      "tags": [
+        "casting",
+        "mentors",
+        "crossover"
+      ],
+      "text": "Why did the news that Natsuki Hanae would play Coco’s mentor in Witch Hat Atelier make Coco’s actor tear up before they even recorded together?"
+    },
+    {
+      "category": "one-piece",
+      "correctCompletion": "Bonsai trees",
+      "difficulty": "medium",
+      "id": "anime-s5k-049-007",
+      "sourceName": "Anime News Network: Bringing One Piece to the Screen with Yasunori Koyama, Kenji Yokoyama, and Tetsushi Akahori",
+      "sourceUrl": "https://my.worldacg.com/interview/2023-09-06/bringing-one-piece-to-the-screen-with-yasunori-koyama-kenji-yokoyama-and-tetsushi-akahori/.199768",
+      "tags": [
+        "art",
+        "nature",
+        "design"
+      ],
+      "text": "For the woodblock-print look in the One Piece anime, what kind of tiny real-world plant did animation director Kenji Yokoyama compare the show’s trees to?"
+    },
+    {
+      "category": "doraemon",
+      "correctCompletion": "ghosts",
+      "difficulty": "medium",
+      "id": "anime-s5k-050-005",
+      "sourceName": "TV Asahi: Doraemon, Recycling with Ghosts",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon//story/0869/",
+      "tags": [
+        "household",
+        "recycling",
+        "supernatural"
+      ],
+      "text": "A rich kid keeps throwing out things that still work in Doraemon. Doraemon burns special incense over the rubbish to turn it into ____."
+    },
+    {
+      "category": "welcome-to-the-ballroom",
+      "correctCompletion": "Stood on tiptoe",
+      "difficulty": "medium",
+      "id": "anime-s5k-051-003",
+      "sourceName": "Anime News Network: Interview with Welcome to the Ballroom’s Tetsuya Kinoshita and Shimba Tsuchiya",
+      "sourceUrl": "https://my.worldacg.com/interview/2017-09-01/welcome-to-the-ballroom-tetsuya-kinoshita-and-shimba-tsuchiya/.120830",
+      "tags": [
+        "recording",
+        "dancing",
+        "rehearsal"
+      ],
+      "text": "Tatara’s actor wanted his breathing to sound right for a dance move in Welcome to the Ballroom. What did he do at the microphone until his legs shook?"
+    },
+    {
+      "category": "megalo-box",
+      "correctCompletion": "blew them back up",
+      "difficulty": "medium",
+      "id": "anime-s5k-051-006",
+      "sourceName": "CosmoDNA: Director Conversation, Megalobox and Yamato 2202",
+      "sourceUrl": "https://www.ourstarblazers.com/vault/313a/",
+      "tags": [
+        "film",
+        "aging",
+        "animation"
+      ],
+      "text": "Megalobox wanted its clean digital drawings to look like older film. The crew deliberately made the pictures smaller, then ____."
+    },
+    {
+      "category": "the-prince-of-tennis",
+      "correctCompletion": "Drink Inui’s special juice",
+      "difficulty": "medium",
+      "id": "anime-s5k-052-001",
+      "sourceName": "TV Tokyo: The Prince of Tennis Best Match, episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/tenipri-best/episodes/episodes01/index.html",
+      "tags": [
+        "food",
+        "contest",
+        "special-rules"
+      ],
+      "text": "In The Prince of Tennis, rival schools settle in for an all-you-can-eat barbecue contest. What does the rulebook make everyone do after ten plates?"
+    },
+    {
+      "category": "yowamushi-pedal",
+      "correctCompletion": "His favorite anime song",
+      "difficulty": "medium",
+      "id": "anime-s5k-052-005",
+      "sourceName": "TV Tokyo: Yowamushi Pedal New Generation, episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/yowapeda2017/episodes/",
+      "tags": [
+        "cycling",
+        "music",
+        "comeback"
+      ],
+      "text": "Onoda is stuck at the back of the pack in Yowamushi Pedal: New Generation. As he speeds up to catch his teammate, he belts out what kind of song?"
+    },
+    {
+      "category": "sgt-frog",
+      "correctCompletion": "Tickets to a recital",
+      "difficulty": "medium",
+      "id": "anime-s5k-052-006",
+      "sourceName": "TV Tokyo: Sgt. Frog, episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "tags": [
+        "fundraising",
+        "tickets",
+        "barbecue"
+      ],
+      "text": "In Sgt. Frog, Keroro blows the barbecue budget on model kits. What does he get stuck selling to raise money for the meat?"
+    },
+    {
+      "category": "inazuma-eleven",
+      "correctCompletion": "tires",
+      "difficulty": "medium",
+      "id": "anime-s5k-052-007",
+      "sourceName": "TV Tokyo: Inazuma Eleven: Ares, episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/inazuma2018/episodes-ares/index_3.html",
+      "tags": [
+        "soccer",
+        "training",
+        "equipment"
+      ],
+      "text": "Before a big soccer match in Inazuma Eleven: Ares, the coach sends his players around the practice area dragging ____."
+    },
+    {
+      "category": "the-summer-hikaru-died",
+      "correctCompletion": "The unnatural moving sludge",
+      "difficulty": "medium",
+      "id": "anime-s5k-053-004",
+      "sourceName": "Anime News Network: The Summer Hikaru Died Director Ryohei Takeshita on Crafting a Sense of Dread",
+      "sourceUrl": "https://my.worldacg.com/interview/2025-06-26/the-summer-hikaru-died-director-ryohei-takeshita-on-crafting-a-sense-of-dread/.225847",
+      "tags": [
+        "horror",
+        "effects",
+        "production"
+      ],
+      "text": "In The Summer Hikaru Died, one effect was so important that the director created a special animator role for it. What did that animator focus on?"
+    },
+    {
+      "category": "beastars",
+      "correctCompletion": "Split it into panels",
+      "difficulty": "medium",
+      "id": "anime-s5k-053-005",
+      "sourceName": "Anime News Network: Interview with BEASTARS Director Shinichi Matsumi",
+      "sourceUrl": "https://my.worldacg.com/interview/2020-05-30/beastars-director-shinichi-matsumi/.159723",
+      "tags": [
+        "editing",
+        "comic",
+        "adaptation"
+      ],
+      "text": "BEASTARS wanted you to see a character’s reaction while another character’s private thoughts were still playing out. What did the director do to the screen?"
+    },
+    {
+      "category": "kaiju-no-8",
+      "correctCompletion": "Cricket",
+      "difficulty": "medium",
+      "id": "anime-s5k-054-001",
+      "sourceName": "Anime News Network: The Hindi Dub Cast of Kaiju No. 8 Take You Inside the Studio",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-06-21/the-hindi-dub-cast-of-kaiju-no-8-take-you-inside-the-studio/.211695",
+      "tags": [
+        "dubbing",
+        "sports",
+        "improvisation"
+      ],
+      "text": "Hoshina makes a hand signal in Kaiju No. 8 that prompted a new joke in the Hindi dub. What sport did the gesture remind his actor of?"
+    },
+    {
+      "category": "chibi-maruko-chan",
+      "correctCompletion": "A cockroach",
+      "difficulty": "medium",
+      "id": "anime-s5k-054-003",
+      "sourceName": "Anime News Network: Creating Over 1500 Episodes with Chibi Maruko-chan Director Jun Takagi",
+      "sourceUrl": "https://my.worldacg.com/interview/2026-01-19/creating-over-1500-episodes-with-chibi-maruko-chan-director-jun-takagi/.224843",
+      "tags": [
+        "comedy",
+        "household",
+        "pests"
+      ],
+      "text": "A mysterious shadow goes by the initial ‘G’ in an anime-original Chibi Maruko-chan story. What’s actually lurking in the house?"
+    },
+    {
+      "category": "blood-the-last-vampire",
+      "correctCompletion": "The Japanese government",
+      "difficulty": "medium",
+      "id": "anime-s5k-055-004",
+      "sourceName": "Anime News Network: Interview with Production I.G. about Blood: The Last Vampire",
+      "sourceUrl": "https://my.worldacg.com/feature/2000-08-01",
+      "tags": [
+        "funding",
+        "digital-film",
+        "production"
+      ],
+      "text": "Blood: The Last Vampire received some funding because its digital techniques were thought to be useful to the animation industry. Who helped pay for the vampire film?"
+    },
+    {
+      "category": "haibane-renmei",
+      "correctCompletion": "He’d barely started the story",
+      "difficulty": "medium",
+      "id": "anime-s5k-055-006",
+      "sourceName": "animePRO: Interview with Yoshitoshi Abe",
+      "sourceUrl": "https://www.animepro.de/events/interview/yoshitoshi-abe-interview",
+      "tags": [
+        "adaptation",
+        "source-material",
+        "production"
+      ],
+      "text": "Yoshitoshi Abe got the go-ahead to adapt his self-published Haibane Renmei comic. What was the catch with the material he had to adapt?"
+    },
+    {
+      "category": "cyborg-009",
+      "correctCompletion": "A global restaurant chain",
+      "difficulty": "medium",
+      "id": "anime-s5k-056-001",
+      "sourceName": "Production I.G: Interview with Kenji Kamiyama, 009 Re:Cyborg Part 1",
+      "sourceUrl": "https://www.production-ig.com/contents/works_sp/91_/s08_/001176.html",
+      "tags": [
+        "adaptation",
+        "career",
+        "food"
+      ],
+      "text": "Chang Changku couldn't make a new restaurant work in the original Cyborg 009 comics. What successful business does he finally run in 009 Re:Cyborg?"
+    },
+    {
+      "category": "moribito-guardian-of-the-spirit",
+      "correctCompletion": "How well off people were",
+      "difficulty": "medium",
+      "id": "anime-s5k-056-003",
+      "sourceName": "Production I.G: Interview with Moribito Director Kenji Kamiyama",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/53_/s08_/000880.html",
+      "tags": [
+        "food",
+        "worldbuilding",
+        "economy"
+      ],
+      "text": "In Moribito: Guardian of the Spirit, the food on the table was meant to tell you something about the country, not just what people eat. What was it meant to show?"
+    },
+    {
+      "category": "bem",
+      "correctCompletion": "A teenage girl",
+      "difficulty": "medium",
+      "id": "anime-s5k-056-007",
+      "sourceName": "Anime News Network: Interview with Last Exile and BEM Artist Range Murata",
+      "sourceUrl": "https://my.worldacg.com/interview/2020-03-18/last-exile-and-bem-artist-range-murata/.157634",
+      "tags": [
+        "redesign",
+        "character",
+        "adaptation"
+      ],
+      "text": "Most of BEM's 2019 designs kept a lot from the 1968 anime. Bela went from looking like a frightening middle-aged woman to looking like ____."
+    },
+    {
+      "category": "trigun",
+      "correctCompletion": "His own TV episodes",
+      "difficulty": "medium",
+      "id": "anime-s5k-057-005",
+      "sourceName": "Anime News Network: Interview with Trigun: Badlands Rumble Director Satoshi Nishimura",
+      "sourceUrl": "https://my.worldacg.com/interview/2010-04-22/satoshi-nishimura-director-of-trigun/badlands-rumble",
+      "tags": [
+        "sequel",
+        "memory",
+        "production"
+      ],
+      "text": "Returning for Trigun: Badlands Rumble years after the TV anime, what did the director realize he needed to revisit because he was remembering parts wrong?"
+    },
+    {
+      "category": "giovannis-island",
+      "correctCompletion": "He was a statue",
+      "difficulty": "medium",
+      "id": "anime-s5k-057-006",
+      "sourceName": "Production I.G: Interview with Giovanni’s Island Director Mizuho Nishikubo",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/94_/s08_/001254.html",
+      "tags": [
+        "travel",
+        "crew",
+        "ritual"
+      ],
+      "text": "On their walk to the recording studio in Moscow, the Giovanni’s Island crew would say hello to a Russian director they passed each morning. Why did he never answer?"
+    },
+    {
+      "category": "crayon-shin-chan",
+      "correctCompletion": "towels",
+      "difficulty": "medium",
+      "id": "anime-s5k-058-004",
+      "sourceName": "TV Asahi: Crayon Shin-chan, Handmade Baby Clothes",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0257/index.html",
+      "tags": [
+        "fashion",
+        "parenting",
+        "comedy"
+      ],
+      "text": "Himawari wants designer baby clothes in Crayon Shin-chan. Misae gets out the sewing machine and tries to make them out of designer ____."
+    },
+    {
+      "category": "kaiketsu-zorori",
+      "correctCompletion": "A magic recycling bin",
+      "difficulty": "medium",
+      "id": "anime-s5k-058-005",
+      "sourceName": "Kaiketsu Zorori official site: The Town Where the Doorknobs Disappeared",
+      "sourceUrl": "https://www.zorori.jp/story/021.php",
+      "tags": [
+        "magic",
+        "household",
+        "recycling"
+      ],
+      "text": "Magic makes the doorknobs run off in Kaiketsu Zorori. To put things right, where do the investigators have to dispose of the gadget that caused it?"
+    },
+    {
+      "category": "mr-osomatsu",
+      "correctCompletion": "The anime’s production committee",
+      "difficulty": "medium",
+      "id": "anime-s5k-058-006",
+      "sourceName": "TV Tokyo: Mr. Osomatsu Season 3, Contract Renewal",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan/episodes/",
+      "tags": [
+        "comedy",
+        "negotiation",
+        "fourth-wall"
+      ],
+      "text": "In Mr. Osomatsu’s third season, the sextuplets have their performances reviewed before the next one. Who are they negotiating with on-screen?"
+    },
+    {
+      "category": "daily-lives-of-high-school-boys",
+      "correctCompletion": "A golf club",
+      "difficulty": "medium",
+      "id": "anime-s5k-059-001",
+      "sourceName": "TV Tokyo: Daily Lives of High School Boys, High School Boys and Fathers",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/danshinichijyo/episodes/episodes01/index.html",
+      "tags": [
+        "sports",
+        "family",
+        "equipment"
+      ],
+      "text": "Hidenori goes to the park at night to pitch a baseball to his dad in Daily Lives of High School Boys. What does his dad swing at it?"
+    },
+    {
+      "category": "life-lessons-with-uramichi-oniisan",
+      "correctCompletion": "Looking both ways",
+      "difficulty": "medium",
+      "id": "anime-s5k-059-003",
+      "sourceName": "TV Tokyo: Life Lessons with Uramichi Oniisan episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/uramichi/episodes/",
+      "tags": [
+        "workplace",
+        "timing",
+        "physical-comedy"
+      ],
+      "text": "In Life Lessons with Uramichi Oniisan, the host wakes up with a stiff neck. What motion does he then have to demonstrate in a safety-video reshoot?"
+    },
+    {
+      "category": "mai-mai-miracle",
+      "correctCompletion": "a swirl at the forehead",
+      "difficulty": "medium",
+      "id": "anime-s5k-060-003",
+      "sourceName": "Ani-Gamers: Sunao Katabuchi at Otakon 2014",
+      "sourceUrl": "https://anigamers.com/posts/sunao-katabuchi-at-otakon-2014-in-this-corner-of-the-world/",
+      "tags": [
+        "character-design",
+        "childhood",
+        "adaptation"
+      ],
+      "text": "In Mai Mai Miracle, what distinctive feature of Shinko’s hair did the author of the original book share?"
+    },
+    {
+      "category": "patema-inverted",
+      "correctCompletion": "Her hair",
+      "difficulty": "medium",
+      "id": "anime-s5k-060-004",
+      "sourceName": "Japan Foundation JFF Theater: Interview with Yasuhiro Yoshiura on Time of Eve and Patema Inverted",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/yasuhiroyoshiura/",
+      "tags": [
+        "gravity",
+        "character-design",
+        "misunderstanding"
+      ],
+      "text": "A drawing of Patema sitting upside down on the ceiling confused people on the Patema Inverted crew. Which part of her appearance did they wrongly expect to be sticking up?"
+    },
+    {
+      "category": "welcome-to-the-space-show",
+      "correctCompletion": "Everyone would die",
+      "difficulty": "medium",
+      "id": "anime-s5k-060-008",
+      "sourceName": "GIGAZINE: Welcome to the Space Show interview with Koji Masunari and Hideyuki Kurata",
+      "sourceUrl": "https://gigazine.net/news/20100601-welcome-to-the-space-show-interview/",
+      "tags": [
+        "production",
+        "misunderstanding",
+        "dark-comedy"
+      ],
+      "text": "The scriptwriter of Welcome to the Space Show saw a label on a booklet of concept art that reminded him of a notoriously bleak anime. What fate did he jokingly predict for the family film’s cast?"
+    },
+    {
+      "category": "playing-death-games-to-put-food-on-the-table",
+      "correctCompletion": "the third person",
+      "difficulty": "medium",
+      "id": "anime-s5k-061-002",
+      "sourceName": "WebNewtype: Producer Takaaki Kayama interview, Part 2",
+      "sourceUrl": "https://webnewtype.com/report/staff/entry-37004.html",
+      "tags": [
+        "voice-acting",
+        "sound-design",
+        "direction"
+      ],
+      "text": "For the eerie inner monologue in Playing Death Games to Put Food on the Table, Yuki's actor recorded each line twice: once as “I” and once in ____."
+    },
+    {
+      "category": "blue-lock",
+      "correctCompletion": "donkey",
+      "difficulty": "medium",
+      "id": "anime-s5k-062-001",
+      "sourceName": "Anime Corner: Interview with Kazuki Ura, Ryoya Arisawa and Megumu Tsuchiya",
+      "sourceUrl": "https://animecorner.me/interview-blue-locks-kazuki-ura-ryoya-arisawa-and-megumu-tsuchiya-on-production-experiences-and-season-2/",
+      "tags": [
+        "voice-acting",
+        "recording",
+        "comedy"
+      ],
+      "text": "Blue Lock's Isagi actor apologized to Barou's actor in advance because his next line called the veteran a ____."
+    },
+    {
+      "category": "the-disastrous-life-of-saiki-k",
+      "correctCompletion": "Read their lines at once",
+      "difficulty": "medium",
+      "id": "anime-s5k-063-001",
+      "sourceName": "Anime!Anime!: Interview with Nobunaga Shimazaki",
+      "sourceUrl": "https://animeanime.global/2020/01/23/51040.html/amp",
+      "tags": [
+        "voice-acting",
+        "recording",
+        "comedy"
+      ],
+      "text": "In The Disastrous Life of Saiki K., what were three to five actors sometimes asked to do, even though it made them hard to understand in the booth?"
+    },
+    {
+      "category": "space-dandy",
+      "correctCompletion": "underwear",
+      "difficulty": "easy",
+      "id": "anime-s5k-064-002",
+      "sourceName": "Prime Video: Space Dandy (Original Japanese Version), Season 1",
+      "sourceUrl": "https://www.primevideo.com/detail/0T60AQM9DSPMNZOPCMUBXVYN6L",
+      "tags": [
+        "science-fiction",
+        "comedy",
+        "worldbuilding"
+      ],
+      "text": "Space Dandy strands its crew on a planet where the locals are locked in an endless fight over whether to wear ____."
+    },
+    {
+      "category": "promare",
+      "correctCompletion": "Panty & Stocking with Garterbelt",
+      "difficulty": "medium",
+      "id": "anime-s5k-066-003",
+      "sourceName": "Asia Pacific Arts: AX 2019 interview with TRIGGER and the Promare team",
+      "sourceUrl": "https://asiapacificarts.org/2019/08/18/ax-2019-interview-with-trigger-the-promare-team/",
+      "tags": [
+        "animation",
+        "visual-style",
+        "crossover"
+      ],
+      "text": "Promare’s director had already tried a CG look without black outlines on which show about two angels?"
+    },
+    {
+      "category": "wave-listen-to-me",
+      "correctCompletion": "Start over from the beginning",
+      "difficulty": "medium",
+      "id": "anime-s5k-068-001",
+      "sourceName": "Animate Times: Interview with Riho Sugiyama about Wave, Listen to Me!",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1591666261",
+      "tags": [
+        "voice-acting",
+        "recording",
+        "direction"
+      ],
+      "text": "To keep Minare's radio rants sounding breathless in Wave, Listen to Me!, what did her actor have to do if she stumbled over a word?"
+    },
+    {
+      "category": "eizouken",
+      "correctCompletion": "Eating a rice cake",
+      "difficulty": "medium",
+      "id": "anime-s5k-068-003",
+      "sourceName": "GIGAZINE: Interview with Eizouken storyboard artist and episode director Mari Motohashi",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20191228-eizouken-mari-motohashi-interview",
+      "tags": [
+        "animation",
+        "character",
+        "food"
+      ],
+      "text": "Asakusa’s first scene in Keep Your Hands Off Eizouken! got extra drawings so she wouldn’t look like a robot while doing what tiny everyday thing?"
+    },
+    {
+      "category": "memories",
+      "correctCompletion": "The film itself",
+      "difficulty": "medium",
+      "id": "anime-s5k-069-003",
+      "sourceName": "STUDIO4℃: Memories production notes",
+      "sourceUrl": "https://studio4c.co.jp/works/en/pages/01.html",
+      "tags": [
+        "music",
+        "opera",
+        "recording"
+      ],
+      "text": "In the Czech recording hall for the anime Memories, what did the conductor watch while directing the opera singer?"
+    },
+    {
+      "category": "apothecary-diaries",
+      "correctCompletion": "A waterfall",
+      "difficulty": "medium",
+      "id": "anime-s5k-071-001",
+      "sourceName": "MANTANWEB: Akihiko Fudesaka on Season 2 of The Apothecary Diaries",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20261002dog00m200122000a.html",
+      "tags": [
+        "lighting",
+        "visual-storytelling",
+        "production"
+      ],
+      "text": "The Apothecary Diaries crew gave Maomao and Jinshi's cave a soft glow, even though a staffer pointed out the real equivalent would be pitch-black. What was right outside the cave?"
+    },
+    {
+      "category": "birth",
+      "correctCompletion": "He gets sleepy",
+      "difficulty": "medium",
+      "id": "anime-s5k-072-003",
+      "sourceName": "Full Frontal: Interview with Shinsaku Kôzuma",
+      "sourceUrl": "https://fullfrontal.moe/shinsaku-kozuma/",
+      "tags": [
+        "animator",
+        "interview",
+        "comedy"
+      ],
+      "text": "An animator on the sci-fi film Birth says he’s never made it to the end of the movie he helped animate. What keeps happening when he tries to watch it?"
+    }
+  ]
+}
