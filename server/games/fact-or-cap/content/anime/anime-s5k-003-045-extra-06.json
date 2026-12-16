@@ -1,0 +1,642 @@
+{
+  "contentPackId": "anime-s5k-003-045-extra-06",
+  "questions": [
+    {
+      "category": "pokemon",
+      "correctCompletion": "acting",
+      "difficulty": "easy",
+      "id": "anime-s5k-003-002",
+      "sourceName": "TV Tokyo: Pokémon Journeys Episode Guide, Ditto’s Transformation Battle",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_14.html",
+      "tags": [
+        "pokemon-career",
+        "comic-incident"
+      ],
+      "text": "In Pokémon Journeys, Jessie finds a discouraged Ditto hiding in her bag. What career does she decide to coach it for?"
+    },
+    {
+      "category": "mushoku-tensei",
+      "correctCompletion": "rain",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-017",
+      "sourceName": "Animate Times: Mushoku Tensei Cast Interview With Yumi Uchiyama and Ai Kakuma",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1633684998",
+      "tags": [
+        "opening-and-ending",
+        "environmental-audio"
+      ],
+      "text": "In Mushoku Tensei, the opening song sometimes plays over the action. What natural sound can still be heard under the music in some episodes?"
+    },
+    {
+      "category": "lupin-iii",
+      "correctCompletion": "Prometheus",
+      "difficulty": "hard",
+      "id": "anime-s5k-003-018",
+      "sourceName": "Cartoon Brew: Takeshi Koike on Redline and Lupin III",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/takeshi-koike-lupin-iii-redline-256426.html",
+      "tags": [
+        "character-design",
+        "film-reference"
+      ],
+      "text": "The villain design team on Lupin the IIIrd: The Immortal Bloodline took Muom in a very different direction from the first idea. Which Ridley Scott science-fiction film supplied that starting point?"
+    },
+    {
+      "category": "ranma-1-2",
+      "correctCompletion": "a tsundere",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-021",
+      "sourceName": "Animate Times: Nishina on the Ranma ½ Season 2 Ending ‘Panda Girl,’ Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1758682040&p=2",
+      "tags": [
+        "songwriting",
+        "character-attitude"
+      ],
+      "text": "The bouncy Ranma ½ ending song ‘Panda Girl’ hides awkward feelings in its lyrics. What kind of character attitude did the songwriter compare that contrast to?"
+    },
+    {
+      "category": "little-witch-academia",
+      "correctCompletion": "dragons",
+      "difficulty": "easy",
+      "id": "anime-s5k-003-030",
+      "sourceName": "Netflix: Little Witch Academia Episode Guide",
+      "sourceUrl": "https://www.netflix.com/ph-en/title/80156387",
+      "tags": [
+        "detention",
+        "fantasy-surprise"
+      ],
+      "text": "In Little Witch Academia, detention means cleaning a tower for Akko and Amanda. What unexpected occupants do they find inside?"
+    },
+    {
+      "category": "polar-bear-cafe",
+      "correctCompletion": "a date behind the wheel",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-034",
+      "sourceName": "TV Tokyo: Polar Bear Café Episode Guide, Early Episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes01/",
+      "tags": [
+        "dating-gag",
+        "animal-world"
+      ],
+      "text": "In Polar Bear Café, Penguin finally gets his license. What does he ask Panda and Polar Bear to help him rehearse?"
+    },
+    {
+      "category": "my-deer-friend-nokotan",
+      "correctCompletion": "computer-generated deer",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-047",
+      "sourceName": "Anime Trending: My Deer Friend Nokotan Staff Interview on Memes and Animation",
+      "sourceUrl": "https://anitrendz.net/news/2024/12/09/my-deer-friend-nokotan-staff-interview/",
+      "tags": [
+        "animal-animation",
+        "production-workaround"
+      ],
+      "text": "My Deer Friend Nokotan had so many deer that the director worried there weren’t enough artists who could draw them well. What did the team try instead?"
+    },
+    {
+      "category": "magical-destroyers",
+      "correctCompletion": "a Vocaloid",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-050",
+      "sourceName": "Anime Trending: Magical Destroyers Opening Director Kenichi Kutsuna",
+      "sourceUrl": "https://anitrendz.net/news/2023/10/10/interview-magical-destroyers-opening-director-kenichi-kutsuna/",
+      "tags": [
+        "demo-recording",
+        "opening-and-ending"
+      ],
+      "text": "The director of the Magical Destroyers opening was surprised when a human vocal track arrived. What had sung the demo?"
+    },
+    {
+      "category": "zombie-land-saga",
+      "correctCompletion": "death metal",
+      "difficulty": "easy",
+      "id": "anime-s5k-004-007",
+      "sourceName": "Animate Times: Zombie Land Saga Interview With Mamoru Miyano and Kaede Hondo",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1538818455",
+      "tags": [
+        "musical-surprise",
+        "debut-performance"
+      ],
+      "text": "The zombie idols’ first performance in Zombie Land Saga is a long way from bubblegum pop. What genre do they start with?"
+    },
+    {
+      "category": "summer-time-rendering",
+      "correctCompletion": "mugwort mochi",
+      "difficulty": "hard",
+      "id": "anime-s5k-004-016",
+      "sourceName": "Animate Times: Summer Time Rendering Interview With Anna Nagase, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1649901191&p=2",
+      "tags": [
+        "location-visit",
+        "local-food"
+      ],
+      "text": "After getting the part of Ushio in Summer Time Rendering, Anna Nagase visited the real shop that inspired Kobamart. What regional snack did she buy there?"
+    },
+    {
+      "category": "delicious-in-dungeon",
+      "correctCompletion": "a meal",
+      "difficulty": "easy",
+      "id": "anime-s5k-004-024",
+      "sourceName": "Animate Times: Delicious in Dungeon – Court Cuisine and Boiled in Salt Water Official Preview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1707179437",
+      "tags": [
+        "comic-motive",
+        "magical-art"
+      ],
+      "text": "In Delicious in Dungeon, Laios thinks he can solve an everyday problem by stepping inside a living painting. What does he hope to get there?"
+    },
+    {
+      "category": "one-piece",
+      "correctCompletion": "It’s Tough Being a Man",
+      "difficulty": "hard",
+      "id": "anime-s5k-004-026",
+      "sourceName": "Animate Times: Goro Taniguchi’s New Challenge in One Piece Film: Red",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1659075179",
+      "tags": [
+        "background-dialogue",
+        "film-reference"
+      ],
+      "text": "The director of One Piece Film: Red paid attention to faint conversations behind the main dialogue. Which long-running Japanese film series made him notice that trick?"
+    },
+    {
+      "category": "kaguya-sama",
+      "correctCompletion": "inner thoughts",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-003",
+      "sourceName": "Animate Times: Kaguya-sama Creator Aka Akasaka on His Requests for the TV Anime",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1546670233",
+      "tags": [
+        "adaptation",
+        "writing-rule"
+      ],
+      "text": "Aka Akasaka made a strict request for Kaguya-sama: Love Is War: unless a character was on his short list, the audience wasn’t allowed to hear their ____."
+    },
+    {
+      "category": "revolutionary-girl-utena",
+      "correctCompletion": "Theater productions",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-015",
+      "sourceName": "Revolutionary Girl Utena Blu-ray booklet: J. A. Seazer",
+      "sourceUrl": "https://gwern.net/doc/anime/1997-utena",
+      "tags": [
+        "soundtrack",
+        "song-reuse"
+      ],
+      "text": "Before Revolutionary Girl Utena repurposed them for duels, what had several of J. A. Seazer’s choral songs been written for?"
+    },
+    {
+      "category": "yuri-on-ice",
+      "correctCompletion": "A costume company",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-022",
+      "sourceName": "Yatta-Tachi: Interview with the Yuri!!! on Ice staff",
+      "sourceUrl": "https://yattatachi.com/yuri-on-ice-interview",
+      "tags": [
+        "costume-design",
+        "sports"
+      ],
+      "text": "When Yuri!!! on Ice needed outfits that looked right on competitive skaters, it first commissioned designs from what kind of real-world business?"
+    },
+    {
+      "category": "showa-genroku-rakugo-shinju",
+      "correctCompletion": "Edo dialect",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-023",
+      "sourceName": "Wave Motion Cannon: Haruko Kumota interview",
+      "sourceUrl": "https://wavemotioncannon.com/2017/03/28/interview-showa-genroku-rakugo-shinju-with-creator-haruko-kumota/",
+      "tags": [
+        "dialogue",
+        "language"
+      ],
+      "text": "What dialect did the creator of Showa Genroku Rakugo Shinju teach herself to give the characters’ conversations the rhythm of a live story?"
+    },
+    {
+      "category": "city-the-animation",
+      "correctCompletion": "The animated foreground cels",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-032",
+      "sourceName": "CITY THE ANIMATION official production notes #5",
+      "sourceUrl": "https://city-the-animation.com/special/production-note/05/",
+      "tags": [
+        "background-art",
+        "linework"
+      ],
+      "text": "The CITY THE ANIMATION team matched line thickness so the hand-drawn scenery would be almost indistinguishable from what?"
+    },
+    {
+      "category": "cowboy-bebop",
+      "correctCompletion": "New scenes",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-048",
+      "sourceName": "Ani-Gamers: Shinichiro Watanabe at Otakon 2013",
+      "sourceUrl": "https://anigamers.com/posts/shinichiro-watanabe-space-dandy-otakon-2013-press-conference/",
+      "tags": [
+        "story-development",
+        "soundtrack"
+      ],
+      "text": "Sometimes Yoko Kanno brought in music that Cowboy Bebop hadn’t asked her to write. What did the director create after hearing some of it?"
+    },
+    {
+      "category": "gurren-lagann",
+      "correctCompletion": "shots",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-050",
+      "sourceName": "Anime News Network: Gainax on Gurren Lagann",
+      "sourceUrl": "https://my.worldacg.com/interview/2008-07-28/gainax-on-gurren-lagann",
+      "tags": [
+        "storyboarding",
+        "production-scale"
+      ],
+      "text": "According to animator Yoh Yoshinari, what did episode 15 of Gurren Lagann have at least 50% more of than a typical episode?"
+    },
+    {
+      "category": "bna",
+      "correctCompletion": "He drew it from memory",
+      "difficulty": "medium",
+      "id": "anime-s5k-007-004",
+      "sourceName": "scrmbl: Character designer Yusuke Yoshigaki on BNA",
+      "sourceUrl": "https://scrmbl.com/post/yusuke-yoshigaki-bna-interview",
+      "tags": [
+        "happy-accident",
+        "character-design"
+      ],
+      "text": "Michiru’s face in BNA ended up with one big marking instead of two rings. How did the character designer stumble onto that version?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "Someone found them discarded",
+      "difficulty": "medium",
+      "id": "anime-s5k-007-005",
+      "sourceName": "Studio Ghibli production diary: May 2001",
+      "sourceUrl": "https://www.ghibli.jp/storage/diary/000082/",
+      "tags": [
+        "production-mishap",
+        "animation-art"
+      ],
+      "text": "Several Spirited Away drawings were stolen in transit, and Ghibli started rebuilding them from copies. How did the originals get back to the studio?"
+    },
+    {
+      "category": "yo-kai-watch",
+      "correctCompletion": "Swallows them",
+      "difficulty": "medium",
+      "id": "anime-s5k-008-002",
+      "sourceName": "TV Tokyo: Yo-kai Watch episode guide, The Borrowing Yo-kai",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/youkai-watch/episodes/index_18.html",
+      "tags": [
+        "fictional-rule",
+        "possession"
+      ],
+      "text": "In Yo-kai Watch, a spirit has a way to make sure no one ever gets their stuff back after lending it out. What does it do with the borrowed things?"
+    },
+    {
+      "category": "konosuba",
+      "correctCompletion": "Playing back the previous lines",
+      "difficulty": "medium",
+      "id": "anime-s5k-008-003",
+      "sourceName": "Animate Times: KonoSuba Season 3 cast interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1715063680&p=5",
+      "tags": [
+        "recording-workaround",
+        "comedy"
+      ],
+      "text": "A co-star made Aqua’s actor laugh so hard she couldn’t say her line. What did she ask the KonoSuba crew to skip before the next take?"
+    },
+    {
+      "category": "tis-time-for-torture-princess",
+      "correctCompletion": "Ate the snacks in front of her",
+      "difficulty": "medium",
+      "id": "anime-s5k-010-005",
+      "sourceName": "Animate Times: ’Tis Time for Torture, Princess cast interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1706754351&p=2",
+      "tags": [
+        "life-imitates-art",
+        "studio-prank"
+      ],
+      "text": "The princess in ’Tis Time for Torture, Princess is tempted with delicious food. How did two co-stars jokingly give her actor the same treatment in the studio?"
+    },
+    {
+      "category": "naruto",
+      "correctCompletion": "Mushrooms",
+      "difficulty": "medium",
+      "id": "anime-s5k-012-005",
+      "sourceName": "TV Tokyo: Naruto Shippuden episode guide, Life on a Boat stories",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes19/index.html",
+      "tags": [
+        "comedy-escalation",
+        "groceries"
+      ],
+      "text": "What did Naruto buy from a vegetable seller that overran his ship’s pantry and even got into the water supply?"
+    },
+    {
+      "category": "dragon-ball",
+      "correctCompletion": "His own voice",
+      "difficulty": "medium",
+      "id": "anime-s5k-012-008",
+      "sourceName": "The One Piece Podcast: Interview with sound effects artist Hidenori Arai and producer Tadashi Jinbo",
+      "sourceUrl": "https://www.onepiecepodcast.com/one-piece-news/2014/05/15/interview-with-hidenori-arai-and-tadashi-jinbo",
+      "tags": [
+        "foley",
+        "monster-sound"
+      ],
+      "text": "What did Dragon Ball sound effects artist Hidenori Arai record as the basis for the giant apes’ roars?"
+    },
+    {
+      "category": "my-hero-academia",
+      "correctCompletion": "How to fly",
+      "difficulty": "medium",
+      "id": "anime-s5k-012-009",
+      "sourceName": "The Beat: Interview with My Hero Academia actor Daiki Yamashita at Anime Expo 2025",
+      "sourceUrl": "https://www.comicsbeat.com/ax-2025-interview-my-hero-academias-daiki-yamashita-on-how-dark-deku-impacted-him-what-kohei-horikoshi-thinks-of-his-acting-and-more/",
+      "tags": [
+        "actor-anecdote",
+        "dream-crossover"
+      ],
+      "text": "Deku’s Japanese voice actor says Goku once turned up in his childhood dreams to teach him something. What was the lesson?"
+    },
+    {
+      "category": "lycoris-recoil",
+      "correctCompletion": "A rough comic",
+      "difficulty": "medium",
+      "id": "anime-s5k-016-003",
+      "sourceName": "Dengeki Online: Lycoris Recoil short films interview with Shingo Adachi and Imigimuru",
+      "sourceUrl": "https://dengekionline.com/article/202504/37100",
+      "tags": [
+        "format-switch",
+        "character-designer"
+      ],
+      "text": "Instead of writing a conventional script for a Lycoris Recoil short, what did the character designer turn in for the animators to adapt?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "His phone",
+      "difficulty": "medium",
+      "id": "anime-s5k-017-007",
+      "sourceName": "The Beat: Interview with The Boy and the Heron English dub director Michael Sinterniklaas",
+      "sourceUrl": "https://www.comicsbeat.com/interview-michael-sinterniklaas-the-boy-and-the-heron/",
+      "tags": [
+        "actor-preparation",
+        "home-recording"
+      ],
+      "text": "Robert Pattinson came to the first recording session for The Boy and the Heron with the voice already worked out. What did he pull out to show the director his demo?"
+    },
+    {
+      "category": "sakamoto-days",
+      "correctCompletion": "A roller coaster",
+      "difficulty": "medium",
+      "id": "anime-s5k-018-003",
+      "sourceName": "Animation World Network: Interview with Sakamoto Days director Masaki Watanabe",
+      "sourceUrl": "https://www.awn.com/animationworld/masaki-watanabe-talks-sakamoto-days",
+      "tags": [
+        "animation-workaround",
+        "amusement-park"
+      ],
+      "text": "The Sakamoto Days team modeled one amusement park ride in 3D first, then traced that motion for the anime. Which ride took all that extra work?"
+    },
+    {
+      "category": "pop-team-epic",
+      "correctCompletion": "Repeated the scenes with different actors",
+      "difficulty": "medium",
+      "id": "anime-s5k-019-004",
+      "sourceName": "Anime News Network: Pop Team Epic producer Kotaro Sudo interview",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-09-14/pop-team-epic-producer-kotaro-sudo/.136805",
+      "tags": [
+        "broadcast-workaround",
+        "recasting"
+      ],
+      "text": "Pop Team Epic was originally planned for 15 minutes but got a half-hour TV slot. How did the producer use the extra airtime without writing a whole second batch of scenes?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "Jelly donuts",
+      "difficulty": "medium",
+      "id": "anime-s5k-020-001",
+      "sourceName": "ComicBuzz: Interview with Brock’s English voice actor Eric Stuart",
+      "sourceUrl": "https://comicbuzz.com/interview-with-eric-stuart/",
+      "tags": [
+        "food-localization",
+        "visual-mismatch"
+      ],
+      "text": "Brock is holding rice balls in an early Pokémon episode, but that’s not what his English dub calls them. What does he say they are?"
+    },
+    {
+      "category": "higurashi",
+      "correctCompletion": "Restored the old nickname",
+      "difficulty": "medium",
+      "id": "anime-s5k-020-006",
+      "sourceName": "Anime Corner: Higurashi translator Katrina Leonoudakis interview",
+      "sourceUrl": "https://animecorner.me/interview-translating-anime-with-katrina-leonoudakis/",
+      "tags": [
+        "localization-reversal",
+        "fan-response"
+      ],
+      "text": "Higurashi’s English translator changed a familiar nickname to ‘Big-Brudder.’ After the response from fans, what did she do to the episodes she’d already translated?"
+    },
+    {
+      "category": "mobile-suit-gundam",
+      "correctCompletion": "Their masks",
+      "difficulty": "medium",
+      "id": "anime-s5k-022-004",
+      "sourceName": "Gundam Unofficial: Translation of the Gundam Memorial Box interview with Yoshiyuki Tomino",
+      "sourceUrl": "https://www.gundamunofficial.com/production/firstgundam_ldmemorialbox.html",
+      "tags": [
+        "director-reaction",
+        "costume-choice"
+      ],
+      "text": "The original Mobile Suit Gundam director wanted a serious war story. What did he think made the first sketches of Char and Kycilia look too much like comic-book characters?"
+    },
+    {
+      "category": "detective-conan",
+      "correctCompletion": "At his house",
+      "difficulty": "medium",
+      "id": "anime-s5k-022-008",
+      "sourceName": "FUN! JAPAN: Firsthand Detective Conan TV anime 30th anniversary opening report",
+      "sourceUrl": "https://www.fun-japan.jp/en/articlesPromotion/14457",
+      "tags": [
+        "creator-involvement",
+        "informal-meeting"
+      ],
+      "text": "Gosho Aoyama helps revise scripts and storyboards for the Detective Conan movies. Where does he say all of their first meetings take place?"
+    },
+    {
+      "category": "a-place-further-than-the-universe",
+      "correctCompletion": "An online walk-through",
+      "difficulty": "medium",
+      "id": "anime-s5k-023-002",
+      "sourceName": "A Place Further than the Universe official site: Atsuko Ishizuka interview",
+      "sourceUrl": "https://yorimoi.com/special/interview.html",
+      "tags": [
+        "virtual-location-scout",
+        "research"
+      ],
+      "text": "The director of A Place Further than the Universe couldn’t go to Antarctica with her crew. How did she explore the inside of a real research station without leaving Japan?"
+    },
+    {
+      "category": "frieren",
+      "correctCompletion": "Her ring",
+      "difficulty": "medium",
+      "id": "anime-s5k-025-001",
+      "sourceName": "Shinseiki: Translation of Frieren director Keiichiro Saito and sound director Shoji Hata interview",
+      "sourceUrl": "https://shinseiki.blog/2024/04/07/saito-hata-interview-frieren/",
+      "tags": [
+        "anime-original",
+        "visual-foreshadowing"
+      ],
+      "text": "At Himmel’s funeral in Frieren: Beyond Journey’s End, the anime adds a shot not in the manga. What object does Frieren look down at?"
+    },
+    {
+      "category": "lazarus",
+      "correctCompletion": "The ending theme",
+      "difficulty": "medium",
+      "id": "anime-s5k-025-008",
+      "sourceName": "MANTANWEB: Shinichiro Watanabe interview, part 2, on the music of Lazarus",
+      "sourceUrl": "https://mantan-web.jp/article/20250405dog00m200018000c.html",
+      "tags": [
+        "preexisting-song",
+        "story-catalyst"
+      ],
+      "text": "Shinichiro Watanabe says his ideas for Lazarus clicked together after he rediscovered a 1993 song. What role did he give that old recording in the anime?"
+    },
+    {
+      "category": "narenare-cheer-for-you",
+      "correctCompletion": "Tape and paper",
+      "difficulty": "medium",
+      "id": "anime-s5k-028-002",
+      "sourceName": "Narenare official anime site: Sound effects assistant Keita Iwakiri interview",
+      "sourceUrl": "https://narenare-anime.com/interview/188/",
+      "tags": [
+        "prop-rebuild",
+        "cheerleading"
+      ],
+      "text": "The sound team for Narenare: Cheer for You couldn’t get a full enough rustle from store-bought pom-poms. What did they mix together to make their own?"
+    },
+    {
+      "category": "my-dress-up-darling",
+      "correctCompletion": "She got her hair dyed",
+      "difficulty": "medium",
+      "id": "anime-s5k-028-004",
+      "sourceName": "Anime! Anime!: My Dress-Up Darling season two staff roundtable",
+      "sourceUrl": "https://s.animeanime.jp/article/2026/01/29/95572.html",
+      "tags": [
+        "staff-volunteer",
+        "salon-reference"
+      ],
+      "text": "To animate Marin’s salon visit in My Dress-Up Darling, a production staffer acted as a customer at a real salon. What did she actually have done?"
+    },
+    {
+      "category": "the-demon-girl-next-door",
+      "correctCompletion": "A cardboard box",
+      "difficulty": "medium",
+      "id": "anime-s5k-031-004",
+      "sourceName": "TBS: The Demon Girl Next Door season two, episode 2",
+      "sourceUrl": "https://www.tbs.co.jp/anime/machikado/story/story02.html",
+      "tags": [
+        "household-clue",
+        "makeshift-furniture"
+      ],
+      "text": "In The Demon Girl Next Door, a clue to Shamiko’s missing father is sitting in her living room. What has her family been using as a table?"
+    },
+    {
+      "category": "tamako-market",
+      "correctCompletion": "Tamako’s",
+      "difficulty": "medium",
+      "id": "anime-s5k-032-003",
+      "sourceName": "Tamako Love Story official film site: Director Naoko Yamada interview",
+      "sourceUrl": "https://tamakolovestory.com/special/interview/",
+      "tags": [
+        "storyboard-holdback",
+        "lead-character"
+      ],
+      "text": "During the first animation meetings for Tamako Love Story, the director was still struggling to storyboard scenes for one character. Whose scenes were missing?"
+    },
+    {
+      "category": "the-garden-of-sinners",
+      "correctCompletion": "Reading the original novel",
+      "difficulty": "medium",
+      "id": "anime-s5k-034-003",
+      "sourceName": "GIGAZINE: Yuki Kajiura’s Machi Asobi panel on The Garden of Sinners",
+      "sourceUrl": "https://gigazine.net/news/20131108-yuki-kajiura-20th-machiasobi11/",
+      "tags": [
+        "composition-interruption",
+        "source-material"
+      ],
+      "text": "A melody came to Yuki Kajiura so clearly that she stopped what she was doing to write the main theme for The Garden of Sinners. What had she been doing?"
+    },
+    {
+      "category": "jojos-bizarre-adventure",
+      "correctCompletion": "At karaoke",
+      "difficulty": "medium",
+      "id": "anime-s5k-034-004",
+      "sourceName": "Anime! Anime!: JoJo’s Bizarre Adventure director Naokatsu Tsuda interview",
+      "sourceUrl": "https://animeanime.jp/article/2013/05/14/14037.html",
+      "tags": [
+        "opening-song",
+        "participatory-brief"
+      ],
+      "text": "While briefing the team on JoJo’s first TV opening, the director wanted to be able to shout the series’ name somewhere off-screen for fun. Where?"
+    },
+    {
+      "category": "mob-psycho-100",
+      "correctCompletion": "Spider-Man",
+      "difficulty": "medium",
+      "id": "anime-s5k-034-005",
+      "sourceName": "Anime! Anime!: Mob Psycho 100 first opening staff roundtable",
+      "sourceUrl": "https://s.animeanime.jp/article/2016/08/29/30227_2.html",
+      "tags": [
+        "animation-motion",
+        "superhero-reference"
+      ],
+      "text": "When animating the trip through the buildings for the first Mob Psycho 100 opening, which superhero did the animator picture moving through the city?"
+    },
+    {
+      "category": "spy-x-family",
+      "correctCompletion": "Shipman had just had a baby",
+      "difficulty": "medium",
+      "id": "anime-s5k-036-005",
+      "sourceName": "Anime Corner: Spy x Family voice actor Megan Shipman interview",
+      "sourceUrl": "https://animecorner.me/interview-voice-actress-megan-shipman-on-career-spy-x-family-dubbing-and-more/",
+      "tags": [
+        "voice-match",
+        "unexpected-stand-in"
+      ],
+      "text": "Why did Megan Shipman’s friend briefly take over as the English voice of Anya in SPY × FAMILY?"
+    },
+    {
+      "category": "kaiju-no-8",
+      "correctCompletion": "bananas",
+      "difficulty": "medium",
+      "id": "anime-s5k-040-002",
+      "sourceName": "TV Tokyo Plus: Kaiju No. 8 cast discussion on recording and auditions",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/plus/entertainment/entry/202507/17161.html",
+      "tags": [
+        "voice-session",
+        "snack-ritual"
+      ],
+      "text": "During some tough Kaiju No. 8 recording sessions, what snack did one actor bring by the bunch and eat during breaks?"
+    },
+    {
+      "category": "mono",
+      "correctCompletion": "A tablet",
+      "difficulty": "medium",
+      "id": "anime-s5k-040-007",
+      "sourceName": "Sony Music Cocotame Plus: mono producers interview on auditions and production",
+      "sourceUrl": "https://note.cocotame.jp/n/n3dcaa727e736?hl=en",
+      "tags": [
+        "camera-control",
+        "realistic-detail"
+      ],
+      "text": "In mono, the crew didn’t just draw the girls filming with a 360-degree camera. What ordinary device did they animate the girls using to control it?"
+    },
+    {
+      "category": "fullmetal-alchemist",
+      "correctCompletion": "Dororo",
+      "difficulty": "medium",
+      "id": "anime-s5k-044-003",
+      "sourceName": "AnimeSecrets: Seiji Mizushima’s Otakon 2005 panel",
+      "sourceUrl": "https://animesecrets.org/mizushima-seijis-panel-otakon-2005/",
+      "tags": [
+        "director-influence",
+        "classic-manga"
+      ],
+      "text": "Which older Osamu Tezuka story did the director of the 2003 Fullmetal Alchemist anime say he used as inspiration?"
+    }
+  ]
+}

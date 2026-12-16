@@ -1,0 +1,655 @@
+{
+  "contentPackId": "anime-s5k-003-045-extra-01",
+  "questions": [
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "the opening",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-011",
+      "sourceName": "Studio Ghibli: January 2008 Production Diary, Ponyo",
+      "sourceUrl": "https://www.ghibli.jp/storage/diary/004425/",
+      "tags": [
+        "paper-animation",
+        "production-diary"
+      ],
+      "text": "Halfway through organizing Ponyo’s drawings, the studio ran out of shelf space. Which part of the film had an especially dense stack of drawings per shot?"
+    },
+    {
+      "category": "gintama",
+      "correctCompletion": "their heated table",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-015",
+      "sourceName": "TV Tokyo: Gintama Episode Guide, The New Kotatsu",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gintama/episodes/index_15.html",
+      "tags": [
+        "domestic-comedy",
+        "episode-incident"
+      ],
+      "text": "In Gintama, the Odd Jobs crew goes shopping secondhand after what piece of furniture breaks down?"
+    },
+    {
+      "category": "how-heavy-are-the-dumbbells-you-lift",
+      "correctCompletion": "the animation",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-023",
+      "sourceName": "Animate Times: How Heavy Are the Dumbbells You Lift? Cast Interview, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1561607711&p=2",
+      "tags": [
+        "exercise-reference",
+        "animation-timing"
+      ],
+      "text": "An actor on How Heavy Are the Dumbbells You Lift? pointed out that an exercise was too fast. What did the director offer to retime to fit the performance?"
+    },
+    {
+      "category": "little-witch-academia",
+      "correctCompletion": "mushrooms",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-036",
+      "sourceName": "Netflix: Little Witch Academia Episode Guide",
+      "sourceUrl": "https://www.netflix.com/ph-en/title/80156387",
+      "tags": [
+        "dream-logic",
+        "visual-gag"
+      ],
+      "text": "Akko enters Sucy’s dream in Little Witch Academia to wake her up. What fills the dream landscape?"
+    },
+    {
+      "category": "shadows-house",
+      "correctCompletion": "the melody",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-040",
+      "sourceName": "Animate Times: ReoNa on the Shadows House Ending ‘Nai Nai,’ Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1620633532&p=2",
+      "tags": [
+        "vocal-layering",
+        "ending-theme"
+      ],
+      "text": "In the Shadows House ending “Nai Nai,” what stays the same across ReoNa’s higher voice, whispers and main vocal?"
+    },
+    {
+      "category": "golden-kamuy",
+      "correctCompletion": "Sugimoto was only copying her",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-011",
+      "sourceName": "Animate Times: Golden Kamuy Official Interview With Chikahiro Kobayashi and Haruka Shiraishi",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1523763331",
+      "tags": [
+        "character-dialect",
+        "voice-direction"
+      ],
+      "text": "Golden Kamuy’s Ainu language adviser was strict about Asirpa’s speech. Why was he more relaxed about Sugimoto’s accent?"
+    },
+    {
+      "category": "space-brothers",
+      "correctCompletion": "a planetarium",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-017",
+      "sourceName": "Animate Times: Space Brothers Cast Links Up Live With JAXA Astronaut",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1525743780",
+      "tags": [
+        "screening-format",
+        "creator-project"
+      ],
+      "text": "For a Space Brothers project with a new script by the manga’s creator, the audience didn’t sit in a regular theater. What kind of venue hosted the screening?"
+    },
+    {
+      "category": "monthly-girls-nozaki-kun",
+      "correctCompletion": "slap guitar",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-027",
+      "sourceName": "Animate Times: Masayoshi Oishi on the Monthly Girls’ Nozaki-kun Opening",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1407906177",
+      "tags": [
+        "guitar-technique",
+        "opening-theme"
+      ],
+      "text": "What showy guitar technique did the singer put into the Monthly Girls’ Nozaki-kun opening, joking that he sounded like a kid who’d only just picked up the instrument?"
+    },
+    {
+      "category": "demon-slayer",
+      "correctCompletion": "almost like spoken dialogue",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-029",
+      "sourceName": "Animate Times: Demon Slayer Entertainment District Arc Interview With Natsuki Hanae, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1644422669&p=2",
+      "tags": [
+        "voice-direction",
+        "musical-performance"
+      ],
+      "text": "How did the recording team end up having Tanjiro perform his lullaby to Nezuko in Demon Slayer, instead of singing it fully?"
+    },
+    {
+      "category": "yowamushi-pedal",
+      "correctCompletion": "passed him on a bike",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-037",
+      "sourceName": "Animate Times: Yowamushi Pedal 100-Volume Wataru Watanabe Interview, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1776135249&p=2",
+      "tags": [
+        "discarded-ending",
+        "creator-interview"
+      ],
+      "text": "In early Yowamushi Pedal manga planning, Wataru Watanabe thought he might finish the story as soon as Onoda did what to Imaizumi?"
+    },
+    {
+      "category": "detective-conan",
+      "correctCompletion": "gave her some of Jirokichi’s lines",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-047",
+      "sourceName": "Anime! Anime!: Detective Conan – Sunflowers of Inferno Director and Cast Interview, Part 2",
+      "sourceUrl": "https://s.animeanime.jp/article/2015/04/25/23005_2.html",
+      "tags": [
+        "last-minute-rewrite",
+        "voice-recording"
+      ],
+      "text": "On the day they recorded Detective Conan: Sunflowers of Inferno, what change did the director make to give Sonoko more to do?"
+    },
+    {
+      "category": "kaguya-sama",
+      "correctCompletion": "sharing a home with roommates",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-009",
+      "sourceName": "Animate Times: Kaguya-sama Creator Aka Akasaka on His Requests for the TV Anime",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1546670233",
+      "tags": [
+        "creator-life",
+        "character-relationships"
+      ],
+      "text": "What living arrangement from his own life inspired Aka Akasaka’s take on Shirogane and Ishigami’s friendship in Kaguya-sama?"
+    },
+    {
+      "category": "space-dandy",
+      "correctCompletion": "Cowboy Bebop",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-014",
+      "sourceName": "Ani-Gamers: Shinichiro Watanabe at Otakon 2013",
+      "sourceUrl": "https://anigamers.com/posts/shinichiro-watanabe-space-dandy-otakon-2013-press-conference/",
+      "tags": [
+        "spaceships",
+        "studio-crossover"
+      ],
+      "text": "Which earlier anime was spaceship designer Thomas Romain a fan of, according to the director who recruited him for Space Dandy?"
+    },
+    {
+      "category": "one-piece",
+      "correctCompletion": "The back of her hair",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-016",
+      "sourceName": "One Piece Film Red official interviews: director and screenwriter",
+      "sourceUrl": "https://www.onepiece-film.jp/red/interview/",
+      "tags": [
+        "character-animation",
+        "visual-gag"
+      ],
+      "text": "In One Piece Film Red, when Uta spots Luffy from the stage, what part of her design springs up like it’s surprised too?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "Traditional eye sockets",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-028",
+      "sourceName": "The Pokémon Company: The artistry of Pokémon Concierge",
+      "sourceUrl": "https://corporate.pokemon.co.jp/en/topics/detail/t-13/",
+      "tags": [
+        "stop-motion",
+        "puppet-design"
+      ],
+      "text": "For Pokémon Concierge, what feature did the puppet makers remove from the Pokémon’s eye design to get more expressive faces?"
+    },
+    {
+      "category": "dorohedoro",
+      "correctCompletion": "The background layouts",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-030",
+      "sourceName": "Anime Trending: MAPPA interview on Dorohedoro Season 2",
+      "sourceUrl": "https://anitrendz.net/news/2026/07/29/dorohedoro-season-2-interview-mappa/",
+      "tags": [
+        "background-art",
+        "studio-anecdote"
+      ],
+      "text": "On Dorohedoro’s first season, what entire part of designing the shots did the director say he did himself before MAPPA’s art team took it on in season two?"
+    },
+    {
+      "category": "promare",
+      "correctCompletion": "Ice",
+      "difficulty": "easy",
+      "id": "anime-s5k-005-031",
+      "sourceName": "Anime Trending: Studio Trigger’s Promare interview",
+      "sourceUrl": "https://anitrendz.net/news/2019/09/16/studio-triggers-promare-anime-film-interview/",
+      "tags": [
+        "power-logic",
+        "firefighting"
+      ],
+      "text": "In Promare, the Burning Rescue crew takes down supernatural flames with water that’s been turned into what?"
+    },
+    {
+      "category": "flcl",
+      "correctCompletion": "His own",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-034",
+      "sourceName": "Lost in Anime: FLCL interview with Kazuya Tsurumaki and Mayumi Shintani",
+      "sourceUrl": "https://lostinanime.com/2016/07/anime-expo-lia-exclusive-flcl-interview-tsurumaki-kaziya-shintani-mayumi/",
+      "tags": [
+        "costume-design",
+        "personal-reference"
+      ],
+      "text": "When FLCL’s director picked Naota’s clothes, whose sixth-grade outfits did he copy?"
+    },
+    {
+      "category": "natsume-yuujinchou",
+      "correctCompletion": "she stays at Natsume’s school",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-042",
+      "sourceName": "Shinseiki: Takahiro Omori interview for Natsume’s Book of Friends",
+      "sourceUrl": "https://shinseiki.blog/2024/11/19/takahiro-omori-interview-natsume-shichi/",
+      "tags": [
+        "adaptation",
+        "classmates"
+      ],
+      "text": "Jun Sasada transfers away in the Natsume’s Book of Friends manga. What happens to her in the anime?"
+    },
+    {
+      "category": "digimon",
+      "correctCompletion": "Turning it into a toy",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-049",
+      "sourceName": "Digimon Official Super Encyclopedia: Seki, Kakudō and Kaizawa",
+      "sourceUrl": "https://digi-lab.blog/digimon-official-super-encyclopedia-interview-with-hiromi-seki-hiroyuki-kakudou-and-yukio-kaizawa/",
+      "tags": [
+        "monster-design",
+        "merchandising"
+      ],
+      "text": "When the designer made the D-Reaper for Digimon Tamers, what common merchandise requirement didn’t constrain him?"
+    },
+    {
+      "category": "hunter-x-hunter",
+      "correctCompletion": "cook a meal",
+      "difficulty": "easy",
+      "id": "anime-s5k-006-005",
+      "sourceName": "Nippon TV: Hunter × Hunter, A Surprising Challenge",
+      "sourceUrl": "https://www.ntv.co.jp/hunterhunter/story/006.html",
+      "tags": [
+        "exam",
+        "food"
+      ],
+      "text": "At the second stage of the Hunter Exam in the 2011 Hunter × Hunter anime, what are the exhausted candidates asked to do?"
+    },
+    {
+      "category": "ghost-cat-anzu",
+      "correctCompletion": "Give the cat a slouch",
+      "difficulty": "medium",
+      "id": "anime-s5k-007-012",
+      "sourceName": "Animate Times: Ghost Cat Anzu interview with both directors",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1719550460&p=2",
+      "tags": [
+        "live-action-reference",
+        "physical-comedy"
+      ],
+      "text": "For Ghost Cat Anzu, an actor performed the cat’s movements on camera. What did he tell the director to leave to the animators when she asked him to do it?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "A pipe organ",
+      "difficulty": "medium",
+      "id": "anime-s5k-008-006",
+      "sourceName": "Studio Ghibli production diary: The Cat Returns music recording, May 2002",
+      "sourceUrl": "https://www.ghibli.jp/storage/diary/000095/",
+      "tags": [
+        "studio-anecdote",
+        "musical-instrument"
+      ],
+      "text": "The composer of The Cat Returns showed up early with Bach sheet music that wasn’t for the movie. What instrument did he want to try playing before the session?"
+    },
+    {
+      "category": "doraemon",
+      "correctCompletion": "money",
+      "difficulty": "medium",
+      "id": "anime-s5k-009-001",
+      "sourceName": "TV Asahi: Doraemon, Moving With the Flattening Roller",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0204/",
+      "tags": [
+        "literal-idiom",
+        "visual-comedy"
+      ],
+      "text": "In Doraemon, a gadget makes figures of speech come true. What flows around Nobita when Doraemon scolds him for wasting time?"
+    },
+    {
+      "category": "apothecary-diaries",
+      "correctCompletion": "Cloth bandages",
+      "difficulty": "medium",
+      "id": "anime-s5k-010-002",
+      "sourceName": "The Apothecary Diaries official guide: A Jaunt Around Town",
+      "sourceUrl": "https://kusuriyanohitorigoto.jp/season1/episodes/17.html",
+      "tags": [
+        "disguise",
+        "practical-prop"
+      ],
+      "text": "Jinshi is too recognizable to walk around town in The Apothecary Diaries. What does Maomao wrap around his body to disguise his figure?"
+    },
+    {
+      "category": "go-for-it-nakamura-kun",
+      "correctCompletion": "Someone breathing in their sleep",
+      "difficulty": "medium",
+      "id": "anime-s5k-010-003",
+      "sourceName": "Animate Times: Go For It, Nakamura-kun!! sound director interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1781864250",
+      "tags": [
+        "binaural-audio",
+        "point-of-view"
+      ],
+      "text": "In Go For It, Nakamura-kun!! a scene in a gym storeroom drops the music so headphone listeners hear one tiny sound right in their heads. What sound?"
+    },
+    {
+      "category": "samurai-champloo",
+      "correctCompletion": "Baseball",
+      "difficulty": "medium",
+      "id": "anime-s5k-011-006",
+      "sourceName": "Anime Corner: Shinichiro Watanabe on his creative process and flamenco",
+      "sourceUrl": "https://animecorner.me/interview-shinichiro-watanabe-on-creation-process-flamenco-idea-lazarus-more/",
+      "tags": [
+        "anachronism",
+        "sports-comedy"
+      ],
+      "text": "Shinichiro Watanabe thought Samurai Champloo needed a ridiculous breather before its final stretch. What modern sport did he drop into the samurai setting?"
+    },
+    {
+      "category": "urusei-yatsura",
+      "correctCompletion": "The written sound effects",
+      "difficulty": "medium",
+      "id": "anime-s5k-016-001",
+      "sourceName": "Rumic World: Translation of 2022 Urusei Yatsura staff talk with Hideya Takahashi and Yasuhiro Kimura",
+      "sourceUrl": "https://www.furinkan.com/features/interviews/uytvguide01.html",
+      "tags": [
+        "manga-adaptation",
+        "voice-direction"
+      ],
+      "text": "The 2022 Urusei Yatsura team wanted the show to sound noisy like the manga feels. What did they have the actors read aloud that normally isn’t dialogue?"
+    },
+    {
+      "category": "from-the-new-world",
+      "correctCompletion": "On the art site Pixiv",
+      "difficulty": "medium",
+      "id": "anime-s5k-018-005",
+      "sourceName": "Sakura-Con 2017: Chikashi Kubota firsthand panel Q&A",
+      "sourceUrl": "https://marinasauce.wordpress.com/2017/04/17/sakura-con-2017-chikashi-kubota-qa/",
+      "tags": [
+        "character-design",
+        "online-discovery"
+      ],
+      "text": "The director of From the New World found an artist whose work was used for the characters. Where did he discover her?"
+    },
+    {
+      "category": "dandadan",
+      "correctCompletion": "The Grudge",
+      "difficulty": "medium",
+      "id": "anime-s5k-018-008",
+      "sourceName": "MANTANWEB: Dandadan creator Yukinobu Tatsu interview on its origins",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20240928dog00m200028000c.html",
+      "tags": [
+        "horror-crossover",
+        "monster-matchup"
+      ],
+      "text": "Dandadan’s creator got the idea of turning one monster against another from a movie that crossed The Ring with which other horror series?"
+    },
+    {
+      "category": "pop-team-epic",
+      "correctCompletion": "The show’s producer",
+      "difficulty": "medium",
+      "id": "anime-s5k-019-008",
+      "sourceName": "Anime News Network: Pop Team Epic producer Kotaro Sudo interview",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-09-14/pop-team-epic-producer-kotaro-sudo/.136805",
+      "tags": [
+        "live-action",
+        "producer-cameo"
+      ],
+      "text": "Pop Team Epic briefly cuts to a live-action scene where the voice actors yell at someone. What is the job of the person on the receiving end?"
+    },
+    {
+      "category": "dragon-ball",
+      "correctCompletion": "A monster truck rally",
+      "difficulty": "medium",
+      "id": "anime-s5k-020-008",
+      "sourceName": "The Dao of Dragon Ball: English narrator Kyle Hebert interview",
+      "sourceUrl": "https://thedaoofdragonball.com/blog/interviews/kyle-hebert-spills-the-senzu-beans/",
+      "tags": [
+        "dub-style",
+        "announcer-comparison"
+      ],
+      "text": "Kyle Hebert described the booming English ‘Next time on Dragon Ball Z’ voice as sounding like an announcer at what kind of event?"
+    },
+    {
+      "category": "lupin-iii",
+      "correctCompletion": "Cars",
+      "difficulty": "medium",
+      "id": "anime-s5k-022-001",
+      "sourceName": "Bukuro Souken: Kazuhide Tomonaga interview about Lupin the Third",
+      "sourceUrl": "https://bukuro-souken.com/en/article/12518/",
+      "tags": [
+        "production-first",
+        "car-chase"
+      ],
+      "text": "Miyazaki gave the animator of The Castle of Cagliostro’s opening chase a rough drawing to help him with something he’d never drawn before. What was it?"
+    },
+    {
+      "category": "star-wars-visions",
+      "correctCompletion": "Blitzkrieg Bop",
+      "difficulty": "medium",
+      "id": "anime-s5k-023-005",
+      "sourceName": "StarWars.com: Star Wars Visions Filmmaker Focus takeaways",
+      "sourceUrl": "https://www.starwars.com/news/star-wars-visions-filmmaker-focus-featurettes",
+      "tags": [
+        "music-reference",
+        "genre-crossover"
+      ],
+      "text": "The director of the Japanese Star Wars short Tatooine Rhapsody wanted a buoyant punk beat for its fictional band. Which Ramones song did he use as a reference?"
+    },
+    {
+      "category": "violet-evergarden",
+      "correctCompletion": "A typewriter",
+      "difficulty": "medium",
+      "id": "anime-s5k-024-002",
+      "sourceName": "Heart Company: Violet Evergarden Behind the Scenes, part 6",
+      "sourceUrl": "https://heart-company.co.jp/2020/08/04/violetevergarden06-en/",
+      "tags": [
+        "found-sound",
+        "character-object"
+      ],
+      "text": "In one of Evan Call’s first pieces of Violet Evergarden music, a piece of office equipment plays like a percussion instrument. What is it?"
+    },
+    {
+      "category": "odd-taxi",
+      "correctCompletion": "How the story ended",
+      "difficulty": "medium",
+      "id": "anime-s5k-026-007",
+      "sourceName": "XD: Baku Kinoshita interview on Odd Taxi’s production",
+      "sourceUrl": "https://exp-d.com/interview/18467/",
+      "tags": [
+        "mystery-production",
+        "episode-by-episode"
+      ],
+      "text": "ODD TAXI is a tightly plotted mystery, but while storyboarding the first half, what crucial piece of information did the director himself not have?"
+    },
+    {
+      "category": "carole-and-tuesday",
+      "correctCompletion": "Steve Aoki",
+      "difficulty": "medium",
+      "id": "anime-s5k-029-003",
+      "sourceName": "Otaku News: Carole & Tuesday directors Shinichiro Watanabe and Motonobu Hori interview",
+      "sourceUrl": "https://www.otakunews.com/uk/Article/6716/an-interview-with-anime-directors-shinichiro-watanabe-and-motonobu-hori",
+      "tags": [
+        "production-research",
+        "real-world-music"
+      ],
+      "text": "The Carole & Tuesday staff kept rewatching a documentary while discussing DJ Ertegun. Which real DJ was the documentary about?"
+    },
+    {
+      "category": "witch-watch",
+      "correctCompletion": "Ranma ½",
+      "difficulty": "medium",
+      "id": "anime-s5k-030-007",
+      "sourceName": "Anime Trending: Witch Watch director Hiroshi Ikehata interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2025/07/15/director-hiroshi-ikehata-on-the-magic-behind-witch-watchs-animation-and-humor",
+      "tags": [
+        "opening-sequence",
+        "cross-era-influence"
+      ],
+      "text": "The director of Witch Watch pulled up an ’80s anime’s ending as a style reference for his show’s opening. Which anime was it?"
+    },
+    {
+      "category": "yo-kai-watch",
+      "correctCompletion": "Pooping in the school bathroom",
+      "difficulty": "medium",
+      "id": "anime-s5k-031-003",
+      "sourceName": "TV Tokyo: Yo-kai Watch ‘Yokai Bakuro-baa’ recap",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/youkai-watch/episodes/index_22.html",
+      "tags": [
+        "secret-spilling",
+        "everyday-embarrassment"
+      ],
+      "text": "In Yo-kai Watch, a spirit makes Fumi tell everyone at school a secret about Keita. What embarrassingly ordinary thing had she just caught him doing?"
+    },
+    {
+      "category": "dandelion",
+      "correctCompletion": "Snapping his fingers",
+      "difficulty": "medium",
+      "id": "anime-s5k-031-007",
+      "sourceName": "Animate Times: Dandelion actors Chikahiro Kobayashi and Megumi Han interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1774341589&p=3",
+      "tags": [
+        "unscripted-sound",
+        "running-joke"
+      ],
+      "text": "An actor’s unscripted little “Ah!” in Dandelion turned into a running joke for the cast. What was his character doing when he first made the sound?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "Giving him such a strange role",
+      "difficulty": "medium",
+      "id": "anime-s5k-032-006",
+      "sourceName": "Entertainment Weekly: Masaki Suda recalls voicing the heron for Hayao Miyazaki",
+      "sourceUrl": "https://ew.com/movies/the-boy-and-the-heron-hayao-miyazaki-apologized-such-a-strange-role/",
+      "tags": [
+        "recording-booth",
+        "director-apology"
+      ],
+      "text": "What did Hayao Miyazaki apologize to the Japanese voice of the bird for in The Boy and the Heron?"
+    },
+    {
+      "category": "the-colors-within",
+      "correctCompletion": "A new song by the composer",
+      "difficulty": "medium",
+      "id": "anime-s5k-032-007",
+      "sourceName": "Anime News Network: The Colors Within interview with Naoko Yamada and Kensuke Ushio",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-11-01/making-the-colors-within-an-with-director-naoko-yamada-and-compos/.217385",
+      "tags": [
+        "cover-version",
+        "soundtrack-mixup"
+      ],
+      "text": "For a scene about breaking school rules in The Colors Within, the composer sent over a softer cover of Underworld’s ‘Born Slippy.’ What did the director initially mistake it for?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "In a movie theater",
+      "difficulty": "medium",
+      "id": "anime-s5k-036-002",
+      "sourceName": "Vulture: Veronica Taylor on recording Pokémon: The First Movie",
+      "sourceUrl": "https://www.vulture.com/article/veronica-taylor-on-ashs-death-in-pokmon-the-first-movie.html",
+      "tags": [
+        "dubbing-limits",
+        "delayed-reveal"
+      ],
+      "text": "While dubbing Pokémon: The First Movie, Ash’s actor didn’t see the full stretch where he lies silent after turning to stone. Where did she finally see it?"
+    },
+    {
+      "category": "adachi-and-shimamura",
+      "correctCompletion": "Whose point of view it follows",
+      "difficulty": "medium",
+      "id": "anime-s5k-037-002",
+      "sourceName": "TBS: Adachi and Shimamura soundtrack composer roundtable",
+      "sourceUrl": "https://www.tbs.co.jp/anime/adashima/special/special04.html",
+      "tags": [
+        "character-perspective",
+        "music-variants"
+      ],
+      "text": "Adachi and Shimamura has pairs of near-identical tracks. What changes in a scene to determine which version the anime uses?"
+    },
+    {
+      "category": "perfect-blue",
+      "correctCompletion": "Mima’s room",
+      "difficulty": "medium",
+      "id": "anime-s5k-038-003",
+      "sourceName": "Pia: Perfect Blue art director Nobutaka Ike’s public talk on Satoshi Kon",
+      "sourceUrl": "https://lp.p.pia.jp/article/news/414621/index.html",
+      "tags": [
+        "background-approval",
+        "everyday-setting"
+      ],
+      "text": "Perfect Blue’s art director says the toughest place to get approved wasn’t a set from Mima’s acting job. Which everyday space took the most work?"
+    },
+    {
+      "category": "naruto",
+      "correctCompletion": "Perform a dance",
+      "difficulty": "medium",
+      "id": "anime-s5k-041-006",
+      "sourceName": "Naruto official site: Naruto Shippuden ‘The Kazekage’s Wedding Gift’",
+      "sourceUrl": "https://naruto-official.com/en/anime/naruto2/list/01_941",
+      "tags": [
+        "wedding-gift",
+        "unexpected-performance"
+      ],
+      "text": "In Naruto Shippuden, Gaara hears that the Raikage isn’t bringing an ordinary wedding present. What does the Raikage plan to do instead?"
+    },
+    {
+      "category": "jojos-bizarre-adventure",
+      "correctCompletion": "A game of catch",
+      "difficulty": "medium",
+      "id": "anime-s5k-041-007",
+      "sourceName": "JoJo Portal: Stone Ocean ‘Debt Collector Mary Lynn Manson’",
+      "sourceUrl": "https://jojo-portal.com/en/anime/so/story/09/",
+      "tags": [
+        "playground-wager",
+        "prison-recreation"
+      ],
+      "text": "In JoJo’s Bizarre Adventure: Stone Ocean, an inmate turns Jolyne and F.F.’s casual game in the prison yard into a cash bet. What are they playing?"
+    },
+    {
+      "category": "tatsuki-fujimoto-17-26",
+      "correctCompletion": "The round chicken heads",
+      "difficulty": "medium",
+      "id": "anime-s5k-042-003",
+      "sourceName": "WebNewtype: Director Seishiro Nagaya on Tatsuki Fujimoto 17–26’s chicken short",
+      "sourceUrl": "https://webnewtype.com/report/cast/entry-37060.html",
+      "tags": [
+        "shape-distortion",
+        "hand-drawn-look"
+      ],
+      "text": "In the chicken-disguise short from Tatsuki Fujimoto 17–26, the compositing team deliberately warped a shape to make it look more hand-drawn. What part did they change?"
+    },
+    {
+      "category": "we-are-aliens",
+      "correctCompletion": "Drawing brushes",
+      "difficulty": "medium",
+      "id": "anime-s5k-042-006",
+      "sourceName": "Anime! Anime!: We Are Aliens director Kohei Kadowaki interview",
+      "sourceUrl": "https://animeanime.jp/article/2026/09/15/102966.html?from=image-page-title",
+      "tags": [
+        "foreground-background",
+        "integration"
+      ],
+      "text": "To keep characters in We Are Aliens from looking pasted onto a detailed background, the director had both art teams use the same kind of what?"
+    },
+    {
+      "category": "the-concierge",
+      "correctCompletion": "Noah’s Ark",
+      "difficulty": "medium",
+      "id": "anime-s5k-045-001",
+      "sourceName": "Goggler: The Concierge interview with director Yoshimi Itazu",
+      "sourceUrl": "https://goggler.my/the-concierge-itazu-yoshimi-interview/",
+      "tags": [
+        "visual-metaphor",
+        "animal-store"
+      ],
+      "text": "The shop in The Concierge caters exclusively to animals. Without naming it in the dialogue, what famous vessel did the director want the department store to evoke?"
+    }
+  ]
+}

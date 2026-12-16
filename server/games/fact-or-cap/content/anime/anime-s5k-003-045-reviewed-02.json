@@ -1,0 +1,616 @@
+{
+  "contentPackId": "anime-s5k-003-045-reviewed-02",
+  "questions": [
+    {
+      "category": "dragon-ball",
+      "correctCompletion": "boombox",
+      "difficulty": "easy",
+      "id": "anime-s5k-003-003",
+      "sourceName": "Dragon Ball Official Site: Grand Kaio Character Showcase",
+      "sourceUrl": "https://en.dragon-ball-official.com/news/01_1913.html",
+      "tags": [
+        "visual-gag",
+        "character-entrance"
+      ],
+      "text": "When Grand Kaio makes his entrance in Dragon Ball Z, the music is coming from a ____ on his shoulder."
+    },
+    {
+      "category": "promare",
+      "correctCompletion": "zombies",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-027",
+      "sourceName": "Anime! Anime!: Hiroyuki Imaishi and Kazuki Nakashima on the Origin of Promare",
+      "sourceUrl": "https://animeanime.jp/article/2019/02/17/43469.html",
+      "tags": [
+        "abandoned-pitch",
+        "film-parody"
+      ],
+      "text": "Before the team settled on fire as the theme of Promare, the screenwriter pitched Les Misérables with ____."
+    },
+    {
+      "category": "mononoke",
+      "correctCompletion": "a paper umbrella",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-006",
+      "sourceName": "About Netflix: Mononoke The Movie: The Phantom in the Rain",
+      "sourceUrl": "https://about.netflix.com/en/news/mononoke-the-movie-the-phantom-in-the-rain-set-to-stream-on-netflix",
+      "tags": [
+        "sound-cue",
+        "ghost-story"
+      ],
+      "text": "In Mononoke the Movie: The Phantom in the Rain, an eerie sound echoes through the women’s quarters. What does it sound like someone is spinning?"
+    },
+    {
+      "category": "golden-kamuy",
+      "correctCompletion": "throw up",
+      "difficulty": "easy",
+      "id": "anime-s5k-004-008",
+      "sourceName": "Animate Times: Golden Kamuy Official Interview With Chikahiro Kobayashi and Haruka Shiraishi",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1523763331",
+      "tags": [
+        "home-rehearsal",
+        "comic-misunderstanding"
+      ],
+      "text": "When Asirpa’s voice actor tried out a new voice for Golden Kamuy at home, what did her mother think she was about to do?"
+    },
+    {
+      "category": "ghost-in-the-shell",
+      "correctCompletion": "takoyaki",
+      "difficulty": "hard",
+      "id": "anime-s5k-004-038",
+      "sourceName": "Animate Times: 4K Ghost in the Shell and Innocence Screening With Mamoru Oshii",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1529027486",
+      "tags": [
+        "crew-nickname",
+        "setting-design"
+      ],
+      "text": "The crew of Ghost in the Shell 2: Innocence nicknamed a floating base after which Japanese street food?"
+    },
+    {
+      "category": "my-happy-marriage",
+      "correctCompletion": "silver thread",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-008",
+      "sourceName": "My Happy Marriage official site: Mutsumi Kimura interview",
+      "sourceUrl": "https://watakon-anime.com/special/kimono/",
+      "tags": [
+        "costume-design",
+        "textile"
+      ],
+      "text": "A real kimono inspired by Miyo in My Happy Marriage was designed to suggest a chill in the air. What was woven into the fabric?"
+    },
+    {
+      "category": "the-disastrous-life-of-saiki-k",
+      "correctCompletion": "a love meter",
+      "difficulty": "medium",
+      "id": "anime-s5k-006-002",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. Season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "tags": [
+        "psychic-gag",
+        "family"
+      ],
+      "text": "In The Disastrous Life of Saiki K., Saiki’s parents want to know which of them is more in love. What does he make with telepathy to judge the contest?"
+    },
+    {
+      "category": "wolf-children",
+      "correctCompletion": "a spiderweb",
+      "difficulty": "hard",
+      "id": "anime-s5k-006-007",
+      "sourceName": "The Diva Review: Mamoru Hosoda on Wolf Children",
+      "sourceUrl": "https://www.thedivareview.com/Wolf_Children_Mamoru_Hosoda_Exclusive_Interview.htm",
+      "tags": [
+        "hand-drawn",
+        "visual-detail"
+      ],
+      "text": "The director of Wolf Children kept getting asked whether one tiny background detail was filmed in real life. What was it?"
+    },
+    {
+      "category": "macross",
+      "correctCompletion": "on an amusement park drop ride",
+      "difficulty": "medium",
+      "id": "anime-s5k-007-001",
+      "sourceName": "Japan Foundation JFF Theater: Masafumi Mima on creating sound for anime",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/masafumimima/",
+      "tags": [
+        "voice-training",
+        "physical-reference"
+      ],
+      "text": "For Macross Plus, a voice actor had to sound like a pilot under heavy G-forces. Where did he and the sound director rehearse?"
+    },
+    {
+      "category": "digimon",
+      "correctCompletion": "a boy band",
+      "difficulty": "medium",
+      "id": "anime-s5k-007-006",
+      "sourceName": "Digimon Animation Chronicle: producer and director interview",
+      "sourceUrl": "https://digi-lab.blog/digimon-series-memorial-book-digimon-animation-chronicle-special-interview-with-hiromi-seki-hiroyuki-kakudou-and-yukio-kaizawa/",
+      "tags": [
+        "casting-concept",
+        "pop-music"
+      ],
+      "text": "When deciding to include five boys in the original Digimon Adventure group, the producer took her cue from what kind of real group?"
+    },
+    {
+      "category": "yu-gi-oh",
+      "correctCompletion": "kabuki",
+      "difficulty": "medium",
+      "id": "anime-s5k-007-017",
+      "sourceName": "TV Tokyo: Yu-Gi-Oh! GX 20th Remaster episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/yugioh-gx-20th-remaster/episodes/",
+      "tags": [
+        "dueling-gimmick",
+        "theater"
+      ],
+      "text": "In Yu-Gi-Oh! GX, a duelist uses a field spell to turn the match into a traditional Japanese stage performance. What kind?"
+    },
+    {
+      "category": "gintama",
+      "correctCompletion": "snowboarding",
+      "difficulty": "easy",
+      "id": "anime-s5k-008-001",
+      "sourceName": "TV Tokyo: Gintama, Take Me Snowboarding episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201112/21622_201112051800.html",
+      "tags": [
+        "comedy-reversal",
+        "leisure"
+      ],
+      "text": "The Shinsengumi in Gintama think they’re finally getting a break. Instead they have to guard the shogun as he tries ____ for the first time."
+    },
+    {
+      "category": "zombie-land-saga",
+      "correctCompletion": "their zombie dog",
+      "difficulty": "medium",
+      "id": "anime-s5k-008-005",
+      "sourceName": "Mipon: Zombie Land Saga producer and lead writer interview",
+      "sourceUrl": "https://mipon.org/interview-zombie-land-saga-producer-and-writer/",
+      "tags": [
+        "discarded-gag",
+        "sports"
+      ],
+      "text": "In a scrapped Zombie Land Saga soccer match, the idols would have an unfair advantage. What would they use as the ball?"
+    },
+    {
+      "category": "spy-x-family",
+      "correctCompletion": "a macaron",
+      "difficulty": "medium",
+      "id": "anime-s5k-008-013",
+      "sourceName": "SPY × FAMILY official guide: The Pastry of Knowledge",
+      "sourceUrl": "https://spy-family.net/tvseries/episodes/episode29.php",
+      "tags": [
+        "school-rumor",
+        "desserts"
+      ],
+      "text": "In SPY × FAMILY, Anya’s classmates fight over a cafeteria dessert rumored to turn anyone who eats it into a star student. What is it?"
+    },
+    {
+      "category": "100-girlfriends",
+      "correctCompletion": "his fingernails",
+      "difficulty": "medium",
+      "id": "anime-s5k-009-005",
+      "sourceName": "Wataru Kato’s production diary for The 100 Girlfriends",
+      "sourceUrl": "https://note.com/waterloo_cartoon/n/n7451776418c2?hl=en",
+      "tags": [
+        "voice-actor",
+        "ritual"
+      ],
+      "text": "To break the ice with new co-stars on The 100 Girlfriends, Rentaro’s actor decorated ____ to match the girlfriends in each episode."
+    },
+    {
+      "category": "gintama",
+      "correctCompletion": "Phillips screwdriver",
+      "difficulty": "medium",
+      "id": "anime-s5k-009-006",
+      "sourceName": "TV Tokyo: Gintama episode guide, Gamer Aliens",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gintama/episodes/index_28.html",
+      "tags": [
+        "body-transformation",
+        "everyday-tool"
+      ],
+      "text": "In Gintama, Shinpachi realizes aliens have turned one of his fingers into a ____."
+    },
+    {
+      "category": "cowboy-bebop",
+      "correctCompletion": "flamenco",
+      "difficulty": "hard",
+      "id": "anime-s5k-011-004",
+      "sourceName": "Anime Corner: Shinichiro Watanabe on his creative process and flamenco",
+      "sourceUrl": "https://animecorner.me/interview-shinichiro-watanabe-on-creation-process-flamenco-idea-lazarus-more/",
+      "tags": [
+        "discarded-idea",
+        "dance"
+      ],
+      "text": "A scrapped Cowboy Bebop episode featured a villain with a dance routine so over the top it felt like parody. What dance was it?"
+    },
+    {
+      "category": "k-on",
+      "correctCompletion": "explosions",
+      "difficulty": "easy",
+      "id": "anime-s5k-011-010",
+      "sourceName": "K-On! The Movie interview with Naoko Yamada and Reiko Yoshida",
+      "sourceUrl": "https://ultimatemegax.wordpress.com/2014/12/03/k-on-movie-interview-director-naoko-yamada-and-scriptwriter-reiko-yoshida/",
+      "tags": [
+        "discarded-idea",
+        "genre-contrast"
+      ],
+      "text": "In an early idea for the K-On! movie, the girls visit America. What did the director picture happening all around them as they strolled along?"
+    },
+    {
+      "category": "dragon-ball",
+      "correctCompletion": "goldfish",
+      "difficulty": "hard",
+      "id": "anime-s5k-012-001",
+      "sourceName": "Dragon Ball official site: neuroscientist Yutaka Hirata on gravity training",
+      "sourceUrl": "https://en.dragon-ball-official.com/news/01_462.html",
+      "tags": [
+        "science-interview",
+        "animal-surprise"
+      ],
+      "text": "Dragon Ball’s official site asked a neuroscientist about training under extra gravity. Besides humans, what animals had he tested?"
+    },
+    {
+      "category": "ghost-in-the-shell",
+      "correctCompletion": "an unglazed clay pot",
+      "difficulty": "medium",
+      "id": "anime-s5k-013-001",
+      "sourceName": "Ghost in the Shell official site: Audio director Kazuhiro Wakabayashi interview",
+      "sourceUrl": "https://theghostintheshell.jp/en/feature/interview09_2",
+      "tags": [
+        "analog-effects",
+        "cyberspace"
+      ],
+      "text": "For the sound of cyberspace in the 1995 Ghost in the Shell, a synthesizer fell short. What did the team use as an echo chamber?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "an eel",
+      "difficulty": "medium",
+      "id": "anime-s5k-013-002",
+      "sourceName": "The New Yorker: Hayao Miyazaki profile and Spirited Away production account",
+      "sourceUrl": "https://www.newyorker.com/magazine/2005/01/17/hayao-miyazaki-anime-studio-ghibli-profile",
+      "tags": [
+        "movement-reference",
+        "dragon"
+      ],
+      "text": "To help animate Haku struggling in dragon form in Spirited Away, Miyazaki suggested watching what animal at a restaurant?"
+    },
+    {
+      "category": "doraemon",
+      "correctCompletion": "the written word for his sneeze",
+      "difficulty": "medium",
+      "id": "anime-s5k-013-004",
+      "sourceName": "TV Asahi: Doraemon episode guide, Beware of Sneezes",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0936/",
+      "tags": [
+        "visual-gag",
+        "wrong-medicine"
+      ],
+      "text": "In Doraemon, a mix-up with cold medicine has a strange side effect. When Doraemon sneezes inside a closet, what flies out?"
+    },
+    {
+      "category": "urusei-yatsura",
+      "correctCompletion": "a part-time job",
+      "difficulty": "medium",
+      "id": "anime-s5k-013-006",
+      "sourceName": "Ghost in the Shell official site: Audio director Kazuhiro Wakabayashi interview, part 1",
+      "sourceUrl": "https://theghostintheshell.jp/en/feature/interview09_1",
+      "tags": [
+        "career-surprise",
+        "recording-studio"
+      ],
+      "text": "As a high school student, a fan of Urusei Yatsura went to see where the show was recorded. What did the studio offer him on the spot?"
+    },
+    {
+      "category": "sgt-frog",
+      "correctCompletion": "a vaulting box",
+      "difficulty": "medium",
+      "id": "anime-s5k-014-005",
+      "sourceName": "TV Tokyo: Sgt. Frog episode guide, episode 123",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "tags": [
+        "odd-fear",
+        "shapeshifter"
+      ],
+      "text": "In Sgt. Frog, an alien turns into whatever each person fears most. Which piece of gym equipment does Fuyuki see?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "his laundry",
+      "difficulty": "medium",
+      "id": "anime-s5k-016-008",
+      "sourceName": "Studio Ghibli: Tales from Earthsea production diary on finishing and sound",
+      "sourceUrl": "https://www.ghibli.jp/ged_01/10log/000548.html",
+      "tags": [
+        "studio-anecdote",
+        "everyday-interruption"
+      ],
+      "text": "A sound assistant rushed out during a Tales from Earthsea recording session when it started raining. What had he left outside?"
+    },
+    {
+      "category": "jojos-bizarre-adventure",
+      "correctCompletion": "Michael Jackson",
+      "difficulty": "medium",
+      "id": "anime-s5k-018-001",
+      "sourceName": "JoJo official production notes: Music, openings, and voice recording",
+      "sourceUrl": "https://jojo-portal.com/special/production-note/en/04/",
+      "tags": [
+        "dance-reference",
+        "manga-expansion"
+      ],
+      "text": "To turn a few manga panels into a full dance in JoJo’s Bizarre Adventure: Golden Wind, the director spent a month watching videos of ____."
+    },
+    {
+      "category": "apothecary-diaries",
+      "correctCompletion": "a bass drum",
+      "difficulty": "hard",
+      "id": "anime-s5k-020-003",
+      "sourceName": "Anime Corner: The Apothecary Diaries interview with Aoi Yuki and Takeo Otsuka",
+      "sourceUrl": "https://animecorner.me/the-apothecary-diaries-interview-aoi-yuki-maomao-takeo-otsuka-jinshi/",
+      "tags": [
+        "actor-metaphor",
+        "ensemble-timing"
+      ],
+      "text": "Maomao’s monologues set the rhythm for the cast of The Apothecary Diaries. Which instrument did her voice actor compare that role to?"
+    },
+    {
+      "category": "one-piece",
+      "correctCompletion": "Nintendo Mii avatars",
+      "difficulty": "medium",
+      "id": "anime-s5k-021-002",
+      "sourceName": "Real Sound: One Piece Fan Letter production guide and Keisuke Mori’s design work",
+      "sourceUrl": "https://realsound.jp/book/2025/06/post-2056488_2.html/amp",
+      "tags": [
+        "character-prototype",
+        "video-game-tool"
+      ],
+      "text": "Before the cast of One Piece Fan Letter was drawn in the series’ signature style, the director mocked up the characters using ____."
+    },
+    {
+      "category": "nyan-koi",
+      "correctCompletion": "mail carrier",
+      "difficulty": "easy",
+      "id": "anime-s5k-023-004",
+      "sourceName": "TBS: Nyan Koi! official episode guide, episode 3",
+      "sourceUrl": "https://www.tbs.co.jp/anime/nyankoi/story/story03.html",
+      "tags": [
+        "job-reversal",
+        "neighborhood-comedy"
+      ],
+      "text": "In Nyan Koi!, Junpei has to guide a hopelessly lost woman around the neighborhood. What’s her rather unfortunate choice of career?"
+    },
+    {
+      "category": "in-this-corner-of-the-world",
+      "correctCompletion": "they switched to their left hands",
+      "difficulty": "medium",
+      "id": "anime-s5k-024-008",
+      "sourceName": "Cartoon Brew: Sunao Katabuchi on the details of In This Corner of the World",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/get-details-sunao-katabuchi-corner-world-152788.html",
+      "tags": [
+        "physical-workaround",
+        "expressive-linework"
+      ],
+      "text": "For certain expressive shots in In This Corner of the World, the artists copied a trick from the manga creator. What did they change about how they drew?"
+    },
+    {
+      "category": "drifting-home",
+      "correctCompletion": "Tokyo Tower",
+      "difficulty": "hard",
+      "id": "anime-s5k-025-004",
+      "sourceName": "MANTANWEB: Hiroyasu Ishida on the origins of Drifting Home",
+      "sourceUrl": "https://mantan-web.jp/article/20220910dog00m200026000c.html",
+      "tags": [
+        "discarded-setting",
+        "landmark"
+      ],
+      "text": "Before settling on a floating apartment building in Drifting Home, the director considered sending which Tokyo landmark out to sea?"
+    },
+    {
+      "category": "ranma-1-2",
+      "correctCompletion": "the tea ceremony",
+      "difficulty": "hard",
+      "id": "anime-s5k-031-001",
+      "sourceName": "Ranma ½ official anime site: ‘Martial Arts Tea Ceremony’ recap",
+      "sourceUrl": "https://ranma-pr.com/episode/28/",
+      "tags": [
+        "ritual-combat",
+        "arranged-marriage"
+      ],
+      "text": "In Ranma ½, a man on a runaway horse snatches Ranma off the street. His family practices a martial-arts version of which Japanese ritual?"
+    },
+    {
+      "category": "sleepy-princess-in-the-demon-castle",
+      "correctCompletion": "a mosquito net",
+      "difficulty": "medium",
+      "id": "anime-s5k-031-005",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle ‘The Princess and Furious Fluff’ recap",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index_2.html",
+      "tags": [
+        "castle-infiltration",
+        "mundane-problem"
+      ],
+      "text": "In Sleepy Princess in the Demon Castle, the princess borrows shoes that let her walk up walls. What does she climb a tower to hang?"
+    },
+    {
+      "category": "kimba-the-white-lion",
+      "correctCompletion": "Simba",
+      "difficulty": "hard",
+      "id": "anime-s5k-033-004",
+      "sourceName": "Animation World Network: Early US anime adapter Fred Ladd interview",
+      "sourceUrl": "https://www.awn.com/animationworld/fred-ladd-interview",
+      "tags": [
+        "localization-edit",
+        "almost-name"
+      ],
+      "text": "Before settling on Kimba for the English version of Kimba the White Lion, the American adapter nearly called the lion ____."
+    },
+    {
+      "category": "delicious-in-dungeon",
+      "correctCompletion": "the dreams the monster ate",
+      "difficulty": "medium",
+      "id": "anime-s5k-035-005",
+      "sourceName": "Delicious in Dungeon official anime site: Monster Food Recipes",
+      "sourceUrl": "https://delicious-in-dungeon.com/recipe.html",
+      "tags": [
+        "magical-cooking",
+        "dream-reveal"
+      ],
+      "text": "In Delicious in Dungeon, Senshi steams a monster in wine. What appears in a mirage above the dish?"
+    },
+    {
+      "category": "yu-gi-oh",
+      "correctCompletion": "a robot monkey",
+      "difficulty": "medium",
+      "id": "anime-s5k-035-006",
+      "sourceName": "TV Tokyo: Yu-Gi-Oh! Duel Monsters episode 108 recap",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/yugioh2000/story/101_110.html",
+      "tags": [
+        "body-theft",
+        "virtual-rescue"
+      ],
+      "text": "In Yu-Gi-Oh! Duel Monsters, someone steals Tristan’s body. What form does Tristan take when he rushes in to protect Kaiba?"
+    },
+    {
+      "category": "a-place-further-than-the-universe",
+      "correctCompletion": "a pickled plum",
+      "difficulty": "medium",
+      "id": "anime-s5k-037-005",
+      "sourceName": "A Place Further than the Universe official site: Antarctic expedition consultant interview about episode 8",
+      "sourceUrl": "https://yorimoi.com/special/clg-8.html",
+      "tags": [
+        "series-research",
+        "sailor-superstition"
+      ],
+      "text": "An Antarctic expedition consultant for A Place Further than the Universe recalled a seasickness superstition. What food did people try putting on their belly buttons?"
+    },
+    {
+      "category": "ghost-cat-anzu",
+      "correctCompletion": "an umbrella",
+      "difficulty": "medium",
+      "id": "anime-s5k-038-001",
+      "sourceName": "GIGAZINE: Ghost Cat Anzu directors Haruko Kuno and Nobuhiro Yamashita interview",
+      "sourceUrl": "https://gigazine.net/news/20240725-ghostcat-anzu-yoko-kuno-nobuhiro-yamashita-interview/",
+      "tags": [
+        "rotoscope-costume",
+        "household-prop"
+      ],
+      "text": "For Ghost Cat Anzu, an actor needed to stand in for a mushroom spirit. What oversized object did the crew attach to his backpack?"
+    },
+    {
+      "category": "tokyo-godfathers",
+      "correctCompletion": "garbage bags",
+      "difficulty": "hard",
+      "id": "anime-s5k-038-002",
+      "sourceName": "Pia: Tokyo Godfathers art director Nobutaka Ike’s public talk on Satoshi Kon",
+      "sourceUrl": "https://lp.p.pia.jp/article/news/414621/index.html",
+      "tags": [
+        "background-specialist",
+        "layered-composite"
+      ],
+      "text": "In Tokyo Godfathers, one artist handled almost all the drawings of a common street item that needed layers to show what was inside. What was it?"
+    },
+    {
+      "category": "restaurant-to-another-world",
+      "correctCompletion": "on the moon",
+      "difficulty": "medium",
+      "id": "anime-s5k-039-003",
+      "sourceName": "TV Tokyo: Restaurant to Another World official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/isekai-shokudo/episodes/",
+      "tags": [
+        "magic-door",
+        "unexpected-location"
+      ],
+      "text": "In Restaurant to Another World, a magical restaurant door appears before the Black Dragon. Where has she been living in total isolation?"
+    },
+    {
+      "category": "mr-villains-day-off",
+      "correctCompletion": "steamed buns",
+      "difficulty": "medium",
+      "id": "anime-s5k-039-007",
+      "sourceName": "TV Tokyo: Mr. Villain’s Day Off official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/warumonosan/episodes/",
+      "tags": [
+        "villain-temper",
+        "after-work-reward"
+      ],
+      "text": "In Mr. Villain’s Day Off, a shopper notices a sinister aura around the General at a convenience store. Which after-work treat has the store stopped selling?"
+    },
+    {
+      "category": "world-trigger",
+      "correctCompletion": "his pro wrestling entrance costume",
+      "difficulty": "medium",
+      "id": "anime-s5k-040-005",
+      "sourceName": "MANTANWEB: Kazuchika Okada on his World Trigger guest voice role",
+      "sourceUrl": "https://mantan-web.jp/article/20150329dog00m200040000c.html",
+      "tags": [
+        "casting-crossover",
+        "recording-costume"
+      ],
+      "text": "For his first voice role in World Trigger, Kazuchika Okada arrived at the recording studio in his work clothes. What was he wearing?"
+    },
+    {
+      "category": "gintama",
+      "correctCompletion": "Gintoki’s copy of Shonen Jump",
+      "difficulty": "medium",
+      "id": "anime-s5k-041-001",
+      "sourceName": "TV Tokyo: Gintama recap archive, ninja pizza delivery episode",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gintama/episodes/index_33.html",
+      "tags": [
+        "delivery-mixup",
+        "mistaken-object"
+      ],
+      "text": "In Gintama, a ninja delivering pizza picks up the wrong thing after crashing into Gintoki’s bike. What does his customer receive?"
+    },
+    {
+      "category": "naruto",
+      "correctCompletion": "a cat’s paw print",
+      "difficulty": "medium",
+      "id": "anime-s5k-041-002",
+      "sourceName": "Naruto official site: Naruto Shippuden ‘Sasuke’s Paw Encyclopedia’",
+      "sourceUrl": "https://naruto-official.com/en/anime/naruto2/list/01_633",
+      "tags": [
+        "odd-mission",
+        "animal-collection"
+      ],
+      "text": "In Naruto Shippuden, Team 7 gets a mission to complete an unusual encyclopedia. What print must they collect for its final entry?"
+    },
+    {
+      "category": "jojos-bizarre-adventure",
+      "correctCompletion": "snails",
+      "difficulty": "easy",
+      "id": "anime-s5k-041-003",
+      "sourceName": "JoJo Portal: Stone Ocean ‘Heavy Forecast (1)’ episode recap",
+      "sourceUrl": "https://jojo-portal.com/en/anime/so/story/30/",
+      "tags": [
+        "weather-trigger",
+        "transformation"
+      ],
+      "text": "In JoJo’s Bizarre Adventure: Stone Ocean, a strange rainbow appears around town. What animals do its victims turn into?"
+    },
+    {
+      "category": "revolutionary-girl-utena",
+      "correctCompletion": "the bamboo swords",
+      "difficulty": "hard",
+      "id": "anime-s5k-044-005",
+      "sourceName": "2011 Revolutionary Girl Utena box-set booklet: sound remaster interview, archived English translation",
+      "sourceUrl": "https://gwern.net/doc/anime/1997-utena",
+      "tags": [
+        "surround-sound",
+        "misdirected-voices"
+      ],
+      "text": "In a Revolutionary Girl Utena kendo match, the remaster makes the students’ cheers sound as if they’re coming from ____."
+    },
+    {
+      "category": "pigtails",
+      "correctCompletion": "actors reading the lines live",
+      "difficulty": "medium",
+      "id": "anime-s5k-045-006",
+      "sourceName": "All the Anime: Pigtails director Yoshimi Itazu interview",
+      "sourceUrl": "https://blog.alltheanime.com/interview-yoshimi-itazu/",
+      "tags": [
+        "mixed-media",
+        "screening-format"
+      ],
+      "text": "Pigtails was originally planned as a mixed-media show. While the animation played on screen, how would the audience hear the dialogue?"
+    }
+  ]
+}

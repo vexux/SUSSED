@@ -1,0 +1,642 @@
+{
+  "contentPackId": "anime-s5k-003-045-extra-05",
+  "questions": [
+    {
+      "category": "one-piece",
+      "correctCompletion": "perfect pitch",
+      "difficulty": "hard",
+      "id": "anime-s5k-003-007",
+      "sourceName": "Newtype / Anime News Network: Creators Behind One Piece Fan Letter, Part 2",
+      "sourceUrl": "https://my.worldacg.com/newtype/2025-02-11/exclusive-interview-with-creators-behind-one-piece-fan-letter-part-2/.220541",
+      "tags": [
+        "writing-process",
+        "dialogue-rhythm"
+      ],
+      "text": "What ability did the One Piece Fan Letter director say helped her screenwriter shape the rhythm of lines so they would sound right aloud?"
+    },
+    {
+      "category": "attack-on-titan",
+      "correctCompletion": "crying",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-014",
+      "sourceName": "Animate Times: Attack on Titan The Final Season MAPPA Stage 2023 Report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1685409891",
+      "tags": [
+        "voice-recording",
+        "performer-reaction"
+      ],
+      "text": "While recording Eren’s apology in Attack on Titan: The Final Season, what did Yuki Kaji say he couldn’t stop doing?"
+    },
+    {
+      "category": "redline",
+      "correctCompletion": "draw them by hand",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-019",
+      "sourceName": "ZIMMERIT: Redline Creators Takeshi Koike and Katsuhito Ishii Talk",
+      "sourceUrl": "https://www.zimmerit.moe/takeshi-koike-katsuhito-ishii-talk/",
+      "tags": [
+        "animation-technique",
+        "production-choice"
+      ],
+      "text": "The Redline crew wanted to use CGI for some tricky shots of cars. How did the director insist they make those shots?"
+    },
+    {
+      "category": "polar-bear-cafe",
+      "correctCompletion": "a panda",
+      "difficulty": "easy",
+      "id": "anime-s5k-003-031",
+      "sourceName": "TV Tokyo: Polar Bear Café Episode Guide, Early Episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes01/",
+      "tags": [
+        "career-gag",
+        "animal-world"
+      ],
+      "text": "In Polar Bear Café, Panda lands a part-time job at the zoo. What role is he hired to play twice a week?"
+    },
+    {
+      "category": "bna",
+      "correctCompletion": "in her house",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-038",
+      "sourceName": "Netflix: BNA Episode Guide",
+      "sourceUrl": "https://www.netflix.com/in/title/81220429",
+      "tags": [
+        "unexpected-arrival",
+        "animal-comedy"
+      ],
+      "text": "Michiru meets an albatross beastman in BNA when he makes a dramatic entrance. Where does he crash-land?"
+    },
+    {
+      "category": "my-deer-friend-nokotan",
+      "correctCompletion": "hair",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-044",
+      "sourceName": "Anime Trending: My Deer Friend Nokotan Staff Interview on Memes and Animation",
+      "sourceUrl": "https://anitrendz.net/news/2024/12/09/my-deer-friend-nokotan-staff-interview/",
+      "tags": [
+        "character-coloring",
+        "gradient-technique"
+      ],
+      "text": "My Deer Friend Nokotan’s color designer usually adds just one gradient to part of a character design. What feature got two blended gradients in addition to its base color?"
+    },
+    {
+      "category": "weathering-with-you",
+      "correctCompletion": "a cloud researcher",
+      "difficulty": "medium",
+      "id": "anime-s5k-003-049",
+      "sourceName": "Animate Times: Weathering With You Interview With Shinkai and Tamura, Part 3",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1565336106&p=3",
+      "tags": [
+        "expert-consultation",
+        "dialogue"
+      ],
+      "text": "During production of Weathering With You, what kind of scientist checked the storyboards and flagged unrealistic broadcast dialogue?"
+    },
+    {
+      "category": "mononoke",
+      "correctCompletion": "a goblin cat",
+      "difficulty": "hard",
+      "id": "anime-s5k-004-009",
+      "sourceName": "About Netflix: Mononoke The Movie: The Phantom in the Rain",
+      "sourceUrl": "https://about.netflix.com/en/news/mononoke-the-movie-the-phantom-in-the-rain-set-to-stream-on-netflix",
+      "tags": [
+        "series-origins",
+        "anthology"
+      ],
+      "text": "Before the Medicine Seller got his own Mononoke TV series, he appeared in an anthology segment about what kind of supernatural animal?"
+    },
+    {
+      "category": "summer-time-rendering",
+      "correctCompletion": "a Wakayama dialect guide",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-013",
+      "sourceName": "Animate Times: Summer Time Rendering Interview With Anna Nagase, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1649901191&p=2",
+      "tags": [
+        "accent-coaching",
+        "voice-preparation"
+      ],
+      "text": "After her first Summer Time Rendering recording session, what did Ushio’s Tokyo-born voice actor listen to every day?"
+    },
+    {
+      "category": "sword-art-online",
+      "correctCompletion": "use the same tone in both",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-025",
+      "sourceName": "Animate Times: Tomohiko Ito on Making Sword Art Online: Ordinal Scale",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1491630986",
+      "tags": [
+        "voice-characterization",
+        "actor-suggestion"
+      ],
+      "text": "For Sword Art Online: Ordinal Scale, what did Sinon’s actor suggest changing about the way she spoke in and out of the game?"
+    },
+    {
+      "category": "tamako-market",
+      "correctCompletion": "standing under a waterfall",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-035",
+      "sourceName": "Animate Times: Tamako Love Story Staff Stage Greeting Report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1401535119",
+      "tags": [
+        "creator-ritual",
+        "storyboarding"
+      ],
+      "text": "Before storyboarding Tamako Love Story, what unusual mountain ritual did Naoko Yamada reportedly try?"
+    },
+    {
+      "category": "dr-stone",
+      "correctCompletion": "sunflowers",
+      "difficulty": "medium",
+      "id": "anime-s5k-004-050",
+      "sourceName": "Dr. Stone Official Anime Site: Best Episode Staff Comments",
+      "sourceUrl": "https://dr-stone.jp/special/bestep/",
+      "tags": [
+        "visual-payoff",
+        "everyday-science"
+      ],
+      "text": "In Dr. Stone, what flowers snap into focus for Suika when she looks through corrective lenses for the first time?"
+    },
+    {
+      "category": "vinland-saga",
+      "correctCompletion": "Use only one song",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-010",
+      "sourceName": "Vinland Saga official staff interview: Season 2 music",
+      "sourceUrl": "https://vinlandsaga.jp/special/special_interview/vol2_part2_en.html",
+      "tags": [
+        "soundtrack",
+        "storyboarding"
+      ],
+      "text": "What limit did Vinland Saga’s director set for the music while storyboarding Einar’s first episode?"
+    },
+    {
+      "category": "revolutionary-girl-utena",
+      "correctCompletion": "A tower in the center",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-012",
+      "sourceName": "Utena stage program: Kunihiko Ikuhara and Kōtarō Yoshitani",
+      "sourceUrl": "https://ohtori.nu/creators/botwr/index.html",
+      "tags": [
+        "theater",
+        "visual-inspiration"
+      ],
+      "text": "What blocked part of the audience’s view in the play that inspired Utena’s Shadow Girls?"
+    },
+    {
+      "category": "dragon-ball",
+      "correctCompletion": "Pointed ears",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-019",
+      "sourceName": "MANTANWEB: Dragon Ball DAIMA executive producer Akio Iyoku interview",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250210dog00m200064000c.html",
+      "tags": [
+        "character-design",
+        "worldbuilding"
+      ],
+      "text": "In Dragon Ball DAIMA, what physical feature hints at a character’s roots in the Great Demon Realm, according to the executive producer?"
+    },
+    {
+      "category": "city-the-animation",
+      "correctCompletion": "Five",
+      "difficulty": "hard",
+      "id": "anime-s5k-005-029",
+      "sourceName": "MANTANWEB: CITY THE ANIMATION cast interview",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250704dog00m200087000c.html",
+      "tags": [
+        "script-format",
+        "voice-recording"
+      ],
+      "text": "Some CITY THE ANIMATION conversations happen in parallel. How many columns did one of the show’s unusually laid-out scripts have?"
+    },
+    {
+      "category": "cowboy-bebop",
+      "correctCompletion": "A rest",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-035",
+      "sourceName": "Slashfilm: Cowboy Bebop English dub oral history",
+      "sourceUrl": "https://www.slashfilm.com/1451531/oral-history-cowboy-bebop-english-dub-best-anime-dub-ever/",
+      "tags": [
+        "english-dub",
+        "recording"
+      ],
+      "text": "In the Cowboy Bebop dub, Wendee Lee compared a short pause marked in the script to what kind of symbol on sheet music?"
+    },
+    {
+      "category": "danmachi",
+      "correctCompletion": "One from each character’s perspective",
+      "difficulty": "medium",
+      "id": "anime-s5k-005-047",
+      "sourceName": "Animate Times: DanMachi IV interview with Keiji Inai and Saori Hayami",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1677473750&p=2",
+      "tags": [
+        "score-character-theme",
+        "perspective"
+      ],
+      "text": "Asked for one theme for Ryu in DanMachi IV, the composer wrote two. How did he split the two pieces between Bell and Ryu?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "pirate hangout",
+      "difficulty": "medium",
+      "id": "anime-s5k-006-014",
+      "sourceName": "Porco Rosso: A conversation with Hayao Miyazaki",
+      "sourceUrl": "https://discoverghibli.com/self-reflection-in-porco-rosso-a-conversation-with-hayao-miyazaki/",
+      "tags": [
+        "discarded-plot",
+        "comedy-reversal"
+      ],
+      "text": "Porco Rosso’s pirates were supposed to put a restaurant out of business. In Miyazaki’s rewrite, the restaurant became a popular ____."
+    },
+    {
+      "category": "bleach",
+      "correctCompletion": "Rewrite it in hiragana",
+      "difficulty": "medium",
+      "id": "anime-s5k-007-010",
+      "sourceName": "VIZ: Tite Kubo and Masakazu Morita interview",
+      "sourceUrl": "https://www.viz.com/blog/posts/tite-kubo-x-masakazu-morita-interview",
+      "tags": [
+        "voice-workaround",
+        "japanese-writing"
+      ],
+      "text": "Yhwach’s actor kept getting tangled up in the way his Bleach dialogue was written. What workaround did he announce in his most imposing voice?"
+    },
+    {
+      "category": "yo-kai-watch",
+      "correctCompletion": "A stocking",
+      "difficulty": "medium",
+      "id": "anime-s5k-007-016",
+      "sourceName": "TV Tokyo: Yo-kai Watch, Reaction King episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/youkai-watch/episodes/",
+      "tags": [
+        "supernatural-gag",
+        "costume"
+      ],
+      "text": "A spirit in Yo-kai Watch turns ordinary reactions into over-the-top comedy. What does Keita suddenly find pulled over his head?"
+    },
+    {
+      "category": "spy-x-family",
+      "correctCompletion": "Tennis",
+      "difficulty": "medium",
+      "id": "anime-s5k-008-010",
+      "sourceName": "SPY × FAMILY official guide: The Underground Tennis Tournament",
+      "sourceUrl": "https://spy-family.net/tvseries/episodes/episode22.php",
+      "tags": [
+        "undercover-mission",
+        "sports"
+      ],
+      "text": "In SPY × FAMILY, Loid needs a painting that might hide secret documents. What underground tournament does he enter to win it?"
+    },
+    {
+      "category": "space-battleship-yamato",
+      "correctCompletion": "Dry and clean them",
+      "difficulty": "medium",
+      "id": "anime-s5k-010-004",
+      "sourceName": "MANTANWEB: Space Battleship Yamato 2202 sound director interview",
+      "sourceUrl": "https://mantan-web.jp/article/20180126dog00m200007000c.html",
+      "tags": [
+        "sound-archive",
+        "restoration"
+      ],
+      "text": "A Space Battleship Yamato sound director salvaged the show’s old effects on hundreds of tapes. What did he have to do to the deteriorating tapes before he could copy them?"
+    },
+    {
+      "category": "frieren",
+      "correctCompletion": "Gulp",
+      "difficulty": "medium",
+      "id": "anime-s5k-010-007",
+      "sourceName": "Shinseiki: Frieren director and sound director interview",
+      "sourceUrl": "https://shinseiki.blog/2024/04/07/saito-hata-interview-frieren/",
+      "tags": [
+        "spoken-sound-effect",
+        "comedy"
+      ],
+      "text": "For a small joke in Frieren, the director had Fern say a sound-effect word out loud rather than just making the sound. What word?"
+    },
+    {
+      "category": "my-hero-academia",
+      "correctCompletion": "Their decorated bedrooms",
+      "difficulty": "medium",
+      "id": "anime-s5k-010-010",
+      "sourceName": "My Hero Academia official episode guide: Moving into Dorms",
+      "sourceUrl": "https://www.heroaca.com/episodes/3rd/ep51/",
+      "tags": [
+        "low-stakes-contest",
+        "dorm-life"
+      ],
+      "text": "On their first day in the dorms in My Hero Academia, the hero students hold a contest that has nothing to do with powers. What do they show off to compete?"
+    },
+    {
+      "category": "naruto",
+      "correctCompletion": "Lock him up",
+      "difficulty": "medium",
+      "id": "anime-s5k-012-002",
+      "sourceName": "TV Tokyo: Naruto Shippuden episode guide, Life on a Boat stories",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes19/index.html",
+      "tags": [
+        "power-backfire",
+        "workplace-comedy"
+      ],
+      "text": "Naruto makes his shadow clones do all the work aboard a ship in Naruto: Shippuden. When they’ve had enough, what do they do to him?"
+    },
+    {
+      "category": "yu-gi-oh",
+      "correctCompletion": "The costume is too bulky",
+      "difficulty": "medium",
+      "id": "anime-s5k-013-005",
+      "sourceName": "TV Tokyo: Yu-Gi-Oh! GX remaster episode 60 guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/yugioh-gx-20th-remaster/episodes/index_3.html",
+      "tags": [
+        "duel-comedy",
+        "wardrobe-malfunction"
+      ],
+      "text": "In Yu-Gi-Oh! GX, a stage costume gives Atticus’s monster a huge power boost. Why doesn’t that help it attack?"
+    },
+    {
+      "category": "pui-pui-molcar",
+      "correctCompletion": "The wire inside their legs",
+      "difficulty": "medium",
+      "id": "anime-s5k-014-008",
+      "sourceName": "Real Sound: Hina Ono interview on Pui Pui Molcar Driving School, part 3",
+      "sourceUrl": "https://realsound.jp/movie/2022/10/post-1166450_3.html",
+      "tags": [
+        "stop-motion",
+        "on-set-workaround"
+      ],
+      "text": "On Pui Pui Molcar: Driving School, the animators sometimes made the puppets act calmer than planned. What were they trying to keep from breaking?"
+    },
+    {
+      "category": "mobile-suit-gundam",
+      "correctCompletion": "Their medals",
+      "difficulty": "medium",
+      "id": "anime-s5k-015-001",
+      "sourceName": "Mobile Suit Gundam The Origin official site: Mutsuhiro Nishimura interview",
+      "sourceUrl": "https://www.gundam-the-origin.net/en/special/interview39.html",
+      "tags": [
+        "sound-detail",
+        "emphasis"
+      ],
+      "text": "In Mobile Suit Gundam: The Origin, the sound artist sometimes added a little metallic clink when the commanders said something important. What on their uniforms made that sound?"
+    },
+    {
+      "category": "kujima",
+      "correctCompletion": "Pursing her lips",
+      "difficulty": "medium",
+      "id": "anime-s5k-015-005",
+      "sourceName": "Kujima: Why Sing When You Can Warble? official cast comments",
+      "sourceUrl": "https://kujima-anime.com/news/107/",
+      "tags": [
+        "voice-direction",
+        "physical-performance"
+      ],
+      "text": "Yuria Kozuki had to redo takes for Kujima: Why Sing When You Can Warble? after trying too hard to sound like the character had a beak. What was she doing with her mouth?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "She forgot to check her calendar",
+      "difficulty": "medium",
+      "id": "anime-s5k-017-001",
+      "sourceName": "Kotaku: Interview with Sarah Natochenny on voicing Ash Ketchum",
+      "sourceUrl": "https://kotaku.com/pokemon-ash-ketchum-voice-actor-sarah-natochenny-anime-1850234947",
+      "tags": [
+        "casting-surprise",
+        "life-mirrors-fiction"
+      ],
+      "text": "Sarah Natochenny compared her Pokémon audition to Ash Ketchum’s first morning as a trainer. What nearly made her miss the audition?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "Made a circle over his head",
+      "difficulty": "medium",
+      "id": "anime-s5k-017-003",
+      "sourceName": "Anime News Network: Interview with Studio Ghibli’s Steve Alpert",
+      "sourceUrl": "https://my.worldacg.com/interview/2020-06-17/steve-alpert-the-westerner-at-ghibli/.160678",
+      "tags": [
+        "director-gesture",
+        "recording-booth"
+      ],
+      "text": "While recording The Wind Rises, Hayao Miyazaki could show from the control room that he liked a take without saying a word. What did he do with his arms?"
+    },
+    {
+      "category": "higurashi",
+      "correctCompletion": "The new subtitle",
+      "difficulty": "medium",
+      "id": "anime-s5k-019-003",
+      "sourceName": "Pia: Higurashi When They Cry – Gou producer on presenting the new anime as a remake",
+      "sourceUrl": "https://lp.p.pia.jp/article/news/169965/index.html",
+      "tags": [
+        "marketing-misdirection",
+        "series-reveal"
+      ],
+      "text": "The producers of 2020’s Higurashi wanted viewers to mistake it for a straightforward remake. What did they leave off its name until after the premiere?"
+    },
+    {
+      "category": "crayon-shin-chan",
+      "correctCompletion": "A galactic struggle",
+      "difficulty": "medium",
+      "id": "anime-s5k-020-007",
+      "sourceName": "Laura Moran and Jared Hedges: Shin Chan dub writers’ public Q&A",
+      "sourceUrl": "https://www.reddit.com/r/ShinChan/comments/1ssldjb/ama_we_are_laura_moran_and_jared_hedges/",
+      "tags": [
+        "dub-original",
+        "unreliable-character"
+      ],
+      "text": "Funimation’s Shin Chan dub gave Shin’s martial arts teacher an entire storyline with nothing on screen to back it up. He believed he was at the center of _____."
+    },
+    {
+      "category": "one-piece",
+      "correctCompletion": "The lower half of the body",
+      "difficulty": "medium",
+      "id": "anime-s5k-021-006",
+      "sourceName": "Real Sound: One Piece Fan Letter production guide and Keisuke Mori’s design work",
+      "sourceUrl": "https://realsound.jp/book/2025/06/post-2056488_2.html/amp",
+      "tags": [
+        "out-of-frame",
+        "animation-reference"
+      ],
+      "text": "For a shot of a bookseller crouching in One Piece Fan Letter, the animators drew a part of the character the camera never shows. What did they draw anyway?"
+    },
+    {
+      "category": "detective-conan",
+      "correctCompletion": "hearing his voice in the anime",
+      "difficulty": "medium",
+      "id": "anime-s5k-022-007",
+      "sourceName": "FUN! JAPAN: Firsthand Detective Conan TV anime 30th anniversary opening report",
+      "sourceUrl": "https://www.fun-japan.jp/en/articlesPromotion/14457",
+      "tags": [
+        "adaptation-feedback",
+        "character-redesign"
+      ],
+      "text": "What made Detective Conan creator Gosho Aoyama start drawing Mitsuhiko with a cuter face?"
+    },
+    {
+      "category": "medalist",
+      "correctCompletion": "Put it below the skater",
+      "difficulty": "medium",
+      "id": "anime-s5k-023-001",
+      "sourceName": "MANTANWEB: Medalist producer Shinpei Yamashita on figure-skating production",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250214dog00m200080000c.html",
+      "tags": [
+        "camera-trick",
+        "sports-animation"
+      ],
+      "text": "In Medalist, a novice skater’s small jump still needed to look impressive. What did the team do with the virtual camera to sell it?"
+    },
+    {
+      "category": "lazarus",
+      "correctCompletion": "Blues",
+      "difficulty": "medium",
+      "id": "anime-s5k-025-007",
+      "sourceName": "ele-king: Shinichiro Watanabe on the Lazarus soundtrack",
+      "sourceUrl": "https://www.ele-king.net/interviews/012120/index-2.php",
+      "tags": [
+        "composer-reversal",
+        "genre-change"
+      ],
+      "text": "For a key song in Lazarus, the director asked electronic musician Bonobo to sound like Robert Johnson. Bonobo said he couldn’t imitate him but offered his own take on what genre?"
+    },
+    {
+      "category": "monogatari",
+      "correctCompletion": "The Star Wars prequels",
+      "difficulty": "medium",
+      "id": "anime-s5k-026-004",
+      "sourceName": "CGMagazine: Tatsuya Oishi and Tatsuya Ishikawa interview on Kizumonogatari – Koyomi Vamp",
+      "sourceUrl": "https://www.cgmagonline.com/interviews/monogatari-kizumonogatari-koyomi-vamp/",
+      "tags": [
+        "prequel-design",
+        "director-comparison"
+      ],
+      "text": "The director of Kizumonogatari worried that fans already knew where the story was going. What famous sci-fi prequels did he compare that problem to?"
+    },
+    {
+      "category": "mister-ajikko",
+      "correctCompletion": "Stone-roasted sweet potatoes",
+      "difficulty": "medium",
+      "id": "anime-s5k-027-005",
+      "sourceName": "Sunrise: Mister Ajikko episode 9",
+      "sourceUrl": "https://www.sunrise-inc.co.jp/ajikko/story/01.html",
+      "tags": [
+        "culinary-engineering",
+        "unlikely-inspiration"
+      ],
+      "text": "In Mister Ajikko, a young chef wants his steak plate to stay hot even after adding a cold sauce. What street snack gives him the idea for the plate?"
+    },
+    {
+      "category": "jojos-bizarre-adventure",
+      "correctCompletion": "Baseball",
+      "difficulty": "medium",
+      "id": "anime-s5k-029-007",
+      "sourceName": "JoJo Portal: Stardust Crusaders ‘D’Arby the Player, Part 2’ recap",
+      "sourceUrl": "https://jojo-portal.com/en/anime/sc/story/",
+      "tags": [
+        "video-game-duel",
+        "competitive-bluff"
+      ],
+      "text": "In JoJo’s Bizarre Adventure: Stardust Crusaders, Jotaro gambles a soul on a sports video game. Which sport does he choose, even though it’s his opponent’s best game?"
+    },
+    {
+      "category": "girls-band-cry",
+      "correctCompletion": "The character’s hair",
+      "difficulty": "medium",
+      "id": "anime-s5k-030-005",
+      "sourceName": "The Indonesian Anime Times: Girls Band Cry animators at Enspire Studio",
+      "sourceUrl": "https://www.kaorinusantara.or.id/english/23886/interview-with-enspire-studio-the-indonesian-animation-studio-behind-girls-band-cry",
+      "tags": [
+        "three-dimensional-model",
+        "animation-correction"
+      ],
+      "text": "While reviewing a Girls Band Cry shot, Toei caught a tiny overlap between a character’s body and something the animators didn’t think anyone could see. What was overlapping the body?"
+    },
+    {
+      "category": "doraemon",
+      "correctCompletion": "Her eyes",
+      "difficulty": "medium",
+      "id": "anime-s5k-031-002",
+      "sourceName": "TV Asahi: Doraemon ‘Doraemon Has an Entrance Exam?!’ recap",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0593/",
+      "tags": [
+        "memory-projection",
+        "gadget-comedy"
+      ],
+      "text": "Doraemon taps Nobita’s mom with a gadget that turns her memories into a movie. What part of her body projects it?"
+    },
+    {
+      "category": "the-vision-of-escaflowne",
+      "correctCompletion": "Samurai",
+      "difficulty": "medium",
+      "id": "anime-s5k-033-007",
+      "sourceName": "All the Anime: Shoji Kawamori interview",
+      "sourceUrl": "https://blog.alltheanime.com/interview-shoji-kawamori/",
+      "tags": [
+        "creative-handoff",
+        "setting-influence"
+      ],
+      "text": "When Shoji Kawamori saw how the director had developed The Vision of Escaflowne, what kind of warrior did he say the new spin evoked?"
+    },
+    {
+      "category": "mob-psycho-100",
+      "correctCompletion": "The production committee credit",
+      "difficulty": "medium",
+      "id": "anime-s5k-034-002",
+      "sourceName": "Anime! Anime!: Mob Psycho 100 first opening staff roundtable",
+      "sourceUrl": "https://s.animeanime.jp/article/2016/08/29/30227_2.html",
+      "tags": [
+        "seamless-loop",
+        "credit-design"
+      ],
+      "text": "The first Mob Psycho 100 opening loops back to its very first image. To make the join work, what normally permanent bit of text had to disappear?"
+    },
+    {
+      "category": "chainsaw-man",
+      "correctCompletion": "His commute to work",
+      "difficulty": "medium",
+      "id": "anime-s5k-034-006",
+      "sourceName": "Audio-Technica Always Listening: Opening director Yuki Kamiya interview",
+      "sourceUrl": "https://www.audio-technica.co.jp/always-listening/articles/kamiya-yuki-interview/",
+      "tags": [
+        "opening-brief",
+        "mundane-ritual"
+      ],
+      "text": "The Chainsaw Man: Reze Arc team wanted the movie’s title sequence to start with Denji’s ordinary morning. What everyday trip were they specifically asked to show?"
+    },
+    {
+      "category": "totto-chan",
+      "correctCompletion": "His own daughters",
+      "difficulty": "medium",
+      "id": "anime-s5k-038-006",
+      "sourceName": "Otaku News: Totto-chan director Shinnosuke Yakuwa interview",
+      "sourceUrl": "https://otakunews.com/Article/12078/an-interview-with-shinnosuke-yakuwa-diretor-of-totto-chan-the-little-girl-at-the",
+      "tags": [
+        "family-reference",
+        "adapted-dialogue"
+      ],
+      "text": "The dialogue between Totto-chan and her father in one bath scene came straight from a real family. Who had the director been talking to?"
+    },
+    {
+      "category": "mono",
+      "correctCompletion": "They’d already been cast",
+      "difficulty": "medium",
+      "id": "anime-s5k-040-001",
+      "sourceName": "Sony Music Cocotame Plus: mono producers interview on auditions and production",
+      "sourceUrl": "https://note.cocotame.jp/n/n3dcaa727e736?hl=en",
+      "tags": [
+        "audition-surprise",
+        "cast-announcement"
+      ],
+      "text": "The mono team called actors back after the initial auditions without explaining what was happening. What surprise did they reveal when everyone came in?"
+    },
+    {
+      "category": "kakushigoto",
+      "correctCompletion": "end the manga at the same point",
+      "difficulty": "medium",
+      "id": "anime-s5k-043-007",
+      "sourceName": "Animate Times: Kakushigoto director Yuta Murano interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1588839933",
+      "tags": [
+        "coordinated-finale",
+        "source-and-adaptation"
+      ],
+      "text": "When the director of Kakushigoto asked how the manga would end so he could plan the anime finale, what did the creator offer to do?"
+    }
+  ]
+}
