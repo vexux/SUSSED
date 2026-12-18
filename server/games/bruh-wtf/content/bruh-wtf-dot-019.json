@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-019",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-019-001",
+      "prompt": "“Sit anywhere,” the host tells {{player1}}. They sit on the piano bench and trigger a formal introduction. Write it.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-002",
+      "prompt": "Two minutes into the blind date, the waiter brings {{player1}} a kids' menu and their date the bill. Give us the date's defense of this arrangement.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-003",
+      "prompt": "The yoga instructor says “Find a spot on the wall.” {{player1}} points to a framed photo of {{player2}}. Give us the instructor's next instruction.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-004",
+      "prompt": "Write the review {{player1}} leaves after paying for a “private” room with a curtain the length of a tea towel.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-005",
+      "prompt": "At the village festival, someone boos before {{player1}} even opens their mouth. Give the first line of the speech that earns a second, louder boo.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-006",
+      "prompt": "One screen at the cinema still has intermission. {{player1}} uses it to break some bad news to {{player2}}. Type the text the audience sees.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-007",
+      "prompt": "The waiter offers {{player1}} the wine cork to smell. They put it in a pocket and say, “At last.” Give us the next line.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-008",
+      "prompt": "On their first day as a town guard, {{player1}} fines a horse for double parking. Write the horse owner's one-line appeal.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-009",
+      "prompt": "With {{player1}} on tongs and {{player2}} on plates, {{player3}} arrives at the barbecue with a stamp. Write the words that start appearing on the food.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-010",
+      "prompt": "The pawn shop offers {{player1}} more for the box than for what’s inside. What does the clerk say to seal the deal?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-011",
+      "prompt": "“Your deposit covers most of it.” Finish the landlord's text to {{player1}} and {{player2}}: “Except for the ceiling. Specifically, the…”",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-012",
+      "prompt": "All the seats at the seminar are taken, so {{player1}} unfolds an ironing board. Give us the speaker's line that makes it seem like part of the demo.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-013",
+      "prompt": "Write the line {{player1}} whispers to a horse before a race that's clearly meant to be a pep talk but sounds like a threat to quit.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-014",
+      "prompt": "The magician gives {{player1}} back their glasses, but they can only see things the magician is bad at. Name the first thing in focus.",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-015",
+      "prompt": "On a fishing trip with {{player2}}, {{player1}} skips the bait and lowers one handwritten invitation. Write the invitation.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-016",
+      "prompt": "“Not dishwasher safe” is printed on {{player1}}'s new wedding ring. Give the only explanation the jeweler is willing to put in writing.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-017",
+      "prompt": "{{player1}} needs to get past a bouncer at a door marked “DEFINITELY NOT THE STAGE.” What’s the password?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-018",
+      "prompt": "{{player1}} fits the helmet, {{player2}} holds the handlebars, and {{player3}} puts a bell on themself instead of the bike. Give us their reason.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-019",
+      "prompt": "At the hat stand, {{player1}} wants something for a fancy lunch. Give us the sales line for the hat that can survive soup.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-020",
+      "prompt": "A fortune teller points to the only unpaid item in {{player1}}'s shopping cart and refuses to read their future. Name the item.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-021",
+      "prompt": "Type the next sentence of {{player1}}'s thank-you text after {{player2}} fixes the leaking sink but leaves it pointed at the door.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-022",
+      "prompt": "On holiday, {{player1}} buys a souvenir shirt with one incorrect word that makes it impossible to wear home. Give the actual printed phrase.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-023",
+      "prompt": "A parade starts exactly one minute after {{player1}} tells a kid, “You can have my spot.” Give us the kid's first line from their new spot in the parade.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-024",
+      "prompt": "Write {{player1}}'s one-line review of the “quiet quitting” alarm clock that gave two weeks' notice and stopped working immediately.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    },
+    {
+      "id": "bruh-dot-019-025",
+      "prompt": "At the dog show, {{player1}} keeps finishing the obstacle course ahead of their dog. Give us the ruling the judge finally reads aloud.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-019"
+    }
+  ]
+}

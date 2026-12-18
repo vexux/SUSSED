@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-025",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-025-001",
+      "prompt": "“I've brought a visual aid,” says {{player1}}, unzipping a backpack at a breakup. Describe the object they put down like it's evidence.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-002",
+      "prompt": "On the job, {{player1}} gets handed a label maker instead of a name badge. Read the one label their manager instantly peels off.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-003",
+      "prompt": "The museum guard thinks {{player1}} is a statue until they ask for {{player2}}. Give the least statue-like description they use to identify their friend.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-004",
+      "prompt": "A food reviewer takes a bite of the garnish and ignores the rest. Give {{player1}}'s one-line reply as the chef who spent all day on the meal.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-005",
+      "prompt": "Someone puts {{player1}} in charge of the fog machine. By the end of the wedding the guests can only see their own plates. Write the announcement.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-006",
+      "prompt": "{{player2}} walks into {{player1}}’s video meeting with a dustpan. What do they ask everyone on the call to help find?",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-007",
+      "prompt": "“Worn once.” Write the next line of {{player1}}'s listing for a pair of shoes with the laces tied to each other.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-008",
+      "prompt": "Just before the race, {{player1}} is handed a medal that says “Sorry in advance.” Type the words on the other side.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-009",
+      "prompt": "{{player1}} brings the camera, {{player2}} brings the picnic, and {{player3}} brings a velvet curtain. Give the caption for the first photo behind it.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-010",
+      "prompt": "The car wash attendant waves {{player1}} through on foot. Write the upgrade they get offered before the rollers start.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-011",
+      "prompt": "On a stargazing date, {{player1}} points at a plane. {{player2}} nods. Give the romantic line someone uses before it visibly turns.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-012",
+      "prompt": "The quiz host says {{player1}}'s answer was correct, but their drawing of it cost them the point. Give us the host's critique of the drawing.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-013",
+      "prompt": "{{player1}} pitches a gym machine that never needs wiping down. What does it exercise?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-014",
+      "prompt": "Type the one-word review {{player1}} leaves for {{player2}}'s homemade birthday crown after wearing it into a crowded lift.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-015",
+      "prompt": "After the toast, the mic picks up {{player1}}'s stomach growling. Give the fake translation they announce before handing it back.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-016",
+      "prompt": "At the lost umbrella stand, one umbrella follows {{player1}} home without being carried. Write the chant they use to make it stay outside.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-017",
+      "prompt": "{{player1}} pours the tea, {{player2}} raises a cup, and {{player3}} blows a referee whistle. State the foul like a commentator.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-018",
+      "prompt": "The stairwell echoes someone saying “nice try.” {{player1}} hasn't done anything yet. Type the angry line they yell back.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-019",
+      "prompt": "“Please don't feed the exhibits.” {{player1}} obeys the sign but {{player2}} drinks from a display. Write the note the curator leaves by the straw.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-020",
+      "prompt": "The terminal asks {{player1}} to insert their card “confidently.” Give the sentence they practice while the queue waits.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-021",
+      "prompt": "A magician promises to make {{player1}} disappear from the staff photo. Write the line that gets them to ask for a second favor.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-022",
+      "prompt": "The sofa is marked “For display only.” How does {{player1}} explain being found underneath it?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-023",
+      "prompt": "The costume requires {{player1}} to pull a rabbit out of their hat. Nothing's inside yet. Give us the rabbit's text explaining why it's late.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-024",
+      "prompt": "In a hotel room with a mirror on every wall, {{player1}} catches one reflection applauding. Give the line they say to make the other reflections join.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    },
+    {
+      "id": "bruh-dot-025-025",
+      "prompt": "“Don't worry, it isn't dirty.” Finish the laundry note {{player1}} leaves for {{player2}} about the one shirt in the freezer.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-025"
+    }
+  ]
+}

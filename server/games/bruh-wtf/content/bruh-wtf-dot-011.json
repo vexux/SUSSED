@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-011",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-011-001",
+      "prompt": "A balloon keeps sinking toward {{player1}}’s birthday cake. What does someone shout that makes it freeze in midair?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-002",
+      "prompt": "{{player1}} finds a delivery driver eating the food in the lobby. What does the driver offer as a five-star replacement?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-003",
+      "prompt": "{{player1}} watches {{player2}} turn an entire game of charades into one long gesture. Name the easiest clue they somehow can't get across.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-004",
+      "prompt": "{{player1}} runs out of change at the busker's hat. What do they put in that makes the busker start playing a different song?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-005",
+      "prompt": "{{player1}} gets their first autograph, but the celebrity signs it with an arrow pointing somewhere. What's the arrow pointing at?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-006",
+      "prompt": "{{player1}} takes a perfectly good loaf of bread to the complaint counter. What must it have done on the walk home?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-007",
+      "prompt": "{{player1}} teaches {{player2}} to make a grand entrance. What single household sound ruins the rehearsal every time?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-008",
+      "prompt": "{{player1}} finds a lifeguard chair set up in the pantry. What had the last person been trying to reach?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-009",
+      "prompt": "{{player1}} wants to look like a regular at a fancy place. What do they ask for “again” even though it's their first time there?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-010",
+      "prompt": "{{player1}} hires {{player2}} to translate the waiter’s whisper. What do they claim the kitchen knows about the table?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-011",
+      "prompt": "{{player1}} hangs laundry, {{player2}} brings in the dry clothes, and {{player3}} stands guard under the line. What can't get wet again?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-012",
+      "prompt": "{{player1}} forgets their glasses and shakes hands with the winner's cardboard cutout. What do they ask it while still holding on?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-013",
+      "prompt": "{{player1}} bids at a silent auction to end a conversation with {{player2}}. What do they accidentally win?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-014",
+      "prompt": "{{player1}} forgot to RSVP. What do they write on the blank place card so they can sit down without anybody asking their name?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-015",
+      "prompt": "{{player1}} helps {{player2}} test a very bad hiding spot. What do they consume while waiting to be found that gives the spot away?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-016",
+      "prompt": "{{player1}} puts on a pair of gloves and both hands suddenly get better at different things. What can only the left hand do now?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-017",
+      "prompt": "{{player1}} paints the mural, {{player2}} pulls away the tarp, and {{player3}} starts charging people to look at one corner. What's there?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-018",
+      "prompt": "The dinner order gets labeled “for the brave one.” What does {{player1}} see on the side that makes them pass it down the table?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-019",
+      "prompt": "{{player1}} has a date with someone who won't stop using finger quotes. Which quoted word finally makes them ask for the bill?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-020",
+      "prompt": "{{player1}} moves a chess piece while {{player2}} is away. What’s the referee caught doing that makes the opponent demand a new ref?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-021",
+      "prompt": "{{player1}} is looking for a lost dog and puts up a sign offering no money. What's the substitute reward that works by lunchtime?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-022",
+      "prompt": "{{player1}} wanders into a class carrying a folding chair. What's happening at the front that convinces them to unfold it in the hallway?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-023",
+      "prompt": "{{player1}} holds the door open for so long a line forms behind them. What does the last person think their job is?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-024",
+      "prompt": "At the junk sale, {{player1}} opens a working music box. What's the one lyric they hear that makes it impossible to bring home?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    },
+    {
+      "id": "bruh-dot-011-025",
+      "prompt": "{{player1}} draws a line down the middle of the shared bathroom. {{player2}} honors it exactly. What's been cut in half by morning?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-011"
+    }
+  ]
+}

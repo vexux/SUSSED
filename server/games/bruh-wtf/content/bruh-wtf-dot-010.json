@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-010",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-010-001",
+      "prompt": "{{player1}} puts a fancy accent on to order fries. The cashier answers in the same accent. What word makes the whole thing fall apart?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-002",
+      "prompt": "{{player1}} starts clapping on the wrong beat. The whole crowd copies. What does the performer do to get their song back?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-003",
+      "prompt": "{{player1}} orders an apology dessert for {{player2}}. The server takes one look and refuses to bring it out. What did the kitchen make?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-004",
+      "prompt": "{{player1}} has enough battery for one last photo. They use it to settle an argument in the kitchen. What needs photographic proof?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-005",
+      "prompt": "{{player1}} posts a “Free to a good home” sign. What gets handed straight back with a tip to keep it?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-006",
+      "prompt": "{{player1}} visits a petting zoo in a fancy coat. The goats all line up for something that isn't food. What are they after?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-007",
+      "prompt": "{{player1}} is too short to reach a high shelf. {{player2}} won't help unless they hear a compliment. Which compliment works on the first try?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-008",
+      "prompt": "{{player1}} gets a subscription to one minute of silence per day. What do they always wait to mute?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-009",
+      "prompt": "{{player1}} reads yesterday's newspaper at breakfast. The crossword clues are all about their own evening. Give us 1 Across.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-010",
+      "prompt": "The bakery runs out of napkins. What's the only thing {{player1}} refuses to wipe their hands on, even when offered money?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-011",
+      "prompt": "{{player1}} volunteers for a hearing test. What sound do they report that makes the technician remove their own headphones?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-012",
+      "prompt": "{{player1}} styles the wig, {{player2}} carries it in, and {{player3}} walks out wearing it first. Who was it actually for?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-013",
+      "prompt": "{{player1}} needs to ask {{player2}} out without waking the dog between them. What do they write on the dog biscuit?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-014",
+      "prompt": "{{player1}} finds a shop that buys back bad decisions. Which one gets valued at less than a coin?",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-015",
+      "prompt": "{{player1}} insists {{player2}} keep their eyes closed for the whole surprise. What's the first smell that makes them open one eye?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-016",
+      "prompt": "{{player1}} arrives at a race with a photographer but no running shoes. What are they competing to prove?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-017",
+      "prompt": "{{player1}} fills the paddling pool, {{player2}} turns off the tap, and {{player3}} arrives in formal clothes. What do they lower into the pool?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-018",
+      "prompt": "{{player1}} brings a stapler to a first date. What's the first thing that makes the other person reach for it?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-019",
+      "prompt": "{{player1}} tosses a coin to settle who pays for coffee. It lands upright. What third option do they announce?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-020",
+      "prompt": "{{player1}} beats {{player2}} to the door. What do they convince the courier they’re here to collect instead of deliver?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-021",
+      "prompt": "{{player1}} tidies the dressing room before the lead actor arrives, but accidentally throws away one thing the actor actually needs. Name it.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-022",
+      "prompt": "{{player1}} has a charger long enough to reach the flat next door. What do they send along it as a peace offering?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-023",
+      "prompt": "{{player1}} offers {{player2}} a spare invite to a fancy dinner on one condition. How must they disguise themselves?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-024",
+      "prompt": "{{player1}} returns a borrowed ladder one rung shorter. They insist this is an upgrade. Give us their explanation.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    },
+    {
+      "id": "bruh-dot-010-025",
+      "prompt": "After the science fair, {{player1}} walks home with a volcano still bubbling. What does a stranger drop in that finally stops it?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-010"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-017",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-017-001",
+      "prompt": "The waiter offers to grind pepper until {{player1}} says stop. They forgot the word “stop.” Give us the phrase that finally gets the waiter to quit.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-002",
+      "prompt": "{{player1}} returns {{player2}}'s bike with the bell replaced by a recorded sentence. Type what plays when someone rings it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-003",
+      "prompt": "At the library, {{player1}} spots a due-date slip for a book that hasn't been written. Give it a title that makes them miss the due date on purpose.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-004",
+      "prompt": "“I'm your stunt double,” {{player1}} tells {{player2}} in the supermarket. Name the ordinary shopping action they offer to take over.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-005",
+      "prompt": "The train café is out of coffee. {{player1}} starts a chant to get the next station to bring some aboard. Give us the first line.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-006",
+      "prompt": "{{player1}} puts a bowl outside labeled “Take one.” A neighbor leaves one instead. Write the note attached to the thing they leave.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-007",
+      "prompt": "{{player1}} says the bouquet is for {{player2}}, who's clearly just holding the lift. Give us the opening line that makes the handoff feel planned.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-008",
+      "prompt": "The dog trainer says to reward eye contact. {{player1}} uses the advice at a job interview. Name the reward they slide across the desk.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-009",
+      "prompt": "{{player1}} pulls the sled, {{player2}} sits on it, and {{player3}} is the only one dressed for summer. Write the chant that gets them moving.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-010",
+      "prompt": "“You may keep one sock.” Give us {{player1}}'s argument for choosing the wet one.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-011",
+      "prompt": "The speed camera sends {{player1}} a fine for going too slowly. Write the appeal that doesn't mention traffic, weather, or the car.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-012",
+      "prompt": "{{player1}} bets {{player2}} they can carry a tray without spilling. They leave the glasses behind. Write the objection that makes the ref reconsider.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-013",
+      "prompt": "{{player1}} fixes the toy, {{player2}} winds it up, and {{player3}} puts on oven mitts. What did the repair make it do?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-014",
+      "prompt": "{{player1}} gets asked to name their next of kin for a cake-eating contest. Give us their answer that isn't a person's name.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-015",
+      "prompt": "A tiny tenant in {{player1}}’s snow globe holds up a sign evicting the owner. What’s the reason in the fine print?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-016",
+      "prompt": "{{player1}} can only give {{player2}} a spoken hint for the Wi-Fi password. No spelling it out. What clue gets them online?",
+      "requiredPlayers": 2,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-017",
+      "prompt": "The restaurant calls {{player1}} to ask if they left a hat behind. Write their reply after they realize it belongs to a statue they walked past.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-018",
+      "prompt": "An auctioneer asks {{player1}} to describe their beloved mug without using “sentimental.” Give us the line that gets the auctioneer to keep it.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-019",
+      "prompt": "{{player1}} tries to return a wind chime because it only plays when the air is still. Give us the shopkeeper's demonstration that makes it ring.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-020",
+      "prompt": "{{player1}}’s blind date signs up for two karaoke songs. The first is a love song. What’s the title of the second that makes the date nervous?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-021",
+      "prompt": "{{player1}} promises {{player2}} a guided tour of a completely empty room. Give the stop on the tour that gets an actual gasp.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-022",
+      "prompt": "No phone, no coins, no lock. {{player1}} still gets trapped inside a photo booth. Write the single instruction they wish they'd read before entering.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-023",
+      "prompt": "Finish the note {{player1}} leaves on a half-finished sandcastle: “Back in five, unless the sea…”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-024",
+      "prompt": "The jeweler offers {{player1}} one free repair. They didn't bring jewelry. Name the everyday thing they put on the velvet mat.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    },
+    {
+      "id": "bruh-dot-017-025",
+      "prompt": "{{player1}} opens with “I'll take it,” before seeing what {{player2}} is offering. Give us their polite line to walk back the deal without using “no.”",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-017"
+    }
+  ]
+}

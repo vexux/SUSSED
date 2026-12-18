@@ -3,8 +3,8 @@
   "purpose": "Authoritative inventory of franchises represented by accepted playable Anime questions. Derived by reconciling all JSON question packs under content/anime.",
   "bankSnapshot": {
     "branch": "dev",
-    "questionCount": 1560,
-    "contentPackCount": 31
+    "questionCount": 2078,
+    "contentPackCount": 42
   },
   "franchises": [
     {
@@ -164,7 +164,7 @@
     {
       "franchiseId": "anohana",
       "displayName": "Anohana: The Flower We Saw That Day",
-      "questionCount": 3,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -173,6 +173,18 @@
             "anime-b005-anohana-menma",
             "anime-b005-anohana-promise"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-230-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-230-003"
+          ]
         }
       ],
       "aliases": []
@@ -180,7 +192,7 @@
     {
       "franchiseId": "apothecary-diaries",
       "displayName": "The Apothecary Diaries",
-      "questionCount": 13,
+      "questionCount": 14,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -239,6 +251,12 @@
           "questionIds": [
             "anime-s5k-111-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-175-004"
+          ]
         }
       ],
       "aliases": []
@@ -283,7 +301,7 @@
     {
       "franchiseId": "baccano",
       "displayName": "Baccano!",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -291,6 +309,12 @@
             "anime-b003-baccano-illustrator",
             "anime-b003-baccano-novel-author",
             "anime-b003-baccano-studio"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-243-002"
           ]
         }
       ],
@@ -336,7 +360,7 @@
     {
       "franchiseId": "beastars",
       "displayName": "BEASTARS",
-      "questionCount": 7,
+      "questionCount": 9,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -364,6 +388,18 @@
           "questionIds": [
             "anime-s5k-108-001"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-131-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-131-005"
+          ]
         }
       ],
       "aliases": []
@@ -371,12 +407,18 @@
     {
       "franchiseId": "beck",
       "displayName": "BECK",
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
           "questionIds": [
             "anime-b004-beck-03"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-247-003"
           ]
         }
       ],
@@ -385,7 +427,7 @@
     {
       "franchiseId": "black-butler",
       "displayName": "Black Butler",
-      "questionCount": 4,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -404,6 +446,12 @@
           "contentPackId": "anime-s5k-003-045-extra-02",
           "questionIds": [
             "anime-s5k-009-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-239-003"
           ]
         }
       ],
@@ -427,7 +475,7 @@
     {
       "franchiseId": "black-clover",
       "displayName": "Black Clover",
-      "questionCount": 3,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -440,6 +488,36 @@
           "contentPackId": "anime-s5k-003-045-extra-03",
           "questionIds": [
             "anime-s5k-005-044"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-202-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-210-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-157-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-157-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-157-003"
           ]
         }
       ],
@@ -469,7 +547,7 @@
     {
       "franchiseId": "bleach",
       "displayName": "Bleach",
-      "questionCount": 11,
+      "questionCount": 14,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -511,6 +589,24 @@
           "questionIds": [
             "anime-s5k-102-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-220-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-220-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-261-001"
+          ]
         }
       ],
       "aliases": []
@@ -540,7 +636,7 @@
     {
       "franchiseId": "blue-giant",
       "displayName": "Blue Giant",
-      "questionCount": 9,
+      "questionCount": 11,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -584,6 +680,18 @@
           "contentPackId": "anime-s5k-073-125-04",
           "questionIds": [
             "anime-s5k-125-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-147-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-209-002"
           ]
         }
       ],
@@ -656,7 +764,7 @@
     {
       "franchiseId": "bocchi-the-rock",
       "displayName": "Bocchi the Rock!",
-      "questionCount": 3,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -674,6 +782,30 @@
           "contentPackId": "anime-s5k-073-125-06",
           "questionIds": [
             "anime-s5k-106-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-210-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-228-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-228-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-271-003"
           ]
         }
       ],
@@ -734,7 +866,7 @@
     {
       "franchiseId": "cells-at-work",
       "displayName": "Cells at Work!",
-      "questionCount": 4,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -749,6 +881,12 @@
           "questionIds": [
             "anime-s5k-003-041"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-251-001"
+          ]
         }
       ],
       "aliases": []
@@ -756,7 +894,7 @@
     {
       "franchiseId": "chainsaw-man",
       "displayName": "Chainsaw Man",
-      "questionCount": 7,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -788,6 +926,12 @@
           "contentPackId": "anime-s5k-073-125-03",
           "questionIds": [
             "anime-s5k-108-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-269-004"
           ]
         }
       ],
@@ -865,7 +1009,7 @@
     {
       "franchiseId": "code-geass",
       "displayName": "Code Geass",
-      "questionCount": 5,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -886,6 +1030,18 @@
           "questionIds": [
             "anime-s5k-004-019"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-185-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-265-002"
+          ]
         }
       ],
       "aliases": []
@@ -893,7 +1049,7 @@
     {
       "franchiseId": "crayon-shin-chan",
       "displayName": "Crayon Shin-chan",
-      "questionCount": 11,
+      "questionCount": 15,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -955,6 +1111,30 @@
           "questionIds": [
             "anime-s5k-058-008"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-216-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-199-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-200-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-201-002"
+          ]
         }
       ],
       "aliases": []
@@ -962,7 +1142,7 @@
     {
       "franchiseId": "cyberpunk-edgerunners",
       "displayName": "Cyberpunk: Edgerunners",
-      "questionCount": 6,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -988,6 +1168,18 @@
           "contentPackId": "anime-s5k-073-125-05",
           "questionIds": [
             "anime-s5k-106-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-261-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-261-004"
           ]
         }
       ],
@@ -1089,7 +1281,7 @@
     {
       "franchiseId": "death-note",
       "displayName": "Death Note",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -1098,6 +1290,12 @@
             "anime-b005-death-note-notebook",
             "anime-b005-death-note-rule"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-191-001"
+          ]
         }
       ],
       "aliases": []
@@ -1105,7 +1303,7 @@
     {
       "franchiseId": "delicious-in-dungeon",
       "displayName": "Delicious in Dungeon",
-      "questionCount": 14,
+      "questionCount": 15,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -1170,6 +1368,12 @@
           "questionIds": [
             "anime-s5k-122-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-250-002"
+          ]
         }
       ],
       "aliases": []
@@ -1177,7 +1381,7 @@
     {
       "franchiseId": "demon-slayer",
       "displayName": "Demon Slayer: Kimetsu no Yaiba",
-      "questionCount": 8,
+      "questionCount": 9,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -1206,6 +1410,12 @@
           "questionIds": [
             "anime-s5k-029-001"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-211-003"
+          ]
         }
       ],
       "aliases": []
@@ -1213,7 +1423,7 @@
     {
       "franchiseId": "detective-conan",
       "displayName": "Detective Conan",
-      "questionCount": 13,
+      "questionCount": 15,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -1282,6 +1492,18 @@
           "questionIds": [
             "anime-s5k-097-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-238-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-247-002"
+          ]
         }
       ],
       "aliases": []
@@ -1321,7 +1543,7 @@
     {
       "franchiseId": "doraemon",
       "displayName": "Doraemon",
-      "questionCount": 14,
+      "questionCount": 17,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -1396,6 +1618,24 @@
           "questionIds": [
             "anime-s5k-050-007"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-199-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-199-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-200-001"
+          ]
         }
       ],
       "aliases": []
@@ -1403,7 +1643,7 @@
     {
       "franchiseId": "dorohedoro",
       "displayName": "Dorohedoro",
-      "questionCount": 5,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -1428,6 +1668,12 @@
           "contentPackId": "anime-s5k-003-045-extra-02",
           "questionIds": [
             "anime-s5k-037-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-160-005"
           ]
         }
       ],
@@ -1471,7 +1717,7 @@
     {
       "franchiseId": "dragon-ball",
       "displayName": "Dragon Ball",
-      "questionCount": 15,
+      "questionCount": 18,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -1547,6 +1793,24 @@
           "questionIds": [
             "anime-s5k-102-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-130-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-130-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-203-002"
+          ]
         }
       ],
       "aliases": []
@@ -1603,7 +1867,7 @@
     {
       "franchiseId": "eizouken",
       "displayName": "Keep Your Hands Off Eizouken!",
-      "questionCount": 5,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -1624,6 +1888,18 @@
           "questionIds": [
             "anime-s5k-123-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-164-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-235-003"
+          ]
         }
       ],
       "aliases": []
@@ -1631,13 +1907,19 @@
     {
       "franchiseId": "eureka-seven",
       "displayName": "Eureka Seven",
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
           "questionIds": [
             "anime-b005-eureka-seven-hobby",
             "anime-b005-eureka-seven-nirvash"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-189-002"
           ]
         }
       ],
@@ -1646,7 +1928,7 @@
     {
       "franchiseId": "fairy-tail",
       "displayName": "Fairy Tail",
-      "questionCount": 6,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -1662,6 +1944,30 @@
             "anime-b009-fairytail-magnolia",
             "anime-b009-fairytail-parallel-universes",
             "anime-b009-fairytail-scarf-motion"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-163-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-163-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-163-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-253-003"
           ]
         }
       ],
@@ -1741,7 +2047,7 @@
     {
       "franchiseId": "frieren",
       "displayName": "Frieren: Beyond Journey's End",
-      "questionCount": 15,
+      "questionCount": 17,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -1812,6 +2118,18 @@
           "questionIds": [
             "anime-s5k-122-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-160-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-160-004"
+          ]
         }
       ],
       "aliases": []
@@ -1819,7 +2137,7 @@
     {
       "franchiseId": "fruits-basket",
       "displayName": "Fruits Basket",
-      "questionCount": 6,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -1845,6 +2163,18 @@
           "contentPackId": "anime-s5k-073-125-06",
           "questionIds": [
             "anime-s5k-097-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-157-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-191-004"
           ]
         }
       ],
@@ -1906,7 +2236,7 @@
     {
       "franchiseId": "ghost-in-the-shell",
       "displayName": "Ghost in the Shell",
-      "questionCount": 16,
+      "questionCount": 19,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -1978,6 +2308,24 @@
           "questionIds": [
             "anime-s5k-114-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-141-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-141-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-268-001"
+          ]
         }
       ],
       "aliases": []
@@ -1985,7 +2333,7 @@
     {
       "franchiseId": "gintama",
       "displayName": "Gintama",
-      "questionCount": 19,
+      "questionCount": 29,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -2064,6 +2412,66 @@
           "contentPackId": "anime-s5k-073-125-03",
           "questionIds": [
             "anime-s5k-078-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-132-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-132-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-143-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-143-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-159-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-169-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-179-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-179-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-213-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-242-001"
           ]
         }
       ],
@@ -2146,7 +2554,7 @@
     {
       "franchiseId": "haikyu",
       "displayName": "Haikyu!!",
-      "questionCount": 9,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -2185,6 +2593,12 @@
           "contentPackId": "anime-s5k-073-125-02",
           "questionIds": [
             "anime-s5k-097-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-180-004"
           ]
         }
       ],
@@ -2228,7 +2642,7 @@
     {
       "franchiseId": "hikaru-no-go",
       "displayName": "Hikaru no Go",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -2237,6 +2651,12 @@
             "anime-b005-hikaru-no-go-game",
             "anime-b005-hikaru-no-go-sai"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-152-004"
+          ]
         }
       ],
       "aliases": []
@@ -2244,13 +2664,19 @@
     {
       "franchiseId": "horimiya",
       "displayName": "Horimiya",
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
           "questionIds": [
             "anime-b005-horimiya-hori-home",
             "anime-b005-horimiya-miyamura"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-223-003"
           ]
         }
       ],
@@ -2331,7 +2757,7 @@
     {
       "franchiseId": "jojos-bizarre-adventure",
       "displayName": "JoJo's Bizarre Adventure",
-      "questionCount": 26,
+      "questionCount": 29,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-001",
@@ -2423,6 +2849,24 @@
           "questionIds": [
             "anime-s5k-036-007"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-264-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-267-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-267-003"
+          ]
         }
       ],
       "aliases": []
@@ -2491,7 +2935,7 @@
     {
       "franchiseId": "k-on",
       "displayName": "K-On!",
-      "questionCount": 9,
+      "questionCount": 14,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -2531,6 +2975,36 @@
           "questionIds": [
             "anime-s5k-113-002"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-155-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-166-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-166-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-166-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-228-003"
+          ]
         }
       ],
       "aliases": []
@@ -2538,7 +3012,7 @@
     {
       "franchiseId": "kaguya-sama",
       "displayName": "Kaguya-sama: Love Is War",
-      "questionCount": 6,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -2569,6 +3043,18 @@
           "contentPackId": "anime-s5k-003-045-extra-07",
           "questionIds": [
             "anime-s5k-005-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-222-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-225-003"
           ]
         }
       ],
@@ -2621,13 +3107,37 @@
     {
       "franchiseId": "komi-cant-communicate",
       "displayName": "Komi Can't Communicate",
-      "questionCount": 2,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
           "questionIds": [
             "anime-b005-komi-cant-communicate-goal",
             "anime-b005-komi-cant-communicate-tadano"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-186-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-186-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-187-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-187-002"
           ]
         }
       ],
@@ -2652,7 +3162,7 @@
     {
       "franchiseId": "laid-back-camp",
       "displayName": "Laid-Back Camp",
-      "questionCount": 2,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -2664,6 +3174,18 @@
           "contentPackId": "anime-s5k-001-002-reviewed",
           "questionIds": [
             "anime-s5k-002-034"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-207-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-208-003"
           ]
         }
       ],
@@ -2722,7 +3244,7 @@
     {
       "franchiseId": "lupin-iii",
       "displayName": "Lupin the Third",
-      "questionCount": 7,
+      "questionCount": 11,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -2754,6 +3276,30 @@
           "contentPackId": "anime-s5k-046-072-01",
           "questionIds": [
             "anime-s5k-050-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-172-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-172-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-237-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-242-003"
           ]
         }
       ],
@@ -2800,7 +3346,7 @@
     {
       "franchiseId": "march-comes-in-like-a-lion",
       "displayName": "March Comes in Like a Lion",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -2808,6 +3354,12 @@
             "anime-b004-march-comes-in-like-a-lion-01",
             "anime-b004-march-comes-in-like-a-lion-02",
             "anime-b004-march-comes-in-like-a-lion-03"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-260-002"
           ]
         }
       ],
@@ -2852,7 +3404,7 @@
     {
       "franchiseId": "mob-psycho-100",
       "displayName": "Mob Psycho 100",
-      "questionCount": 22,
+      "questionCount": 26,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-001",
@@ -2930,6 +3482,30 @@
           "questionIds": [
             "anime-s5k-102-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-178-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-178-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-229-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-250-003"
+          ]
         }
       ],
       "aliases": [
@@ -2939,7 +3515,7 @@
     {
       "franchiseId": "mobile-suit-gundam",
       "displayName": "Mobile Suit Gundam",
-      "questionCount": 11,
+      "questionCount": 14,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -2990,6 +3566,19 @@
           "contentPackId": "anime-s5k-073-125-01",
           "questionIds": [
             "anime-s5k-125-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-250-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-272-001",
+            "anime-s5k-273-001"
           ]
         }
       ],
@@ -3102,7 +3691,7 @@
     {
       "franchiseId": "mushishi",
       "displayName": "Mushishi",
-      "questionCount": 5,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -3122,6 +3711,12 @@
           "contentPackId": "anime-s5k-073-125-05",
           "questionIds": [
             "anime-s5k-086-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-217-002"
           ]
         }
       ],
@@ -3171,7 +3766,7 @@
     {
       "franchiseId": "my-hero-academia",
       "displayName": "My Hero Academia",
-      "questionCount": 8,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -3199,6 +3794,18 @@
           "contentPackId": "anime-s5k-003-045-extra-06",
           "questionIds": [
             "anime-s5k-012-009"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-176-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-176-002"
           ]
         }
       ],
@@ -3228,7 +3835,7 @@
     {
       "franchiseId": "naruto",
       "displayName": "Naruto",
-      "questionCount": 16,
+      "questionCount": 22,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -3305,6 +3912,42 @@
           "questionIds": [
             "anime-s5k-017-002"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-155-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-155-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-155-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-179-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-220-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-253-002"
+          ]
         }
       ],
       "aliases": []
@@ -3312,7 +3955,7 @@
     {
       "franchiseId": "natsume-yuujinchou",
       "displayName": "Natsume?s Book of Friends",
-      "questionCount": 8,
+      "questionCount": 20,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -3351,6 +3994,68 @@
           "questionIds": [
             "anime-s5k-094-004"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-139-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-139-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-149-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-165-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-165-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-165-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-169-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-127-001",
+            "anime-s5k-226-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-127-002",
+            "anime-s5k-226-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-139-003"
+          ]
         }
       ],
       "aliases": []
@@ -3358,7 +4063,7 @@
     {
       "franchiseId": "neon-genesis-evangelion",
       "displayName": "Neon Genesis Evangelion",
-      "questionCount": 4,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -3367,6 +4072,18 @@
             "evangelion-organization",
             "evangelion-shinji",
             "evangelion-unit-one"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-195-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-244-001"
           ]
         }
       ],
@@ -3377,7 +4094,7 @@
     {
       "franchiseId": "nichijou",
       "displayName": "Nichijou",
-      "questionCount": 5,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -3398,6 +4115,18 @@
           "questionIds": [
             "anime-s5k-113-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-263-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-263-002"
+          ]
         }
       ],
       "aliases": []
@@ -3405,7 +4134,7 @@
     {
       "franchiseId": "odd-taxi",
       "displayName": "Odd Taxi",
-      "questionCount": 7,
+      "questionCount": 9,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -3438,6 +4167,18 @@
           "questionIds": [
             "anime-s5k-098-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-158-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-158-002"
+          ]
         }
       ],
       "aliases": []
@@ -3445,7 +4186,7 @@
     {
       "franchiseId": "one-piece",
       "displayName": "One Piece",
-      "questionCount": 39,
+      "questionCount": 44,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-001",
@@ -3560,6 +4301,36 @@
           "questionIds": [
             "anime-s5k-049-007"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-211-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-212-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-254-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-264-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-264-002"
+          ]
         }
       ],
       "aliases": [
@@ -3569,7 +4340,7 @@
     {
       "franchiseId": "one-punch-man",
       "displayName": "One-Punch Man",
-      "questionCount": 7,
+      "questionCount": 11,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -3596,6 +4367,30 @@
           "contentPackId": "anime-s5k-073-125-02",
           "questionIds": [
             "anime-s5k-104-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-139-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-139-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-159-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-191-003"
           ]
         }
       ],
@@ -3640,7 +4435,7 @@
     {
       "franchiseId": "patlabor",
       "displayName": "Patlabor",
-      "questionCount": 7,
+      "questionCount": 9,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -3673,6 +4468,18 @@
           "questionIds": [
             "anime-s5k-114-004"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-231-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-265-004"
+          ]
         }
       ],
       "aliases": []
@@ -3702,7 +4509,7 @@
     {
       "franchiseId": "planetes",
       "displayName": "Planetes",
-      "questionCount": 4,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -3716,6 +4523,18 @@
           "contentPackId": "anime-s5k-003-045-reviewed-03",
           "questionIds": [
             "anime-s5k-007-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-184-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-265-001"
           ]
         }
       ],
@@ -3740,7 +4559,7 @@
     {
       "franchiseId": "pokemon",
       "displayName": "Pokémon",
-      "questionCount": 18,
+      "questionCount": 33,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -3824,6 +4643,76 @@
           "questionIds": [
             "anime-s5k-103-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-128-001",
+            "anime-s5k-175-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-128-002",
+            "anime-s5k-175-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-128-003",
+            "anime-s5k-175-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-130-003",
+            "anime-s5k-213-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-130-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-144-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-144-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-144-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-153-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-153-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-271-001"
+          ]
         }
       ],
       "aliases": []
@@ -3867,7 +4756,7 @@
     {
       "franchiseId": "ranking-of-kings",
       "displayName": "Ranking of Kings",
-      "questionCount": 6,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -3894,6 +4783,12 @@
           "questionIds": [
             "anime-s5k-098-004"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-229-002"
+          ]
         }
       ],
       "aliases": []
@@ -3901,7 +4796,7 @@
     {
       "franchiseId": "ranma-1-2",
       "displayName": "Ranma 1/2",
-      "questionCount": 11,
+      "questionCount": 12,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -3957,6 +4852,12 @@
           "contentPackId": "anime-s5k-073-125-06",
           "questionIds": [
             "anime-s5k-112-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-216-001"
           ]
         }
       ],
@@ -4014,7 +4915,7 @@
     {
       "franchiseId": "revolutionary-girl-utena",
       "displayName": "Revolutionary Girl Utena",
-      "questionCount": 10,
+      "questionCount": 11,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -4065,6 +4966,12 @@
           "questionIds": [
             "anime-s5k-112-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-217-001"
+          ]
         }
       ],
       "aliases": []
@@ -4086,7 +4993,7 @@
     {
       "franchiseId": "sailor-moon",
       "displayName": "Sailor Moon",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -4104,6 +5011,12 @@
           "contentPackId": "anime-s5k-003-045-extra-04",
           "questionIds": [
             "anime-s5k-033-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-216-002"
           ]
         }
       ],
@@ -4254,7 +5167,7 @@
     {
       "franchiseId": "sound-euphonium",
       "displayName": "Sound! Euphonium",
-      "questionCount": 8,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -4293,6 +5206,18 @@
           "questionIds": [
             "anime-s5k-113-004"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-146-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-224-003"
+          ]
         }
       ],
       "aliases": []
@@ -4300,7 +5225,7 @@
     {
       "franchiseId": "space-brothers",
       "displayName": "Space Brothers",
-      "questionCount": 5,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -4326,6 +5251,12 @@
           "questionIds": [
             "anime-s5k-091-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-205-001"
+          ]
         }
       ],
       "aliases": []
@@ -4333,13 +5264,19 @@
     {
       "franchiseId": "spice-and-wolf",
       "displayName": "Spice and Wolf",
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
           "questionIds": [
             "anime-b005-spice-and-wolf-holo",
             "anime-b005-spice-and-wolf-lawrence"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-211-004"
           ]
         }
       ],
@@ -4348,7 +5285,7 @@
     {
       "franchiseId": "spy-x-family",
       "displayName": "SPY x FAMILY",
-      "questionCount": 19,
+      "questionCount": 23,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-001",
@@ -4423,6 +5360,30 @@
           "questionIds": [
             "anime-s5k-125-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-142-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-154-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-218-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-142-003"
+          ]
         }
       ],
       "aliases": [
@@ -4432,7 +5393,7 @@
     {
       "franchiseId": "studio-ghibli",
       "displayName": "Studio Ghibli films",
-      "questionCount": 39,
+      "questionCount": 52,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -4546,6 +5507,69 @@
           "contentPackId": "anime-s5k-073-125-03",
           "questionIds": [
             "anime-s5k-105-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-189-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-219-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-219-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-224-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-126-003",
+            "anime-s5k-224-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-137-001",
+            "anime-s5k-245-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-137-002",
+            "anime-s5k-255-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-137-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-149-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-149-005"
           ]
         }
       ],
@@ -4701,7 +5725,7 @@
     {
       "franchiseId": "trigun",
       "displayName": "TRIGUN",
-      "questionCount": 9,
+      "questionCount": 12,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -4746,6 +5770,24 @@
           "questionIds": [
             "anime-s5k-110-002"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-219-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-160-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-160-002"
+          ]
         }
       ],
       "aliases": []
@@ -4783,7 +5825,7 @@
     {
       "franchiseId": "urusei-yatsura",
       "displayName": "Urusei Yatsura",
-      "questionCount": 9,
+      "questionCount": 11,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -4827,6 +5869,18 @@
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-051-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-236-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-238-002"
           ]
         }
       ],
@@ -4941,7 +5995,7 @@
     {
       "franchiseId": "welcome-to-the-ballroom",
       "displayName": "Welcome to the Ballroom",
-      "questionCount": 3,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -4954,6 +6008,18 @@
           "contentPackId": "anime-s5k-046-072-02",
           "questionIds": [
             "anime-s5k-051-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-163-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-163-005"
           ]
         }
       ],
@@ -5006,7 +6072,7 @@
     {
       "franchiseId": "yowamushi-pedal",
       "displayName": "Yowamushi Pedal",
-      "questionCount": 8,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -5045,6 +6111,18 @@
           "questionIds": [
             "anime-s5k-100-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-196-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-243-003"
+          ]
         }
       ],
       "aliases": []
@@ -5052,7 +6130,7 @@
     {
       "franchiseId": "yu-gi-oh",
       "displayName": "Yu-Gi-Oh!",
-      "questionCount": 9,
+      "questionCount": 15,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -5092,6 +6170,42 @@
           "questionIds": [
             "anime-s5k-013-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-221-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-136-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-136-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-149-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-149-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-166-004"
+          ]
         }
       ],
       "aliases": []
@@ -5099,7 +6213,7 @@
     {
       "franchiseId": "yu-yu-hakusho",
       "displayName": "YuYu Hakusho",
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -5107,6 +6221,12 @@
             "anime-b004-yu-yu-hakusho-01",
             "anime-b004-yu-yu-hakusho-02",
             "anime-b004-yu-yu-hakusho-03"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-260-001"
           ]
         }
       ],
@@ -5181,7 +6301,7 @@
       "franchiseId": "hinamatsuri",
       "displayName": "Hinamatsuri",
       "aliases": [],
-      "questionCount": 6,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-007",
@@ -5213,6 +6333,12 @@
           "questionIds": [
             "anime-s5k-107-004"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-263-003"
+          ]
         }
       ]
     },
@@ -5235,12 +6361,24 @@
       "franchiseId": "kill-la-kill",
       "displayName": "KILL la KILL",
       "aliases": [],
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-007",
           "questionIds": [
             "anime-b007-kill-la-kill-mankanshoku-doctor"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-248-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-253-001"
           ]
         }
       ]
@@ -5249,7 +6387,7 @@
       "franchiseId": "konosuba",
       "displayName": "KonoSuba",
       "aliases": [],
-      "questionCount": 8,
+      "questionCount": 9,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-007",
@@ -5288,6 +6426,12 @@
           "questionIds": [
             "anime-s5k-046-004"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-205-002"
+          ]
         }
       ]
     },
@@ -5295,7 +6439,7 @@
       "franchiseId": "mashle",
       "displayName": "MASHLE",
       "aliases": [],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-007",
@@ -5307,6 +6451,12 @@
           "contentPackId": "anime-s5k-003-045-extra-04",
           "questionIds": [
             "anime-s5k-005-045"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-230-001"
           ]
         }
       ]
@@ -5441,13 +6591,19 @@
       "franchiseId": "hozukis-coolheadedness",
       "displayName": "Hozuki's Coolheadedness",
       "aliases": [],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-008",
           "questionIds": [
             "anime-b008-hozuki-100th-sports-day",
             "anime-b008-hozuki-low-speed-chase"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-274-004"
           ]
         }
       ]
@@ -5536,7 +6692,7 @@
       "franchiseId": "the-disastrous-life-of-saiki-k",
       "displayName": "The Disastrous Life of Saiki K.",
       "aliases": [],
-      "questionCount": 14,
+      "questionCount": 23,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-008",
@@ -5610,6 +6766,60 @@
           "contentPackId": "anime-s5k-073-125-04",
           "questionIds": [
             "anime-s5k-094-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-133-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-133-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-133-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-146-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-146-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-169-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-169-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-214-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-254-003"
           ]
         }
       ]
@@ -5792,7 +7002,7 @@
       "franchiseId": "kaiju-no-8",
       "displayName": "Kaiju No. 8",
       "aliases": [],
-      "questionCount": 9,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-009",
@@ -5837,6 +7047,12 @@
           "questionIds": [
             "anime-s5k-118-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-243-001"
+          ]
         }
       ]
     },
@@ -5860,7 +7076,7 @@
       "franchiseId": "macross",
       "displayName": "Macross",
       "aliases": [],
-      "questionCount": 2,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-009",
@@ -5872,6 +7088,18 @@
           "contentPackId": "anime-s5k-003-045-reviewed-02",
           "questionIds": [
             "anime-s5k-007-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-161-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-161-005"
           ]
         }
       ]
@@ -6018,7 +7246,7 @@
       "franchiseId": "witch-watch",
       "displayName": "Witch Watch",
       "aliases": [],
-      "questionCount": 6,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-009",
@@ -6044,6 +7272,18 @@
           "contentPackId": "anime-s5k-003-045-extra-03",
           "questionIds": [
             "anime-s5k-043-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-126-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-126-002"
           ]
         }
       ]
@@ -6086,7 +7326,7 @@
         "Koe no Katachi",
         "The Shape of Voice"
       ],
-      "questionCount": 4,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
@@ -6106,6 +7346,12 @@
           "questionIds": [
             "anime-s5k-115-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-227-004"
+          ]
         }
       ]
     },
@@ -6115,7 +7361,7 @@
       "aliases": [
         "AKIRA"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
@@ -6128,6 +7374,12 @@
           "questionIds": [
             "anime-s5k-033-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-241-001"
+          ]
         }
       ]
     },
@@ -6137,12 +7389,18 @@
       "aliases": [
         "Ansatsu Kyōshitsu"
       ],
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
           "questionIds": [
             "anime-s5k-002-038"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-223-002"
           ]
         }
       ]
@@ -6153,7 +7411,7 @@
       "aliases": [
         "Bungō Stray Dogs"
       ],
-      "questionCount": 5,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
@@ -6183,6 +7441,12 @@
           "contentPackId": "anime-s5k-073-125-04",
           "questionIds": [
             "anime-s5k-119-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-257-003"
           ]
         }
       ]
@@ -6251,7 +7515,7 @@
       "aliases": [
         "Rukku Bakku"
       ],
-      "questionCount": 3,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
@@ -6269,6 +7533,24 @@
           "contentPackId": "anime-s5k-073-125-01",
           "questionIds": [
             "anime-s5k-093-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-135-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-135-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-180-001"
           ]
         }
       ]
@@ -6307,12 +7589,24 @@
       "aliases": [
         "Romantikku Kirā"
       ],
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
           "questionIds": [
             "anime-s5k-002-044"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-172-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-172-004"
           ]
         }
       ]
@@ -6323,7 +7617,7 @@
       "aliases": [
         "Scott Pilgrim Takes Off"
       ],
-      "questionCount": 7,
+      "questionCount": 11,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
@@ -6361,6 +7655,30 @@
           "questionIds": [
             "anime-s5k-101-007"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-141-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-126-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-141-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-141-004"
+          ]
         }
       ]
     },
@@ -6371,7 +7689,7 @@
         "Kimi no Iro",
         "Your Colors"
       ],
-      "questionCount": 4,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
@@ -6396,6 +7714,18 @@
           "questionIds": [
             "anime-s5k-093-004"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-130-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-168-004"
+          ]
         }
       ]
     },
@@ -6405,7 +7735,7 @@
       "aliases": [
         "Gokushufudō"
       ],
-      "questionCount": 5,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
@@ -6430,6 +7760,19 @@
           "contentPackId": "anime-s5k-073-125-06",
           "questionIds": [
             "anime-s5k-117-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-232-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-272-002",
+            "anime-s5k-274-003"
           ]
         }
       ]
@@ -6515,7 +7858,7 @@
       "aliases": [
         "CITY"
       ],
-      "questionCount": 7,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
@@ -6558,6 +7901,24 @@
           "questionIds": [
             "anime-s5k-080-002"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-127-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-225-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-225-002"
+          ]
         }
       ]
     },
@@ -6569,12 +7930,18 @@
         "Denno Coil",
         "Coil: A Circle of Children"
       ],
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
           "questionIds": [
             "anime-s5k-045-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-177-001"
           ]
         }
       ]
@@ -6588,7 +7955,7 @@
         "Digimon Tamers",
         "Digital Monsters"
       ],
-      "questionCount": 7,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
@@ -6631,6 +7998,24 @@
           "questionIds": [
             "anime-s5k-036-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-236-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-237-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-238-004"
+          ]
         }
       ]
     },
@@ -6641,7 +8026,7 @@
         "Hagane no Renkinjutsushi",
         "Fullmetal Alchemist: Brotherhood"
       ],
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
@@ -6659,6 +8044,12 @@
           "contentPackId": "anime-s5k-003-045-extra-07",
           "questionIds": [
             "anime-s5k-044-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-195-001"
           ]
         }
       ]
@@ -6726,7 +8117,7 @@
       "aliases": [
         "Yoake Tsugeru Lu no Uta"
       ],
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
@@ -6745,6 +8136,12 @@
           "questionIds": [
             "anime-s5k-116-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-157-005"
+          ]
         }
       ]
     },
@@ -6754,7 +8151,7 @@
       "aliases": [
         "Osomatsu-san"
       ],
-      "questionCount": 3,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
@@ -6773,6 +8170,18 @@
           "questionIds": [
             "anime-s5k-058-006"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-148-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-190-003"
+          ]
         }
       ]
     },
@@ -6783,7 +8192,7 @@
         "100m",
         "Hyakuemu."
       ],
-      "questionCount": 3,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
@@ -6801,6 +8210,18 @@
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-049-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-147-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-266-001"
           ]
         }
       ]
@@ -6828,7 +8249,7 @@
         "Keroro Gunso",
         "Sergeant Keroro"
       ],
-      "questionCount": 8,
+      "questionCount": 19,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
@@ -6872,6 +8293,67 @@
           "questionIds": [
             "anime-s5k-052-008"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-133-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-145-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-156-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-181-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-181-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-181-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-218-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-218-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-233-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-133-001",
+            "anime-s5k-256-003"
+          ]
         }
       ]
     },
@@ -6899,7 +8381,7 @@
       "aliases": [
         "Maōjō de Oyasumi"
       ],
-      "questionCount": 8,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-01",
@@ -6947,6 +8429,18 @@
           "contentPackId": "anime-s5k-073-125-02",
           "questionIds": [
             "anime-s5k-107-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-185-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-185-003"
           ]
         }
       ]
@@ -7043,7 +8537,7 @@
         "Ame wo Tsugeru Hyouryuu Danchi",
         "Ame o Tsugeru Hyōryū Danchi"
       ],
-      "questionCount": 3,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-02",
@@ -7062,6 +8556,18 @@
           "questionIds": [
             "anime-s5k-109-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-156-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-233-001"
+          ]
         }
       ]
     },
@@ -7071,7 +8577,7 @@
       "aliases": [
         "Bakeneko Anzu-chan"
       ],
-      "questionCount": 2,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-02",
@@ -7083,6 +8589,18 @@
           "contentPackId": "anime-s5k-003-045-extra-01",
           "questionIds": [
             "anime-s5k-007-012"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-168-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-168-002"
           ]
         }
       ]
@@ -7229,12 +8747,24 @@
       "aliases": [
         "Ookami Kodomo no Ame to Yuki"
       ],
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-02",
           "questionIds": [
             "anime-s5k-006-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-134-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-167-004"
           ]
         }
       ]
@@ -7262,7 +8792,7 @@
         "Bobobo-bo Bō-bobo",
         "Bobobo"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-03",
@@ -7274,6 +8804,12 @@
           "contentPackId": "anime-s5k-003-045-extra-02",
           "questionIds": [
             "anime-s5k-043-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-200-003"
           ]
         }
       ]
@@ -7412,7 +8948,7 @@
         "Pui Pui Molcar: Driving School",
         "Pui Pui Molcar the Movie: Molmax"
       ],
-      "questionCount": 5,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-03",
@@ -7443,6 +8979,24 @@
           "questionIds": [
             "anime-s5k-091-002"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-148-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-249-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-148-003"
+          ]
         }
       ]
     },
@@ -7454,7 +9008,7 @@
         "Tatooine Rhapsody",
         "Lop & Ochō"
       ],
-      "questionCount": 2,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-03",
@@ -7467,6 +9021,24 @@
           "questionIds": [
             "anime-s5k-023-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-131-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-131-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-131-003"
+          ]
         }
       ]
     },
@@ -7477,7 +9049,7 @@
         "The Night Is Short, Walk on Girl",
         "Yoru wa Mijikashi Arukeyo Otome"
       ],
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-03",
@@ -7496,6 +9068,12 @@
           "questionIds": [
             "anime-s5k-096-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-126-004"
+          ]
         }
       ]
     },
@@ -7506,7 +9084,7 @@
         "Chikyūgai Shōnen Shōjo",
         "Extra-Terrestrial Boys & Girls"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-03",
@@ -7519,6 +9097,12 @@
           "questionIds": [
             "anime-s5k-070-001"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-189-001"
+          ]
         }
       ]
     },
@@ -7529,7 +9113,7 @@
         "Totto-Chan",
         "Madogiwa no Totto-chan"
       ],
-      "questionCount": 2,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-reviewed-03",
@@ -7541,6 +9125,30 @@
           "contentPackId": "anime-s5k-003-045-extra-05",
           "questionIds": [
             "anime-s5k-038-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-212-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-167-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-167-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-168-003"
           ]
         }
       ]
@@ -7619,12 +9227,18 @@
       "aliases": [
         "Carole and Tuesday"
       ],
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-01",
           "questionIds": [
             "anime-s5k-029-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-165-004"
           ]
         }
       ]
@@ -7754,7 +9368,7 @@
       "aliases": [
         "Ritoru Witchi Akademia"
       ],
-      "questionCount": 7,
+      "questionCount": 9,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-01",
@@ -7797,6 +9411,18 @@
           "questionIds": [
             "anime-s5k-101-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-128-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-246-001"
+          ]
         }
       ]
     },
@@ -7806,7 +9432,7 @@
       "aliases": [
         "Gekkan Shōjo Nozaki-kun"
       ],
-      "questionCount": 5,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-01",
@@ -7836,6 +9462,12 @@
           "contentPackId": "anime-s5k-073-125-04",
           "questionIds": [
             "anime-s5k-109-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-194-001"
           ]
         }
       ]
@@ -7945,7 +9577,7 @@
       "aliases": [
         "Space☆Dandy"
       ],
-      "questionCount": 9,
+      "questionCount": 15,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-01",
@@ -8000,6 +9632,42 @@
           "questionIds": [
             "anime-s5k-106-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-135-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-135-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-184-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-217-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-259-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-135-003"
+          ]
         }
       ]
     },
@@ -8010,7 +9678,7 @@
         "The Concierge at Hokkyoku Department Store",
         "Hokkyoku Hyakkaten no Concierge-san"
       ],
-      "questionCount": 4,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-01",
@@ -8034,6 +9702,12 @@
           "contentPackId": "anime-s5k-073-125-06",
           "questionIds": [
             "anime-s5k-093-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-244-003"
           ]
         }
       ]
@@ -8067,7 +9741,7 @@
         "Yokai Watch",
         "Youkai Watch"
       ],
-      "questionCount": 4,
+      "questionCount": 14,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-01",
@@ -8091,6 +9765,66 @@
           "contentPackId": "anime-s5k-003-045-extra-07",
           "questionIds": [
             "anime-s5k-023-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-138-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-138-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-138-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-150-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-150-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-150-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-188-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-188-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-188-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-246-002"
           ]
         }
       ]
@@ -8126,12 +9860,30 @@
         "Kaijū no Kodomo",
         "Kaiju no Kodomo"
       ],
-      "questionCount": 1,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-02",
           "questionIds": [
             "anime-s5k-032-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-152-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-152-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-152-003"
           ]
         }
       ]
@@ -8247,7 +9999,7 @@
         "Mirai no Mirai",
         "Mirai of the Future"
       ],
-      "questionCount": 5,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-02",
@@ -8278,6 +10030,18 @@
           "questionIds": [
             "anime-s5k-109-002"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-134-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-134-004"
+          ]
         }
       ]
     },
@@ -8287,7 +10051,7 @@
       "aliases": [
         "Rilakkuma to Kaoru-san"
       ],
-      "questionCount": 2,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-02",
@@ -8300,6 +10064,24 @@
           "questionIds": [
             "anime-s5k-086-001"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-151-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-151-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-151-003"
+          ]
         }
       ]
     },
@@ -8309,7 +10091,7 @@
       "aliases": [
         "Suzume no Tojimari"
       ],
-      "questionCount": 5,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-02",
@@ -8339,6 +10121,12 @@
           "contentPackId": "anime-s5k-073-125-02",
           "questionIds": [
             "anime-s5k-096-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-138-004"
           ]
         }
       ]
@@ -8452,7 +10240,7 @@
       "aliases": [
         "Princess Tutu: Chapter of the Egg"
       ],
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-03",
@@ -8470,6 +10258,12 @@
           "contentPackId": "anime-s5k-046-072-01",
           "questionIds": [
             "anime-s5k-055-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-164-003"
           ]
         }
       ]
@@ -8515,7 +10309,7 @@
       "aliases": [
         "Kakushigoto: My Dad’s Secret Ambition"
       ],
-      "questionCount": 2,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-04",
@@ -8528,6 +10322,14 @@
           "questionIds": [
             "anime-s5k-043-007"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-272-004",
+            "anime-s5k-274-001",
+            "anime-s5k-274-002"
+          ]
         }
       ]
     },
@@ -8538,7 +10340,7 @@
         "Kizumonogatari",
         "Bakemonogatari"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-04",
@@ -8551,6 +10353,12 @@
           "questionIds": [
             "anime-s5k-026-004"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-237-002"
+          ]
         }
       ]
     },
@@ -8561,7 +10369,7 @@
         "Pompo the Cinephile",
         "Eiga Daisuki Pompo-san"
       ],
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-04",
@@ -8579,6 +10387,12 @@
           "contentPackId": "anime-s5k-073-125-04",
           "questionIds": [
             "anime-s5k-121-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-209-001"
           ]
         }
       ]
@@ -8606,7 +10420,7 @@
       "aliases": [
         "REDLINE"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-04",
@@ -8619,6 +10433,12 @@
           "questionIds": [
             "anime-s5k-003-019"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-266-002"
+          ]
         }
       ]
     },
@@ -8628,12 +10448,18 @@
       "aliases": [
         "SHAMAN KING"
       ],
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-04",
           "questionIds": [
             "anime-s5k-026-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-238-001"
           ]
         }
       ]
@@ -8645,7 +10471,7 @@
         "SAO",
         "Sword Art Online: Ordinal Scale"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-04",
@@ -8657,6 +10483,12 @@
           "contentPackId": "anime-s5k-003-045-extra-05",
           "questionIds": [
             "anime-s5k-004-025"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-254-002"
           ]
         }
       ]
@@ -8811,7 +10643,7 @@
         "Shirokuma Café",
         "Shirokuma Cafe"
       ],
-      "questionCount": 3,
+      "questionCount": 10,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-05",
@@ -8829,6 +10661,48 @@
           "contentPackId": "anime-s5k-003-045-extra-07",
           "questionIds": [
             "anime-s5k-003-037"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-214-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-214-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-129-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-129-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-145-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-145-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-177-002"
           ]
         }
       ]
@@ -8938,7 +10812,7 @@
       "aliases": [
         "Tengen Toppa Gurren Lagann"
       ],
-      "questionCount": 2,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-06",
@@ -8950,6 +10824,18 @@
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-067-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-207-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-211-001"
           ]
         }
       ]
@@ -9116,7 +11002,7 @@
         "Ryū to Sobakasu no Hime",
         "The Dragon and the Freckled Princess"
       ],
-      "questionCount": 5,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-07",
@@ -9146,6 +11032,12 @@
           "contentPackId": "anime-s5k-073-125-03",
           "questionIds": [
             "anime-s5k-109-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-255-001"
           ]
         }
       ]
@@ -9269,7 +11161,7 @@
         "Giovanni no Shima",
         "ジョバンニの島"
       ],
-      "questionCount": 2,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-01",
@@ -9281,6 +11173,18 @@
           "contentPackId": "anime-s5k-046-072-02",
           "questionIds": [
             "anime-s5k-057-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-229-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-266-003"
           ]
         }
       ]
@@ -9315,7 +11219,7 @@
       "aliases": [
         "Inuou"
       ],
-      "questionCount": 3,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-01",
@@ -9334,6 +11238,30 @@
           "questionIds": [
             "anime-s5k-116-001"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-137-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-137-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-203-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-221-001"
+          ]
         }
       ]
     },
@@ -9341,12 +11269,18 @@
       "franchiseId": "kaiba",
       "displayName": "Kaiba",
       "aliases": [],
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-01",
           "questionIds": [
             "anime-s5k-069-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-173-001"
           ]
         }
       ]
@@ -9440,7 +11374,7 @@
         "Hottarake no Shima",
         "ホッタラケの島"
       ],
-      "questionCount": 2,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-01",
@@ -9453,6 +11387,18 @@
           "questionIds": [
             "anime-s5k-057-003"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-153-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-215-003"
+          ]
         }
       ]
     },
@@ -9463,7 +11409,7 @@
         "Sakasama no Patema",
         "サカサマのパテマ"
       ],
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-01",
@@ -9481,6 +11427,12 @@
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-060-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-153-001"
           ]
         }
       ]
@@ -9531,12 +11483,30 @@
         "Sukai Kurora",
         "スカイ・クロラ"
       ],
-      "questionCount": 1,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-01",
           "questionIds": [
             "anime-s5k-047-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-180-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-180-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-273-002"
           ]
         }
       ]
@@ -9714,7 +11684,7 @@
         "009 Re:Cyborg",
         "サイボーグ009"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-02",
@@ -9726,6 +11696,12 @@
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-056-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-268-002"
           ]
         }
       ]
@@ -9754,12 +11730,24 @@
         "イナズマイレブン",
         "Inazuma Eleven: Ares"
       ],
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-02",
           "questionIds": [
             "anime-s5k-052-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-140-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-227-002"
           ]
         }
       ]
@@ -9811,12 +11799,18 @@
       "aliases": [
         "Katsuhiro Otomo's Memories"
       ],
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-02",
           "questionIds": [
             "anime-s5k-069-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-241-002"
           ]
         }
       ]
@@ -9828,12 +11822,18 @@
         "Seirei no Moribito",
         "精霊の守り人"
       ],
-      "questionCount": 1,
+      "questionCount": 2,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-02",
           "questionIds": [
             "anime-s5k-056-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-257-002"
           ]
         }
       ]
@@ -9846,7 +11846,7 @@
         "Our Sound",
         "音楽"
       ],
-      "questionCount": 5,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-02",
@@ -9877,6 +11877,12 @@
           "questionIds": [
             "anime-s5k-095-001"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-147-004"
+          ]
         }
       ]
     },
@@ -9888,7 +11894,7 @@
         "Tenipuri",
         "テニスの王子様"
       ],
-      "questionCount": 2,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-02",
@@ -9900,6 +11906,36 @@
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-052-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-140-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-140-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-140-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-190-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-190-002"
           ]
         }
       ]
@@ -9984,12 +12020,24 @@
         "キノの旅",
         "Kino's Journey: The Beautiful World"
       ],
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-055-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-127-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-127-004"
           ]
         }
       ]
@@ -10090,12 +12138,19 @@
         "Uzumaki: Spiral into Horror",
         "うずまき"
       ],
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-053-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-269-001",
+            "anime-s5k-270-003"
           ]
         }
       ]
@@ -10124,7 +12179,7 @@
         "Momo e no Tegami",
         "ももへの手紙"
       ],
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-073-125-01",
@@ -10143,6 +12198,12 @@
           "questionIds": [
             "anime-s5k-099-005"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-259-003"
+          ]
         }
       ]
     },
@@ -10152,12 +12213,24 @@
       "aliases": [
         "Nakitai Watashi wa Neko wo Kaburu"
       ],
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-073-125-01",
           "questionIds": [
             "anime-s5k-077-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-232-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-232-002"
           ]
         }
       ]
@@ -10354,12 +12427,42 @@
       "aliases": [
         "SKET DANCE"
       ],
-      "questionCount": 1,
+      "questionCount": 6,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-073-125-02",
           "questionIds": [
             "anime-s5k-073-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-194-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-194-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-143-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-143-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-143-003"
           ]
         }
       ]
@@ -10463,7 +12566,7 @@
       "aliases": [
         "Pengin Haiwei"
       ],
-      "questionCount": 2,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-073-125-03",
@@ -10475,6 +12578,18 @@
           "contentPackId": "anime-s5k-073-125-04",
           "questionIds": [
             "anime-s5k-109-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-156-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-233-002"
           ]
         }
       ]
@@ -10504,7 +12619,7 @@
         "Tekkon Kinkurīto",
         "鉄コン筋クリート"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-073-125-03",
@@ -10517,6 +12632,12 @@
           "questionIds": [
             "anime-s5k-099-002"
           ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-239-001"
+          ]
         }
       ]
     },
@@ -10528,7 +12649,7 @@
         "Hōsenka",
         "ホウセンカ"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-073-125-03",
@@ -10540,6 +12661,12 @@
           "contentPackId": "anime-s5k-073-125-04",
           "questionIds": [
             "anime-s5k-098-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-158-003"
           ]
         }
       ]
@@ -10709,12 +12836,30 @@
       "aliases": [
         "Sukūru Ranburu"
       ],
-      "questionCount": 1,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-073-125-04",
           "questionIds": [
             "anime-s5k-079-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-161-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-161-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-161-003"
           ]
         }
       ]
@@ -10795,7 +12940,7 @@
         "Gyokou no Nikuko-chan",
         "漁港の肉子ちゃん"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-073-125-05",
@@ -10807,6 +12952,12 @@
           "contentPackId": "anime-s5k-073-125-06",
           "questionIds": [
             "anime-s5k-095-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-240-001"
           ]
         }
       ]
@@ -10929,6 +13080,1705 @@
           "contentPackId": "anime-s5k-073-125-06",
           "questionIds": [
             "anime-s5k-075-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "captain-tsubasa",
+      "displayName": "Captain Tsubasa",
+      "aliases": [
+        "Flash Kicker",
+        "Oliver y Benji"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-193-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-197-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "duel-masters",
+      "displayName": "Duel Masters",
+      "aliases": [
+        "Duel Masters!",
+        "Duel Masters!!",
+        "デュエル・マスターズ"
+      ],
+      "questionCount": 5,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-222-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-222-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-136-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-136-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-136-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "eyeshield-21",
+      "displayName": "Eyeshield 21",
+      "aliases": [
+        "Eyeshield21"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-206-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "galaxy-express-999",
+      "displayName": "Galaxy Express 999",
+      "aliases": [
+        "Ginga Tetsudou 999"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-164-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "hamtaro",
+      "displayName": "Hamtaro",
+      "aliases": [
+        "Tottoko Hamtaro",
+        "Hamtaro Hai!",
+        "とっとこハム太郎"
+      ],
+      "questionCount": 8,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-162-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-162-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-181-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-181-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-196-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-196-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-259-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-162-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "kimi-to-boku",
+      "displayName": "Kimi to Boku",
+      "aliases": [
+        "You and Me",
+        "Kimi to Boku."
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-236-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "le-chevalier-deon",
+      "displayName": "Le Chevalier D’Eon",
+      "aliases": [
+        "Le Chevalier D'Eon",
+        "Chevalier"
+      ],
+      "questionCount": 8,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-226-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-226-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-235-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-262-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-262-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-171-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-171-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-171-005"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "metropolis-2001",
+      "displayName": "Metropolis",
+      "aliases": [
+        "Osamu Tezuka's Metropolis",
+        "Metropolis (2001)"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-249-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "mirmo",
+      "displayName": "Mirmo!",
+      "aliases": [
+        "Mirumo de Pon!",
+        "Wagamama Fairy Mirumo de Pon!",
+        "ミルモでポン！"
+      ],
+      "questionCount": 4,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-182-005"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-183-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-183-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-182-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "school-babysitters",
+      "displayName": "School Babysitters",
+      "aliases": [
+        "Gakuen Babysitters"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-206-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-206-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "silver-spoon",
+      "displayName": "Silver Spoon",
+      "aliases": [
+        "Gin no Saji",
+        "銀の匙"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-146-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "sk8-the-infinity",
+      "displayName": "SK8 the Infinity",
+      "aliases": [
+        "SK∞",
+        "SK8"
+      ],
+      "questionCount": 3,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-234-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-255-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-227-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "sonny-boy",
+      "displayName": "Sonny Boy",
+      "aliases": [],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-184-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-259-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "summer-days-with-coo",
+      "displayName": "Summer Days with Coo",
+      "aliases": [
+        "Kappa no Coo to Natsuyasumi"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-217-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "sweetness-and-lightning",
+      "displayName": "Sweetness & Lightning",
+      "aliases": [
+        "Amaama to Inazuma",
+        "Sweetness and Lightning"
+      ],
+      "questionCount": 3,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-204-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-204-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-204-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-garden-of-words",
+      "displayName": "The Garden of Words",
+      "aliases": [
+        "Kotonoha no Niwa",
+        "言の葉の庭"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-144-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-144-005"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-irresponsible-captain-tylor",
+      "displayName": "The Irresponsible Captain Tylor",
+      "aliases": [
+        "Irresponsible Captain Tylor",
+        "Musekinin Kanchou Tylor"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-246-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-265-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "toriko",
+      "displayName": "Toriko",
+      "aliases": [
+        "Toriko x One Piece"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-242-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "xxxholic",
+      "displayName": "xxxHOLiC",
+      "aliases": [
+        "Holic",
+        "xxxHolic"
+      ],
+      "questionCount": 5,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-227-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-256-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-182-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-182-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-182-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "yozakura-quartet",
+      "displayName": "Yozakura Quartet",
+      "aliases": [
+        "Yozakura Quartet: Hoshi no Umi",
+        "Yozakura Quartet: Hana no Uta"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-01",
+          "questionIds": [
+            "anime-s5k-257-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "garden-of-remembrance",
+      "displayName": "Garden of Remembrance",
+      "aliases": [
+        "Garden of Remembrance (2022 short)"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-146-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-elusive-samurai",
+      "displayName": "The Elusive Samurai",
+      "aliases": [
+        "Nige Jōzu no Wakagimi",
+        "Nigewaka"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-02",
+          "questionIds": [
+            "anime-s5k-223-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "appleseed",
+      "displayName": "Appleseed",
+      "aliases": [
+        "Appleseed XIII",
+        "Appleseed Ex Machina",
+        "Appleseed Alpha"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-267-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "blood-plus",
+      "displayName": "Blood+",
+      "aliases": [
+        "Blood Plus"
+      ],
+      "questionCount": 7,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-170-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-170-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-170-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-171-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-171-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-212-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-235-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "love-live",
+      "displayName": "Love Live!",
+      "aliases": [
+        "Love Live! Sunshine!!",
+        "Aqours"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-210-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "punirunes",
+      "displayName": "Punirunes",
+      "aliases": [
+        "ぷにるんず"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-164-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-animatrix",
+      "displayName": "The Animatrix",
+      "aliases": [
+        "Animatrix",
+        "The Animatrix: Kid’s Story"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-147-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "windy-tales",
+      "displayName": "Windy Tales",
+      "aliases": [
+        "Fuujin Monogatari",
+        "Fujin Monogatari"
+      ],
+      "questionCount": 5,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-03",
+          "questionIds": [
+            "anime-s5k-173-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-174-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-174-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-174-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-260-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "dungeon-people",
+      "displayName": "Dungeon People",
+      "aliases": [
+        "Dungeon no Naka no Hito",
+        "ダンジョンの中のひと"
+      ],
+      "questionCount": 3,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-132-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-132-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-132-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "kabaneri-of-the-iron-fortress",
+      "displayName": "Kabaneri of the Iron Fortress",
+      "aliases": [
+        "Koutetsujou no Kabaneri"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-258-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "kemono-friends",
+      "displayName": "Kemono Friends",
+      "aliases": [
+        "Kemono Friends 2"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-04",
+          "questionIds": [
+            "anime-s5k-210-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "aikatsu",
+      "displayName": "Aikatsu!",
+      "aliases": [
+        "Aikatsu! Idol Activity"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-195-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-202-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "asience-hairy-tale",
+      "displayName": "Asience: Hairy Tale",
+      "aliases": [
+        "ASIENCE",
+        "Hairy Tale"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-178-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-178-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "chis-sweet-home",
+      "displayName": "Chi’s Sweet Home",
+      "aliases": [
+        "Chi’s Sweet Adventure",
+        "Chi's Sweet Home",
+        "Koneko no Chii"
+      ],
+      "questionCount": 3,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-197-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-197-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-201-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "hayate-the-combat-butler",
+      "displayName": "Hayate the Combat Butler",
+      "aliases": [
+        "Hayate no Gotoku!",
+        "Hayate the Combat Butler!!"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-170-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "healer-girl",
+      "displayName": "Healer Girl",
+      "aliases": [
+        "Healer Girls"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-258-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "ojamajo-doremi",
+      "displayName": "Ojamajo Doremi",
+      "aliases": [
+        "Magical DoReMi",
+        "Looking for Magical Doremi",
+        "おジャ魔女どれみ"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-154-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-154-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "otogi-zoshi",
+      "displayName": "Otogi Zoshi",
+      "aliases": [
+        "Otogizōshi",
+        "Otogi Zoushi"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-245-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "tonari-no-seki-kun",
+      "displayName": "Tonari no Seki-kun: The Master of Killing Time",
+      "aliases": [
+        "My Neighbor Seki",
+        "となりの関くん"
+      ],
+      "questionCount": 3,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-129-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-129-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-187-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "vlad-love",
+      "displayName": "Vlad Love",
+      "aliases": [
+        "Vladlove"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-05",
+          "questionIds": [
+            "anime-s5k-252-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "fate-series",
+      "displayName": "Fate",
+      "aliases": [
+        "Fate/stay night",
+        "Today’s Menu for the Emiya Family",
+        "Emiya-san Chi no Kyou no Gohan"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-258-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "hakugei-legend-of-the-moby-dick",
+      "displayName": "Hakugei: Legend of the Moby Dick",
+      "aliases": [
+        "Hakugei Densetsu"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-198-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "space-runaway-ideon",
+      "displayName": "Space Runaway Ideon",
+      "aliases": [
+        "Ideon",
+        "Densetsu Kyojin Ideon"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-252-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "tensai-bakabon",
+      "displayName": "Tensai Bakabon",
+      "aliases": [
+        "The Genius Bakabon",
+        "Late Night! The Genius Bakabon",
+        "Shinya! Tensai Bakabon"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-06",
+          "questionIds": [
+            "anime-s5k-247-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "bubble",
+      "displayName": "Bubble",
+      "aliases": [
+        "Bubble (2022)",
+        "Baburu"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-191-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-192-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "gothicmade",
+      "displayName": "Gothicmade",
+      "aliases": [
+        "Hana no Utame Gothicmade",
+        "Gothicmade Hana no Utame"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-239-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-240-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "lonely-castle-in-the-mirror",
+      "displayName": "Lonely Castle in the Mirror",
+      "aliases": [
+        "Kagami no Kojou"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-167-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-221-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "miss-hokusai",
+      "displayName": "Miss Hokusai",
+      "aliases": [
+        "Sarusuberi: Miss Hokusai",
+        "百日紅"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-156-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-156-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "paranoia-agent",
+      "displayName": "Paranoia Agent",
+      "aliases": [
+        "Mousou Dairinin"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-173-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "psychic-school-wars",
+      "displayName": "Psychic School Wars",
+      "aliases": [
+        "Nerawareta Gakuen"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-198-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "sing-a-bit-of-harmony",
+      "displayName": "Sing a Bit of Harmony",
+      "aliases": [
+        "Ai no Utagoe wo Kikasete",
+        "Let Me Hear You Sing of Love"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-240-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "tachigui",
+      "displayName": "Tachigui: The Amazing Lives of the Fast Food Grifters",
+      "aliases": [
+        "Tachiguishi Retsuden"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-231-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-231-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-dangers-in-my-heart",
+      "displayName": "The Dangers in My Heart",
+      "aliases": [
+        "Bokuyaba",
+        "Boku no Kokoro no Yabai Yatsu"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-208-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-208-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-imaginary",
+      "displayName": "The Imaginary",
+      "aliases": [
+        "Yaneura no Rudger",
+        "屋根裏のラジャー"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-159-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-159-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "tsuritama",
+      "displayName": "Tsuritama",
+      "aliases": [
+        "Fishing Ball"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-07",
+          "questionIds": [
+            "anime-s5k-252-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "my-love-story-with-yamada-kun-at-lv999",
+      "displayName": "My Love Story with Yamada-kun at Lv999",
+      "aliases": [
+        "Loving Yamada at Lv999",
+        "Yamada-kun to Lv999 no Koi wo Suru"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-08",
+          "questionIds": [
+            "anime-s5k-248-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "dagashi-kashi",
+      "displayName": "Dagashi Kashi",
+      "aliases": [
+        "Dagashi Kashi 2"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-244-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-245-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "irina-the-vampire-cosmonaut",
+      "displayName": "Irina: The Vampire Cosmonaut",
+      "aliases": [
+        "Tsuki to Laika to Nosferatu",
+        "月とライカと吸血姫"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-142-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-142-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "miss-kobayashis-dragon-maid",
+      "displayName": "Miss Kobayashi’s Dragon Maid",
+      "aliases": [
+        "Kobayashi-san Chi no Maid Dragon",
+        "Dragon Maid"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-202-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-202-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "paris-ni-saku-etoile",
+      "displayName": "Paris ni Saku Étoile",
+      "aliases": [
+        "L’étoile de Paris en Fleur",
+        "Samurai Ballerina",
+        "パリに咲くエトワール"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-148-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-148-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "play-it-cool-guys",
+      "displayName": "Play It Cool, Guys",
+      "aliases": [
+        "Cool Doji Danshi"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-193-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-193-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "scarlet",
+      "displayName": "Scarlet",
+      "aliases": [
+        "Hateshinaki Scarlet",
+        "果てしなきスカーレット"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-134-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-134-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "servant-x-service",
+      "displayName": "Servant x Service",
+      "aliases": [
+        "Servant × Service"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-248-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-girl-who-leapt-through-time",
+      "displayName": "The Girl Who Leapt Through Time",
+      "aliases": [
+        "Toki o Kakeru Shōjo",
+        "Toki wo Kakeru Shoujo",
+        "The Girl Who Lept Through Time"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-215-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-215-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-tunnel-to-summer",
+      "displayName": "The Tunnel to Summer, the Exit of Goodbyes",
+      "aliases": [
+        "Natsu e no Tunnel, Sayonara no Deguchi"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-09",
+          "questionIds": [
+            "anime-s5k-234-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "break-of-dawn",
+      "displayName": "Break of Dawn",
+      "aliases": [
+        "Bokura no Yoake"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-234-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "chain-chronicle",
+      "displayName": "Chain Chronicle: The Light of Haecceitas",
+      "aliases": [
+        "Chain Chronicle",
+        "Chain Chronicle: Haecceitas no Hikari"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-261-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "harmagedon",
+      "displayName": "Harmagedon: Genma Wars",
+      "aliases": [
+        "Genma Taisen",
+        "Genma Wars",
+        "Harmagedon"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-249-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "pretty-cure",
+      "displayName": "Pretty Cure",
+      "aliases": [
+        "PreCure",
+        "Star Detective PreCure!",
+        "Meitantei Precure"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-256-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "roujin-z",
+      "displayName": "Rōjin Z",
+      "aliases": [
+        "Roujin Z",
+        "Rojin Z"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-241-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "space-pirate-captain-harlock",
+      "displayName": "Space Pirate Captain Harlock",
+      "aliases": [
+        "Captain Harlock",
+        "Albator"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-126-267-10",
+          "questionIds": [
+            "anime-s5k-164-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "a-few-moments-of-cheers",
+      "displayName": "A Few Moments of Cheers",
+      "aliases": [
+        "Sūfunkan no Yell o",
+        "Suufunkan no Yell wo"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-269-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "future-boy-conan",
+      "displayName": "Future Boy Conan",
+      "aliases": [
+        "Mirai Shounen Conan",
+        "Mirai Shōnen Conan"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-273-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "handyman-saitou",
+      "displayName": "Handyman Saitou in Another World",
+      "aliases": [
+        "Benriya Saitou-san, Isekai ni Iku",
+        "Handyman Saitō in Another World"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-270-001",
+            "anime-s5k-270-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "labyrinth",
+      "displayName": "Labyrinth",
+      "aliases": [
+        "Meikyū no Shiori",
+        "Meikyuu no Shiori"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-269-002",
+            "anime-s5k-273-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "my-new-boss-is-goofy",
+      "displayName": "My New Boss Is Goofy",
+      "aliases": [
+        "Atarashii Jōshi wa Do Tennen",
+        "My New Boss Is a Natural Airhead"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-271-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-masterful-cat-is-depressed-again-today",
+      "displayName": "The Masterful Cat Is Depressed Again Today",
+      "aliases": [
+        "Dekiru Neko wa Kyou mo Yuuutsu",
+        "Dekiru Neko wa Kyō mo Yūutsu"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-272-003",
+            "anime-s5k-274-005"
           ]
         }
       ]

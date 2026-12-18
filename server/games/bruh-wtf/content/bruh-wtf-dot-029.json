@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-029",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-029-001",
+      "prompt": "After a family photo, {{player1}} hands the photographer a second memory card marked “Real reactions.” Give the first photo a filename.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-002",
+      "prompt": "The bride's family has reserved one chair for a surprise guest. {{player1}} sits there. Write the welcome card they find taped to the seat.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-003",
+      "prompt": "A giant asks {{player1}} for a hand moving a pebble that won't budge. Give the one sentence that makes the giant stop trying.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-004",
+      "prompt": "“Keep it casual,” says {{player1}}, turning up to {{player2}}'s gathering with a miniature podium. Give the first announcement from it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-005",
+      "prompt": "At an antique shop, {{player1}} gets a free key with every purchase. Write the clerk's whispered warning about using more than one.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-006",
+      "prompt": "Somebody wheels {{player1}} onto a game-show stage in the prize car. They aren't a contestant. Give the host's introduction anyway.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-007",
+      "prompt": "In a race to fold paper airplanes, {{player1}} flies theirs before it's finished. Describe the one fold the judge allows them to make midair.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-008",
+      "prompt": "{{player1}} puts a coin in the washer. {{player2}} adds detergent. {{player3}} taps the lid with a spoon. What message does the washer tap back?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-009",
+      "prompt": "“It's decorative,” says {{player1}}, explaining a remote taped to {{player2}}'s fridge. Give the tiny plaque they print to prove it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-010",
+      "prompt": "The game master tries to give {{player1}} a treasure map, but it's written like a recipe. Supply the first instruction that also reads like a direction.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-011",
+      "prompt": "During the bus ride, {{player1}} learns the passenger beside them is an etiquette teacher. Give their spontaneous question as somebody snores behind them.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-012",
+      "prompt": "“Every photo tells a story.” {{player1}} adds a caption to a shot of {{player2}} standing beside a washing line with nothing on it. Write the caption.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-013",
+      "prompt": "The door code to {{player1}}'s flat is no longer a number. Write the exact complaint the building recognizes as a password.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-014",
+      "prompt": "{{player1}} buys a plant pot with a chalkboard label. After planting a seed, write the ominous name that appears without chalk.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-015",
+      "prompt": "{{player1}} drops the pancake and {{player2}} sprints on with an empty frying pan. How does the race commentator explain this strategy?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-016",
+      "prompt": "{{player1}} gets a love letter addressed to their lunch. What opening line convinces them to hand over the sandwich?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-017",
+      "prompt": "A guest at {{player1}}'s dinner has put a coaster on their head. Give the toast that makes three more people do it.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-018",
+      "prompt": "The library book has a tiny arrow pointing out of {{player1}}'s window. Type the footnote they find on the page with the arrow.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-019",
+      "prompt": "The promised mansion turns out to be a child's dollhouse. Give the first sentence of {{player1}}'s property tour without revealing the scale.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-020",
+      "prompt": "At the school fair, {{player1}} gets assigned to pop a balloon by paying it a compliment. Write the one compliment that does the job.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-021",
+      "prompt": "The ref tells {{player1}}, “That’s no way to use the sideline!” What’s the whole team now doing along it?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-022",
+      "prompt": "In the cinema queue, {{player1}} recognizes {{player2}}'s raincoat on someone else. Write the question they use to verify it's the right coat, not the right person.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-023",
+      "prompt": "After exchanging vows, {{player1}} gets handed a chalkboard marked “Revisions.” Write the first change anyone else at the wedding notices.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-024",
+      "prompt": "In a repair shop, {{player1}} opens the toolkit, {{player2}} chooses a wrench, and {{player3}} takes a bow. Give the job title they invent on the spot.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    },
+    {
+      "id": "bruh-dot-029-025",
+      "prompt": "“Thanks for holding.” After an hour on the phone, {{player1}} realizes they've been put through to a child's tea party. Give the official welcome.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-029"
+    }
+  ]
+}

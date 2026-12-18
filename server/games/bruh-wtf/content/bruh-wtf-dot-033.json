@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-033",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-033-001",
+      "prompt": "“We inspect every bag.” Give the guard's next sentence after {{player1}} opens theirs and a smaller guard climbs out.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-002",
+      "prompt": "At a buffet, {{player1}} tucks a napkin into their collar and gets mistaken for someone important. Write the order they give before taking it off.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-003",
+      "prompt": "A couples therapist hands {{player1}} and {{player2}} two spoons and a drum. What rule for using them settles the argument?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-004",
+      "prompt": "In a library, {{player1}} hands {{player2}} a book with every other page missing. Write the handwritten summary that explains the entire missing half.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-005",
+      "prompt": "A trainee wizard asks {{player1}} to conjure something useful for a burglary, then admits the target is their own locked lunchbox. Name the least dramatic spell.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-006",
+      "prompt": "At a train station, {{player1}} holds a sign, {{player2}} waves, and {{player3}} steps off insisting they've never met. Give the line that proves otherwise.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-007",
+      "prompt": "“Lasts up to 24 hours.” Give the review {{player1}} writes after the stick-on mustache stays put all week.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-008",
+      "prompt": "The bakery takes {{player1}}'s number, then calls it every time someone buys a bun. Write the sentence they finally say when they answer.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-009",
+      "prompt": "During {{player2}}'s meeting, {{player1}} volunteers to rescue their forgotten presentation. Give a replacement title that hides the fact they're winging it.",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-010",
+      "prompt": "A trumpet starts playing whenever {{player1}} tells the truth. Give the sentence they say to a sales rep that turns the whole shop to look.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-011",
+      "prompt": "“Next of spin.” {{player1}} has to nominate someone to keep their spot on the merry-go-round. Give their one-line message to the reluctant replacement.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-012",
+      "prompt": "The head waiter says {{player1}}'s request is “not something we normally put in a glass.” Give the request without naming a liquid.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-013",
+      "prompt": "Soundcheck takes one knock from {{player1}}, one cough from {{player2}}, and a tap on the fish tank from {{player3}}. Write the engineer's verdict.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-014",
+      "prompt": "The cartographer marks one hill as “uphill both ways.” {{player1}} tests it. Write the one-line correction they send from the top.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-015",
+      "prompt": "A club claims {{player1}} has been an honorary member since birth. Give the one-line perk on their new card that makes them refuse it.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-016",
+      "prompt": "At the window, {{player1}} waves to {{player2}} with a tea towel like a flag. Write the formal surrender terms.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-017",
+      "prompt": "The office elevator gives {{player1}} feedback on their posture. Write the automatic “well done” message after they fool it with a coat stand.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-018",
+      "prompt": "“This picture was taken right before…” Finish the caption under a shot of {{player1}} being handed both ends of a very long rope.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-019",
+      "prompt": "During a rain delay, {{player1}} congratulates a completely dry {{player2}} for winning something. Type the new event name.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-020",
+      "prompt": "Even the dinosaur mural stops smiling when {{player1}} lays out the school picture day props. Give the photographer's line as they pick the worst one.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-021",
+      "prompt": "A fortune teller offers {{player1}} five minutes' advance notice of one minor annoyance. Write the first alert they receive.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-022",
+      "prompt": "“We ran out of name tags,” says the reunion organizer. {{player1}} gets a sticker with an apology instead. Write it.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-023",
+      "prompt": "The cabbie only takes directions in rhyme. Finish {{player1}}’s couplet. “Take a left at the zoo…”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-024",
+      "prompt": "At the pottery exhibition, {{player1}} puts a “Sold” sticker on {{player2}}'s ugliest contribution. Write the buyer's note explaining the purchase.",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    },
+    {
+      "id": "bruh-dot-033-025",
+      "prompt": "The waiter mistakes {{player1}}'s fancy inhaling sound for a complaint. Give the sentence they say when offered a replacement for the air.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-033"
+    }
+  ]
+}
