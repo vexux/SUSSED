@@ -31,23 +31,34 @@ function isRecord(value) {
     return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
+// Historical migration and review inputs stay outside the playable library.
+// A caller supplying its own inventory gets only that inventory.
+function legacyPackPaths(contentDirectories, gameId) {
+    const directories = [contentDirectories[gameId]];
+    if (contentDirectories === LEGACY_CONTENT_DIRECTORIES && gameId === "fact-or-cap-anime") {
+        directories.push(path.join(CONTENT_ROOT, "content-canonical", "legacy-anime"));
+    }
+    return directories.flatMap((directory) => fs.readdirSync(directory)
+        .filter((name) => name.endsWith(".json"))
+        .sort()
+        .map((name) => path.join(directory, name)));
+}
+
 function loadLegacyPacks(contentDirectories) {
     const errors = [];
     const libraries = new Map();
     for (const [gameId, directory] of Object.entries(contentDirectories).sort(([a], [b]) => a.localeCompare(b))) {
-        let fileNames;
+        let files;
         try {
-            fileNames = fs.readdirSync(directory)
-                .filter((fileName) => fileName.endsWith(".json"))
-                .sort();
+            files = legacyPackPaths(contentDirectories, gameId);
         } catch (error) {
             errors.push(`Unable to read ${gameId} content library "${directory}": ${error.message}`);
             continue;
         }
 
         const packs = [];
-        for (const fileName of fileNames) {
-            const filePath = path.join(directory, fileName);
+        for (const filePath of files) {
+            const fileName = path.basename(filePath);
             let data;
             try {
                 data = readPack(filePath);
@@ -286,6 +297,7 @@ module.exports = {
     LEGACY_CONTENT_DIRECTORIES,
     LEGACY_GAME_IDS,
     MIGRATION_MANIFEST_VERSION,
+    legacyPackPaths,
     compareAdaptedQuestion,
     validateMigrationManifest
 };

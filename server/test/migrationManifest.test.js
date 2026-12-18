@@ -3,7 +3,8 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 const test = require("node:test");
-const animeQuestionBank = require("../games/fact-or-cap/animeQuestionBank");
+const { loadQuestionPacks } = require("../games/fact-or-cap/questionLibrary");
+const legacyAnime = loadQuestionPacks(path.join(__dirname, "../games/fact-or-cap/content-canonical/legacy-anime"));
 const { LEGACY_CONTENT_DIRECTORIES, validateMigrationManifest } = require("../games/fact-or-cap/migrationManifest");
 const generalQuestionBank = require("../games/fact-or-cap/questionBank");
 
@@ -105,7 +106,7 @@ function makeWorkspace(t) {
 
 test("validates matching mappings for both registered game variants", () => {
     const general = findQuestion(generalQuestionBank, "mercury-nearest-sun");
-    const anime = findQuestion(animeQuestionBank, "anime-sailor-moon-luna");
+    const anime = findQuestion(legacyAnime, "anime-sailor-moon-luna");
     const generalCanonical = makeCanonicalForQuestion(general);
     const manifest = {
         schemaVersion: 1,
@@ -204,7 +205,7 @@ test("rejects ambiguous legacy pack references", (t) => {
 });
 
 test("requires an explicit primary source when a claim has multiple sources", () => {
-    const question = findQuestion(animeQuestionBank, "anime-sailor-moon-luna");
+    const question = findQuestion(legacyAnime, "anime-sailor-moon-luna");
     const canonical = structuredClone(sailorMoonPilot);
     canonical.sources.push({
         id: "source:secondary-pilot-source",
@@ -297,7 +298,7 @@ test("reports field-by-field differences without rewriting either record", (t) =
 });
 
 test("validation output is deterministic for the same manifest and canonical input", () => {
-    const question = findQuestion(animeQuestionBank, "anime-sailor-moon-luna");
+    const question = findQuestion(legacyAnime, "anime-sailor-moon-luna");
     const manifest = {
         schemaVersion: 1,
         entries: [mapping("fact-or-cap-anime", question, "transform:sailor-moon-bluff-completion")]

@@ -36,7 +36,7 @@ Root `npm test` runs only the server suite. The complete [CI verification sequen
 npm --prefix server test
 npm --prefix client test
 npm --prefix server run validate:questions -- fact-or-cap games/fact-or-cap/content/general/general-facts-batch-2026-10.json
-npm --prefix server run validate:questions -- fact-or-cap-anime games/fact-or-cap/content/anime/anime-facts-batch-2026-10.json
+npm --prefix server run validate:questions -- fact-or-cap-anime games/fact-or-cap/content/anime/anime-bizarre-batch-009.json
 npm --prefix client run typecheck
 npm --prefix client run build
 node --check server/config.js

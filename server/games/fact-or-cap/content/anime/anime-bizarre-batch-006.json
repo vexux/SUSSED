@@ -30,34 +30,6 @@
       ]
     },
     {
-      "id": "anime-b006-gachiakuta-creators-script",
-      "text": "During Gachiakuta's anime adaptation, the original creators offered to check the script, concept, storyboard, and what else?",
-      "correctCompletion": "character designs",
-      "sourceName": "Anime Corner interview with creator and producer",
-      "sourceUrl": "https://animecorner.me/inside-the-gachiakuta-anime-interview-with-kei-urana-creator-hideyoshi-andou-graffiti-artist-and-naoki-amano-producer/",
-      "category": "gachiakuta",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "gachiakuta"
-      ]
-    },
-    {
-      "id": "anime-b006-girls-band-cry-cg",
-      "text": "Girls Band Cry was produced using which animation approach?",
-      "correctCompletion": "full CG animation",
-      "sourceName": "Toei Animation producer interview",
-      "sourceUrl": "https://corp.toei-anim.co.jp/en/ir/library/Report/main/00/teaserItems1/0/link/PEROS%20REPORT%202022%20en.pdf",
-      "category": "girls-band-cry",
-      "difficulty": "easy",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "girls-band-cry"
-      ]
-    },
-    {
       "id": "anime-b006-girls-band-cry-short-lead",
       "text": "Toei's producer said the plans for Girls Band Cry came together only about how long before it aired?",
       "correctCompletion": "six months",
@@ -156,34 +128,6 @@
       ]
     },
     {
-      "id": "anime-b006-jojo-producer-approval",
-      "text": "JoJo’s animation producer listed getting approval from whom among the company’s project responsibilities?",
-      "correctCompletion": "the original author",
-      "sourceName": "SCREENα interview transcript",
-      "sourceUrl": "https://jojowiki.com/Interview%3ASCREEN%CE%B1_%28July_2025%29",
-      "category": "jojos-bizarre-adventure",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "jojos-bizarre-adventure"
-      ]
-    },
-    {
-      "id": "anime-b006-avatar-old-anime",
-      "text": "Which decades of anime did Avatar: Seven Havens co-creator Bryan Konietzko describe executive producer Ethan Spaulding as an expert on?",
-      "correctCompletion": "the 1970s and 1980s",
-      "sourceName": "GamesRadar interview with creators",
-      "sourceUrl": "https://www.gamesradar.com/entertainment/animation-shows/avatar-seven-havens-co-creator-and-ep-explain-the-shows-new-animation-style-say-they-wanted-to-make-an-old-school-anime/",
-      "category": "avatar:-seven-havens",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "avatar:-seven-havens"
-      ]
-    },
-    {
       "id": "anime-b006-avatar-nadia-inspiration",
       "text": "Which older anime did Avatar: Seven Havens co-creator Bryan Konietzko mention while explaining that he wanted a more fantastical feel?",
       "correctCompletion": "Nadia: The Secret of Blue Water",
@@ -226,48 +170,6 @@
       ]
     },
     {
-      "id": "anime-b006-anime-nafca",
-      "text": "The organization NAFCA describes itself in the report as a kind of labor organization for whom?",
-      "correctCompletion": "animators",
-      "sourceName": "ABC News interview with anime creatives",
-      "sourceUrl": "https://www.abc.net.au/news/2024-07-13/japan-anime-creatives-manga-animation-report/104048050",
-      "category": "anime-industry",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "anime-industry"
-      ]
-    },
-    {
-      "id": "anime-b006-girls-band-cry-live",
-      "text": "A Toei Animation report says Girls Band Cry was building a presence in merchandising and what real-world activity?",
-      "correctCompletion": "live performances",
-      "sourceName": "Toei Animation corporate report on GIRLS BAND CRY",
-      "sourceUrl": "https://corp.toei-anim.co.jp/en/ir/library/Report/main/00/teaserItems1/0/link/PEROS%20REPORT%202022%20en.pdf",
-      "category": "girls-band-cry",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "girls-band-cry"
-      ]
-    },
-    {
-      "id": "anime-b006-gachiakuta-two-creators",
-      "text": "Gachiakuta graffiti artist Hideyoshi Andou said collaborating with creator Kei Urana made him think their unusual idea might be possible in what way?",
-      "correctCompletion": "in real life",
-      "sourceName": "Anime Corner interview with creator and graffiti artist",
-      "sourceUrl": "https://animecorner.me/inside-the-gachiakuta-anime-interview-with-kei-urana-creator-hideyoshi-andou-and-naoki-amano-producer/",
-      "category": "gachiakuta",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "gachiakuta"
-      ]
-    },
-    {
       "id": "anime-b006-mono-spin-off-madoka",
       "text": "Before Laid-Back Camp, mono's creator had drawn a four-panel comic related to which franchise?",
       "correctCompletion": "Puella Magi Madoka Magica",
@@ -282,76 +184,6 @@
       ]
     },
     {
-      "id": "anime-b006-anime-production-committee",
-      "text": "Anime producer Junichiro Tamura says one of his responsibilities is gathering staff to form a ____.",
-      "correctCompletion": "production committee",
-      "sourceName": "Crunchyroll producer interview",
-      "sourceUrl": "https://www.crunchyroll.com/news/features/2018/12/4/shirobako-is-what-i-do-chatting-with-junichiro-tamura-at-crunchyroll-expo",
-      "category": "anime-production",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "anime-production"
-      ]
-    },
-    {
-      "id": "anime-b006-anime-postproduction-compositing",
-      "text": "In anime post-production, compositing brings separate visual layers together to create visual ____.",
-      "correctCompletion": "harmony",
-      "sourceName": "Crunchyroll post-production guide",
-      "sourceUrl": "https://www.crunchyroll.com/news/deep-dives/2023/3/24/feature-what-is-anime-post-production",
-      "category": "anime-production",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "anime-production"
-      ]
-    },
-    {
-      "id": "anime-b006-anime-production-storyboards",
-      "text": "Anime storyboards lay out a rough plan for how each ____ should be staged.",
-      "correctCompletion": "shot",
-      "sourceName": "Crunchyroll post-production guide",
-      "sourceUrl": "https://www.crunchyroll.com/news/deep-dives/2023/3/24/feature-what-is-anime-post-production",
-      "category": "anime-production",
-      "difficulty": "easy",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "anime-production"
-      ]
-    },
-    {
-      "id": "anime-b006-anime-production-cg",
-      "text": "The abbreviation 3DCG refers to three-dimensional computer ____.",
-      "correctCompletion": "graphics",
-      "sourceName": "Crunchyroll post-production guide",
-      "sourceUrl": "https://www.crunchyroll.com/news/deep-dives/2023/3/24/feature-what-is-anime-post-production",
-      "category": "anime-production",
-      "difficulty": "easy",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "anime-production"
-      ]
-    },
-    {
-      "id": "anime-b006-anime-preproduction-time-slot",
-      "text": "An anime’s target demographic can influence its broadcast ____.",
-      "correctCompletion": "time slot",
-      "sourceName": "Crunchyroll pre-production guide",
-      "sourceUrl": "https://www.crunchyroll.com/news/deep-dives/2023/3/20/feature-what-is-anime-pre-production",
-      "category": "anime-production",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "anime-production"
-      ]
-    },
-    {
       "id": "anime-b006-anime-ova-crowdfunding",
       "text": "A producer suggested crowdfunding is more feasible for a limited anime release format than a full TV run. Which format?",
       "correctCompletion": "an OVA",
@@ -363,20 +195,6 @@
         "balanced-surprise",
         "batch-006",
         "anime-production"
-      ]
-    },
-    {
-      "id": "anime-b006-ranking-kings-storyboard-depth",
-      "text": "Some Ranking of Kings staff called director Yosuke Hatta’s storyboards deep, saying their movement and what were hard to describe?",
-      "correctCompletion": "details",
-      "sourceName": "Crunchyroll director interview",
-      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2022/10/26/interview-ranking-of-kings-director-and-animation-producer-on-unbreakable-bonds-and-the-fans-that-gave-them-strength",
-      "category": "ranking-of-kings",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "ranking-of-kings"
       ]
     },
     {
@@ -397,20 +215,6 @@
       "id": "anime-b006-ancient-magus-studio-kafka",
       "text": "Which studio was created to work on The Ancient Magus' Bride Season 2?",
       "correctCompletion": "Studio Kafka",
-      "sourceName": "Crunchyroll interview with Studio Kafka staff",
-      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2023/7/25/the-ancient-magus-bride-season-2-staff-new-season-interview",
-      "category": "the-ancient-magus-bride",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "the-ancient-magus-bride"
-      ]
-    },
-    {
-      "id": "anime-b006-ancient-magus-creator-input",
-      "text": "The Ancient Magus' Bride creator was involved in designing new characters for the OAD by supplying what?",
-      "correctCompletion": "original character designs",
       "sourceName": "Crunchyroll interview with Studio Kafka staff",
       "sourceUrl": "https://www.crunchyroll.com/news/interviews/2023/7/25/the-ancient-magus-bride-season-2-staff-new-season-interview",
       "category": "the-ancient-magus-bride",
@@ -450,34 +254,6 @@
       ]
     },
     {
-      "id": "anime-b006-jojo-color-impressions",
-      "text": "Araki said color combinations are used to give readers different what?",
-      "correctCompletion": "feelings and impressions",
-      "sourceName": "JoJo’s Bizarre Encyclopedia profile citing Araki’s interview comments",
-      "sourceUrl": "https://jojowiki.com/Araki",
-      "category": "jojos-bizarre-adventure",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "jojos-bizarre-adventure"
-      ]
-    },
-    {
-      "id": "anime-b006-jojo-monthly-manga",
-      "text": "Araki said a monthly manga schedule gave him more pages and freedom to work at what pace?",
-      "correctCompletion": "his own pace",
-      "sourceName": "AnimeMojo summary quoting Araki’s 2017 Anime News Network interview",
-      "sourceUrl": "https://animemojo.com/manga/japanese-otaku-vote-on-who-they-believe-to-be-the-most-skilled-weekly-shonen-jump-manga-artists-of-all-time-a8437",
-      "category": "jojos-bizarre-adventure",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "jojos-bizarre-adventure"
-      ]
-    },
-    {
       "id": "anime-b006-jojo-killer-queen-josuke",
       "text": "Araki worried Killer Queen was so powerful that a loss by which character might not surprise readers?",
       "correctCompletion": "Josuke",
@@ -485,20 +261,6 @@
       "sourceUrl": "https://www.itsprime.media/2024/8/3/jojos-bizarre-adventure-creator-reveals-his-favorite-and-least-favorite-stand-to-draw/",
       "category": "jojos-bizarre-adventure",
       "difficulty": "hard",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "jojos-bizarre-adventure"
-      ]
-    },
-    {
-      "id": "anime-b006-jojo-impractical-fashion",
-      "text": "Araki combines everyday fashion with designs that would be what if worn literally in everyday life?",
-      "correctCompletion": "impractical",
-      "sourceName": "Book Nerdection article quoting Araki’s 2017 Anime News Network interview",
-      "sourceUrl": "https://booknerdection.com/the-artistic-evolution-of-jojos-author-hirohiko-araki/",
-      "category": "jojos-bizarre-adventure",
-      "difficulty": "medium",
       "tags": [
         "balanced-surprise",
         "batch-006",
@@ -531,48 +293,6 @@
         "balanced-surprise",
         "batch-006",
         "sing-“yesterday”-for-me"
-      ]
-    },
-    {
-      "id": "anime-b006-mob-psycho-kindness-growth",
-      "text": "A Crunchyroll interview introduction describes Mob Psycho 100’s writing and characters as carrying messages of kindness and what?",
-      "correctCompletion": "personal growth",
-      "sourceName": "Crunchyroll interview with Yuzuru Tachikawa",
-      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2019/3/30/interview-mob-psychos-director-is-changing-hearts-and-getting-in-trouble-with-the-president-of-bones",
-      "category": "mob-psycho-100",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "mob-psycho-100"
-      ]
-    },
-    {
-      "id": "anime-b006-trigun-stampede-cg",
-      "text": "Trigun Stampede is cited in a production guide as an example of anime that uses which technique?",
-      "correctCompletion": "3DCG animation",
-      "sourceName": "Crunchyroll post-production guide",
-      "sourceUrl": "https://www.crunchyroll.com/news/deep-dives/2023/3/24/feature-what-is-anime-post-production",
-      "category": "trigun-stampede",
-      "difficulty": "easy",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "trigun-stampede"
-      ]
-    },
-    {
-      "id": "anime-b006-knights-sidonia-cg",
-      "text": "Knights of Sidonia is listed as an example of anime produced using what approach?",
-      "correctCompletion": "exclusively 3DCG",
-      "sourceName": "Crunchyroll post-production guide",
-      "sourceUrl": "https://www.crunchyroll.com/news/deep-dives/2023/3/24/feature-what-is-anime-post-production",
-      "category": "knights-of-sidonia",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-006",
-        "knights-of-sidonia"
       ]
     }
   ]

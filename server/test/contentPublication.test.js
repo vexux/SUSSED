@@ -577,17 +577,17 @@ test("published Anime ledger reconciles merged franchise identity and pack filen
     assert.equal(result.errors.length, 0);
     assert.equal(ledger.bankSnapshot.questionCount, existingPacks.reduce((total, pack) => total + pack.questions.length, 0));
     assert.equal(ledger.bankSnapshot.contentPackCount, existingPacks.length);
-    const promisedNeverland = result.updatedLedger.franchises.filter(({ franchiseId }) => franchiseId === "promised-neverland");
-    assert.equal(promisedNeverland.length, 1);
-    const { questionCount, packMemberships } = promisedNeverland[0];
+    const blueLock = result.updatedLedger.franchises.filter(({ franchiseId }) => franchiseId === "blue-lock");
+    assert.equal(blueLock.length, 1);
+    const { questionCount, packMemberships } = blueLock[0];
     assert.equal(questionCount, packMemberships.reduce((total, membership) => total + membership.questionIds.length, 0));
     for (const [packId, questionId] of [
-        ["anime-bizarre-batch-005", "anime-b005-promised-neverland-demons"],
-        ["anime-facts-batch-2026-10", "promised-neverland-learning-ability"]
+        ["anime-bizarre-batch-006", "anime-b006-blue-lock-chapter-two"],
+        ["anime-bizarre-batch-009", "anime-b009-bluelock-frames"]
     ]) {
         assert.ok(packMemberships.some(({ contentPackId, questionIds }) =>
             contentPackId === packId && questionIds.includes(questionId)
-        ), `Missing Promised Neverland membership ${packId}/${questionId}`);
+        ), `Missing Blue Lock membership ${packId}/${questionId}`);
     }
     assert.ok(existingPacks.every(({ fileName, contentPackId }) => path.basename(fileName, ".json") === contentPackId));
 });

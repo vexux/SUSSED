@@ -77,41 +77,22 @@ test("loads all General JSON content packs with existing answer and source data"
     );
 });
 
-test("loads the expanded anime library through batch 009 with distinct IDs", () => {
+test("playable Anime questions match the ledger and exclude archived migration examples", () => {
     const { questions: loaded } = loadQuestionPacks(
         path.join(factOrCapDirectory, "content", "anime")
     );
     assert.equal(loaded.length, animeLedger.bankSnapshot.questionCount);
     assert.deepEqual(animeQuestions, loaded);
     assert.equal(new Set(loaded.map(({ id }) => id)).size, loaded.length);
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "anime-bizarre-batch-001").length,
-        40
-    );
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "anime-bizarre-batch-002").length,
-        33
-    );
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "anime-bizarre-batch-003").length,
-        76
-    );
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "anime-bizarre-batch-005").length,
-        121
-    );
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "anime-bizarre-batch-007").length,
-        15
-    );
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "anime-bizarre-batch-008").length,
-        12
-    );
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "anime-bizarre-batch-009").length,
-        100
-    );
+    const expected = animeLedger.franchises.flatMap(({ packMemberships }) =>
+        packMemberships.flatMap(({ contentPackId, questionIds }) =>
+            questionIds.map((id) => `${contentPackId}/${id}`)));
+    assert.deepEqual(loaded.map(({ contentPackId, id }) => `${contentPackId}/${id}`).sort(), expected.sort());
+    const archived = loadQuestionPacks(path.join(factOrCapDirectory, "content-canonical", "legacy-anime"));
+    const playableIds = new Set(loaded.map(({ id }) => id));
+    for (const { id } of archived.questions) {
+        assert.ok(!playableIds.has(id), `Archived Anime question ${id} is playable`);
+    }
     assert.ok(loaded.some(({ difficulty }) => difficulty === "extremely-hard"));
     assert.ok(loaded.every(({ sourceName, sourceUrl, category, tags }) =>
         sourceName && sourceUrl.startsWith("https://") &&
