@@ -39,20 +39,25 @@ test("development fixtures remain valid under the version 1 canonical taxonomy",
 
 test("production batches load automatically beside development fixtures", () => {
     const loaded = loadQuestionPacks(contentDirectory);
-    const batchOne = loaded.filter(({ contentPackId }) => contentPackId === "bruh-wtf-production-batch-001");
-    const batchTwo = loaded.filter(({ contentPackId }) => contentPackId === "bruh-wtf-production-batch-002");
-    const batchThree = loaded.filter(({ contentPackId }) => contentPackId === "bruh-wtf-production-batch-003");
-    assert.equal(batchOne.length, 25);
-    assert.equal(batchTwo.length, 50);
-    assert.equal(batchThree.length, 50);
     const expected = readInventory().flatMap((batch) =>
         batch.questions.map(({ id }) => `${batch.contentPackId}/${id}`));
     assert.deepEqual(loaded.map(({ contentPackId, id }) => `${contentPackId}/${id}`).sort(), expected.sort());
     const dotIds = loaded.filter(({ contentPackId }) => contentPackId === "bruh-wtf-dot-001").map(({ id }) => id);
     assert.deepEqual(dotIds.sort(), Array.from({ length: 25 }, (_, i) => `bruh-dot-001-${String(i + 1).padStart(3, "0")}`));
-    assert.ok(batchOne.every(({ id }) => id.startsWith("bruh-b001-")));
-    assert.ok(batchTwo.length > 0);
-    assert.ok(batchThree.every(({ id }) => id.startsWith("bruh-b003-")));
+});
+
+test("production inventory matches accepted history and excludes retired prompts", () => {
+    const historyPath = path.join(contentDirectory, "../research/question-history.json");
+    const { questions } = JSON.parse(fs.readFileSync(historyPath, "utf8"));
+    const accepted = questions.filter(({ status }) => status === "accepted");
+    const retired = new Set(questions.filter(({ status }) => status === "retired").map(({ questionId }) => questionId));
+    const production = readInventory().filter(({ packType }) => packType === "production");
+    const published = production.flatMap((pack) =>
+        pack.questions.map(({ id }) => `${pack.contentPackId}/${id}`));
+    assert.deepEqual(published.sort(), accepted.map(({ packId, questionId }) => `${packId}/${questionId}`).sort());
+    for (const { id } of loadQuestionPacks(contentDirectory)) {
+        assert.ok(!retired.has(id), `Retired prompt ${id} is still playable`);
+    }
 });
 
 test("pack and question IDs, categories, tags, and nonempty question arrays are enforced", () => {
