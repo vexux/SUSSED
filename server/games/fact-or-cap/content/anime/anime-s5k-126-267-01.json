@@ -1,0 +1,678 @@
+{
+  "contentPackId": "anime-s5k-126-267-01",
+  "questions": [
+    {
+      "category": "kinos-journey",
+      "correctCompletion": "An entire moving country",
+      "difficulty": "medium",
+      "id": "anime-s5k-127-003",
+      "sourceName": "Kino’s Journey (2017) official episode 3 synopsis",
+      "sourceUrl": "https://www.kinonotabi-anime.com/story/ep03/",
+      "tags": [
+        "worldbuilding",
+        "travel",
+        "places"
+      ],
+      "text": "In the 2017 Kino’s Journey, the ground shakes while Kino is resting in a hammock. What enormous thing is coming toward her?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "A pizza shop",
+      "difficulty": "easy",
+      "id": "anime-s5k-128-001",
+      "sourceName": "TV Tokyo: Pokémon side-story episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon/poke_hoso/epi_hoso/hosoepi/index_4.html",
+      "tags": [
+        "anime",
+        "side-story",
+        "team-rocket"
+      ],
+      "text": "In a Pokémon side story, Meowth gets a part-time job to pay for a statue of himself. Where does he work?"
+    },
+    {
+      "category": "star-wars-visions",
+      "correctCompletion": "An art book",
+      "difficulty": "medium",
+      "id": "anime-s5k-131-001",
+      "sourceName": "Lucasfilm: Star Wars Visions Filmmaker Focus",
+      "sourceUrl": "https://www.starwars.com/news/star-wars-visions-filmmaker-focus-featurettes",
+      "tags": [
+        "anime",
+        "anthology",
+        "art"
+      ],
+      "text": "Before it was the name of a Star Wars anime anthology, Visions was the title of what Lucasfilm project full of other artists’ takes on the galaxy?"
+    },
+    {
+      "category": "gintama",
+      "correctCompletion": "Raw egg over rice",
+      "difficulty": "medium",
+      "id": "anime-s5k-132-004",
+      "sourceName": "TV Tokyo: Gintama episode guide, episodes 282–291",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gintama/episodes/index_11.html",
+      "tags": [
+        "anime",
+        "food",
+        "body-swap"
+      ],
+      "text": "A machine accidentally swaps Gintoki and Hijikata’s souls in Gintama. What food was the inventor trying to automate?"
+    },
+    {
+      "category": "sgt-frog",
+      "correctCompletion": "Flowers",
+      "difficulty": "easy",
+      "id": "anime-s5k-133-002",
+      "sourceName": "TV Tokyo: Sgt. Frog episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_2.html",
+      "tags": [
+        "anime",
+        "aliens",
+        "friendship"
+      ],
+      "text": "In Sgt. Frog, Keroro keeps pitching Earth invasion plans to win an old teammate back. Instead of conquering the town, what does Dororo want to fill it with?"
+    },
+    {
+      "category": "the-disastrous-life-of-saiki-k",
+      "correctCompletion": "Vacuuming",
+      "difficulty": "easy",
+      "id": "anime-s5k-133-003",
+      "sourceName": "The Disastrous Life of Saiki K. official season-one guide",
+      "sourceUrl": "https://www.saikikusuo.com/season1/story/index.html",
+      "tags": [
+        "anime",
+        "psychic-powers",
+        "chores"
+      ],
+      "text": "Left home alone in The Disastrous Life of Saiki K., Saiki uses telekinesis to lift his furniture. What boring chore is he trying to finish?"
+    },
+    {
+      "category": "mirai",
+      "correctCompletion": "The dog",
+      "difficulty": "easy",
+      "id": "anime-s5k-134-003",
+      "sourceName": "Cartoon Brew: The making of Mirai with Mamoru Hosoda",
+      "sourceUrl": "https://www.cartoonbrew.com/feature-film/interview-mamoru-hosoda-on-the-profoundly-personal-making-of-mirai-167192.html",
+      "tags": [
+        "anime",
+        "animals",
+        "family"
+      ],
+      "text": "In Mirai, a little boy’s backyard gives him encounters with his family at impossible ages. Which family pet does he meet in human form?"
+    },
+    {
+      "category": "space-dandy",
+      "correctCompletion": "A library",
+      "difficulty": "easy",
+      "id": "anime-s5k-135-004",
+      "sourceName": "Google Play: licensed Space Dandy episode guide",
+      "sourceUrl": "https://play.google.com/store/tv/show?cdid=tvseason-Bf10VkUNvrlzYynoJ1WUHg&gdid=tvepisode-cpF6f4dNZTA&id=BY38d_bH3yc",
+      "tags": [
+        "anime",
+        "aliens",
+        "worldbuilding"
+      ],
+      "text": "In Space Dandy, an alien promises Dandy free food and booze to lure him to a planet that serves as one enormous public facility. What is it?"
+    },
+    {
+      "category": "yo-kai-watch",
+      "correctCompletion": "It washes them like laundry",
+      "difficulty": "medium",
+      "id": "anime-s5k-138-001",
+      "sourceName": "TV Tokyo: Yo-kai Watch episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/youkai-watch/episodes/index_6.html",
+      "tags": [
+        "anime",
+        "spirits",
+        "vacations"
+      ],
+      "text": "In Yo-kai Watch, what does a normally relaxing vacation spirit do to anyone who disturbs its peaceful spot?"
+    },
+    {
+      "category": "natsume-yuujinchou",
+      "correctCompletion": "Masks",
+      "difficulty": "medium",
+      "id": "anime-s5k-139-004",
+      "sourceName": "TV Tokyo: Natsume's Book of Friends season-six episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/natsume6/episodes/",
+      "tags": [
+        "anime",
+        "spirits",
+        "shrines"
+      ],
+      "text": "A shrine in Natsume’s Book of Friends holds four offerings for a mountain god and its attendants. Everyone but Natsume sees only three. What are the offerings?"
+    },
+    {
+      "category": "scott-pilgrim",
+      "correctCompletion": "A photocopier",
+      "difficulty": "medium",
+      "id": "anime-s5k-141-005",
+      "sourceName": "VFX Voice: Scott Pilgrim Takes Off production interviews",
+      "sourceUrl": "https://vfxvoice.com/scott-pilgrim-takes-off-as-an-anime-series-for-netflix/",
+      "tags": [
+        "anime",
+        "texture",
+        "visual-design"
+      ],
+      "text": "Scott Pilgrim Takes Off mixes video-game pixels with the gritty texture of homemade punk publications. What office machine produced the publications’ look?"
+    },
+    {
+      "category": "spy-x-family",
+      "correctCompletion": "An opera singer",
+      "difficulty": "medium",
+      "id": "anime-s5k-142-004",
+      "sourceName": "SPY × FAMILY official site: Mission 41",
+      "sourceUrl": "https://spy-family.net/tvseries/episodes/episode41.php",
+      "tags": [
+        "anime",
+        "music",
+        "scandal"
+      ],
+      "text": "A scandal threatens a cross-border cultural event in SPY × FAMILY, leaving Loid’s spy agency to deal with the fallout. What kind of performer is at the center of it?"
+    },
+    {
+      "category": "the-garden-of-words",
+      "correctCompletion": "They worked barefoot",
+      "difficulty": "medium",
+      "id": "anime-s5k-144-004",
+      "sourceName": "Zoom Japan: Makoto Shinkai on The Garden of Words",
+      "sourceUrl": "https://zoomjapan.info/2013/12/10/no17-shinkai-makotos-words/",
+      "tags": [
+        "anime",
+        "research",
+        "footwear"
+      ],
+      "text": "While researching The Garden of Words, Makoto Shinkai visited people who made shoes for a living. What surprised him about their own footwear at work?"
+    },
+    {
+      "category": "silver-spoon",
+      "correctCompletion": "Pizza",
+      "difficulty": "easy",
+      "id": "anime-s5k-146-003",
+      "sourceName": "Apple TV: Silver Spoon",
+      "sourceUrl": "https://tv.apple.com/jp/show/silver-spoon/umc.cmc.6h9byz6ncglcpn2k5gm00z3n9?l=en",
+      "tags": [
+        "school",
+        "cooking",
+        "discovery"
+      ],
+      "text": "What does Hachiken end up making for his classmates after discovering an old brick oven in Silver Spoon?"
+    },
+    {
+      "category": "pui-pui-molcar",
+      "correctCompletion": "Four seconds",
+      "difficulty": "medium",
+      "id": "anime-s5k-148-004",
+      "sourceName": "Musashino Art University: Tomoki Misato interview",
+      "sourceUrl": "https://vcd.musabi.ac.jp/web/?p=19646",
+      "tags": [
+        "stop-motion",
+        "production",
+        "time"
+      ],
+      "text": "After a whole day moving the felt guinea pig cars frame by frame for Pui Pui Molcar, roughly how much finished movement did the director say they had?"
+    },
+    {
+      "category": "mr-osomatsu",
+      "correctCompletion": "Snow White",
+      "difficulty": "medium",
+      "id": "anime-s5k-148-005",
+      "sourceName": "TV Tokyo: Mr. Osomatsu, season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2017/episodes/",
+      "tags": [
+        "fairy-tale",
+        "parody",
+        "comedy"
+      ],
+      "text": "Which fairy tale does Mr. Osomatsu present as a sketch where the story, according to the episode guide, never gets going?"
+    },
+    {
+      "category": "drifting-home",
+      "correctCompletion": "His eyes",
+      "difficulty": "medium",
+      "id": "anime-s5k-156-004",
+      "sourceName": "Animation Scoop: Interview with Ishida and Saito",
+      "sourceUrl": "https://www.animationscoop.com/interview-drifting-home-duo-on-remarkable-anime-feature/",
+      "tags": [
+        "character-design",
+        "ghosts",
+        "drawing"
+      ],
+      "text": "In Drifting Home, the director wanted one child to look less lively than the others. Which facial feature did he draw less wide open?"
+    },
+    {
+      "category": "macross",
+      "correctCompletion": "Waitress at a Chinese restaurant",
+      "difficulty": "medium",
+      "id": "anime-s5k-161-004",
+      "sourceName": "Honey’s Anime: Interview with Shoji Kawamori",
+      "sourceUrl": "https://honeysanime.com/honeys-anime-interview-shoji-kawamori-director-mecha-designer-the-father-of-the-macross-franchise/",
+      "tags": [
+        "design",
+        "music",
+        "idol"
+      ],
+      "text": "The idea for a pop idol in Macross started with a sketch of a girl singing. What was her original day job in the sketch’s concept?"
+    },
+    {
+      "category": "hamtaro",
+      "correctCompletion": "Empty cans",
+      "difficulty": "medium",
+      "id": "anime-s5k-162-002",
+      "sourceName": "TV Tokyo: Hamtaro Hai! episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ham_hi/episodes/episodes3/index.html",
+      "tags": [
+        "animals",
+        "racing",
+        "improvised"
+      ],
+      "text": "Hamtaro races Boss downhill in Hamtaro Hai! and nearly slides into a stream. What have the two hamsters turned into makeshift sleds?"
+    },
+    {
+      "category": "galaxy-express-999",
+      "correctCompletion": "Cried",
+      "difficulty": "medium",
+      "id": "anime-s5k-164-002",
+      "sourceName": "Full Frontal: Rintarô at Les Utopiales 2022",
+      "sourceUrl": "https://fullfrontal.moe/rintaro-utopiales/",
+      "tags": [
+        "production",
+        "direction"
+      ],
+      "text": "According to director Rintarô, Toei offered him Galaxy Express 999 after its president did what while watching his first Captain Harlock episode?"
+    },
+    {
+      "category": "romantic-killer",
+      "correctCompletion": "Her cat",
+      "difficulty": "easy",
+      "id": "anime-s5k-172-003",
+      "sourceName": "Netflix Anime: Romantic Killer official trailer",
+      "sourceUrl": "https://www.youtube.com/watch?v=jcmnHOJm8-A",
+      "tags": [
+        "romance",
+        "pets",
+        "magic"
+      ],
+      "text": "The matchmaking wizard in Romantic Killer takes away Anzu’s video games and chocolate to force her into a rom-com. What living thing does she lose too?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "They get each other’s intended forms",
+      "difficulty": "medium",
+      "id": "anime-s5k-175-001",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_6.html",
+      "tags": [
+        "circus",
+        "pokemon",
+        "evolution"
+      ],
+      "text": "Two circus performers in Pokémon Journeys plan to evolve their Eevee for a show. What goes wrong with the evolutions?"
+    },
+    {
+      "category": "mirmo",
+      "correctCompletion": "Sumo wrestling",
+      "difficulty": "easy",
+      "id": "anime-s5k-182-005",
+      "sourceName": "TV Tokyo: Mirmo! original episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/mirumo/story/back_mirumo.htm",
+      "tags": [
+        "sports",
+        "fairies",
+        "romance"
+      ],
+      "text": "A fairy named Kinta proposes to Rima in Mirmo! after falling for her when she beats him at what sport?"
+    },
+    {
+      "category": "sonny-boy",
+      "correctCompletion": "The opening credits",
+      "difficulty": "easy",
+      "id": "anime-s5k-184-002",
+      "sourceName": "Full Frontal: Shingo Natsume at Annecy",
+      "sourceUrl": "https://fullfrontal.moe/2000-lightyears-into-sonny-boy-interview-with-shingo-natsume/",
+      "tags": [
+        "editing",
+        "production"
+      ],
+      "text": "The director of Sonny Boy needed extra room in each episode for the story. What familiar part of a TV anime did he cut to get it?"
+    },
+    {
+      "category": "the-orbital-children",
+      "correctCompletion": "A parka",
+      "difficulty": "easy",
+      "id": "anime-s5k-189-001",
+      "sourceName": "Full Frontal: Ken’ichi Yoshida design interview",
+      "sourceUrl": "https://fullfrontal.moe/the-god-of-anime-designs-long-interview-with-kenichi-yoshida/",
+      "tags": [
+        "costume-design",
+        "space"
+      ],
+      "text": "The designer of The Orbital Children wanted a spacesuit that didn’t look like one from NASA or Gundam. What everyday piece of outerwear got him there?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "He only had to draw circles",
+      "difficulty": "easy",
+      "id": "anime-s5k-189-003",
+      "sourceName": "Full Frontal: Shinsaku Kôzuma long interview",
+      "sourceUrl": "https://fullfrontal.moe/shinsaku-kozuma/",
+      "tags": [
+        "animation",
+        "soot-sprites"
+      ],
+      "text": "Animator Yoshinori Kanada was delighted to draw the soot sprites in My Neighbor Totoro. According to fellow animator Shinsaku Kôzuma, what was so easy about the assignment?"
+    },
+    {
+      "category": "captain-tsubasa",
+      "correctCompletion": "He writes it on a ball and kicks it there",
+      "difficulty": "easy",
+      "id": "anime-s5k-193-003",
+      "sourceName": "TV Tokyo: Captain Tsubasa (2018) episode guide, page 6",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/captaintsubasa2018/episodes/index_6.html",
+      "tags": [
+        "football",
+        "rivals"
+      ],
+      "text": "In Captain Tsubasa’s 2018 anime, how does Tsubasa send a written challenge from a hill to a goalkeeper’s home?"
+    },
+    {
+      "category": "sket-dance",
+      "correctCompletion": "Group jump rope",
+      "difficulty": "medium",
+      "id": "anime-s5k-194-002",
+      "sourceName": "TV Tokyo: SKET Dance episodes 52–64",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/episodes/episodes5/",
+      "tags": [
+        "school-trip",
+        "competition"
+      ],
+      "text": "In SKET Dance, the classes have to compete for better rooms on the school trip. What deceptively simple playground game decides who gets them?"
+    },
+    {
+      "category": "black-clover",
+      "correctCompletion": "A singles mixer",
+      "difficulty": "medium",
+      "id": "anime-s5k-202-001",
+      "sourceName": "TV Tokyo: Black Clover episode guide (4)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/bclover_1st/episodes/index_4.html",
+      "tags": [
+        "romance",
+        "training"
+      ],
+      "text": "Finral wants to break his habit of flirting with every woman he meets in Black Clover. What does he go to with Asta as a training exercise?"
+    },
+    {
+      "category": "sweetness-and-lightning",
+      "correctCompletion": "Raisins",
+      "difficulty": "easy",
+      "id": "anime-s5k-204-001",
+      "sourceName": "ANIPLUS: Sweetness & Lightning episode guide",
+      "sourceUrl": "https://www.aniplus-asia.com/show/sweetness-lightning/",
+      "tags": [
+        "cooking",
+        "preschool"
+      ],
+      "text": "For the preschool sleepover in Sweetness & Lightning, everyone is supposed to make curry like they eat at home. What fruit does Tsumugi expect to find in hers?"
+    },
+    {
+      "category": "school-babysitters",
+      "correctCompletion": "Vegetables",
+      "difficulty": "easy",
+      "id": "anime-s5k-206-001",
+      "sourceName": "School Babysitters official anime story guide",
+      "sourceUrl": "https://gakubaby-anime.com/story/",
+      "tags": [
+        "school-festival",
+        "costumes"
+      ],
+      "text": "At the school festival in School Babysitters, the nursery runs a themed café. What are all the toddlers dressed up as?"
+    },
+    {
+      "category": "eyeshield-21",
+      "correctCompletion": "Baseball",
+      "difficulty": "easy",
+      "id": "anime-s5k-206-003",
+      "sourceName": "TV Tokyo: Eyeshield 21 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/eyeshield21/backno.html",
+      "tags": [
+        "football",
+        "recruitment"
+      ],
+      "text": "When Sena needs someone who can catch Hiruma’s passes in Eyeshield 21, he scouts a player who wants to become a catching star in another sport. Which one?"
+    },
+    {
+      "category": "totto-chan",
+      "correctCompletion": "A full year",
+      "difficulty": "medium",
+      "id": "anime-s5k-212-002",
+      "sourceName": "Otaku News interview with director Shinnosuke Yakuwa",
+      "sourceUrl": "https://otakunews.com/Article/12078/an-interview-with-shinnosuke-yakuwa-diretor-of-totto-chan-the-little-girl-at-the",
+      "tags": [
+        "historical-research",
+        "storyboarding"
+      ],
+      "text": "After scripting Totto-chan: The Little Girl at the Window, how long did its director spend reading and interviewing people without doing any drawing?"
+    },
+    {
+      "category": "polar-bear-cafe",
+      "correctCompletion": "A porcupine",
+      "difficulty": "medium",
+      "id": "anime-s5k-214-001",
+      "sourceName": "TV Tokyo, Polar Bear Café episodes 27–38",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes03/",
+      "tags": [
+        "idol-concert",
+        "animal-puns"
+      ],
+      "text": "In Polar Bear Café, Panda’s mom and King Penguin go to a concert together. What prickly animal is the idol group named after?"
+    },
+    {
+      "category": "crayon-shin-chan",
+      "correctCompletion": "His dad",
+      "difficulty": "medium",
+      "id": "anime-s5k-216-003",
+      "sourceName": "TV Asahi, Crayon Shin-chan story archive",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0212/index.html",
+      "tags": [
+        "haircut",
+        "hiroshi"
+      ],
+      "text": "After watching Misae cut Himawari’s hair, Shin-chan decides to try giving someone else a haircut. Who does he practice on while they’re napping?"
+    },
+    {
+      "category": "summer-days-with-coo",
+      "correctCompletion": "Miss Hokusai",
+      "difficulty": "medium",
+      "id": "anime-s5k-217-004",
+      "sourceName": "Production I.G interview with Keiichi Hara",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/95_/s08_/001311.html",
+      "tags": [
+        "manga-reference",
+        "dragon"
+      ],
+      "text": "For a flying dragon in Summer Days with Coo, the director brought the staff a reference from a manga he would turn into a film years later. Which film?"
+    },
+    {
+      "category": "trigun",
+      "correctCompletion": "Storyboard footage",
+      "difficulty": "medium",
+      "id": "anime-s5k-219-003",
+      "sourceName": "MANTANWEB, Trigun Stargaze cast interview",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20260109dog00m200070000c.html",
+      "tags": [
+        "voice-recording",
+        "storyboards"
+      ],
+      "text": "In Trigun Stampede, Vash’s voice actor didn’t have finished animation to match, but he did have a visual guide. What was on the screen during recording?"
+    },
+    {
+      "category": "yu-gi-oh",
+      "correctCompletion": "A curry genie",
+      "difficulty": "medium",
+      "id": "anime-s5k-221-002",
+      "sourceName": "TV Tokyo, Yu-Gi-Oh! GX 20th Remaster episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/yugioh-gx-20th-remaster/episodes/index_3.html",
+      "tags": [
+        "spicy-duel",
+        "ingredients"
+      ],
+      "text": "In Yu-Gi-Oh! GX, a professor banishes carrot, potato, and onion cards in sequence. What kind of monster is he trying to summon?"
+    },
+    {
+      "category": "kaguya-sama",
+      "correctCompletion": "Balloons",
+      "difficulty": "medium",
+      "id": "anime-s5k-222-001",
+      "sourceName": "Aniplex, Kaguya-sama: Love Is War – Ultra Romantic story guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/kaguya3/story/",
+      "tags": [
+        "school-festival",
+        "shirogane"
+      ],
+      "text": "In Kaguya-sama: Love Is War, Chika makes a bear with ease while Shirogane keeps ruining the supplies. What keeps bursting in his hands?"
+    },
+    {
+      "category": "duel-masters",
+      "correctCompletion": "Tickets to an idol concert",
+      "difficulty": "medium",
+      "id": "anime-s5k-222-002",
+      "sourceName": "TV Tokyo, Duel Masters VS episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/duel_vs/episodes/index_4.html",
+      "tags": [
+        "bucchake",
+        "pool-tournament"
+      ],
+      "text": "In Duel Masters VS, Bucchake spots a summer pool tournament and is suddenly desperate to win it. What coveted tickets are the prize?"
+    },
+    {
+      "category": "le-chevalier-deon",
+      "correctCompletion": "School of Rock",
+      "difficulty": "medium",
+      "id": "anime-s5k-226-003",
+      "sourceName": "Production I.G interview with character designer Tomomi Ozaki",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000579.html",
+      "tags": [
+        "count-guercy",
+        "character-design"
+      ],
+      "text": "In the period anime Le Chevalier D’Eon, Count Guercy’s look came from an American comedy set in a classroom. Which film did the designer borrow from?"
+    },
+    {
+      "category": "xxxholic",
+      "correctCompletion": "A ring",
+      "difficulty": "medium",
+      "id": "anime-s5k-227-003",
+      "sourceName": "Production I.G, xxxHOLiC episode guide",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/43_/s02_/000472.html",
+      "tags": [
+        "yuko",
+        "shop"
+      ],
+      "text": "A woman comes to Yuko’s shop in xxxHOLiC because she can hardly move her little finger. What does Yuko give her to wear while she works out which habit to stop?"
+    },
+    {
+      "category": "a-whisker-away",
+      "correctCompletion": "He was the director’s great-grandfather",
+      "difficulty": "medium",
+      "id": "anime-s5k-232-001",
+      "sourceName": "Visit Tokoname official locations guide",
+      "sourceUrl": "https://www.tokoname-kankou.net/en/feature/detail/30/",
+      "tags": [
+        "architecture",
+        "tokoname"
+      ],
+      "text": "A ceramic artist’s studio inspired Hinode’s home in A Whisker Away. How was the artist related to the film’s co-director?"
+    },
+    {
+      "category": "sk8-the-infinity",
+      "correctCompletion": "Recorded footage",
+      "difficulty": "medium",
+      "id": "anime-s5k-234-003",
+      "sourceName": "Aniplex, SK8 the Infinity official story guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/sk8/story/",
+      "tags": [
+        "carla",
+        "tournament"
+      ],
+      "text": "While visiting Cherry Blossom in the hospital in SK8 the Infinity, MIYA and Shadow turn on his AI assistant. What do they want to review for the tournament?"
+    },
+    {
+      "category": "kimi-to-boku",
+      "correctCompletion": "They take turns drawing it like a relay",
+      "difficulty": "medium",
+      "id": "anime-s5k-236-003",
+      "sourceName": "TV Tokyo Kimi to Boku official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/kimiboku/episodes/episodes01/",
+      "tags": [
+        "school-life",
+        "manga-making"
+      ],
+      "text": "In Kimi to Boku, Yuki mostly reads in manga club. When asked to draw a manga himself, how does he get the others to share the work?"
+    },
+    {
+      "category": "toriko",
+      "correctCompletion": "Pasta",
+      "difficulty": "medium",
+      "id": "anime-s5k-242-002",
+      "sourceName": "Toei Animation Toriko official episode guide",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/toriko/episode/summary/1/",
+      "tags": [
+        "food",
+        "franchise-crossover"
+      ],
+      "text": "In the Toriko and One Piece crossover, Luffy’s crew find meat growing on trees. What familiar food is growing as grass?"
+    },
+    {
+      "category": "the-irresponsible-captain-tylor",
+      "correctCompletion": "The one quiet piano piece",
+      "difficulty": "medium",
+      "id": "anime-s5k-246-003",
+      "sourceName": "Full Frontal interview with animator Shinsaku Kōzuma",
+      "sourceUrl": "https://fullfrontal.moe/kozuma-shinsaku/",
+      "tags": [
+        "music",
+        "anime-promotion"
+      ],
+      "text": "When the producer let Shinsaku Kōzuma choose any track for a Captain Tylor music video, what kind of music did the animator known for action pick?"
+    },
+    {
+      "category": "metropolis-2001",
+      "correctCompletion": "3D computer animation",
+      "difficulty": "medium",
+      "id": "anime-s5k-249-002",
+      "sourceName": "Rintarô at Les Utopiales, transcribed by Full Frontal",
+      "sourceUrl": "https://fullfrontal.moe/rintaro-utopiales/",
+      "tags": [
+        "computer-animation",
+        "visual-style"
+      ],
+      "text": "In the 2001 film Metropolis, the director wanted machines to look as if they belonged to a different world from humans. Which animation technique did he associate with machines?"
+    },
+    {
+      "category": "yozakura-quartet",
+      "correctCompletion": "A drinking party for illustrators",
+      "difficulty": "medium",
+      "id": "anime-s5k-257-001",
+      "sourceName": "Full Frontal interview with anime director Ryo-Timo",
+      "sourceUrl": "https://fullfrontal.moe/webgen-ryo-timo/",
+      "tags": [
+        "anime-origin",
+        "industry-meetups"
+      ],
+      "text": "Ryo-Timo’s conversation with the creator of Yozakura Quartet led to him directing a new adaptation. What gathering did the two talk at?"
+    },
+    {
+      "category": "hinamatsuri",
+      "correctCompletion": "Student council president",
+      "difficulty": "easy",
+      "id": "anime-s5k-263-003",
+      "sourceName": "Crunchyroll: Hinamatsuri, Anzu Is a Greeter Now",
+      "sourceUrl": "https://www.crunchyroll.com/watch/GYNVQQ5JR/anzu-is-a-greeter-now",
+      "tags": [
+        "story",
+        "school",
+        "comedy"
+      ],
+      "text": "In Hinamatsuri, the girl who can move things with her mind takes on a very ordinary election. What office does Hina run for?"
+    }
+  ]
+}
