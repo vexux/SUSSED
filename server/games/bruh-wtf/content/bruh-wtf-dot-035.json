@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-035",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-035-001",
+      "prompt": "“Congratulations on the hat.” {{player1}} just gave a five-minute wedding toast. Give the next compliment that proves nobody heard a word.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-002",
+      "prompt": "A lost-and-found box contains {{player1}}'s old nervous habit, now made of plastic. Describe the shape it's taken.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-003",
+      "prompt": "{{player1}} borrows {{player2}}’s coat and the shop staff start calling them “boss.” What’s their first order?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-004",
+      "prompt": "At a big family dinner, {{player1}} gets an invitation to sit at the kids' table written like a job offer. Supply its least attractive benefit.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-005",
+      "prompt": "“Contents under pressure.” That's written on the envelope containing {{player1}}'s performance review. Give its first line.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-006",
+      "prompt": "At a pub quiz, the last round is silent. {{player1}} slips {{player2}} a note that says “Trust me.” Give the unlikely answer underneath.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-007",
+      "prompt": "In the campsite bathroom, {{player1}} finds a tiny umbrella over the only dry towel. Give the message the previous camper left.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-008",
+      "prompt": "The lift speaker knows {{player1}} is only going one floor. Write its teasing announcement before the doors open.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-009",
+      "prompt": "{{player1}} hands out aprons. {{player2}} lifts the cake box to reveal two rival wedding cakes. {{player3}} shouts, “Pick a side!” Name one team.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-010",
+      "prompt": "{{player1}} orders water “in the key of C” at karaoke. What does the bartender sing back?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-011",
+      "prompt": "{{player1}} swaps lunchboxes with {{player2}} and finds a note written by a very competitive parent. Type the one sentence that proves it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-012",
+      "prompt": "The packet claims that once opened, its contents must be used for revenge. Give the ingredient {{player1}} was only trying to add to a salad.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-013",
+      "prompt": "At a tennis match, {{player1}} can't remember the score and {{player2}} refuses to say a number. Give the accurate way they describe who's winning.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-014",
+      "prompt": "“Could we have a clean spoon?” asks {{player1}}. The waiter brings one wrapped in velvet and requests a signature. Give the explanation.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-015",
+      "prompt": "The treasure chest opens only if {{player1}} gives away the ending to a boring story. Type the spoiler that finally works.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-016",
+      "prompt": "“Obviously I didn't write this.” {{player1}} has to explain why the grocery list calls {{player2}} “your majesty.” Give the defense.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-017",
+      "prompt": "A work lunch ends with {{player1}} and the boss staring at the last mint. Write the line that settles custody without eating it.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-018",
+      "prompt": "At a lantern festival, {{player1}} realizes the wish on their lantern is someone else's to-do list. Give the item that looks most like a wish.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-019",
+      "prompt": "The diner has a “regular of the month” wall and one spot for a first-timer. Give {{player1}}'s plaque title after a single ten-minute visit.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-020",
+      "prompt": "A pigeon walks straight into {{player1}}'s meeting and gets the seat nearest the screen. Give the comment it would write in the minutes.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-021",
+      "prompt": "{{player1}} starts the picnic timer. {{player2}} cuts the bread. {{player3}} brings out a tape measure. What’s the penalty for an oversized sandwich?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-022",
+      "prompt": "After the fortune teller asks them to speak to their future self, {{player1}} only requests a favor. Write it in five words or fewer.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-023",
+      "prompt": "{{player1}} turns the hotel hair dryer to “Diplomatic.” What does it suggest saying to the couple arguing next door?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-024",
+      "prompt": "At the county fair, an apple is entered in a beauty contest under {{player1}}'s name. Give their answer to the judge's first interview question.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    },
+    {
+      "id": "bruh-dot-035-025",
+      "prompt": "“You'll want to sit for this.” Give the text {{player1}} sends {{player2}} after a shop finally tells them why their garden chair can't be delivered.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-035"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-004",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-004-001",
+      "prompt": "{{player1}} loses a staring contest by laughing. What did the other person silently mouth?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-002",
+      "prompt": "{{player1}} paints a fake parking spot to save a space. What parks there that proves the markings worked too well?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-003",
+      "prompt": "{{player1}} has to apologize to {{player2}} using only fridge magnets. What mangled sentence is good enough to work?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-004",
+      "prompt": "It's {{player1}}'s job to decide which queue gets a second checkout. What does one customer do that makes the choice easy?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-005",
+      "prompt": "A remote rewinds only what’s on {{player1}}’s breakfast plate. They hit rewind once. What comes back that makes them skip lunch?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-006",
+      "prompt": "{{player1}} asks the DJ to dedicate the next song to {{player2}}. The DJ announces why, word for word. Give us the reason.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-007",
+      "prompt": "A shoe comes down the playground slide before {{player1}} does. Then something else arrives that makes a parent run over. Name it.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-008",
+      "prompt": "{{player1}} hides their good snacks inside a vegetable bag. What does somebody leave in the bag as payment?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-009",
+      "prompt": "{{player1}} finds a shortcut on a miniature golf course. {{player2}} takes it literally. Where does the ball come out?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-010",
+      "prompt": "{{player1}} has to take their haunted umbrella indoors. What does it do that turns the whole lobby against them?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-011",
+      "prompt": "{{player1}} sneaks home in squeaky shoes. What do they slip over the shoes to avoid waking the flatmates?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-012",
+      "prompt": "{{player1}} brings a photo of {{player2}} to the barber. The barber says they can do everything except one detail. Which detail?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-013",
+      "prompt": "The robot waiter keeps returning the same plate to {{player1}}. What tiny change makes the robot finally accept that dinner is over?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-014",
+      "prompt": "{{player1}} buys a sofa that faces the front door. What's the first thing they say to visitors that makes it feel like an interview?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-015",
+      "prompt": "{{player1}} grabs the last umbrella. {{player2}} holds the door as {{player3}} heads straight for a puddle. What’s keeping those feet dry?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-016",
+      "prompt": "{{player1}} agrees to a date at an aquarium and spends ten minutes staring into an empty tank. What's their excuse?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-017",
+      "prompt": "A stranger shakes {{player1}}'s hand and says, “You kept your end of the deal.” What's in the stranger's other hand?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-018",
+      "prompt": "{{player1}} labels the leftovers with {{player2}}'s name to keep them safe. What happens that makes the label backfire?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-019",
+      "prompt": "The cue card tells {{player1}} to stall for time on live TV. What do they ask the audience to count?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-020",
+      "prompt": "{{player1}} walks out of a fortune teller's tent with an invoice dated next year. What one expense do they cancel right now?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-021",
+      "prompt": "{{player1}} writes the invite, {{player2}} orders the cake, and {{player3}} hands the baker the invite by mistake. What’s written in icing?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-022",
+      "prompt": "{{player1}} bets they can get a toddler to put their shoes on. The toddler puts them on something else. Where are they now?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-023",
+      "prompt": "{{player1}} meets {{player2}} at a silent retreat. What gets slid under the dinner table that makes one of them break the silence?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-024",
+      "prompt": "{{player1}} picks up their trophy from the engraver and sees a future win listed beside the actual one. What are they tempted to train for?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    },
+    {
+      "id": "bruh-dot-004-025",
+      "prompt": "{{player1}} falls asleep while holding a balloon at a street fair. What do they wake up advertising?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-004"
+    }
+  ]
+}

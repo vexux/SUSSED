@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-022",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-022-001",
+      "prompt": "“Neither parent signed this.” Give the teacher's comment after {{player1}} gets the family dog to sign a permission slip.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-002",
+      "prompt": "Just when {{player1}} thinks the first date is going well, the waiter returns their high five with a very solemn apology. Write it.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-003",
+      "prompt": "Top bunk is {{player1}}'s. Bottom bunk is {{player2}}'s. Give the new bedtime rule after someone discovers a third bunk in the middle.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-004",
+      "prompt": "The sign at the lake says “No boats.” What does {{player1}} add to a boat to convince the ranger it’s technically something else?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-005",
+      "prompt": "A squirrel hands {{player1}} a tent peg at 3 a.m. Give their one whispered request to the squirrel that isn't “get out.”",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-006",
+      "prompt": "“Two minutes for cross-examination.” Give {{player1}} the first question for the toddler who may have eaten the evidence.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-007",
+      "prompt": "For the haunted house, {{player1}} controls the lights, {{player2}} opens a coffin, and {{player3}} is inside doing something aggressively normal. Name it.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-008",
+      "prompt": "At a school reunion, {{player1}} introduces {{player2}} as a former class pet. Write the detail that makes the rest of the class believe it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-009",
+      "prompt": "In a chocolate shop, {{player1}} says “Surprise me,” and the chocolatier leaves the building. Write the message they leave on the counter.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-010",
+      "prompt": "Write the complaint {{player1}} sends after a watch repair makes it run backward only when they're bored.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-011",
+      "prompt": "The group is picking sides for a tug-of-war. {{player1}} ties a ribbon in the middle. Give the explanation that gets both teams to let go.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-012",
+      "prompt": "At the animal shelter, a pet chooses {{player1}} by stepping on one word in their application. Type the word and nothing else.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-013",
+      "prompt": "A ghost wants to join the brunch table. {{player1}} insists it bring something. Give the ghost's one-line offer that gets it a seat.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-014",
+      "prompt": "“I learned this in a hotel,” says {{player1}}, about to do something with a towel. Give us the line someone yells to stop them.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-015",
+      "prompt": "It's {{player1}}'s turn to whisper a secret into the giant seashell. Give the seashell's reply that makes it worse when everyone can hear.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-016",
+      "prompt": "At the work picnic, {{player1}} fills out the name tag with someone else's name. Write the first request that makes them regret it.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-017",
+      "prompt": "The blindfold is lifted and {{player1}} sees twelve identical donuts, except one has a tiny flag. Write what's on the flag.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-018",
+      "prompt": "The matchmaker insists {{player1}} and {{player2}} have one thing in common. Name the oddly specific thing they both brought to the date.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-019",
+      "prompt": "Halfway through a song at the wedding, {{player1}} uses an unplugged microphone to fake a sound check. Write the line people still hear.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-020",
+      "prompt": "Write the campsite complaint {{player1}} leaves after a raccoon steals nothing but rearranges all the shoes by the tent.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-021",
+      "prompt": "The “waterproof” ink on {{player1}}'s love letter isn't. Give us the only words that survived and made the note sound like a business deal.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-022",
+      "prompt": "One window on {{player1}}'s gingerbread house is edible; the other is an actual window. Write the tiny sign the estate agent puts outside.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-023",
+      "prompt": "The hairdresser asks {{player1}} to hold {{player2}}'s fringe during the haircut. Write the solemn reassurance they give it as it comes off.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-024",
+      "prompt": "{{player1}} accepts the flowers, {{player2}} starts the timer, and {{player3}} checks the battery in the vase. Give the shortest possible explanation.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    },
+    {
+      "id": "bruh-dot-022-025",
+      "prompt": "One photo of {{player1}} and {{player2}} makes the festival photographer delete every other shot. Give the winning photo a caption.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-022"
+    }
+  ]
+}

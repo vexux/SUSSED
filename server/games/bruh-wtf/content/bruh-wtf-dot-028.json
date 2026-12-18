@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-028",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-028-001",
+      "prompt": "“Could you take our picture?” {{player1}} gets handed a paintbrush. What do they paint first that makes the couple walk away?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-002",
+      "prompt": "The owner asks {{player1}} for feedback on a famously tiny flat. Give them the exact phrase that sells the lack of a hallway.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-003",
+      "prompt": "For their duel, {{player1}} and {{player2}} agree to choose weapons from a lost property bin. Name a nonviolent item that makes one surrender on sight.",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-004",
+      "prompt": "The hairdresser's dog presses its paws on the chair pedal. Give {{player1}}'s first coherent sentence from much higher than expected.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-005",
+      "prompt": "The recorder squeaks every time {{player1}} says “teamwork.” Write the replacement phrase they use in a meeting without anyone laughing.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-006",
+      "prompt": "At the station, {{player1}} gives {{player2}} half of a sandwich wrapped like a going-away present. Write the extremely earnest card.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-007",
+      "prompt": "“Your turn to make dessert.” The cooking class gives {{player1}} one onion and a piping bag. Give the dish's name on the final menu.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-008",
+      "prompt": "The person in front of {{player1}} asks “Can you save my seat?” then leaves with the actual chair. Give the next person's response.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-009",
+      "prompt": "On a ferry with {{player1}} watching the shore, {{player2}} takes a selfie, and {{player3}} asks them to delete one part of the background. Name it.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-010",
+      "prompt": "A return address on {{player1}}'s love letter says “inside the cake.” Give us the next line after they finally open it.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-011",
+      "prompt": "{{player1}} presses the help button and hears {{player2}} answer with a mouth full of food. What instruction goes on the button now?",
+      "requiredPlayers": 2,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-012",
+      "prompt": "At practice, the coach asks {{player1}} for a signature play. They literally sign something on the field. Name it.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-013",
+      "prompt": "{{player1}} turns the key, {{player2}} holds the map, and {{player3}} immediately moves to the back seat. Give the line that explains their sudden distrust.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-014",
+      "prompt": "“What seems to be the problem?” the repairperson asks. {{player1}} demonstrates by clapping once. Write the one sentence spoken by the broken item.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-015",
+      "prompt": "The campsite rulebook offers {{player1}} one free night for every terrible animal impression. Type the impression that earns a whole week.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-016",
+      "prompt": "At the office potluck, the manager asks {{player1}} to show their calculations before serving the dip. Give the footnote under their formula.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-017",
+      "prompt": "“Use your inside voice,” says the court clerk. {{player1}} hands over a note instead. Write the note that somehow gets them told to lower it again.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-018",
+      "prompt": "The guitar shop offers {{player1}} free lessons only when they play badly enough. Give the ad-lib they sing over a purposely awful chord.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-019",
+      "prompt": "After a marathon, {{player1}} says “I carried the team” and points at the only item in their backpack. Name the smallest possible proof.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-020",
+      "prompt": "At sunrise, {{player1}} finds a photo of yesterday's sunset stuck to the inside of the window. Write the caption that proves it wasn't taken yesterday.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-021",
+      "prompt": "“Family size.” {{player1}} takes one bite and starts calling relatives by completely new titles. Give the title that makes a sibling hang up.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-022",
+      "prompt": "At a magic show, {{player1}} volunteers to swap shoes with {{player2}}. Give the warning the magician reads before they can swap back.",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-023",
+      "prompt": "The picnic moves indoors after a single raindrop lands on {{player1}}'s napkin. Type the “evacuation” text they send the group.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-024",
+      "prompt": "Write the line from {{player1}}'s self-checkout receipt that proves the machine thought it was checking them into a hotel.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    },
+    {
+      "id": "bruh-dot-028-025",
+      "prompt": "A knight orders breakfast from {{player1}} and refuses to remove their helmet. Write the cook's question that convinces them to lift the visor.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-028"
+    }
+  ]
+}

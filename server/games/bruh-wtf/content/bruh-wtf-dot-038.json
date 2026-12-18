@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-038",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-038-001",
+      "prompt": "“Which one is for here?” The barista holds up two cups, one containing {{player1}}'s house keys. Give the line that gets them both back.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-002",
+      "prompt": "The food stall says “Spicy: mild, medium, or personal.” {{player1}} chooses personal. Write the chef's one-sentence warning.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-003",
+      "prompt": "For practice, the piano teacher asks {{player1}} to remove every key they don't use. Name the song they confidently announce with three keys left.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-004",
+      "prompt": "After receiving a noise complaint, {{player1}} asks to hear the evidence. Type the recording's one most incriminating noise.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-005",
+      "prompt": "“I'm looking for the tiny spoon.” Give the clerk's sarcastic reply when {{player1}} says this at a hardware shop.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-006",
+      "prompt": "{{player1}} lowers the screen, {{player2}} starts the projector, and {{player3}} shows up selling a membership to the view behind it. Give the pitch.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-007",
+      "prompt": "“Maximum capacity: one argument.” The table in the café wobbles whenever {{player1}} disagrees. Give the concession they finally make.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-008",
+      "prompt": "The tiny bell above the shop door is replaced by {{player1}} saying “ding.” Give the sentence the manager writes on their reference letter.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-009",
+      "prompt": "The team captain offers to buy {{player1}} a victory meal even though they lost. Give the special diet the captain claims this is allowed under.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-010",
+      "prompt": "The haunted portrait promises to stop watching {{player1}} if they give it something else to look at. Name the offering.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-011",
+      "prompt": "“Every applicant needs two references.” {{player1}} sends a text to {{player2}} asking them to pretend to be both. Give the second identity in the text.",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-012",
+      "prompt": "At the flower stall, {{player1}} chooses a cactus for its “excellent manners.” Give the breeder's quote describing its greatest virtue.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-013",
+      "prompt": "{{player1}} carries the drum, {{player2}} pulls the banner, and {{player3}} needs the whole parade to stop. Give the prearranged code phrase.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-014",
+      "prompt": "At recess, {{player1}} sees a chalk hopscotch square labeled “apologize.” Give the one-sentence apology that earns another jump.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-015",
+      "prompt": "The bus shelter has started doing exit interviews. Write {{player1}}'s reason for leaving after missing three buses.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-016",
+      "prompt": "The maître d' insists {{player1}}'s scarf needs its own chair. Give the order it places while {{player2}} watches.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-017",
+      "prompt": "The raffle organizer announces that {{player1}} has won an apology instead of a prize. Give the opening sentence the organizer reads.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-018",
+      "prompt": "After the instructor says “Listen to your body,” {{player1}} hears a faint hold message. Give the line their knees quietly play back.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-019",
+      "prompt": "On launch day, {{player1}} shows {{player2}} a kite with legal fine print across the tail. Read the one clause that makes them insist on holding the string.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-020",
+      "prompt": "Every clock in the station stops when {{player1}} says “one last thing.” Give the last thing that finally makes the staff start them again.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-021",
+      "prompt": "“One at a time.” {{player1}} tries to ride the mechanical horse with {{player2}} without sitting behind or in front. Describe the pose.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-022",
+      "prompt": "The concert ushers ask {{player1}} to stop dancing in the aisle and start doing one other movement instead. Describe it.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-023",
+      "prompt": "A wizard offers {{player1}} the power to stop rain, but only over one object. Name the thing that stays dry instead of their head.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-024",
+      "prompt": "At the gallery, {{player1}} hears a stranger describe {{player2}}'s dropped shopping list as an artwork. Give its new gallery title.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    },
+    {
+      "id": "bruh-dot-038-025",
+      "prompt": "The lemonade stand uses a tip jar labeled “If you're impressed by the ice.” Give the message {{player1}} adds after a customer tips exactly one ice cube.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-038"
+    }
+  ]
+}

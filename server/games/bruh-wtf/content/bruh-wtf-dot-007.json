@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-007",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-007-001",
+      "prompt": "At the wedding, {{player1}} catches the bouquet with a coat hanger. What do they say the hanger was originally for?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-002",
+      "prompt": "{{player1}} finally gets a window office. What's the first thing they hang up to stop people outside from waving?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-003",
+      "prompt": "{{player1}} is told to put a coin in every place they want to revisit. Which place is now knee-deep in coins?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-004",
+      "prompt": "{{player1}} demands a substitute for their dance partner. {{player2}} hands over an object that somehow leads better. Name it.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-005",
+      "prompt": "{{player1}} expects a dead battery when their alarm stops. What does the note under the clock demand instead?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-006",
+      "prompt": "{{player1}} gets home just in time to tell {{player2}} not to open the curtains. What is the whole street waiting to see?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-007",
+      "prompt": "{{player1}} has ten seconds to convince the bus driver that the huge thing under their coat is a musical instrument. Give us the pitch.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-008",
+      "prompt": "{{player1}} advertises a one-person boat for sale but won't get out of it. What's the condition of taking it home?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-009",
+      "prompt": "{{player1}} fixes the stage lights, {{player2}} starts the song, and {{player3}} walks into the one working spotlight. What are they carrying?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-010",
+      "prompt": "The lost-and-found hands {{player1}} a left shoe. What clue inside makes them refuse to tell anyone whose it is?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-011",
+      "prompt": "{{player1}} leaves {{player2}} in charge of their spot in line and comes back to a velvet rope. What’s the new entry fee?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-012",
+      "prompt": "At the drive-through, {{player1}} hears “the usual?” and says yes on autopilot. What arrives that makes them wonder who has the same car?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-013",
+      "prompt": "{{player1}} lets {{player2}} borrow their blazer for a speech. What's in the pocket that derails the opening line?",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-014",
+      "prompt": "A psychic tells {{player1}} they've already met the love of their life. What follow-up detail makes them request a refund?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-015",
+      "prompt": "{{player1}} goes to the beach with a metal detector and finds something that scoots away when it beeps. Name it.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-016",
+      "prompt": "{{player1}} runs a relay lap, {{player2}} refuses the handoff, and {{player3}} takes it. What is the baton made of?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-017",
+      "prompt": "{{player1}} comes home to find the couch still warm. They live alone. What's the one thing the visitor tidied?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-018",
+      "prompt": "{{player1}} loses a board game to {{player2}} by one point. What household “rule” do they enforce immediately after?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-019",
+      "prompt": "{{player1}} opens a present and realizes their own handwriting is on the tag. What did their past self write about the timing?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-020",
+      "prompt": "{{player1}} cuts {{player2}}’s sandwich into two wildly unequal pieces. What’s the argument for calling that half?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-021",
+      "prompt": "During the dance lesson, {{player1}} finally gets the turn right. What did the instructor threaten to change about the music?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-022",
+      "prompt": "{{player1}} calls a hotel asking for a wake-up whisper. What do they specifically ask not to hear first thing tomorrow?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-023",
+      "prompt": "{{player1}} pays a kid to beat the last level of a game. What's the kid's one condition, now that they know how bad the player is?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-024",
+      "prompt": "At a fancy restaurant, {{player1}} gets served a dish with the lid on. What sound from underneath makes them call for a spoon?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    },
+    {
+      "id": "bruh-dot-007-025",
+      "prompt": "{{player1}} is borrowing a ladder from the most competitive neighbor on the street. What do they say to make the neighbor get a taller ladder?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-007"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-036",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-036-001",
+      "prompt": "“Please use the side entrance.” The note is on {{player1}}'s lunch bag. Supply the little sign that greets them when they obey.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-002",
+      "prompt": "The mayor gave up waiting to shake {{player1}}’s hand at the finish line. What’s on the note taped to the finish post?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-003",
+      "prompt": "{{player1}} and {{player2}} get mistaken for a band. All they have is a leaf blower. What’s the title of their opening number?",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-004",
+      "prompt": "“What are you bringing to the relationship?” Someone asks {{player1}} on a first date. They actually unzip a bag. Name its contents.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-005",
+      "prompt": "A bakery order marked “For here” turns up on {{player1}}'s doorstep. Write the note that claims the doorstep is now the bakery.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-006",
+      "prompt": "{{player1}} claims a glove at lost property. The little finger is worn through from the inside. What’s the clerk’s theory?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-007",
+      "prompt": "The rules allow {{player1}} to keep one letter from {{player2}}'s message. Give the line they send explaining why they chose that letter.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-008",
+      "prompt": "{{player1}} shovels, {{player2}} builds a snowman, and {{player3}} waits with a clipboard. Give the only box they can't tick on their inspection form.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-009",
+      "prompt": "A team-building day gives {{player1}} a puzzle with all the corner pieces glued together. Write the coach's pep talk in one sentence.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-010",
+      "prompt": "The magician needs {{player1}} to count to ten. They miscount and the assistant reappears holding one extra object. Name it.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-011",
+      "prompt": "The return desk has “Over 30 days? Prove it was just a phase.” Write the one sentence that gets {{player1}}'s return approved.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-012",
+      "prompt": "A border guard asks {{player1}} to declare one souvenir that isn't actually theirs yet. Name the thing worth that level of confidence.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-013",
+      "prompt": "On the winner's podium, {{player1}} asks for a retake because {{player2}} accidentally smiled like the winner. Give their polite direction to fix it.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-014",
+      "prompt": "A campsite sign reads “Do not disturb” outside {{player1}}'s empty sleeping bag. Give the reply when someone knocks anyway.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-015",
+      "prompt": "{{player1}} buys the ice, {{player2}} fills the cooler, and {{player3}} puts a leash on it. Give the one instruction they give the cooler.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-016",
+      "prompt": "In a wardrobe of identical black coats, {{player1}} recognizes {{player2}}'s by the sound it makes when shaken. Type the sound.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-017",
+      "prompt": "“First time on roller skates?” {{player1}} answers in a whisper. Give the line that makes the rest of the rink move to the edges.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-018",
+      "prompt": "An actor thanks {{player1}} for the flowers, but it was just a bunch of parsley. Give the acceptance speech line that makes the parsley feel earned.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-019",
+      "prompt": "The chef asks {{player1}} to “plate it like you mean it.” Describe the shape they accidentally give the mashed potato.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-020",
+      "prompt": "Pinned to the back of {{player1}}'s hoodie is their own shopping list. Write the tiny addition that gets a stranger to comment.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-021",
+      "prompt": "At an auction, {{player1}} has to demonstrate a mystery gadget under a blanket. What’s the first sound the bidders hear?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-022",
+      "prompt": "On a date, two people reach for their wallets at once. Write the referee-style commentary {{player1}} gives as neither will back down.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-023",
+      "prompt": "At the office, the sign reads “{{player1}} is in,” but it's on a drawer. Give their greeting when a visitor pulls it open.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-024",
+      "prompt": "“Price negotiable.” {{player1}} posts a listing for the empty spot beside {{player2}} on the couch. Give the line that explains the asking price.",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    },
+    {
+      "id": "bruh-dot-036-025",
+      "prompt": "Nearing the end of a birthday party, {{player1}} tears open one present that contains a second party invitation. Write the dress code on it.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-036"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-003",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-003-001",
+      "prompt": "On a video call, {{player1}} forgets to turn off their beach background. What passes behind them that can't possibly be on a beach?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-002",
+      "prompt": "{{player1}} can’t get out of bed. What do they offer their flatmate to come in and hit snooze?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-003",
+      "prompt": "{{player1}} starts an argument with a parrot. What does the parrot repeat that wins it the argument?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-004",
+      "prompt": "{{player1}} lends {{player2}} a lucky jacket. It works, but only on the jacket. What happens to the jacket at dinner?",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-005",
+      "prompt": "{{player1}} has to improvise a golf commentary for a toddler carrying a full bowl. Give us the call as they approach the sofa.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-006",
+      "prompt": "{{player1}} buries a time capsule. Three minutes later they dig it up in a panic. What did they accidentally bury?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-007",
+      "prompt": "The laundromat has one tiny washing machine marked “Staff Only.” What's inside when {{player1}} finally gets a look?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-008",
+      "prompt": "{{player1}} gets a five-second cameo in the trailer. What do they do that makes the whole film look like a different genre?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-009",
+      "prompt": "{{player1}} mutes the microwave to sneak a second dinner. {{player2}} hears them anyway. What noise gives them away?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-010",
+      "prompt": "{{player1}} tests the inflatable mattress, {{player2}} holds the receipt, and {{player3}} opens the shop door. Where does the mattress go?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-011",
+      "prompt": "{{player1}} wins a raffle to rename a park bench. What's on the plaque when the first tired person sits down?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-012",
+      "prompt": "{{player1}} borrows a cookbook from {{player2}}. All the bookmarks are in the index. What ingredient were they clearly trying to avoid?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-013",
+      "prompt": "{{player1}} can charge their phone by saying one word. Which word makes charging in public impossible?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-014",
+      "prompt": "{{player1}} gets halfway through a blindfolded obstacle course before taking the blindfold off. They aren't on the course. Where are they?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-015",
+      "prompt": "At the wedding buffet, {{player1}} quietly takes the centerpiece instead of a second helping. How do they try to make it look normal?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-016",
+      "prompt": "{{player1}} claims a coffee ring on {{player2}}'s desk is a map. Where does it actually lead?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-017",
+      "prompt": "{{player1}} finds their house keys inside a prize claw machine. What's the one thing in the pile they try to grab first instead?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-018",
+      "prompt": "A marching band has to follow {{player1}}'s footsteps exactly. What route finally makes them break formation?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-019",
+      "prompt": "{{player1}} sells {{player2}} a mystery envelope for a coin. What's inside that makes the buyer demand another envelope, not a refund?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-020",
+      "prompt": "{{player1}} volunteers to draw the sketch for a witness who only saw the suspect from behind. What detail do they shade in extra dark?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-021",
+      "prompt": "{{player1}} does a whole interview pretending the chair isn't slowly sinking. What question finally makes that impossible?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-022",
+      "prompt": "{{player1}} cuts the ribbon, {{player2}} starts filming, and {{player3}} immediately puts the ribbon back. What was about to open?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-023",
+      "prompt": "{{player1}} picks the team chant for {{player2}}, who's running alone. Give us the chant that makes everyone else join in.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-024",
+      "prompt": "The crossing guard waves {{player1}} through. They aren't on a road or crossing one. What are they being waved across?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    },
+    {
+      "id": "bruh-dot-003-025",
+      "prompt": "Three pigeons wait outside {{player1}}'s window every morning. Today they each have the same thing in their beaks. Name it.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-003"
+    }
+  ]
+}

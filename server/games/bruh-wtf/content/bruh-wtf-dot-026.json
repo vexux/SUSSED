@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-026",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-026-001",
+      "prompt": "“Name and occupation?” asks the crossing guard. {{player1}} is only trying to cross a puddle. Give the reply that gets them waved through.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-002",
+      "prompt": "At the pool, {{player1}} reserves a deck chair with a photo of {{player2}} instead of a towel. Write the message someone leaves on the photo.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-003",
+      "prompt": "The kitchen's new “wash hands” sign is followed by one extremely personal reminder for {{player1}}. Write the reminder.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-004",
+      "prompt": "“Any objections?” The officiant looks straight at {{player1}}, who's holding something borrowed and something very wrong. Name the second thing.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-005",
+      "prompt": "Inside a jar of buttons, {{player1}} finds one with a miniature doorbell. Type the words that come from inside their jacket when they ring it.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-006",
+      "prompt": "The checkout asks “Do you need a receipt?” {{player1}} asks for a witness instead. Give the single claim they need corroborated.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-007",
+      "prompt": "Halfway through a cooking class, {{player1}} realizes the instructor has been using the words “knead” and “need” interchangeably. Give the strangest order.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-008",
+      "prompt": "{{player1}} holds the umbrella, {{player2}} handles the directions, and {{player3}} starts ringing a hotel bell on the sidewalk. Give the official welcome.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-009",
+      "prompt": "At a barbecue, {{player1}} makes a fake phone call to avoid seconds. Give the line they accidentally say before the phone rings for real.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-010",
+      "prompt": "For the dance recital, {{player1}} asks {{player2}} to bring tap shoes. One shoe plays a tune when stepped on. Give its worst possible song title.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-011",
+      "prompt": "A florist prints “Get well soon” on the card for {{player1}}'s first date. Finish the message in a way that makes this an intentional flirt.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-012",
+      "prompt": "{{player1}} sticks two notes to their lunch: “Eat me” and one more. Write the second note that makes the first a threat.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-013",
+      "prompt": "The pottery wheel is covered in lace when {{player1}} arrives. Give the instructor's deadpan reason that isn't “it's a wedding.”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-014",
+      "prompt": "At the darts match, {{player1}} throws nothing and says “bullseye.” Write the proof their friend presents without pointing to the board.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-015",
+      "prompt": "{{player1}} and {{player2}} mistake a moving crew for a walking tour. How does the first mover introduce the sofa?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-016",
+      "prompt": "{{player1}} gets a souvenir penny, {{player2}} turns the crank, and {{player3}} grabs it before it cools. Describe the imprint that causes the rush.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-017",
+      "prompt": "For five minutes, {{player1}} can turn written complaints into objects. Name the first thing that falls out of the building's suggestion box.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-018",
+      "prompt": "The badge says “Authorized to approve one shortcut.” {{player1}} writes a new route on {{player2}}'s map. Give the label on the one stop it adds.",
+      "requiredPlayers": 2,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-019",
+      "prompt": "“Name one weakness.” {{player1}} shows a picture of {{player2}}'s scarf instead of answering. Give the single sentence they use to explain.",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-020",
+      "prompt": "During a power cut, {{player1}} offers one battery to the room. Write the one-sentence bid that gets the battery without asking for a flashlight.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-021",
+      "prompt": "After the fun run, {{player1}} is awarded a medal for coming in last without technically finishing. Give the exact wording of the award.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-022",
+      "prompt": "Before the documentary crew arrives, {{player1}} gives the neighborhood cats one interview rule. Write it.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-023",
+      "prompt": "“My treat,” says {{player1}}, pointing to an empty booth. What experience does {{player2}} get instead of a meal?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-024",
+      "prompt": "Only {{player1}} can hear the starting gun, but they've agreed to start last. Give the thing they shout to make the other runners move without saying “go.”",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    },
+    {
+      "id": "bruh-dot-026-025",
+      "prompt": "A balloon carries {{player1}}’s dinner chair away. What’s {{player2}}’s condition for sharing the last seat?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-026"
+    }
+  ]
+}
