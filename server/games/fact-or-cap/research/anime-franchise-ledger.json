@@ -3,8 +3,8 @@
   "purpose": "Authoritative inventory of franchises represented by accepted playable Anime questions. Derived by reconciling all JSON question packs under content/anime.",
   "bankSnapshot": {
     "branch": "dev",
-    "questionCount": 2053,
-    "contentPackCount": 41
+    "questionCount": 2078,
+    "contentPackCount": 42
   },
   "franchises": [
     {
@@ -764,7 +764,7 @@
     {
       "franchiseId": "bocchi-the-rock",
       "displayName": "Bocchi the Rock!",
-      "questionCount": 6,
+      "questionCount": 7,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -800,6 +800,12 @@
           "contentPackId": "anime-s5k-126-267-06",
           "questionIds": [
             "anime-s5k-228-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-271-003"
           ]
         }
       ],
@@ -888,7 +894,7 @@
     {
       "franchiseId": "chainsaw-man",
       "displayName": "Chainsaw Man",
-      "questionCount": 7,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-004",
@@ -920,6 +926,12 @@
           "contentPackId": "anime-s5k-073-125-03",
           "questionIds": [
             "anime-s5k-108-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-269-004"
           ]
         }
       ],
@@ -2224,7 +2236,7 @@
     {
       "franchiseId": "ghost-in-the-shell",
       "displayName": "Ghost in the Shell",
-      "questionCount": 18,
+      "questionCount": 19,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-003",
@@ -2307,6 +2319,12 @@
           "contentPackId": "anime-s5k-126-267-08",
           "questionIds": [
             "anime-s5k-141-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-268-001"
           ]
         }
       ],
@@ -3497,7 +3515,7 @@
     {
       "franchiseId": "mobile-suit-gundam",
       "displayName": "Mobile Suit Gundam",
-      "questionCount": 12,
+      "questionCount": 14,
       "packMemberships": [
         {
           "contentPackId": "anime-facts-batch-2026-10",
@@ -3554,6 +3572,13 @@
           "contentPackId": "anime-s5k-126-267-02",
           "questionIds": [
             "anime-s5k-250-001"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-272-001",
+            "anime-s5k-273-001"
           ]
         }
       ],
@@ -4534,7 +4559,7 @@
     {
       "franchiseId": "pokemon",
       "displayName": "Pokémon",
-      "questionCount": 32,
+      "questionCount": 33,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-005",
@@ -4681,6 +4706,12 @@
           "contentPackId": "anime-s5k-126-267-10",
           "questionIds": [
             "anime-s5k-153-004"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-271-001"
           ]
         }
       ],
@@ -6560,13 +6591,19 @@
       "franchiseId": "hozukis-coolheadedness",
       "displayName": "Hozuki's Coolheadedness",
       "aliases": [],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-bizarre-batch-008",
           "questionIds": [
             "anime-b008-hozuki-100th-sports-day",
             "anime-b008-hozuki-low-speed-chase"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-274-004"
           ]
         }
       ]
@@ -7698,7 +7735,7 @@
       "aliases": [
         "Gokushufudō"
       ],
-      "questionCount": 6,
+      "questionCount": 8,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-001-002-reviewed",
@@ -7729,6 +7766,13 @@
           "contentPackId": "anime-s5k-126-267-08",
           "questionIds": [
             "anime-s5k-232-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-272-002",
+            "anime-s5k-274-003"
           ]
         }
       ]
@@ -10265,7 +10309,7 @@
       "aliases": [
         "Kakushigoto: My Dad’s Secret Ambition"
       ],
-      "questionCount": 2,
+      "questionCount": 5,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-003-045-extra-04",
@@ -10277,6 +10321,14 @@
           "contentPackId": "anime-s5k-003-045-extra-05",
           "questionIds": [
             "anime-s5k-043-007"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-272-004",
+            "anime-s5k-274-001",
+            "anime-s5k-274-002"
           ]
         }
       ]
@@ -11431,7 +11483,7 @@
         "Sukai Kurora",
         "スカイ・クロラ"
       ],
-      "questionCount": 3,
+      "questionCount": 4,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-01",
@@ -11449,6 +11501,12 @@
           "contentPackId": "anime-s5k-126-267-08",
           "questionIds": [
             "anime-s5k-180-003"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-273-002"
           ]
         }
       ]
@@ -11626,7 +11684,7 @@
         "009 Re:Cyborg",
         "サイボーグ009"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-02",
@@ -11638,6 +11696,12 @@
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-056-006"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-268-002"
           ]
         }
       ]
@@ -12074,12 +12138,19 @@
         "Uzumaki: Spiral into Horror",
         "うずまき"
       ],
-      "questionCount": 1,
+      "questionCount": 3,
       "packMemberships": [
         {
           "contentPackId": "anime-s5k-046-072-03",
           "questionIds": [
             "anime-s5k-053-002"
+          ]
+        },
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-269-001",
+            "anime-s5k-270-003"
           ]
         }
       ]
@@ -14603,6 +14674,111 @@
           "contentPackId": "anime-s5k-126-267-10",
           "questionIds": [
             "anime-s5k-164-001"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "a-few-moments-of-cheers",
+      "displayName": "A Few Moments of Cheers",
+      "aliases": [
+        "Sūfunkan no Yell o",
+        "Suufunkan no Yell wo"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-269-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "future-boy-conan",
+      "displayName": "Future Boy Conan",
+      "aliases": [
+        "Mirai Shounen Conan",
+        "Mirai Shōnen Conan"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-273-003"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "handyman-saitou",
+      "displayName": "Handyman Saitou in Another World",
+      "aliases": [
+        "Benriya Saitou-san, Isekai ni Iku",
+        "Handyman Saitō in Another World"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-270-001",
+            "anime-s5k-270-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "labyrinth",
+      "displayName": "Labyrinth",
+      "aliases": [
+        "Meikyū no Shiori",
+        "Meikyuu no Shiori"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-269-002",
+            "anime-s5k-273-004"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "my-new-boss-is-goofy",
+      "displayName": "My New Boss Is Goofy",
+      "aliases": [
+        "Atarashii Jōshi wa Do Tennen",
+        "My New Boss Is a Natural Airhead"
+      ],
+      "questionCount": 1,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-271-002"
+          ]
+        }
+      ]
+    },
+    {
+      "franchiseId": "the-masterful-cat-is-depressed-again-today",
+      "displayName": "The Masterful Cat Is Depressed Again Today",
+      "aliases": [
+        "Dekiru Neko wa Kyou mo Yuuutsu",
+        "Dekiru Neko wa Kyō mo Yūutsu"
+      ],
+      "questionCount": 2,
+      "packMemberships": [
+        {
+          "contentPackId": "anime-s5k-268-274-01",
+          "questionIds": [
+            "anime-s5k-272-003",
+            "anime-s5k-274-005"
           ]
         }
       ]
