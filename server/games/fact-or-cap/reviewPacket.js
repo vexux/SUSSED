@@ -1,9 +1,8 @@
-const fs = require("node:fs");
 const path = require("node:path");
 const { validateCanonicalContent } = require("./canonicalContent");
 const { adaptFactOrCap } = require("./factOrCapAdapter");
 const { evaluateReadiness } = require("./reviewDecisionManifest");
-const { LEGACY_CONTENT_DIRECTORIES, validateMigrationManifest } = require("./migrationManifest");
+const { LEGACY_CONTENT_DIRECTORIES, legacyPackPaths, validateMigrationManifest } = require("./migrationManifest");
 const { readPack, validateQuestionPack } = require("./questionLibrary");
 const { TASK_10_IDENTITIES, validateSourceReviewFindings } = require("./sourceReviewFindings");
 
@@ -48,14 +47,14 @@ function loadLegacyLibraries(contentDirectories = LEGACY_CONTENT_DIRECTORIES) {
     for (const [gameId, directory] of Object.entries(contentDirectories).sort(([a], [b]) => a.localeCompare(b))) {
         let files;
         try {
-            files = fs.readdirSync(directory).filter((name) => name.endsWith(".json")).sort();
+            files = legacyPackPaths(contentDirectories, gameId);
         } catch (error) {
             errors.push(`Unable to read ${gameId} content library "${directory}": ${error.message}`);
             libraries.set(gameId, []);
             continue;
         }
-        const packs = files.map((fileName) => {
-            const filePath = path.join(directory, fileName);
+        const packs = files.map((filePath) => {
+            const fileName = path.basename(filePath);
             try {
                 const data = readPack(filePath);
                 const validation = validateQuestionPack(data, filePath);

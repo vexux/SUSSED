@@ -92,36 +92,6 @@
       ]
     },
     {
-      "id": "anime-b007-hanakokun-mokke-attack",
-      "text": "In Toilet-bound Hanako-kun, weak and timid Mokke gather in groups when they attack and then ____.",
-      "correctCompletion": "transform",
-      "sourceName": "Toilet-bound Hanako-kun — Official Character Profile: Mokke",
-      "sourceUrl": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara04.html",
-      "category": "toilet-bound-hanako-kun",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-007",
-        "toilet-bound-hanako-kun",
-        "creature-behavior"
-      ]
-    },
-    {
-      "id": "anime-b007-hanakokun-mokke-ambition",
-      "text": "In After-School Hanako-kun, the Mokke plot to replace Hanako by becoming one of the school's ____.",
-      "correctCompletion": "Seven Mysteries",
-      "sourceName": "After-School Hanako-kun — Official Episode Story",
-      "sourceUrl": "https://www.tbs.co.jp/anime/hanakokun/story/story01.html",
-      "category": "toilet-bound-hanako-kun",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-007",
-        "toilet-bound-hanako-kun",
-        "plot-oddity"
-      ]
-    },
-    {
       "id": "anime-b007-kakegurui-midari-roulette",
       "text": "In Kakegurui, Midari finds risk so thrilling that she is willing to play ____ on herself.",
       "correctCompletion": "Russian roulette",
@@ -134,21 +104,6 @@
         "batch-007",
         "kakegurui",
         "risk-taking"
-      ]
-    },
-    {
-      "id": "anime-b007-kakegurui-kirari-hierarchy",
-      "text": "In Kakegurui, Kirari created the academy's current ____, including the Pochi and Mike system.",
-      "correctCompletion": "hierarchy",
-      "sourceName": "Kakegurui — Official Character Profiles",
-      "sourceUrl": "https://kakegurui-anime.com/1st/character/",
-      "category": "kakegurui",
-      "difficulty": "hard",
-      "tags": [
-        "balanced-surprise",
-        "batch-007",
-        "kakegurui",
-        "social-system"
       ]
     },
     {
@@ -193,21 +148,6 @@
         "balanced-surprise",
         "batch-007",
         "mr-villains-day-off",
-        "character-quirk"
-      ]
-    },
-    {
-      "id": "anime-b007-little-lies-chiyo-cuteness",
-      "text": "In The Little Lies We All Tell, cute things can make Chiyo pull all-nighters in pursuit of ____.",
-      "correctCompletion": "cuteness",
-      "sourceName": "Prime Video — The Little Lies We All Tell, Episode 2 synopsis",
-      "sourceUrl": "https://www.primevideo.com/-/id/detail/0M3U0O11LPM5EYVT4K8FIQMFUL?tr=in",
-      "category": "the-little-lies-we-all-tell",
-      "difficulty": "medium",
-      "tags": [
-        "balanced-surprise",
-        "batch-007",
-        "the-little-lies-we-all-tell",
         "character-quirk"
       ]
     },

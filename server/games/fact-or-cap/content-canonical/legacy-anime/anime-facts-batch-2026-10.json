@@ -1,0 +1,59 @@
+{
+  "contentPackId": "anime-facts-batch-2026-10",
+  "questions": [
+    {
+      "id": "spy-family-anya-ability",
+      "text": "In SPY×FAMILY, adopted daughter Anya can read other people’s ____.",
+      "correctCompletion": "minds",
+      "sourceName": "SPY×FAMILY — TV Series",
+      "sourceUrl": "https://spy-family.net/tvseries/",
+      "category": "characters",
+      "difficulty": "easy",
+      "tags": [
+        "spy-x-family",
+        "Anya-Forger",
+        "ability"
+      ]
+    },
+    {
+      "id": "one-piece-nami",
+      "text": "The navigator of the Straw Hat crew is ____.",
+      "correctCompletion": "Nami",
+      "sourceName": "ONE PIECE — TV Anime",
+      "sourceUrl": "https://one-piece.com/anime/",
+      "category": "characters",
+      "difficulty": "easy",
+      "tags": [
+        "one-piece",
+        "Nami"
+      ]
+    },
+    {
+      "id": "attack-on-titan-wall-maria",
+      "text": "In Attack on Titan, the survivors shelter behind enormous walls, including Wall ____.",
+      "correctCompletion": "Maria",
+      "sourceName": "Attack on Titan — Kodansha series page",
+      "sourceUrl": "https://kodansha.us/series/attack-on-titan/",
+      "category": "story-world",
+      "difficulty": "medium",
+      "tags": [
+        "attack-on-titan",
+        "walls"
+      ]
+    },
+    {
+      "id": "cells-at-work-red-cell-oxygen",
+      "text": "In Cells at Work!, red blood cells carry ____ throughout the body and transport carbon dioxide to the lungs.",
+      "correctCompletion": "oxygen",
+      "sourceName": "Cells at Work! — Character 01",
+      "sourceUrl": "https://hataraku-saibou.com/character/01/",
+      "category": "anime-science",
+      "difficulty": "easy",
+      "tags": [
+        "cells-at-work",
+        "red-blood-cell",
+        "circulation"
+      ]
+    }
+  ]
+}
