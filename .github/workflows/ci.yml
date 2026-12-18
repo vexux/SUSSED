@@ -49,7 +49,7 @@ jobs:
       - name: Validate question content packs
         run: |
           npm --prefix server run validate:questions -- fact-or-cap games/fact-or-cap/content/general/general-facts-batch-2026-10.json
-          npm --prefix server run validate:questions -- fact-or-cap-anime games/fact-or-cap/content/anime/anime-facts-batch-2026-10.json
+          npm --prefix server run validate:questions -- fact-or-cap-anime games/fact-or-cap/content/anime/anime-bizarre-batch-009.json
 
       - name: Type-check client
         run: npm --prefix client run typecheck
