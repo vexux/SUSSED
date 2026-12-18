@@ -1,0 +1,1357 @@
+{
+  "contentPackId": "general-life-sciences-006",
+  "questions": [
+    {
+      "id": "general-s5k-116-002",
+      "text": "How can a naked mole-rat dig with its front teeth without getting a mouthful of soil?",
+      "correctCompletion": "Its lips close behind its teeth",
+      "sourceName": "Smithsonian National Zoo and Conservation Biology Institute",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/naked-mole-rat",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mole-rats",
+        "burrows",
+        "mammals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-116-003",
+      "text": "What protects a fennec fox's footpads when it walks on scorching desert sand?",
+      "correctCompletion": "Fur on its feet",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/fennec-fox",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fennec",
+        "fox",
+        "desert",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "general-s5k-119-003",
+      "text": "How can a camel control the two halves of its split upper lip when picking at short grass?",
+      "correctCompletion": "It can move them independently",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/camel",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "camels",
+        "lips",
+        "anatomy",
+        "herbivores"
+      ]
+    },
+    {
+      "id": "general-s5k-122-004",
+      "text": "Instead of excavating a new tunnel, a warthog may move into a burrow left behind by what African mammal?",
+      "correctCompletion": "An aardvark",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/warthog",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "warthogs",
+        "burrows",
+        "mammals",
+        "africa"
+      ]
+    },
+    {
+      "id": "general-s5k-123-005",
+      "text": "What small features on the pads of a polar bear's broad paws may give it extra traction on slippery ice?",
+      "correctCompletion": "Tiny bumps",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/polar-bear",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "polar",
+        "bear",
+        "arctic",
+        "anatomy",
+        "ice"
+      ]
+    },
+    {
+      "id": "general-s5k-125-004",
+      "text": "When a two-toed sloth's coat turns greenish in the wet season, what is growing in the grooves of its hairs?",
+      "correctCompletion": "Algae",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/two-toed-sloth",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sloths",
+        "fur",
+        "rainforest",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "general-s5k-125-005",
+      "text": "What keeps a three-fingered sloth's heavier organs from pressing as hard on its lungs when it hangs upside down?",
+      "correctCompletion": "Tissue anchors them to its ribs",
+      "sourceName": "Cliffe et al., Biology Letters",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24759371/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sloths",
+        "anatomy",
+        "lungs",
+        "adaptations"
+      ]
+    },
+    {
+      "id": "general-s5k-131-002",
+      "text": "Which body part clicks into place to cover the opening when a three-banded armadillo rolls itself into a closed ball?",
+      "correctCompletion": "Its armored head plate",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/armadillo",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "armadillo",
+        "animals",
+        "defense",
+        "shell"
+      ]
+    },
+    {
+      "id": "general-s5k-131-003",
+      "text": "What kind of marine-looking mammal has a species that lives entirely in Siberia's freshwater Lake Baikal?",
+      "correctCompletion": "A seal",
+      "sourceName": "NOAA Fisheries",
+      "sourceUrl": "https://www.fisheries.noaa.gov/resource/peer-reviewed-research/recent-counts-freshwater-seals-alaskas-lake-iliamna",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lake",
+        "baikal",
+        "freshwater",
+        "seals",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-136-003",
+      "text": "When unrelated vampire bats started forming food-sharing relationships in one study, what did they increasingly do to each other first?",
+      "correctCompletion": "Groom each other",
+      "sourceName": "Carter et al., Current Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32197089/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "vampire",
+        "bats",
+        "social",
+        "behavior",
+        "mammals"
+      ]
+    },
+    {
+      "id": "general-s5k-175-001",
+      "text": "In a blindfolded swimming test, what did harbor seals use to feel and follow an underwater wake?",
+      "correctCompletion": "Their whiskers",
+      "sourceName": "Dehnhardt et al., Science, Hydrodynamic trail-following in harbor seals",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11441183/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "seals",
+        "experiments",
+        "sensory-biology"
+      ]
+    },
+    {
+      "id": "general-s5k-199-001",
+      "text": "Fine channels in an African bush elephant’s skin help it hold onto water. Compared with a flat surface, how much more water can the pattern retain?",
+      "correctCompletion": "About five to ten times as much",
+      "sourceName": "Martins et al., Nature Communications, Locally-curved geometry generates bending cracks in the African elephant skin",
+      "sourceUrl": "https://www.nature.com/articles/s41467-018-06257-3",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "elephants",
+        "skin",
+        "adaptations"
+      ]
+    },
+    {
+      "id": "general-s5k-207-001",
+      "text": "A reflective layer behind an Arctic reindeer’s retina looks golden in summer. What color does it reflect in winter?",
+      "correctCompletion": "Blue",
+      "sourceName": "Stokkan et al., Proceedings B, Shifting mirrors",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "reindeer",
+        "vision",
+        "arctic"
+      ]
+    },
+    {
+      "id": "general-s5k-218-001",
+      "text": "What kind of invisible radiation lets vampire bats sense warmer patches on an animal’s skin?",
+      "correctCompletion": "Infrared",
+      "sourceName": "Gracheva et al., Nature, Ganglion-specific splicing of TRPV1 underlies infrared sensation in vampire bats",
+      "sourceUrl": "https://www.nature.com/articles/nature10245",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bats",
+        "senses",
+        "heat"
+      ]
+    },
+    {
+      "id": "general-s5k-226-001",
+      "text": "Without a thick layer of blubber, what does a sea otter trap in its dense fur to help it stay warm?",
+      "correctCompletion": "Air",
+      "sourceName": "Monterey Bay Aquarium, Sea otter",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sea-otters",
+        "insulation",
+        "fur"
+      ]
+    },
+    {
+      "id": "general-s5k-231-004",
+      "text": "Which part of a Canada lynx acts like a natural snowshoe when it stalks prey over soft snow?",
+      "correctCompletion": "Its wide, furry paws",
+      "sourceName": "National Park Service, Canada Lynx",
+      "sourceUrl": "https://home.nps.gov/yell/learn/nature/canada-lynx.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lynx",
+        "winter",
+        "adaptations"
+      ]
+    },
+    {
+      "id": "general-s5k-233-003",
+      "text": "Through which part of a dolphin’s head can special fat channel returning echoes toward its ear bones?",
+      "correctCompletion": "The lower jaw",
+      "sourceName": "Te Papa, Whale Lab: Whale sounds",
+      "sourceUrl": "https://www.tepapa.govt.nz/about/touring-exhibitions/whales-tohora/whale-lab/whale-sounds",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "dolphins",
+        "echolocation",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-245-001",
+      "text": "How did the California sea lion Ronan show she could keep time with a metronome?",
+      "correctCompletion": "By bobbing her head",
+      "sourceName": "Scientific Reports, Sensorimotor synchronization to rhythm in an experienced sea lion rivals that of humans",
+      "sourceUrl": "https://www.nature.com/articles/s41598-025-95279-1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sea-lions",
+        "rhythm",
+        "animal-learning"
+      ]
+    },
+    {
+      "id": "general-s5k-245-002",
+      "text": "How can a dolphin rest while still keeping one eye open and surfacing to breathe?",
+      "correctCompletion": "Only half its brain sleeps",
+      "sourceName": "NOAA Fisheries, 11 Cool Facts About Whales, Dolphins, and Porpoises",
+      "sourceUrl": "https://www.fisheries.noaa.gov/feature-story/11-cool-facts-about-whales-dolphins-and-porpoises",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dolphins",
+        "sleep",
+        "breathing"
+      ]
+    },
+    {
+      "id": "general-s5k-268-002",
+      "text": "How can a walrus get the meat out of a clam without crushing the shell?",
+      "correctCompletion": "It sucks the flesh out",
+      "sourceName": "Natural History Museum, New species of extinct walrus discovered from UK fossils",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/news/2024/august/new-species-extinct-walrus-discovered-uk-fossils.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "walrus",
+        "molluscs",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-275-002",
+      "text": "Some Shark Bay dolphins cover their snouts with what soft marine animal before probing the seafloor for food?",
+      "correctCompletion": "A sea sponge",
+      "sourceName": "NOAA Ocean Today, Dolphins Use Tools",
+      "sourceUrl": "https://oceantoday.noaa.gov/newsoftheday_dolphinsusetools/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dolphins",
+        "tool-use",
+        "australia"
+      ]
+    },
+    {
+      "id": "general-s5k-289-001",
+      "text": "When a goat lowers its head to graze, how do its pupils stay level with the ground?",
+      "correctCompletion": "Its eyes rotate",
+      "sourceName": "University of California, Berkeley",
+      "sourceUrl": "https://vcresearch.berkeley.edu/news/pupil-shape-linked-animals-place-ecological-web",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "goat",
+        "eyesight",
+        "evolution",
+        "grazing"
+      ]
+    },
+    {
+      "id": "general-s5k-295-002",
+      "text": "What soft sound did researchers record zoo giraffes making at night?",
+      "correctCompletion": "A low hum",
+      "sourceName": "Baotic et al., BMC Research Notes",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26353836/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "giraffes",
+        "animal",
+        "sounds",
+        "night",
+        "zoology"
+      ]
+    },
+    {
+      "id": "general-s5k-297-003",
+      "text": "A colugo’s gliding membrane reaches its fingertips and toes. Which other body part does it extend all the way along?",
+      "correctCompletion": "Its tail",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/fantastic-flyers-animals-that-fly-in-surprising-ways.html",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "colugo",
+        "gliding",
+        "mammals",
+        "southeastasia"
+      ]
+    },
+    {
+      "id": "general-s5k-312-003",
+      "text": "Ringed seals don’t always give birth out in the open. What shelters their newborn pups on the sea ice?",
+      "correctCompletion": "Lairs dug in snowdrifts",
+      "sourceName": "NOAA Fisheries research repository",
+      "sourceUrl": "https://repository.library.noaa.gov/view/noaa/72538/noaa_72538_DS1.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "ringed",
+        "seal",
+        "birth",
+        "snow",
+        "sea",
+        "ice"
+      ]
+    },
+    {
+      "id": "general-s5k-371-003",
+      "text": "An elephant’s distant rumble can reach another elephant through air. Through what solid medium can the same rumble also travel?",
+      "correctCompletion": "The ground",
+      "sourceName": "O’Connell-Rodwell et al., Journal of the Acoustical Society of America",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11144599/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "elephants",
+        "rumbles",
+        "seismic",
+        "communication"
+      ]
+    },
+    {
+      "id": "general-s5k-382-001",
+      "text": "When a kangaroo walks slowly instead of hopping, what helps push it forwards like a fifth leg?",
+      "correctCompletion": "Its tail",
+      "sourceName": "O’Connor et al., Biology Letters",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24990111/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "kangaroo",
+        "tail",
+        "locomotion",
+        "biomechanics"
+      ]
+    },
+    {
+      "id": "general-s5k-394-001",
+      "text": "Horse sweat can form foamy lather where tack rubs. What substance helps the sweat spread over the animal’s hairs?",
+      "correctCompletion": "A protein called latherin",
+      "sourceName": "McDonald et al., PLOS ONE",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0005726",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "horse",
+        "sweat",
+        "latherin",
+        "proteins"
+      ]
+    },
+    {
+      "id": "general-s5k-401-001",
+      "text": "What can a sea otter wrap around itself to keep from drifting off while it naps?",
+      "correctCompletion": "A frond of kelp",
+      "sourceName": "Monterey Bay Aquarium",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-kelp",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "otters",
+        "sleep",
+        "kelp"
+      ]
+    },
+    {
+      "id": "general-s5k-404-001",
+      "text": "What does a Cape ground squirrel lift over itself like a parasol in the hot Kalahari sun?",
+      "correctCompletion": "Its bushy tail",
+      "sourceName": "Physiological Zoology research article",
+      "sourceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/physzool.57.1.30155968",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "squirrels",
+        "heat",
+        "kalahari"
+      ]
+    },
+    {
+      "id": "general-s5k-406-002",
+      "text": "The saiga antelope’s big nose is thought to warm icy air. What does it help filter out when the herd runs over dry ground?",
+      "correctCompletion": "Dust",
+      "sourceName": "University of California San Diego, Comparative Placentation",
+      "sourceUrl": "https://perinataldiscovery.ucsd.edu/comparative-placentation/species-index/mammalia/order-artiodactyla/saiga/index.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "saiga",
+        "antelopes",
+        "noses"
+      ]
+    },
+    {
+      "id": "general-s5k-407-002",
+      "text": "On a documented spring migration, Alaska’s Western Arctic caribou crossed roughly 35 miles of what in Kotzebue Sound?",
+      "correctCompletion": "Sea ice",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/caribou-did-you-know.htm",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "caribou",
+        "migration",
+        "alaska"
+      ]
+    },
+    {
+      "id": "general-s5k-409-002",
+      "text": "Early European observers suspected a platypus specimen was a fake. What bird did they think its stitched-on bill had come from?",
+      "correctCompletion": "A duck",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/museum-highlights-charles-darwin.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "platypus",
+        "specimens",
+        "museum-history"
+      ]
+    },
+    {
+      "id": "general-s5k-414-003",
+      "text": "What familiar piece of swimming gear can an elephant’s trunk function like when the animal swims with its head submerged?",
+      "correctCompletion": "A snorkel",
+      "sourceName": "Journal of Biogeography, archived by National Park Service",
+      "sourceUrl": "https://irma.nps.gov/DataStore/Reference/Profile/97883",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "elephants",
+        "trunks",
+        "swimming"
+      ]
+    },
+    {
+      "id": "general-s5k-423-003",
+      "text": "In a study of African elephants, what happened when a recording was played back to the elephant a call was originally directed at?",
+      "correctCompletion": "It reacted more strongly",
+      "sourceName": "Colorado State University",
+      "sourceUrl": "https://newsmediarelations.colostate.edu/2024/06/10/elephants-have-names-for-each-other-like-people-do-new-study-shows/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "elephants",
+        "communication",
+        "vocalizations"
+      ]
+    },
+    {
+      "id": "general-s5k-431-003",
+      "text": "What insects use sloth fur as a home but lay their eggs in the sloth’s dung when it descends to the ground?",
+      "correctCompletion": "Moths",
+      "sourceName": "University of Wisconsin–Madison, College of Agricultural and Life Sciences",
+      "sourceUrl": "https://grow.cals.wisc.edu/wp-content/uploads/sites/360/2017/02/GrowSPR17-new-sm.pdf#page=9",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "sloths",
+        "moths",
+        "life-cycle"
+      ]
+    },
+    {
+      "id": "general-s5k-448-001",
+      "text": "What unusually large bone in a red howler monkey’s throat helps amplify its roar?",
+      "correctCompletion": "The hyoid bone",
+      "sourceName": "Wisconsin National Primate Research Center",
+      "sourceUrl": "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-red-howler-monkey/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "howler-monkeys",
+        "sound",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-457-002",
+      "text": "How can the dirt mound around a prairie dog burrow entrance help protect the tunnels in a rainstorm?",
+      "correctCompletion": "It helps keep runoff out",
+      "sourceName": "USDA Animal and Plant Health Inspection Service",
+      "sourceUrl": "https://www.aphis.usda.gov/sites/default/files/prairie-dogs.pdf#page=11",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "prairie",
+        "dogs",
+        "burrows",
+        "rainfall"
+      ]
+    },
+    {
+      "id": "general-s5k-476-002",
+      "text": "A white-tailed deer sees blue well. What bright color worn by hunters is much harder for the deer to see?",
+      "correctCompletion": "Orange",
+      "sourceName": "Penn State Deer–Forest Study",
+      "sourceUrl": "https://www.deer.psu.edu/the-eyes-have-it/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "white-tailed-deer",
+        "vision",
+        "color"
+      ]
+    },
+    {
+      "id": "general-s5k-485-002",
+      "text": "What body part does a Weddell seal use to scrape away ice when a breathing hole starts freezing shut?",
+      "correctCompletion": "Its teeth",
+      "sourceName": "British Antarctic Survey",
+      "sourceUrl": "https://www.bas.ac.uk/blogpost/ship-blog-science-week-questions-answered-from-the-southern-ocean/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "weddell-seals",
+        "ice",
+        "breathing"
+      ]
+    },
+    {
+      "id": "general-s5k-488-002",
+      "text": "What sense lets a red fox locate a rodent it can’t see under snow before it dives nose-first?",
+      "correctCompletion": "Hearing",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/articles/species-spotlight-red-fox.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "red-fox",
+        "snow",
+        "senses"
+      ]
+    },
+    {
+      "id": "general-s5k-507-003",
+      "text": "Why can a snowshoe hare’s white winter coat make it easier for predators to spot during a shortened winter?",
+      "correctCompletion": "Snow can vanish before it molts",
+      "sourceName": "Montana State University, research repository",
+      "sourceUrl": "https://arc.lib.montana.edu/ojs/index.php/IJS/article/view/958",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "snowshoe-hare",
+        "camouflage",
+        "seasons"
+      ]
+    },
+    {
+      "id": "general-s5k-520-001",
+      "text": "When a short-tailed weasel trades its brown summer coat for white winter fur, what small patch stays black?",
+      "correctCompletion": "The tip of its tail",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/netn-species-spotlight-short-tailed-weasel.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "weasels",
+        "ermine",
+        "winter-plumage"
+      ]
+    },
+    {
+      "id": "general-s5k-541-002",
+      "text": "The tiny sengi has a long snout. Which huge land mammal is it more closely related to than to true shrews?",
+      "correctCompletion": "An elephant",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/short-eared-elephant-shrew",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "elephant-shrews",
+        "sengis",
+        "taxonomy"
+      ]
+    },
+    {
+      "id": "general-s5k-542-002",
+      "text": "What did wild orangutans use large leaves as when it rained, according to University of Zurich researchers?",
+      "correctCompletion": "Umbrellas",
+      "sourceName": "University of Zurich Orangutan Network",
+      "sourceUrl": "https://www.iea.uzh.ch/en/research/orangutannetwork/culturelist.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "primates",
+        "tools",
+        "rain"
+      ]
+    },
+    {
+      "id": "general-s5k-547-002",
+      "text": "Which animal gets its name from a Malay word for 'one who rolls up'?",
+      "correctCompletion": "Pangolin",
+      "sourceName": "Natural History Museums of Los Angeles County: Wheel Through the Museum",
+      "sourceUrl": "https://nhm.org/stories/wheel-through-museum",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "language",
+        "etymology"
+      ]
+    },
+    {
+      "id": "general-s5k-552-004",
+      "text": "When Oxford researchers played human-generated vibrations through the ground near wild elephants in Kenya, which response did they often observe?",
+      "correctCompletion": "Moving away",
+      "sourceName": "University of Oxford: Study of elephant seismic cues",
+      "sourceUrl": "https://www.ox.ac.uk/news/2021-06-29-new-study-finds-elephants-show-risk-avoidance-behaviour-response-human-generated",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "elephants",
+        "senses",
+        "kenya"
+      ]
+    },
+    {
+      "id": "general-s5k-559-002",
+      "text": "In a Botswana field study, a pack of African wild dogs was more likely to move off after a rally if enough dogs made which sound?",
+      "correctCompletion": "A sneeze",
+      "sourceName": "Walker et al., Proceedings of the Royal Society B",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5597819/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "wild",
+        "dogs",
+        "behavior",
+        "botswana"
+      ]
+    },
+    {
+      "id": "general-s5k-559-003",
+      "text": "A sand cat has extra fur on which part of its body to help it cross scorching sand?",
+      "correctCompletion": "The soles of its feet",
+      "sourceName": "Smithsonian National Zoo: Sand cat",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/sand-cat",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cats",
+        "desert",
+        "adaptations"
+      ]
+    },
+    {
+      "id": "general-s5k-559-004",
+      "text": "In a study of hand-raised wolf pups, some eight-week-olds spontaneously played which familiar dog game with a stranger?",
+      "correctCompletion": "Fetch",
+      "sourceName": "Hansen Wheat and Temrin, iScience",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31956066/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "wolves",
+        "domestication",
+        "animal",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-560-002",
+      "text": "Before storing some white-oak acorns, gray squirrels sometimes remove the tiny part that would become the seedling. What does removing it prevent?",
+      "correctCompletion": "The acorn sprouting",
+      "sourceName": "Steele et al., Animal Behaviour: Innate basis of food-hoarding decisions in grey squirrels",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0003347205003374",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "squirrel",
+        "oaks",
+        "food",
+        "storage"
+      ]
+    },
+    {
+      "id": "general-s5k-567-002",
+      "text": "How does a star-nosed mole carry a scent back into its nose while underwater?",
+      "correctCompletion": "Inhaling its own air bubble",
+      "sourceName": "Catania: Underwater sniffing by semi-aquatic mammals",
+      "sourceUrl": "https://www.nature.com/articles/4441024a",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "moles",
+        "smell",
+        "underwater"
+      ]
+    },
+    {
+      "id": "general-s5k-567-003",
+      "text": "A blind mole rat can send vibrations through its tunnel walls to another mole rat. What part of its body does it drum against the tunnel?",
+      "correctCompletion": "Its head",
+      "sourceName": "Directional seismic signals encode socially relevant information in a solitary rodent",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43085360/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "rodents",
+        "communication",
+        "underground"
+      ]
+    },
+    {
+      "id": "general-s5k-589-002",
+      "text": "In an experiment where people walked past Gunnison's prairie dogs, the animals' alarm calls varied with a detail of the people’s clothing. What detail?",
+      "correctCompletion": "The color of their shirt",
+      "sourceName": "Slobodchikoff et al., Animal Cognition",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19116730/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "prairie",
+        "dogs",
+        "calls",
+        "experiments"
+      ]
+    },
+    {
+      "id": "general-s5k-598-001",
+      "text": "The North American armadillos long called nine-banded armadillos are unusual among mammals. A typical litter gives the mother how many identical babies from one fertilized egg?",
+      "correctCompletion": "Four",
+      "sourceName": "Texas Parks and Wildlife: Nine-banded Armadillo",
+      "sourceUrl": "https://tpwd.texas.gov/huntwild/wild/species/dillo/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "armadillo",
+        "embryos",
+        "mammal",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "general-s5k-600-002",
+      "text": "Cambridge researchers trained sheep to recognize human faces in photos. Whose face could they pick out even though its photo was never used in training?",
+      "correctCompletion": "Their usual handler",
+      "sourceName": "University of Cambridge: Sheep recognise human faces from photographs",
+      "sourceUrl": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sheep",
+        "facial",
+        "recognition",
+        "experiments"
+      ]
+    },
+    {
+      "id": "general-s5k-600-003",
+      "text": "In a field study, meerkats heard two speakers from opposite sides. Which trick made them more vigilant?",
+      "correctCompletion": "The same animal on both sides",
+      "sourceName": "Townsend et al.: A simple test of vocal individual recognition in wild meerkats",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3297395/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "meerkat",
+        "voices",
+        "animal",
+        "recognition"
+      ]
+    },
+    {
+      "id": "general-s5k-618-002",
+      "text": "In a study of dogs asked to fetch named toys, what head movement was more frequent among dogs that knew many toy names?",
+      "correctCompletion": "Tilting their heads",
+      "sourceName": "Sommese et al., Animal Cognition: Head-tilting in dogs",
+      "sourceUrl": "https://link.springer.com/content/pdf/10.1007/s10071-021-01571-8.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dogs",
+        "learning",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-618-003",
+      "text": "In a memory study, horses saw photos of happy or angry faces. What expression did the people wear when they met the horses hours later?",
+      "correctCompletion": "With a neutral expression",
+      "sourceName": "Proops et al., Current Biology: Animals Remember Previous Facial Expressions",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29706519/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "horses",
+        "expressions",
+        "experiments"
+      ]
+    },
+    {
+      "id": "general-s5k-622-003",
+      "text": "When a Pallas's long-tongued bat dips into a flower, what makes the tiny bristles on its tongue stand up and catch nectar?",
+      "correctCompletion": "Flowing blood",
+      "sourceName": "Harper, Swartz and Brainerd, PNAS: Specialized bat tongue is a hemodynamic nectar mop",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23650382/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bats",
+        "nectar",
+        "feeding",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-623-002",
+      "text": "During a Hawaiian monk seal's annual 'catastrophic molt,' what does it lose along with its fur?",
+      "correctCompletion": "A surface layer of skin",
+      "sourceName": "NOAA Fisheries: Hawaiian Monk Seal",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/hawaiian-monk-seal",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "seals",
+        "hawaii",
+        "molt",
+        "biology"
+      ]
+    },
+    {
+      "id": "general-s5k-629-001",
+      "text": "What food did Japanese macaques on Koshima famously start washing before eating?",
+      "correctCompletion": "Sweet potatoes",
+      "sourceName": "Kyoto University Wildlife Research Center: Koshima Field Station",
+      "sourceUrl": "https://www.wrc.kyoto-u.ac.jp/koshima_st/index_e.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "macaques",
+        "japan",
+        "food",
+        "washing"
+      ]
+    },
+    {
+      "id": "general-s5k-631-002",
+      "text": "Scientists studying male proboscis monkeys found links between the cavities behind their oversized noses and which feature of their calls?",
+      "correctCompletion": "The resonance",
+      "sourceName": "Scientific Reports: Male proboscis monkey cranionasal size and shape are associated with visual and acoustic signaling",
+      "sourceUrl": "https://www.nature.com/articles/s41598-024-60665-8",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "proboscis",
+        "monkey",
+        "sound",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-631-003",
+      "text": "In a Bristol study, what happened to dwarf mongooses' grooming of teammates after they heard signs of a rival group nearby?",
+      "correctCompletion": "More grooming",
+      "sourceName": "University of Bristol: Threats and cooperation in dwarf mongoose groups",
+      "sourceUrl": "https://www.bristol.ac.uk/news/2019/june/mongoose-war.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mongoose",
+        "social",
+        "behavior",
+        "experiments"
+      ]
+    },
+    {
+      "id": "general-s5k-639-001",
+      "text": "Some chimpanzees in the Republic of Congo alter plant stems before dipping them into termite nests. What shape do they make at the working end?",
+      "correctCompletion": "A brush tip",
+      "sourceName": "Sanz, Call and Morgan, Biology Letters: Design complexity in termite-fishing tools",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2679919/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "chimpanzee",
+        "tool",
+        "use",
+        "congo"
+      ]
+    },
+    {
+      "id": "general-s5k-646-002",
+      "text": "When a Tasmanian devil gets especially excited, which parts of its head can visibly flush red?",
+      "correctCompletion": "Its ears",
+      "sourceName": "Tasmania Department of Natural Resources and Environment: Tasmanian Devils FAQs",
+      "sourceUrl": "https://nre.tas.gov.au/conservation/threatened-species-and-communities/lists-of-threatened-species/lists-of-threatened-species-vertebrates/save-the-tasmanian-devil-program/tasmanian-devils-faqs",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "marsupial",
+        "anatomy",
+        "tasmania"
+      ]
+    },
+    {
+      "id": "general-s5k-647-002",
+      "text": "When panda mother Mei Xiang had twins and couldn't nurse both together reliably, how did Smithsonian keepers give both a chance to spend time with her?",
+      "correctCompletion": "They swapped the cubs",
+      "sourceName": "Smithsonian National Zoo: Giant Panda Cub FAQs",
+      "sourceUrl": "https://www.nationalzoo.si.edu/animals/giant-panda-cub-faqs",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pandas",
+        "smithsonian",
+        "twins",
+        "care"
+      ]
+    },
+    {
+      "id": "general-s5k-648-002",
+      "text": "Honduran white bats build shelters shaped like little tents. What do they make each tent out of?",
+      "correctCompletion": "A single large leaf",
+      "sourceName": "Journal of Mammalogy research archive: Selection of roost sites by Honduran white bats",
+      "sourceUrl": "https://kuscholarworks.ku.edu/server/api/core/bitstreams/330ddad7-9cc4-486c-87a2-72fc5b1608bf/content#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bats",
+        "heliconia",
+        "rainforest"
+      ]
+    },
+    {
+      "id": "general-s5k-674-001",
+      "text": "In a lab test, an African elephant got a tortilla chip to lift off a plate before its trunk touched it. How did it do that?",
+      "correctCompletion": "Suction",
+      "sourceName": "Schulz and colleagues in Journal of the Royal Society Interface",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8169210/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "elephant",
+        "trunk",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-697-003",
+      "text": "How did adding beaver scent to unoccupied sites in New York affect the chances of beavers moving in?",
+      "correctCompletion": "They became less likely to move in",
+      "sourceName": "Welsh and Müller-Schwarze in Journal of Chemical Ecology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24271891/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "beavers",
+        "territorial",
+        "scent"
+      ]
+    },
+    {
+      "id": "general-s5k-700-002",
+      "text": "Researchers found that a young spotted hyena's social circle can resemble another clan member's for years. Whose circle is it?",
+      "correctCompletion": "Its mother's",
+      "sourceName": "Ilany, Holekamp and Akçay in Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34437155/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hyena",
+        "social-inheritance",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-701-003",
+      "text": "On which side of a male narwhal’s mouth does the tooth that becomes its main tusk usually grow?",
+      "correctCompletion": "The left",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/explore/videos/shelf-life/giant-squid-specimen",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "narwhal",
+        "tusk",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-710-002",
+      "text": "In sperm whale communication, what's arranged into the little rhythms that researchers call codas?",
+      "correctCompletion": "Clicks",
+      "sourceName": "Jacobs and colleagues in The Journal of Experimental Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38264868/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sperm",
+        "whale",
+        "codas",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-723-002",
+      "text": "On an echidna, which pair of feet has toes that point backward and help shift soil while it digs?",
+      "correctCompletion": "The hind feet",
+      "sourceName": "ABC Education, Our Animals: Echidna",
+      "sourceUrl": "https://www.abc.net.au/education/our-animals-echidna/102543070",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "echidna",
+        "digging",
+        "toes"
+      ]
+    },
+    {
+      "id": "general-s5k-743-002",
+      "text": "The Egyptian fruit bat echolocates with clicks, but unlike many other bats it doesn't make the clicks in its voice box. What makes them?",
+      "correctCompletion": "Its tongue",
+      "sourceName": "Koay, Heffner and Heffner in Journal of Comparative Psychology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/9861710/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "egyptian",
+        "fruit",
+        "bat",
+        "echolocation"
+      ]
+    },
+    {
+      "id": "general-s5k-744-003",
+      "text": "A stranded killer whale’s dorsal fin began to bend after three days. What happened once the released whale was swimming strongly again?",
+      "correctCompletion": "It straightened",
+      "sourceName": "NOAA Southern Resident Killer Whale recovery plan",
+      "sourceUrl": "https://repository.library.noaa.gov/view/noaa/15975/noaa_15975_DS1.pdf#page=59",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "orca",
+        "dorsal",
+        "fin",
+        "observation"
+      ]
+    },
+    {
+      "id": "general-s5k-792-003",
+      "text": "Researchers in Côte d’Ivoire found starch still lodged in 4,300-year-old stones attributed to chimpanzees. What food did it suggest the apes were cracking open?",
+      "correctCompletion": "Nuts",
+      "sourceName": "Proceedings of the National Academy of Sciences, Mercader et al.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1805589/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "chimpanzees",
+        "archaeology",
+        "nut-cracking",
+        "ivory-coast"
+      ]
+    },
+    {
+      "id": "general-s5k-811-002",
+      "text": "In the densest patches of a sea otter’s coat, about how many hairs can fit in a single square inch?",
+      "correctCompletion": "About a million",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/ten-animals-we-have-saved-from-extinction.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sea-otter",
+        "fur",
+        "density",
+        "insulation"
+      ]
+    },
+    {
+      "id": "general-s5k-838-002",
+      "text": "Researchers studying Florida manatees suggested that moving the diaphragm could change how the animals float. What part of the manatee’s breathing system would change volume?",
+      "correctCompletion": "The spaces around the lungs",
+      "sourceName": "The Anatomical Record, Rommel and Reynolds",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/10760742/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "manatee",
+        "diaphragm",
+        "buoyancy",
+        "lungs"
+      ]
+    },
+    {
+      "id": "general-s5k-843-001",
+      "text": "When a common vampire bat bounds along the ground, which limbs provide most of the push?",
+      "correctCompletion": "Its forelimbs",
+      "sourceName": "Nature, Riskin and Hermanson",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15772640/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "vampire-bat",
+        "running",
+        "biomechanics",
+        "wings"
+      ]
+    },
+    {
+      "id": "giraffe-neck-vertebrae",
+      "text": "A giraffe typically has the same number of neck vertebrae as a human: ____.",
+      "correctCompletion": "seven",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "giraffe-tallest-mammal",
+      "text": "The world's tallest mammals are ____.",
+      "correctCompletion": "giraffes",
+      "sourceName": "National Geographic — Giraffe Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/giraffe",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "giraffe",
+        "size"
+      ]
+    },
+    {
+      "id": "giraffe-tongue-length",
+      "text": "A giraffe's tongue can be about ____ inches long.",
+      "correctCompletion": "21",
+      "sourceName": "National Geographic — Giraffe Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/giraffe",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "giraffe",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "honeybadger-snake-venom",
+      "text": "Honey badgers have shown notable resistance to some snake ____, though they are not completely immune.",
+      "correctCompletion": "venoms",
+      "sourceName": "National Geographic — Honey Badger",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/honey-badger",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "honey-badgers",
+        "defense"
+      ]
+    },
+    {
+      "id": "kangaroo-pouch-marsupial",
+      "text": "Many marsupials carry developing young in a skin fold or ____.",
+      "correctCompletion": "pouch",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "marsupials",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "kangaroo-rat-water-metabolism",
+      "text": "Kangaroo rats can obtain much of the water they need from the metabolism of dry ____.",
+      "correctCompletion": "seeds",
+      "sourceName": "Smithsonian National Zoo — Kangaroo Rat",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/kangaroo-rat",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "desert-animals",
+        "physiology"
+      ]
+    },
+    {
+      "id": "kangaroo-three-vaginas",
+      "text": "Female kangaroos have three vaginal canals: two for sperm transport and a central canal used for ____.",
+      "correctCompletion": "birth",
+      "sourceName": "Australian Museum — Kangaroo",
+      "sourceUrl": "https://australian.museum/learn/animals/mammals/red-kangaroo/",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "marsupials",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "koala-eucalyptus-diet",
+      "text": "Koalas rely on ____ trees for both food and habitat.",
+      "correctCompletion": "eucalyptus",
+      "sourceName": "National Geographic — Koala Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/koala",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "koala",
+        "diet"
+      ]
+    },
+    {
+      "id": "koala-fingerprints",
+      "text": "Koala fingerprints are so similar to human fingerprints that...",
+      "correctCompletion": "they can be difficult to tell apart",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://australian.museum/learn/animals/mammals/koala/",
+      "category": "wildlife",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "biology"
+      ]
+    },
+    {
+      "id": "koala-marsupial",
+      "text": "Although sometimes nicknamed a bear, the koala is a ____.",
+      "correctCompletion": "marsupial",
+      "sourceName": "National Geographic — Koala Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/koala",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "koala",
+        "Australia"
+      ]
+    },
+    {
+      "id": "male-platypus-spur",
+      "text": "A male platypus can deliver venom with a sharp spur on a hind ____.",
+      "correctCompletion": "foot",
+      "sourceName": "National Geographic — Platypus Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/platypus",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "platypus",
+        "venom"
+      ]
+    },
+    {
+      "id": "mammals-milk-glands",
+      "text": "Mammals are distinguished in part by the presence of mammary glands that produce ____.",
+      "correctCompletion": "milk",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "traits"
+      ]
+    },
+    {
+      "id": "meerkat-sentinel",
+      "text": "In meerkat groups, some individuals stand guard as ____ while others forage.",
+      "correctCompletion": "sentinels",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "social-behavior"
+      ]
+    },
+    {
+      "id": "mole-star-nose-touch",
+      "text": "The star-nosed mole uses its distinctive facial tentacles to detect prey through extremely sensitive ____.",
+      "correctCompletion": "touch",
+      "sourceName": "Smithsonian National Zoo — Star-Nosed Mole",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/star-nosed-mole",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "moles",
+        "senses"
+      ]
+    }
+  ]
+}

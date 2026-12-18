@@ -1,0 +1,1142 @@
+{
+  "contentPackId": "anime-l-o-002",
+  "questions": [
+    {
+      "id": "anime-s5k-069-003",
+      "text": "In the Czech recording hall for the anime Memories, what did the conductor watch while directing the opera singer?",
+      "correctCompletion": "The film itself",
+      "sourceName": "STUDIO4℃: Memories production notes",
+      "sourceUrl": "https://studio4c.co.jp/works/en/pages/01.html",
+      "category": "memories",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "opera",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-241-002",
+      "text": "When Magnetic Rose added computer graphics late in production, Kōji Morimoto had to take extra illustration work. What did that work help pay for?",
+      "correctCompletion": "Mac computers",
+      "sourceName": "Full Frontal account of the Otomo and Kitakubo Niigata festival panel",
+      "sourceUrl": "https://fullfrontal.moe/katushiro-otomo-hiroyuki-kitabuko-talk/",
+      "category": "memories",
+      "difficulty": "medium",
+      "tags": [
+        "computer-animation",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-b008-metallic-rouge-jazz-era",
+      "text": "Metallic Rouge's future-set soundtrack draws on jazz inspired by which decade?",
+      "correctCompletion": "the 1940s",
+      "sourceName": "Anime Trending - Metallic Rouge Staff Interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/04/16/metallic-rouge-creators-discuss-jazz-and-other-creative-inspirations-at-anime-nyc-2023-interview",
+      "category": "metallic-rouge",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-008",
+        "metallic-rouge",
+        "music-worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-s5k-249-002",
+      "text": "In the 2001 film Metropolis, the director wanted machines to look as if they belonged to a different world from humans. Which animation technique did he associate with machines?",
+      "correctCompletion": "3D computer animation",
+      "sourceName": "Rintarô at Les Utopiales, transcribed by Full Frontal",
+      "sourceUrl": "https://fullfrontal.moe/rintaro-utopiales/",
+      "category": "metropolis-2001",
+      "difficulty": "medium",
+      "tags": [
+        "computer-animation",
+        "visual-style"
+      ]
+    },
+    {
+      "id": "anime-s5k-009-010",
+      "text": "In Millennium Actress, an elevator opens onto music blasting from a boombox. What flaw did the sound director want to leave in on purpose to make the moment eerie?",
+      "correctCompletion": "Audio distortion",
+      "sourceName": "Japan Foundation JFF Theater: Masafumi Mima on creating sound for anime",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/masafumimima/",
+      "category": "millennium-actress",
+      "difficulty": "hard",
+      "tags": [
+        "sound-design",
+        "deliberate-flaw"
+      ]
+    },
+    {
+      "id": "anime-s5k-014-003",
+      "text": "When the little boy gets lost at the train station in Mirai, ordinary adults suddenly look robotic. What art technique did the director use for those people?",
+      "correctCompletion": "Cut-out animation",
+      "sourceName": "Cartoon Brew: Mamoru Hosoda on the making of Mirai",
+      "sourceUrl": "https://www.cartoonbrew.com/feature-film/interview-mamoru-hosoda-on-the-profoundly-personal-making-of-mirai-167192.html",
+      "category": "mirai",
+      "difficulty": "medium",
+      "tags": [
+        "child-perspective",
+        "autobiographical"
+      ]
+    },
+    {
+      "id": "anime-s5k-026-006",
+      "text": "In Mirai, Kun lashes out at his baby sister with a toy train. Who actually did that in real life?",
+      "correctCompletion": "The director’s son",
+      "sourceName": "BFI Sight and Sound: Director Mamoru Hosoda on Mirai",
+      "sourceUrl": "https://www.bfi.org.uk/sight-and-sound/interviews/bringing-baby-hosoda-mamoru-mirai",
+      "category": "mirai",
+      "difficulty": "medium",
+      "tags": [
+        "real-family",
+        "sibling-jealousy"
+      ]
+    },
+    {
+      "id": "anime-s5k-047-002",
+      "text": "The director of Mirai asked real-world specialists to design things for the animated family. Besides the house and vehicles, he also hired specialists to design the kids’ ____.",
+      "correctCompletion": "picture books",
+      "sourceName": "Anime News Network: Interview with Mirai Director Mamoru Hosoda",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-11-28/mirai-director-mamoru-hosoda/.139998",
+      "category": "mirai",
+      "difficulty": "medium",
+      "tags": [
+        "props",
+        "childhood",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-047-007",
+      "text": "The two animation supervisors responsible for the look of the family in Mirai had different last names in the credits. What did the director say they were to each other in real life?",
+      "correctCompletion": "Married",
+      "sourceName": "Anime News Network: Interview with Mirai Director Mamoru Hosoda",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-11-28/mirai-director-mamoru-hosoda/.139998",
+      "category": "mirai",
+      "difficulty": "medium",
+      "tags": [
+        "crew",
+        "family",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-109-002",
+      "text": "The director of Mirai brought his children to the animation studio to be sketched. What did he have animators do to get a feel for how heavy a small child should look on screen?",
+      "correctCompletion": "Pick them up",
+      "sourceName": "Cartoon Brew: Mamoru Hosoda on Mirai",
+      "sourceUrl": "https://www.cartoonbrew.com/feature-film/interview-mamoru-hosoda-on-the-profoundly-personal-making-of-mirai-167192.html",
+      "category": "mirai",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "movement",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-134-003",
+      "text": "In Mirai, a little boy’s backyard gives him encounters with his family at impossible ages. Which family pet does he meet in human form?",
+      "correctCompletion": "The dog",
+      "sourceName": "Cartoon Brew: The making of Mirai with Mamoru Hosoda",
+      "sourceUrl": "https://www.cartoonbrew.com/feature-film/interview-mamoru-hosoda-on-the-profoundly-personal-making-of-mirai-167192.html",
+      "category": "mirai",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "animals",
+        "family"
+      ]
+    },
+    {
+      "id": "anime-s5k-134-004",
+      "text": "For the backgrounds of Mirai, Mamoru Hosoda skipped software that can mimic traditional painting. What did his team actually paint the backgrounds on?",
+      "correctCompletion": "Paper",
+      "sourceName": "Cartoon Brew: The making of Mirai with Mamoru Hosoda",
+      "sourceUrl": "https://www.cartoonbrew.com/feature-film/interview-mamoru-hosoda-on-the-profoundly-personal-making-of-mirai-167192.html",
+      "category": "mirai",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "backgrounds",
+        "technique"
+      ]
+    },
+    {
+      "id": "anime-s5k-182-004",
+      "text": "In Mirmo!, the fairies try using magic to merge three superhero videotapes into one special. Where do they end up when the spell goes wrong?",
+      "correctCompletion": "Inside the videos",
+      "sourceName": "TV Tokyo: Mirmo! Wonderful episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/mirumo/story/back_wandah.htm",
+      "category": "mirmo",
+      "difficulty": "easy",
+      "tags": [
+        "television",
+        "fairies",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-182-005",
+      "text": "A fairy named Kinta proposes to Rima in Mirmo! after falling for her when she beats him at what sport?",
+      "correctCompletion": "Sumo wrestling",
+      "sourceName": "TV Tokyo: Mirmo! original episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/mirumo/story/back_mirumo.htm",
+      "category": "mirmo",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "fairies",
+        "romance"
+      ]
+    },
+    {
+      "id": "anime-s5k-183-001",
+      "text": "In Mirmo!, Kaede finally gets a magical mug that lets her visit the fairy world. What does she have to do every Saturday to keep it?",
+      "correctCompletion": "Attend fairy school",
+      "sourceName": "TV Tokyo: Mirmo! original episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/mirumo/story/back_mirumo.htm",
+      "category": "mirmo",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "magic",
+        "fairyland"
+      ]
+    },
+    {
+      "id": "anime-s5k-183-002",
+      "text": "In Mirmo!, Kaede has to keep rushing between the human and fairy worlds on the same Sunday. What event are both of her schools running that day?",
+      "correctCompletion": "Sports day",
+      "sourceName": "TV Tokyo: Mirmo! original episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/mirumo/story/back_mirumo.htm",
+      "category": "mirmo",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "sports",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-156-001",
+      "text": "O-Ei walks through Edo in 1814 in Miss Hokusai. What decidedly modern instrument is on the soundtrack because the manga artist drew to rock music?",
+      "correctCompletion": "Electric guitars",
+      "sourceName": "Production I.G: Interview with Keiichi Hara",
+      "sourceUrl": "https://www.production-ig.com/contents/works_sp/95_/s08_/001311.html",
+      "category": "miss-hokusai",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "period-drama",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-156-002",
+      "text": "A character who only appears in the final story of the Miss Hokusai manga becomes the emotional center of the film. How is she related to O-Ei?",
+      "correctCompletion": "She’s O-Ei’s younger sister",
+      "sourceName": "Production I.G: Interview with Keiichi Hara",
+      "sourceUrl": "https://www.production-ig.com/contents/works_sp/95_/s08_/001311.html",
+      "category": "miss-hokusai",
+      "difficulty": "medium",
+      "tags": [
+        "manga",
+        "family",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-202-002",
+      "text": "In Miss Kobayashi’s Dragon Maid, Tohru enters a lottery hoping for a hot springs trip. What piece of furniture does she win instead?",
+      "correctCompletion": "A heated table called a kotatsu",
+      "sourceName": "ANIPLUS: Miss Kobayashi’s Dragon Maid",
+      "sourceUrl": "https://www.aniplus-asia.com/show/miss-kobayashis-dragon-maid/",
+      "category": "miss-kobayashis-dragon-maid",
+      "difficulty": "easy",
+      "tags": [
+        "lottery",
+        "home"
+      ]
+    },
+    {
+      "id": "anime-s5k-202-003",
+      "text": "In Miss Kobayashi’s Dragon Maid, a dragon who distrusts humans moves in with a human anyway. What hobby ends up taking over Fafnir’s life?",
+      "correctCompletion": "Video games",
+      "sourceName": "ANIPLUS: Miss Kobayashi’s Dragon Maid",
+      "sourceUrl": "https://www.aniplus-asia.com/show/miss-kobayashis-dragon-maid/",
+      "category": "miss-kobayashis-dragon-maid",
+      "difficulty": "easy",
+      "tags": [
+        "dragons",
+        "hobbies"
+      ]
+    },
+    {
+      "id": "anime-s5k-027-005",
+      "text": "In Mister Ajikko, a young chef wants his steak plate to stay hot even after adding a cold sauce. What street snack gives him the idea for the plate?",
+      "correctCompletion": "Stone-roasted sweet potatoes",
+      "sourceName": "Sunrise: Mister Ajikko episode 9",
+      "sourceUrl": "https://www.sunrise-inc.co.jp/ajikko/story/01.html",
+      "category": "mister-ajikko",
+      "difficulty": "medium",
+      "tags": [
+        "culinary-engineering",
+        "unlikely-inspiration"
+      ]
+    },
+    {
+      "id": "anime-b002-mob-broccoli",
+      "text": "In Mob Psycho 100 III, the giant plant in the middle of the city becomes worshipped as a divine tree: a giant…",
+      "correctCompletion": "broccoli",
+      "sourceName": "Mob Psycho 100 Official Website",
+      "sourceUrl": "https://mobpsycho100.com/",
+      "category": "anime",
+      "difficulty": "hard",
+      "tags": [
+        "mob",
+        "bizarre-trivia",
+        "source-verified"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-001",
+      "text": "For the first Mob Psycho 100 ending, the animator worked under an overhead camera, painting each frame on ____.",
+      "correctCompletion": "glass",
+      "sourceName": "Anime! Anime!: Miyo Sato on the Mob Psycho 100 Ending",
+      "sourceUrl": "https://s.animeanime.jp/article/2016/08/30/30246.html",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "opening-and-ending",
+        "animation-technique"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-036",
+      "text": "In Mob Psycho 100, lead cast members didn’t only play their named roles. What sort of other characters did the production have them voice?",
+      "correctCompletion": "background characters",
+      "sourceName": "Animate Times: Mob Psycho 100 Interview With Setsuo Ito and Takahiro Sakurai",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1467968602",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "voice-recording",
+        "production-in-joke"
+      ]
+    },
+    {
+      "id": "anime-s5k-034-002",
+      "text": "The first Mob Psycho 100 opening loops back to its very first image. To make the join work, what normally permanent bit of text had to disappear?",
+      "correctCompletion": "The production committee credit",
+      "sourceName": "Anime! Anime!: Mob Psycho 100 first opening staff roundtable",
+      "sourceUrl": "https://s.animeanime.jp/article/2016/08/29/30227_2.html",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "seamless-loop",
+        "credit-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-034-005",
+      "text": "When animating the trip through the buildings for the first Mob Psycho 100 opening, which superhero did the animator picture moving through the city?",
+      "correctCompletion": "Spider-Man",
+      "sourceName": "Anime! Anime!: Mob Psycho 100 first opening staff roundtable",
+      "sourceUrl": "https://s.animeanime.jp/article/2016/08/29/30227_2.html",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "animation-motion",
+        "superhero-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-102-001",
+      "text": "The animators in the second Mob Psycho 100 opening had to make dozens of characters topple in a chain. What falling objects were they mimicking?",
+      "correctCompletion": "Dominoes",
+      "sourceName": "Mob Psycho 100 official site: second opening staff interview",
+      "sourceUrl": "https://mobpsycho100.com/2nd/special/index00880000.html",
+      "category": "mob-psycho-100",
+      "difficulty": "easy",
+      "tags": [
+        "opening",
+        "animation",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-102-002",
+      "text": "For a fight in Mob Psycho 100’s second opening, the crew reversed their usual process. What did they finish before filming the live-action background?",
+      "correctCompletion": "the hand-drawn fight",
+      "sourceName": "Mob Psycho 100 official site: second opening staff interview",
+      "sourceUrl": "https://mobpsycho100.com/2nd/special/index00880000.html",
+      "category": "mob-psycho-100",
+      "difficulty": "easy",
+      "tags": [
+        "opening",
+        "animation",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-102-003",
+      "text": "Mob Psycho 100’s second opening puts Mob and Reigen on a toy. The designer drew three extra characters in case more faces rotated into view. What toy was it?",
+      "correctCompletion": "a Rubik’s Cube",
+      "sourceName": "Mob Psycho 100 official site: second opening staff interview",
+      "sourceUrl": "https://mobpsycho100.com/2nd/special/index00880000.html",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "opening",
+        "animation",
+        "objects"
+      ]
+    },
+    {
+      "id": "anime-s5k-178-001",
+      "text": "Early drawings for Mob Psycho 100 made the director so uncomfortable that he sent Mob back to his plain manga look. How had the anime team redesigned him?",
+      "correctCompletion": "As a handsome pretty boy",
+      "sourceName": "Anime Corner: Mob Psycho 100 director and cast interview",
+      "sourceUrl": "https://animecorner.me/mob-psycho-100-interview-yuzuru-tachikawa-director-setsuo-ito-mob-takahiro-sakurai-reigen/",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "character",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-178-004",
+      "text": "The director of Mob Psycho 100 wanted the contrast between Mob and the fast-talking Reigen to show even with the sound off. How did he animate Reigen differently?",
+      "correctCompletion": "He gave him much more expressive movements",
+      "sourceName": "Anime Corner: Mob Psycho 100 director and cast interview",
+      "sourceUrl": "https://animecorner.me/mob-psycho-100-interview-yuzuru-tachikawa-director-setsuo-ito-mob-takahiro-sakurai-reigen/",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "acting",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-229-003",
+      "text": "What did Mob Psycho 100’s director and character designer deliberately allow to vary from episode to episode, depending on who supervised the animation?",
+      "correctCompletion": "The drawing style",
+      "sourceName": "Full Frontal interview with Yoshimichi Kameda",
+      "sourceUrl": "https://fullfrontal.moe/kameda/",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "animation-directors",
+        "style"
+      ]
+    },
+    {
+      "id": "anime-s5k-250-003",
+      "text": "Reigen’s first company trip in Mob Psycho 100 doubles as a job investigating a parallel world. What sort of place are he and his team staying at?",
+      "correctCompletion": "A hot-springs inn",
+      "sourceName": "Crunchyroll Mob Psycho 100 company-trip OVA synopsis",
+      "sourceUrl": "https://www.crunchyroll.com/watch/GR1X11XKR/",
+      "category": "mob-psycho-100",
+      "difficulty": "medium",
+      "tags": [
+        "supernatural",
+        "workplace-comedy"
+      ]
+    },
+    {
+      "id": "bizarre-mob-psycho-ekubo-cult",
+      "text": "The spirit Ekubo once founded a dubious religious group called ____ in the official English profile.",
+      "correctCompletion": "LOL",
+      "sourceName": "Mob Psycho 100 — Official Season 2 Character Profiles: Ekubo",
+      "sourceUrl": "https://mobpsycho100.com/2nd/chara/keiji.html",
+      "category": "anime-canon",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "mob-psycho-100",
+        "ekubo",
+        "cult",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-mob-psycho-white-t-poison",
+      "text": "The local delinquents' bizarre nickname for Mob in the official profile is “White-T ____.”",
+      "correctCompletion": "Poison",
+      "sourceName": "Mob Psycho 100 — Official Season 2 Character Profiles",
+      "sourceUrl": "https://mobpsycho100.com/2nd/chara/reigen.html",
+      "category": "anime-canon",
+      "difficulty": "hard",
+      "tags": [
+        "mob-psycho-100",
+        "mob",
+        "nickname",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "anime-s5k-008-012",
+      "text": "Some Gundam: The Origin characters only had a couple of lines, so the English dub director needed extra material to audition them. Where did she sometimes find it?",
+      "correctCompletion": "Scenes from the manga",
+      "sourceName": "Mobile Suit Gundam: The Origin official interview with Stephanie Sheh",
+      "sourceUrl": "https://www.gundam-the-origin.net/en/special/interview40.html",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "casting-workaround",
+        "localization"
+      ]
+    },
+    {
+      "id": "anime-s5k-008-015",
+      "text": "In Mobile Suit Gundam: The Origin, a shot reveals the inside of a Gundam. What consumer product supplied design data for its internal frame?",
+      "correctCompletion": "a plastic model kit",
+      "sourceName": "Mobile Suit Gundam: The Origin official interview with Bandai’s model-kit team",
+      "sourceUrl": "https://www.gundam-the-origin.net/en/special/interview29.html",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "toy-to-anime",
+        "design-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-008-016",
+      "text": "To make Char’s entrance into a control room feel even redder in Gundam: The Origin, the director asked the artists to punch up the red light on what ordinary fixture behind him?",
+      "correctCompletion": "A fire hydrant",
+      "sourceName": "Mobile Suit Gundam: The Origin official background art interview, Part 2",
+      "sourceUrl": "https://www.gundam-the-origin.net/en/special/interview34.html",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "color-direction",
+        "hidden-detail"
+      ]
+    },
+    {
+      "id": "anime-s5k-015-001",
+      "text": "In Mobile Suit Gundam: The Origin, the sound artist sometimes added a little metallic clink when the commanders said something important. What on their uniforms made that sound?",
+      "correctCompletion": "Their medals",
+      "sourceName": "Mobile Suit Gundam The Origin official site: Mutsuhiro Nishimura interview",
+      "sourceUrl": "https://www.gundam-the-origin.net/en/special/interview39.html",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "sound-detail",
+        "emphasis"
+      ]
+    },
+    {
+      "id": "anime-s5k-022-004",
+      "text": "The original Mobile Suit Gundam director wanted a serious war story. What did he think made the first sketches of Char and Kycilia look too much like comic-book characters?",
+      "correctCompletion": "Their masks",
+      "sourceName": "Gundam Unofficial: Translation of the Gundam Memorial Box interview with Yoshiyuki Tomino",
+      "sourceUrl": "https://www.gundamunofficial.com/production/firstgundam_ldmemorialbox.html",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "director-reaction",
+        "costume-choice"
+      ]
+    },
+    {
+      "id": "anime-s5k-028-003",
+      "text": "Gundam: The Origin started with digital recordings of real motors. What older format did the crew transfer them to for a more dated sound?",
+      "correctCompletion": "analog tape",
+      "sourceName": "Gundam the Origin official site: Sound effects artist Mutsuhiro Nishimura interview",
+      "sourceUrl": "https://www.gundam-the-origin.net/special/interview39.html",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "retro-media",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-125-007",
+      "text": "The original Mobile Suit Gundam started with staff lounging around a room officially called the planning office. What did Yasuhiko say it felt more like?",
+      "correctCompletion": "A tiny apartment room",
+      "sourceName": "Mobile Suit Gundam Memorial Box interview with Yoshikazu Yasuhiko (translated by Gundam Unofficial)",
+      "sourceUrl": "https://www.gundamunofficial.com/production/firstgundam_ldmemorialbox.html",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "origin"
+      ]
+    },
+    {
+      "id": "anime-s5k-250-001",
+      "text": "Yoshiyuki Tomino called one of Tetsurō Araki’s Gundam: Reconguista in G storyboard choices cheeky. What had Araki specified for the shot of two characters talking?",
+      "correctCompletion": "A 17-second slow pan",
+      "sourceName": "Full Frontal interview with storyboard artist Tetsurō Araki",
+      "sourceUrl": "https://fullfrontal.moe/tetsuro-araki/",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "storyboarding",
+        "directing"
+      ]
+    },
+    {
+      "id": "anime-s5k-272-001",
+      "text": "Mobile Suit Victory Gundam shuffled its opening episodes before broadcast. Which planned episode went out as episode one?",
+      "correctCompletion": "Episode four",
+      "sourceName": "Full Frontal: Nobuyoshi Nishimura long interview",
+      "sourceUrl": "https://fullfrontal.moe/nobuyoshi-nishimura-interview/",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "television"
+      ]
+    },
+    {
+      "id": "anime-s5k-273-001",
+      "text": "Alongside tiny robots for SD Gundam Warring States Legend, Nobuyoshi Nishimura also designed a very mundane object that appears in just one shot. What was it?",
+      "correctCompletion": "A phone booth",
+      "sourceName": "Full Frontal: Nobuyoshi Nishimura long interview",
+      "sourceUrl": "https://fullfrontal.moe/nobuyoshi-nishimura-interview/",
+      "category": "mobile-suit-gundam",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "props",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-b006-mono-afro-gadgets",
+      "text": "According to mono's staff, creator Afro was more interested in gadgets than what?",
+      "correctCompletion": "cameras",
+      "sourceName": "MANTANWEB interview with mono staff",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250524dog00m200027000c.html",
+      "category": "mono",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "mono"
+      ]
+    },
+    {
+      "id": "anime-b006-mono-fisheye",
+      "text": "The 360-degree camera model seen in mono had originally been used for interviews for which earlier anime?",
+      "correctCompletion": "Laid-Back Camp",
+      "sourceName": "MANTANWEB interview with mono staff",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250524dog00m200027000c.html",
+      "category": "mono",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "mono"
+      ]
+    },
+    {
+      "id": "anime-b006-mono-spin-off-madoka",
+      "text": "Before Laid-Back Camp, mono's creator had drawn a four-panel comic related to which franchise?",
+      "correctCompletion": "Puella Magi Madoka Magica",
+      "sourceName": "MANTANWEB interview with mono staff",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250524dog00m200027000c.html",
+      "category": "mono",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "mono"
+      ]
+    },
+    {
+      "id": "anime-s5k-040-001",
+      "text": "The mono team called actors back after the initial auditions without explaining what was happening. What surprise did they reveal when everyone came in?",
+      "correctCompletion": "They’d already been cast",
+      "sourceName": "Sony Music Cocotame Plus: mono producers interview on auditions and production",
+      "sourceUrl": "https://note.cocotame.jp/n/n3dcaa727e736?hl=en",
+      "category": "mono",
+      "difficulty": "medium",
+      "tags": [
+        "audition-surprise",
+        "cast-announcement"
+      ]
+    },
+    {
+      "id": "anime-s5k-040-007",
+      "text": "In mono, the crew didn’t just draw the girls filming with a 360-degree camera. What ordinary device did they animate the girls using to control it?",
+      "correctCompletion": "A tablet",
+      "sourceName": "Sony Music Cocotame Plus: mono producers interview on auditions and production",
+      "sourceUrl": "https://note.cocotame.jp/n/n3dcaa727e736?hl=en",
+      "category": "mono",
+      "difficulty": "medium",
+      "tags": [
+        "camera-control",
+        "realistic-detail"
+      ]
+    },
+    {
+      "id": "anime-s5k-026-001",
+      "text": "When Hanekawa briefly appears as a skeleton in Kizumonogatari, the director wanted it to look more jarring than a normal cartoon. What kind of imagery did he use for the effect?",
+      "correctCompletion": "Live-action imagery",
+      "sourceName": "Entertainment Synopsis: Tatsuya Oishi interview on Kizumonogatari",
+      "sourceUrl": "https://medium.com/@EntertainmentSynopsis_en/interview-tatsuya-oishi-on-kizumonogatari-4fe9ce509db2",
+      "category": "monogatari",
+      "difficulty": "medium",
+      "tags": [
+        "mixed-media",
+        "visual-jolt"
+      ]
+    },
+    {
+      "id": "anime-s5k-026-004",
+      "text": "The director of Kizumonogatari worried that fans already knew where the story was going. What famous sci-fi prequels did he compare that problem to?",
+      "correctCompletion": "The Star Wars prequels",
+      "sourceName": "CGMagazine: Tatsuya Oishi and Tatsuya Ishikawa interview on Kizumonogatari – Koyomi Vamp",
+      "sourceUrl": "https://www.cgmagonline.com/interviews/monogatari-kizumonogatari-koyomi-vamp/",
+      "category": "monogatari",
+      "difficulty": "medium",
+      "tags": [
+        "prequel-design",
+        "director-comparison"
+      ]
+    },
+    {
+      "id": "anime-s5k-237-002",
+      "text": "What did the finished storyboard tell the Kizumonogatari crew that made them turn one planned movie into three?",
+      "correctCompletion": "It would run three hours or more",
+      "sourceName": "Full Frontal interview with character designer Akio Watanabe",
+      "sourceUrl": "https://fullfrontal.moe/behind-monogatari-series-akio-watanabe/",
+      "category": "monogatari",
+      "difficulty": "medium",
+      "tags": [
+        "storyboard",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-003",
+      "text": "Mononoke The Movie: The Phantom in the Rain gives its computer graphics the texture of what traditional Japanese material?",
+      "correctCompletion": "paper",
+      "sourceName": "About Netflix: Mononoke The Movie: The Phantom in the Rain",
+      "sourceUrl": "https://about.netflix.com/en/news/mononoke-the-movie-the-phantom-in-the-rain-set-to-stream-on-netflix",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "visual-texture",
+        "animation-technique"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-006",
+      "text": "In Mononoke the Movie: The Phantom in the Rain, an eerie sound echoes through the women’s quarters. What does it sound like someone is spinning?",
+      "correctCompletion": "a paper umbrella",
+      "sourceName": "About Netflix: Mononoke The Movie: The Phantom in the Rain",
+      "sourceUrl": "https://about.netflix.com/en/news/mononoke-the-movie-the-phantom-in-the-rain-set-to-stream-on-netflix",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "sound-cue",
+        "ghost-story"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-009",
+      "text": "Before the Medicine Seller got his own Mononoke TV series, he appeared in an anthology segment about what kind of supernatural animal?",
+      "correctCompletion": "a goblin cat",
+      "sourceName": "About Netflix: Mononoke The Movie: The Phantom in the Rain",
+      "sourceUrl": "https://about.netflix.com/en/news/mononoke-the-movie-the-phantom-in-the-rain-set-to-stream-on-netflix",
+      "category": "mononoke",
+      "difficulty": "hard",
+      "tags": [
+        "series-origins",
+        "anthology"
+      ]
+    },
+    {
+      "id": "anime-s5k-015-003",
+      "text": "The director of Mononoke the Movie: The Phantom in the Rain wanted to record his lead actor while he was at his best. What did he compare him to?",
+      "correctCompletion": "a freshly caught fish",
+      "sourceName": "MANTANWEB: Mononoke director Kenji Nakamura and actor Hiroshi Kamiya on recording Phantom in the Rain",
+      "sourceUrl": "https://mantan-web.jp/article/20240725dog00m200007000c.html",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "director-metaphor",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-053-006",
+      "text": "In Mononoke the Movie: Chapter III, Hokuto grabs his bangs and covers one eye. Who demonstrated that gesture for the scene?",
+      "correctCompletion": "director Tomoaki Koshida",
+      "sourceName": "MANTANWEB: Kenji Nakamura on Mononoke: The Movie, Chapter Three",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20260510dog00m200014000a.html",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "performance",
+        "direction",
+        "gesture"
+      ]
+    },
+    {
+      "id": "anime-s5k-065-002",
+      "text": "The Mononoke movies’ Medicine Seller isn’t the same person as the TV series’ Medicine Seller. To make that clear, the filmmakers briefly put them ____.",
+      "correctCompletion": "on screen together",
+      "sourceName": "Anime Trending: Kenji Nakamura on Mononoke the Movie: Chapter III",
+      "sourceUrl": "https://anitrendz.net/news/2026/11/09/kenji-nakamura-on-the-medicine-sellers-most-dangerous-monster-in-mononoke-the-movie-chapter-iii-the-curse-of-the-serpent/",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "character",
+        "adaptation",
+        "visual-storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-111-007",
+      "text": "The Mononoke movie trilogy uses the idea that what’s best for one person can be bad for the group. What academic field supplied the name for that idea in the production interview?",
+      "correctCompletion": "Economics",
+      "sourceName": "Mantan Web: Kenji Nakamura on Mononoke the Movie: Fire Rat",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250316dog00m200004000c.html",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "themes",
+        "culture"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-027",
+      "text": "What showy guitar technique did the singer put into the Monthly Girls’ Nozaki-kun opening, joking that he sounded like a kid who’d only just picked up the instrument?",
+      "correctCompletion": "slap guitar",
+      "sourceName": "Animate Times: Masayoshi Oishi on the Monthly Girls’ Nozaki-kun Opening",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1407906177",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "medium",
+      "tags": [
+        "guitar-technique",
+        "opening-theme"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-030",
+      "text": "In Monthly Girls’ Nozaki-kun, Chiyo tries to confess her feelings. What does Nozaki hand her in return?",
+      "correctCompletion": "his autograph",
+      "sourceName": "Animate Times: Monthly Girls’ Nozaki-kun First Episode Preview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1404461995",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "easy",
+      "tags": [
+        "romantic-misunderstanding",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-033",
+      "text": "At a Monthly Girls’ Nozaki-kun screening event, all four actors wore badges showing what animal from the manga-within-the-anime?",
+      "correctCompletion": "a tanuki",
+      "sourceName": "Animate Times: Monthly Girls’ Nozaki-kun Early Screening and Talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1405802478",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "medium",
+      "tags": [
+        "cast-event",
+        "fictional-merchandise"
+      ]
+    },
+    {
+      "id": "anime-s5k-109-006",
+      "text": "In Monthly Girls’ Nozaki-kun, a basketball player turns up too sleep-deprived to focus. What does Nozaki accidentally play that puts him right to sleep?",
+      "correctCompletion": "A recording of someone singing",
+      "sourceName": "TV Tokyo: Monthly Girls’ Nozaki-kun episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/episodes/",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "music",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-109-007",
+      "text": "Nozaki and Chiyo try out a romance-manga scene when they get caught in the rain in Monthly Girls’ Nozaki-kun. What do they use instead of an umbrella?",
+      "correctCompletion": "A jacket",
+      "sourceName": "TV Tokyo: Monthly Girls’ Nozaki-kun episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/episodes/",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "tropes"
+      ]
+    },
+    {
+      "id": "anime-s5k-194-001",
+      "text": "Chiyo asks for someone who could inspire a handsome character in Monthly Girls’ Nozaki-kun. The popular ‘prince’ she meets turns out to be a girl from which school club?",
+      "correctCompletion": "The drama club",
+      "sourceName": "TV Tokyo: Monthly Girls’ Nozaki-kun episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/episodes/",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "manga"
+      ]
+    },
+    {
+      "id": "anime-b008-married-couple-three-chapters",
+      "text": "More Than a Married Couple, But Not Lovers creator Yuki Kanamaru said the manga was originally intended to last only how many chapters?",
+      "correctCompletion": "three chapters",
+      "sourceName": "Anime Trending - Interview with Yuki Kanamaru",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/10/08/interview-yuki-kanamaru-discusses-the-importance-of-love-in-more-than-a-married-couple-but-not-lovers",
+      "category": "more-than-a-married-couple-but-not-lovers",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-008",
+        "more-than-a-married-couple-but-not-lovers",
+        "manga-creation"
+      ]
+    },
+    {
+      "id": "anime-b008-married-couple-yakitate-influence",
+      "text": "Which cooking-themed manga did Yuki Kanamaru credit with teaching her about drawing manga?",
+      "correctCompletion": "Yakitate!! Japan",
+      "sourceName": "Anime Trending - Interview with Yuki Kanamaru",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/10/08/interview-yuki-kanamaru-discusses-the-importance-of-love-in-more-than-a-married-couple-but-not-lovers",
+      "category": "more-than-a-married-couple-but-not-lovers",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-008",
+        "more-than-a-married-couple-but-not-lovers",
+        "creator-influence"
+      ]
+    },
+    {
+      "id": "anime-s5k-056-003",
+      "text": "In Moribito: Guardian of the Spirit, the food on the table was meant to tell you something about the country, not just what people eat. What was it meant to show?",
+      "correctCompletion": "How well off people were",
+      "sourceName": "Production I.G: Interview with Moribito Director Kenji Kamiyama",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/53_/s08_/000880.html",
+      "category": "moribito-guardian-of-the-spirit",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "worldbuilding",
+        "economy"
+      ]
+    },
+    {
+      "id": "anime-s5k-257-002",
+      "text": "The director of Moribito: Guardian of the Spirit asked Hyde to consider whose perspective besides Balsa’s when writing the opening song?",
+      "correctCompletion": "Jiguro’s",
+      "sourceName": "Production I.G interview with director Kenji Kamiyama",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/53_/s08_/index.html",
+      "category": "moribito-guardian-of-the-spirit",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "character-perspective"
+      ]
+    },
+    {
+      "id": "anime-s5k-043-003",
+      "text": "In Mr. Osomatsu’s detective parody, the editor had to keep cutting back and forth for a running gag. When did the script tell her to stop?",
+      "correctCompletion": "when she got bored",
+      "sourceName": "Inside Games: Mr. Osomatsu editor Kumiko Sakamoto and director Yoichi Fujita interview",
+      "sourceUrl": "https://www.inside-games.jp/article/2016/04/13/97798.html",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "comic-timing",
+        "editing-instruction"
+      ]
+    },
+    {
+      "id": "anime-s5k-058-003",
+      "text": "Iyami puts on a bad ventriloquist act to fleece the neighborhood kids in Mr. Osomatsu. What does he use instead of dummies?",
+      "correctCompletion": "Two people",
+      "sourceName": "TV Tokyo: Mr. Osomatsu Season 2, Ventriloquism",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2017/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "performance",
+        "street-show"
+      ]
+    },
+    {
+      "id": "anime-s5k-058-006",
+      "text": "In Mr. Osomatsu’s third season, the sextuplets have their performances reviewed before the next one. Who are they negotiating with on-screen?",
+      "correctCompletion": "The anime’s production committee",
+      "sourceName": "TV Tokyo: Mr. Osomatsu Season 3, Contract Renewal",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "negotiation",
+        "fourth-wall"
+      ]
+    },
+    {
+      "id": "anime-s5k-148-005",
+      "text": "Which fairy tale does Mr. Osomatsu present as a sketch where the story, according to the episode guide, never gets going?",
+      "correctCompletion": "Snow White",
+      "sourceName": "TV Tokyo: Mr. Osomatsu, season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2017/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "fairy-tale",
+        "parody",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-190-003",
+      "text": "In Mr. Osomatsu, the brothers’ mother wants to send all six to a facility for unemployed shut-ins. How many of the brothers can it actually take?",
+      "correctCompletion": "Just one",
+      "sourceName": "TV Tokyo: Mr. Osomatsu 2017 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2017/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "easy",
+      "tags": [
+        "family",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-b007-villain-dayoff-pandas",
+      "text": "In Mr. Villain's Day Off, despite his plan to conquer Earth, the General is especially fond of ____.",
+      "correctCompletion": "pandas",
+      "sourceName": "Nikkatsu — Official Mr. Villain's Day Off Sales Synopsis",
+      "sourceUrl": "https://intl.nikkatsu.com/sales/453.html",
+      "category": "mr-villains-day-off",
+      "difficulty": "easy",
+      "tags": [
+        "balanced-surprise",
+        "batch-007",
+        "mr-villains-day-off",
+        "character-quirk"
+      ]
+    },
+    {
+      "id": "anime-s5k-039-002",
+      "text": "In Mr. Villain’s Day Off, two bored villains under a heated table start an art contest. What are they using as their art supplies?",
+      "correctCompletion": "mandarin oranges",
+      "sourceName": "TV Tokyo: Mr. Villain’s Day Off official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/warumonosan/episodes/",
+      "category": "mr-villains-day-off",
+      "difficulty": "easy",
+      "tags": [
+        "fruit-art",
+        "boredom-competition"
+      ]
+    },
+    {
+      "id": "anime-s5k-039-007",
+      "text": "In Mr. Villain’s Day Off, a shopper notices a sinister aura around the General at a convenience store. Which after-work treat has the store stopped selling?",
+      "correctCompletion": "steamed buns",
+      "sourceName": "TV Tokyo: Mr. Villain’s Day Off official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/warumonosan/episodes/",
+      "category": "mr-villains-day-off",
+      "difficulty": "medium",
+      "tags": [
+        "villain-temper",
+        "after-work-reward"
+      ]
+    },
+    {
+      "id": "anime-s5k-080-003",
+      "text": "The General in Mr. Villain’s Day Off starts checking on a discarded alien robot every day. What kind of animal was it built to look like?",
+      "correctCompletion": "A cat",
+      "sourceName": "VAP: Mr. Villain’s Day Off, episode 11",
+      "sourceUrl": "https://www.vap.co.jp/warumonosan-anime/story/11.html",
+      "category": "mr-villains-day-off",
+      "difficulty": "easy",
+      "tags": [
+        "robotics",
+        "pets",
+        "character"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-013",
+      "text": "Ginko’s voice actor found it hard to stay as calm as his character during the Mushishi live show. What was happening around him that normally isn’t part of anime dialogue recording?",
+      "correctCompletion": "live music was playing",
+      "sourceName": "Animate Times: Mushishi Composer and Voice Actor on the Live Anime Concert",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1544782409",
+      "category": "mushishi",
+      "difficulty": "medium",
+      "tags": [
+        "live-performance",
+        "voice-work"
+      ]
+    },
+    {
+      "id": "anime-s5k-086-003",
+      "text": "While making the quiet supernatural anime Mushi-shi, its director kept watching which 1990s MTV cartoon on a portable DVD player?",
+      "correctCompletion": "The Maxx",
+      "sourceName": "Ani-Gamers: Hiroshi Nagahama on Mushi-shi and Flowers of Evil",
+      "sourceUrl": "https://anigamers.com/interviews/hiroshi-nagahama-flowers-of-evil-mushi-shi-rinshii-ekodachan/",
+      "category": "mushishi",
+      "difficulty": "hard",
+      "tags": [
+        "visual-inspiration",
+        "director",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-217-002",
+      "text": "On one Mushishi storyboard, director Hiroshi Nagahama used the space meant for dialogue to draw what, so he could keep track of where the characters were?",
+      "correctCompletion": "A little map",
+      "sourceName": "Full Frontal, Hiroshi Nagahama and Uki Satake’s Japan Expo Orléans panels",
+      "sourceUrl": "https://fullfrontal.moe/hiroshi-nagahama-uki-satake-japan-expo-orleans-2023/",
+      "category": "mushishi",
+      "difficulty": "medium",
+      "tags": [
+        "storyboards",
+        "camera-position"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-017",
+      "text": "In Mushoku Tensei, the opening song sometimes plays over the action. What natural sound can still be heard under the music in some episodes?",
+      "correctCompletion": "rain",
+      "sourceName": "Animate Times: Mushoku Tensei Cast Interview With Yumi Uchiyama and Ai Kakuma",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1633684998",
+      "category": "mushoku-tensei",
+      "difficulty": "medium",
+      "tags": [
+        "opening-and-ending",
+        "environmental-audio"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-020",
+      "text": "In Mushoku Tensei, Rudeus drops to his knees when he sees what Ruijerd has done to his appearance. What changed?",
+      "correctCompletion": "he shaved his head",
+      "sourceName": "Animate Times: Mushoku Tensei Cast Interview With Yumi Uchiyama and Ai Kakuma",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1633684998",
+      "category": "mushoku-tensei",
+      "difficulty": "easy",
+      "tags": [
+        "visual-comedy",
+        "episode-incident"
+      ]
+    }
+  ]
+}

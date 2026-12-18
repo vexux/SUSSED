@@ -1,0 +1,1329 @@
+{
+  "contentPackId": "general-life-sciences-005",
+  "questions": [
+    {
+      "id": "honeybee-waggle-dance",
+      "text": "Honeybees communicate the direction and distance of food partly through the ____ dance.",
+      "correctCompletion": "waggle",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "insects",
+        "communication"
+      ]
+    },
+    {
+      "id": "insects-six-legs",
+      "text": "Adult insects have ____ legs.",
+      "correctCompletion": "six",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "insects",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "moth-feathery-antennae",
+      "text": "In many moth species, males have especially feathery ____ that detect pheromones.",
+      "correctCompletion": "antennae",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "insects",
+        "senses"
+      ]
+    },
+    {
+      "id": "ant-medicine-resin",
+      "text": "Some ants collect plant resins with antimicrobial properties and incorporate them into their ____.",
+      "correctCompletion": "nests",
+      "sourceName": "Smithsonian Magazine — Ants and Medicine",
+      "sourceUrl": "https://www.smithsonianmag.com/science-nature/ants-use-antimicrobial-resins-to-protect-their-colonies-180948342/",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "ants",
+        "behavior"
+      ]
+    },
+    {
+      "id": "bombardier-beetle-hot-spray",
+      "text": "Bombardier beetles defend themselves by ejecting a hot chemical spray produced by a reaction in their ____.",
+      "correctCompletion": "abdomen",
+      "sourceName": "Natural History Museum — Bombardier Beetles",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/bombardier-beetles.html",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "insects",
+        "defense"
+      ]
+    },
+    {
+      "id": "earthworm-segmented",
+      "text": "Earthworms have bodies divided into repeated segments, a trait called ____.",
+      "correctCompletion": "segmentation",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "annelids",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "fiddler-crab-claw-display",
+      "text": "Male fiddler crabs use their oversized claw in courtship displays and territorial ____.",
+      "correctCompletion": "contests",
+      "sourceName": "Smithsonian Ocean — Fiddler Crabs",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/fiddler-crabs",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "crabs",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-023-004",
+      "text": "Darwin’s earthworms ignored a loudly played piano nearby. What did they do when he put their pots on the piano and hit a low C?",
+      "correctCompletion": "Retreated into their burrows",
+      "sourceName": "University of Cambridge Darwin Correspondence Project",
+      "sourceUrl": "https://www.darwinproject.ac.uk/learning/universities/getting-know-darwins-science/earthworms",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "darwin",
+        "earthworms",
+        "piano"
+      ]
+    },
+    {
+      "id": "general-s5k-041-004",
+      "text": "Besides the eyes on its shell, which long appendage on a horseshoe crab can sense light?",
+      "correctCompletion": "Its tail",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/horseshoe-crab",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "horseshoe-crab",
+        "tail",
+        "photoreception"
+      ]
+    },
+    {
+      "id": "general-s5k-062-007",
+      "text": "Researchers could see the eye tubes of very young jumping spiders move without touching the spiders. What makes that possible soon after they hatch?",
+      "correctCompletion": "Their outer skeleton is temporarily translucent",
+      "sourceName": "PNAS research article via PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35939710/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "jumping-spiders",
+        "retinal-tubes",
+        "sleep"
+      ]
+    },
+    {
+      "id": "general-s5k-069-005",
+      "text": "A diving bell spider spins an underwater room made of silk. What does it carry down from the surface to fill it?",
+      "correctCompletion": "Air",
+      "sourceName": "Journal of Experimental Biology research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21653811/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "diving-bell-spider",
+        "freshwater",
+        "web"
+      ]
+    },
+    {
+      "id": "general-s5k-105-005",
+      "text": "When an insect brushes the triangle-weaver spider's web, how does the spider use the whole web to help catch it?",
+      "correctCompletion": "Releases it like a slingshot",
+      "sourceName": "Han et al., PNAS",
+      "sourceUrl": "https://www.pnas.org/content/pnas/116/24/12060.full.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "spiders",
+        "webs",
+        "hunting",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-113-005",
+      "text": "What does a velvet worm squirt to immobilize prey before moving in?",
+      "correctCompletion": "Sticky slime",
+      "sourceName": "California Academy of Sciences",
+      "sourceUrl": "https://docent.calacademy.org/explore-science/velvet-worms-squirt-slime",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "velvet",
+        "worms",
+        "hunting",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "general-s5k-117-001",
+      "text": "What invisible kind of light makes a scorpion's outer shell fluoresce?",
+      "correctCompletion": "Ultraviolet light",
+      "sourceName": "Rubin et al., Journal of Zoology, AMNH repository",
+      "sourceUrl": "https://research.amnh.org/users/lorenzo/PDF/Rubin_et_al_2017.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "scorpions",
+        "fluorescence",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-166-001",
+      "text": "When researchers played low tones near ogre-faced spiders, how did the spiders act as if they’d detected a passing insect?",
+      "correctCompletion": "They cast their nets",
+      "sourceName": "Stafstrom et al., Current Biology, Ogre-Faced, Net-Casting Spiders Use Auditory Cues to Detect Airborne Prey",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0960982220314184",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "spiders",
+        "insects",
+        "sensory-biology"
+      ]
+    },
+    {
+      "id": "general-s5k-216-002",
+      "text": "Besides holding air from the surface, what gas can a diving-bell spider’s underwater bubble absorb from the surrounding water?",
+      "correctCompletion": "Oxygen",
+      "sourceName": "Seymour and Hetz, Journal of Experimental Biology, The diving bell and the spider",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21653811/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "spiders",
+        "underwater",
+        "respiration"
+      ]
+    },
+    {
+      "id": "general-s5k-280-003",
+      "text": "What metal in the oxygen-carrying pigment helps give a horseshoe crab’s blood its unusual blue color?",
+      "correctCompletion": "Copper",
+      "sourceName": "Nature India, A living fossil on the brink of extinction",
+      "sourceUrl": "https://www.nature.com/articles/d44151-025-00125-y",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "horseshoe-crabs",
+        "blood",
+        "physiology"
+      ]
+    },
+    {
+      "id": "general-s5k-283-002",
+      "text": "Shipworms used to bore holes in wooden ships. What are they actually related to?",
+      "correctCompletion": "Clams",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/news/2023/february/boring-bivalves-much-more-diverse-than-non-boring-molluscs.html",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "wood",
+        "ocean",
+        "molluscs",
+        "maritime"
+      ]
+    },
+    {
+      "id": "general-s5k-291-003",
+      "text": "What can an orb-weaving spider do with a worn-out web to recycle its silk?",
+      "correctCompletion": "Eat it",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/spider-webs.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "spiders",
+        "orb",
+        "weaving",
+        "silk",
+        "recycling"
+      ]
+    },
+    {
+      "id": "general-s5k-297-002",
+      "text": "In lab tests, what could trigger spiders to let out silk and get ready to float away, even without a breeze?",
+      "correctCompletion": "An electric field",
+      "sourceName": "Morley and Robert, Current Biology",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0960982218306936",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "spider",
+        "ballooning",
+        "silk",
+        "atmospheric",
+        "electricity"
+      ]
+    },
+    {
+      "id": "general-s5k-312-004",
+      "text": "Glacier ice worms spend the warmer part of the day inside the ice. When do they typically come up to the surface?",
+      "correctCompletion": "In the evening",
+      "sourceName": "University of Alaska Fairbanks Geophysical Institute",
+      "sourceUrl": "https://www.gi.alaska.edu/alaska-science-forum/search-coldest-ice-worm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "glacier",
+        "ice",
+        "worms",
+        "invertebrates",
+        "alaska"
+      ]
+    },
+    {
+      "id": "general-s5k-314-003",
+      "text": "Some chitons scrape food off rocks with teeth containing what magnetic mineral?",
+      "correctCompletion": "Magnetite",
+      "sourceName": "IEEE Transactions on Magnetics, ‘Growth of chiton teeth’",
+      "sourceUrl": "https://doi.org/10.1109/20.42443",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "chiton",
+        "radula",
+        "magnetite",
+        "molluscs"
+      ]
+    },
+    {
+      "id": "general-s5k-362-002",
+      "text": "A woodlouse under a damp log looks like an insect, but it belongs to what other group of animals?",
+      "correctCompletion": "Crustaceans",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/how-to-make-a-log-pile-to-provide-shelter-for-garden-wildlife.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "woodlice",
+        "land",
+        "crustaceans",
+        "taxonomy"
+      ]
+    },
+    {
+      "id": "general-s5k-401-002",
+      "text": "What scent does a female bolas spider imitate to lure a male moth within reach of its dangling sticky trap?",
+      "correctCompletion": "The scent of a female moth",
+      "sourceName": "University of Kentucky Entomology",
+      "sourceUrl": "https://www.uky.edu/Ag/Entomology/entdept/faculty/yeargan/yeargan2.htm",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "spiders",
+        "moths",
+        "mimicry"
+      ]
+    },
+    {
+      "id": "general-s5k-415-002",
+      "text": "How does a Caribbean red brittle star ‘see’ enough to head toward shelter even though it has no eyes?",
+      "correctCompletion": "With light-sensitive cells across its body",
+      "sourceName": "Oxford University Museum of Natural History",
+      "sourceUrl": "https://oumnh.ox.ac.uk/starry-eyes-on-the-reef",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "brittle-stars",
+        "vision",
+        "reefs"
+      ]
+    },
+    {
+      "id": "general-s5k-418-001",
+      "text": "In a lab experiment, what body covering from a California two-spot octopus reacted to light even without a signal from its eyes?",
+      "correctCompletion": "Its skin",
+      "sourceName": "University of California, Santa Barbara",
+      "sourceUrl": "https://www.eemb.ucsb.edu/news/all/2015/seeing-without-eyes-new-study-demonstrates-octopuss-skin-possesses-same-cellular",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "octopus",
+        "skin",
+        "light-sensing"
+      ]
+    },
+    {
+      "id": "general-s5k-438-002",
+      "text": "What does the nocturnal sand scorpion pick up through sensory organs in its feet to find prey at night?",
+      "correctCompletion": "Vibrations in the sand",
+      "sourceName": "Biological Cybernetics paper hosted by University of Pittsburgh",
+      "sourceUrl": "https://motorlab.pitt.edu/pub/population_vector_code.pdf",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "scorpion",
+        "vibrations",
+        "sensing"
+      ]
+    },
+    {
+      "id": "general-s5k-453-003",
+      "text": "What does a brittle star swing in coordinated strokes to stride across the sea floor?",
+      "correctCompletion": "Its arms",
+      "sourceName": "Journal of Experimental Biology research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30464042/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "brittle-stars",
+        "locomotion",
+        "echinoderms"
+      ]
+    },
+    {
+      "id": "general-s5k-500-003",
+      "text": "What tiny irritants can some American tarantulas flick off their own bodies to discourage a predator?",
+      "correctCompletion": "Bristly hairs",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/research/science-conservation/projects/case-studies/spiders",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "tarantulas",
+        "defense",
+        "urticating-hairs"
+      ]
+    },
+    {
+      "id": "general-s5k-508-002",
+      "text": "An ant-mimicking jumping spider has eight legs and no antennae. How does it make it look as if it has antennae anyway?",
+      "correctCompletion": "Raises its front pair of legs",
+      "sourceName": "Cornell University",
+      "sourceUrl": "https://as.cornell.edu/news/jumping-spiders-mimic-ants-defy-predators",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "jumping-spiders",
+        "ants",
+        "mimicry"
+      ]
+    },
+    {
+      "id": "general-s5k-556-001",
+      "text": "Several tarantula species have nearly the same shade of blue hair. What produces the color without blue pigment?",
+      "correctCompletion": "Tiny structures reflecting light",
+      "sourceName": "Hsiung et al., Science Advances",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26702433/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "spiders",
+        "colors",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-566-003",
+      "text": "Using infrared cameras, researchers saw bursts of movement in resting young jumping spiders. What part of the eyes could they see moving through the spiders’ translucent bodies?",
+      "correctCompletion": "Their retinas",
+      "sourceName": "Rößler et al., Proceedings of the National Academy of Sciences",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35939710/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "jumping",
+        "spiders",
+        "sleep",
+        "research"
+      ]
+    },
+    {
+      "id": "general-s5k-583-003",
+      "text": "An Australian sigillate trapdoor spider can camouflage the lid of its burrow with what?",
+      "correctCompletion": "Soil and litter",
+      "sourceName": "Australian Museum: Trapdoor spiders",
+      "sourceUrl": "https://australian.museum/learn/animals/spiders/trapdoor-spiders-group/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "spiders",
+        "australia",
+        "burrows"
+      ]
+    },
+    {
+      "id": "general-s5k-594-003",
+      "text": "A semiaquatic springtail can twist itself upright during a jump with the help of a drop of what stuck to its underside?",
+      "correctCompletion": "Water",
+      "sourceName": "Ortega-Jimenez et al., Proceedings of the National Academy of Sciences",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9674249/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "springtail",
+        "jumping",
+        "biomechanics"
+      ]
+    },
+    {
+      "id": "general-s5k-599-002",
+      "text": "Why can a banana slug's mucus make it an unpleasant meal even apart from being sticky?",
+      "correctCompletion": "It numbs the mouth",
+      "sourceName": "National Park Service: Banana Slug, Muir Woods",
+      "sourceUrl": "https://www.nps.gov/muwo/learn/nature/banana-slug.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "slug",
+        "defenses",
+        "pacific",
+        "forest"
+      ]
+    },
+    {
+      "id": "general-s5k-608-003",
+      "text": "Coconut crabs are relatives of hermit crabs. At what stage of life do they usually carry a borrowed shell?",
+      "correctCompletion": "When they are juveniles",
+      "sourceName": "Natural History Museum, London: Coconut crabs",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/coconut-crabs-bird-eating-giants-on-tropical-islands.html",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "coconut",
+        "crab",
+        "life",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-651-002",
+      "text": "If a predator gets hold of a porcelain crab, what might the crab deliberately leave behind to get away?",
+      "correctCompletion": "A claw or leg",
+      "sourceName": "Monterey Bay Aquarium: Porcelain crab",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/porcelain-crab",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "crabs",
+        "ocean",
+        "defense"
+      ]
+    },
+    {
+      "id": "general-s5k-655-003",
+      "text": "Some velvet spider mothers first feed their young by regurgitating food. What is the more drastic source of nutrition for the young later on?",
+      "correctCompletion": "Their own mother’s body",
+      "sourceName": "Animal Behaviour: Reproductive state and care giving in Stegodyphus",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S000334720191961X",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "velvet",
+        "spiders",
+        "parental",
+        "care"
+      ]
+    },
+    {
+      "id": "general-s5k-658-003",
+      "text": "What did jumping spiders in one listening study do when a low tone reached them through the air?",
+      "correctCompletion": "Freeze in place",
+      "sourceName": "Current Biology: Airborne Acoustic Perception by a Jumping Spider",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S096098221630985X",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "jumping",
+        "spiders",
+        "hearing",
+        "experiments"
+      ]
+    },
+    {
+      "id": "general-s5k-678-003",
+      "text": "A springtail can launch itself without using its legs. What spring-loaded body part strikes the surface to start the jump?",
+      "correctCompletion": "A fork beneath its abdomen",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/our-science/services/collections/entomology/small-orders.html",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "springtail",
+        "jumping",
+        "furcula"
+      ]
+    },
+    {
+      "id": "general-s5k-686-002",
+      "text": "In a lab study of orb-weaving spiders, what structure detected airborne sounds far beyond the size of the spider's body?",
+      "correctCompletion": "The spider's web",
+      "sourceName": "Zhou and colleagues in PNAS",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35349337/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "spider",
+        "hearing",
+        "web",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-694-001",
+      "text": "When a snapping shrimp loses its big snapping claw, which claw takes over the job?",
+      "correctCompletion": "The existing small claw",
+      "sourceName": "Govind and Pearce in Journal of Comparative Neurology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/3346380/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "snapping",
+        "shrimp",
+        "regeneration"
+      ]
+    },
+    {
+      "id": "general-s5k-695-002",
+      "text": "In his Nobel lecture on vision, H. Keffer Hartline discussed how neighboring light receptors suppress each other's signals in Limulus. What animal is that?",
+      "correctCompletion": "A horseshoe crab",
+      "sourceName": "H. Keffer Hartline Nobel Lecture",
+      "sourceUrl": "https://www.nobelprize.org/uploads/2018/06/hartline-lecture.pdf#page=7",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "vision",
+        "nobel",
+        "limulus"
+      ]
+    },
+    {
+      "id": "general-s5k-713-002",
+      "text": "In a detour experiment, what feature of a path did Portia jumping spiders tend to avoid on the way to a lure?",
+      "correctCompletion": "A gap in the path",
+      "sourceName": "Tarsitano and Andrew in Animal Behaviour",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/10458876/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "portia",
+        "spider",
+        "detour"
+      ]
+    },
+    {
+      "id": "general-s5k-713-003",
+      "text": "A hunting spider called Cupiennius can jump at a passing fly even when it cannot see it. What does it detect instead?",
+      "correctCompletion": "Air movement from the fly",
+      "sourceName": "Klopsch, Kuhlmann and Barth in Journal of the Royal Society Interface",
+      "sourceUrl": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsif.2012.0186#page=1",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "spider",
+        "senses",
+        "airflow"
+      ]
+    },
+    {
+      "id": "general-s5k-719-001",
+      "text": "A Caribbean box jellyfish can look up through the water's surface to navigate. What canopy is it looking for?",
+      "correctCompletion": "Mangrove trees",
+      "sourceName": "Garm, Oskarsson and Nilsson in Current Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21530262/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "box",
+        "jellyfish",
+        "vision",
+        "mangroves"
+      ]
+    },
+    {
+      "id": "general-s5k-732-003",
+      "text": "A California mussel makes anchoring threads from a liquid secretion. Contact with what makes that liquid turn into a solid thread?",
+      "correctCompletion": "Seawater",
+      "sourceName": "Monterey Bay Aquarium, California mussel",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/california-mussel",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mussel",
+        "byssal",
+        "threads",
+        "adhesion"
+      ]
+    },
+    {
+      "id": "general-s5k-757-001",
+      "text": "A ghost crab can make a growling sound even with its claws occupied. In what part of its body does the sound-producing set of grinding teeth sit?",
+      "correctCompletion": "Its stomach",
+      "sourceName": "Taylor, deVries and Elias in Proceedings of the Royal Society B",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31506058/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "ghost",
+        "crab",
+        "gastric",
+        "mill"
+      ]
+    },
+    {
+      "id": "general-s5k-793-002",
+      "text": "What metal is found in the microscopic mineral fibers that reinforce a limpet’s teeth?",
+      "correctCompletion": "Iron",
+      "sourceName": "Journal of the Royal Society Interface, Barber et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25694539/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "limpet",
+        "teeth",
+        "goethite",
+        "shellfish",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-810-003",
+      "text": "A banana slug has a breathing hole in the side of its body. On which side would you look for it?",
+      "correctCompletion": "The right side",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/redw/learn/nature/banana-slug-and-millipede.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "banana-slug",
+        "breathing-hole",
+        "pneumostome"
+      ]
+    },
+    {
+      "id": "nudibranch-color-warning",
+      "text": "Many nudibranchs use bright colors to warn predators that they are unpalatable or chemically ____.",
+      "correctCompletion": "defended",
+      "sourceName": "Smithsonian Ocean — Nudibranchs",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/nudibranchs",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "nudibranchs",
+        "warning-coloration"
+      ]
+    },
+    {
+      "id": "pistol-shrimp-cavitation",
+      "text": "A snapping pistol shrimp’s claw can create a collapsing bubble through a process called ____.",
+      "correctCompletion": "cavitation",
+      "sourceName": "Smithsonian Ocean — Pistol Shrimp",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/pistol-shrimp",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "shrimp",
+        "physics"
+      ]
+    },
+    {
+      "id": "tardigrade-cryptobiosis",
+      "text": "Tardigrades can enter an extreme dormant state called anhydrobiosis when they lose most of their ____.",
+      "correctCompletion": "water",
+      "sourceName": "Natural History Museum — Tardigrades",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/what-are-tardigrades.html",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "tardigrades",
+        "survival"
+      ]
+    },
+    {
+      "id": "tardigrade-space-survival",
+      "text": "Some tardigrades have survived exposure to the vacuum of space when in a dehydrated, dormant ____.",
+      "correctCompletion": "state",
+      "sourceName": "Natural History Museum — What Are Tardigrades?",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/what-are-tardigrades.html",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "tardigrades",
+        "survival"
+      ]
+    },
+    {
+      "id": "african-elephant-land-animal",
+      "text": "The largest land animals on Earth are ____ elephants.",
+      "correctCompletion": "African",
+      "sourceName": "National Geographic — African Elephant Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/african-elephant",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "elephants",
+        "Africa"
+      ]
+    },
+    {
+      "id": "arctic-fox-seasonal-coat",
+      "text": "The Arctic fox changes coat color seasonally, with many populations becoming white in winter for ____.",
+      "correctCompletion": "camouflage",
+      "sourceName": "National Geographic — Arctic Fox",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/arctic-fox",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "arctic-fox",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "bat-echolocation",
+      "text": "Many bats use ____ to locate objects in the dark.",
+      "correctCompletion": "echolocation",
+      "sourceName": "National Geographic — Bat Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/bats",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "bats",
+        "senses",
+        "echolocation"
+      ]
+    },
+    {
+      "id": "bat-flight-membrane",
+      "text": "Bats fly using a skin membrane stretched between elongated finger bones, called the ____.",
+      "correctCompletion": "patagium",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "bats",
+        "flight"
+      ]
+    },
+    {
+      "id": "bats-only-flying-mammals",
+      "text": "The only mammals capable of true flight are ____.",
+      "correctCompletion": "bats",
+      "sourceName": "National Geographic — Bat Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/bats",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "bats",
+        "flight"
+      ]
+    },
+    {
+      "id": "beaver-dam-building",
+      "text": "Beavers build dams mainly from branches, logs, mud, and ____.",
+      "correctCompletion": "stones",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "behavior"
+      ]
+    },
+    {
+      "id": "beaver-teeth",
+      "text": "A beaver's front teeth are orange because their enamel contains...",
+      "correctCompletion": "iron",
+      "sourceName": "National Geographic",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/beavers",
+      "category": "wildlife",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "biology"
+      ]
+    },
+    {
+      "id": "camel-fat-hump",
+      "text": "A dromedary camel's hump stores primarily ____, not water.",
+      "correctCompletion": "fat",
+      "sourceName": "Smithsonian's National Zoo and Conservation Biology Institute",
+      "sourceUrl": "https://nationalzoo.si.edu/global-health-program/news/getting-over-hump-camel-care-kenya",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "camel-nostril-closure",
+      "text": "Camels can close their nostrils to keep blowing ____ out.",
+      "correctCompletion": "sand",
+      "sourceName": "Smithsonian National Zoo — Camel",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/camel",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "camels",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "capybara-webbed-feet",
+      "text": "Capybaras have partially webbed feet that help them move through ____.",
+      "correctCompletion": "water",
+      "sourceName": "Smithsonian National Zoo — Capybara",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/capybara",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "capybaras",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "cheetah-fastest-land-mammal",
+      "text": "The fastest land mammal is the ____.",
+      "correctCompletion": "cheetah",
+      "sourceName": "National Geographic — Cheetah Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/cheetah",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "cheetah",
+        "speed"
+      ]
+    },
+    {
+      "id": "echidna-four-headed-organ",
+      "text": "Male echidnas have a four-headed ____, although only some heads are used at a time during mating.",
+      "correctCompletion": "penis",
+      "sourceName": "Australian Museum — Echidna",
+      "sourceUrl": "https://australian.museum/learn/animals/mammals/echidna/",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "echidnas",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "elephant-trunk-muscles",
+      "text": "An elephant's trunk contains about ____ muscles.",
+      "correctCompletion": "40,000",
+      "sourceName": "National Geographic — African Elephant Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/african-elephant",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "elephants",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "fossa-madagascar-predator",
+      "text": "The fossa, Madagascar’s largest native mammalian predator, is related to the ____ family.",
+      "correctCompletion": "mongoose",
+      "sourceName": "Duke Lemur Center — Fossa",
+      "sourceUrl": "https://lemur.duke.edu/discover/meet-the-lemurs/fossa/",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "madagascar",
+        "carnivores"
+      ]
+    },
+    {
+      "id": "gecko-toe-setae",
+      "text": "Gecko feet cling to surfaces using microscopic hairs called ____.",
+      "correctCompletion": "setae",
+      "sourceName": "Smithsonian National Zoo — Gecko",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/gecko",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "geckos",
+        "adhesion"
+      ]
+    },
+    {
+      "id": "general-s5k-004-005",
+      "text": "A pronghorn can run incredibly fast, but it usually does something less athletic when it reaches a fence. What does it try before jumping over?",
+      "correctCompletion": "Crawling underneath",
+      "sourceName": "National Park Service — Pronghorn at Craters of the Moon",
+      "sourceUrl": "https://www.nps.gov/crmo/learn/nature/pronghorn.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pronghorn",
+        "wildlife",
+        "migration"
+      ]
+    },
+    {
+      "id": "general-s5k-004-007",
+      "text": "An okapi can listen for sounds in front and behind at the same time. How does it position its ears?",
+      "correctCompletion": "It rotates them independently",
+      "sourceName": "Saint Louis Zoo — Okapi",
+      "sourceUrl": "https://stlzoo.org/animals/mammals/hoofed-mammals/okapi",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "okapi",
+        "senses",
+        "rainforest"
+      ]
+    },
+    {
+      "id": "general-s5k-010-006",
+      "text": "On Isle Royale, young antlers on a male moose are covered in a soft layer that the bull sheds before mating season. What’s that covering called?",
+      "correctCompletion": "Velvet",
+      "sourceName": "U.S. National Park Service — Moose at Isle Royale",
+      "sourceUrl": "https://home.nps.gov/isro/learn/nature/moose.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "moose",
+        "antlers",
+        "terminology"
+      ]
+    },
+    {
+      "id": "general-s5k-013-005",
+      "text": "Scientists can estimate a blue whale’s age by counting layers of what substance from inside its head?",
+      "correctCompletion": "Earwax",
+      "sourceName": "Smithsonian Ocean",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/marine-mammals/whale-earwax-what-you-can-learn-strange-collections",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "blue-whale",
+        "earwax",
+        "age"
+      ]
+    },
+    {
+      "id": "general-s5k-019-007",
+      "text": "If you could peer into a beaver lodge from above, where would you find its entrances?",
+      "correctCompletion": "Underwater",
+      "sourceName": "Massachusetts Division of Fisheries and Wildlife",
+      "sourceUrl": "https://www.mass.gov/doc/beavers-in-massachusetts/download#page=6",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "beaver",
+        "lodge",
+        "entrance"
+      ]
+    },
+    {
+      "id": "general-s5k-028-003",
+      "text": "The extinct oreodont’s name means ‘mountain tooth.’ What earned its teeth the name?",
+      "correctCompletion": "Molars shaped like miniature mountain ranges",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/000/oreodont.htm",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "oreodont",
+        "badlands",
+        "molars"
+      ]
+    },
+    {
+      "id": "general-s5k-028-004",
+      "text": "The woolly mammoth’s long coat wasn’t just one shaggy layer. How many main layers did it have?",
+      "correctCompletion": "Three",
+      "sourceName": "Bavarian State Collection for Palaeontology and Geology",
+      "sourceUrl": "https://bspg.snsb.de/march-2026-mummified-woolly-mammoth-skin-with-hair/?lang=en",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "woolly-mammoth",
+        "coat",
+        "insulation"
+      ]
+    },
+    {
+      "id": "general-s5k-029-007",
+      "text": "When researchers identify a wild giraffe’s deep-sleep posture, what does it do with that long neck?",
+      "correctCompletion": "Arches it backward to rest its head",
+      "sourceName": "Frontiers in Mammal Science research article",
+      "sourceUrl": "https://www.frontiersin.org/journals/mammal-science/articles/10.3389/fmamm.2023.1243883/full",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "giraffe",
+        "rem-sleep",
+        "posture"
+      ]
+    },
+    {
+      "id": "general-s5k-034-004",
+      "text": "What familiar movie-theatre snack does the scent of a binturong resemble?",
+      "correctCompletion": "Buttered popcorn",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/binturong",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "binturong",
+        "popcorn",
+        "scent"
+      ]
+    },
+    {
+      "id": "general-s5k-044-005",
+      "text": "How many times per minute can a giant anteater flick its tongue in and out while feeding?",
+      "correctCompletion": "Up to 150",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/giant-anteater?qt-learn_more_about_the_animal=0",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "giant-anteater",
+        "tongue",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-047-004",
+      "text": "An okapi can reach its own eyes and ears to clean them. Which body part does the cleaning?",
+      "correctCompletion": "Its tongue",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://sdzwildlifeexplorers.org/animals/okapi",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "okapi",
+        "tongue",
+        "grooming"
+      ]
+    },
+    {
+      "id": "general-s5k-047-005",
+      "text": "A snowshoe hare’s winter coat goes white. Which part of its head still has conspicuous black tips?",
+      "correctCompletion": "Its ears",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/mora/learn/nature/rabbits.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "snowshoe-hare",
+        "seasonal-coat",
+        "ears"
+      ]
+    },
+    {
+      "id": "general-s5k-052-006",
+      "text": "What did researchers see diving elephant seals do when they fell into REM sleep underwater?",
+      "correctCompletion": "Turn upside down and spiral downward",
+      "sourceName": "University of California, Santa Cruz",
+      "sourceUrl": "https://news.ucsc.edu/2023/04/sleeping-seals/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "elephant-seal",
+        "sleep-spiral",
+        "rem"
+      ]
+    },
+    {
+      "id": "general-s5k-052-008",
+      "text": "What do raccoons sometimes do to a meal near water, even though they can eat it perfectly well without doing so?",
+      "correctCompletion": "Dip it in water",
+      "sourceName": "Virginia Cooperative Extension",
+      "sourceUrl": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/CNRE/cnre-148/CNRE-148.pdf#page=3",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "raccoon",
+        "dabbling",
+        "water"
+      ]
+    },
+    {
+      "id": "general-s5k-053-005",
+      "text": "A platypus can hunt underwater with its eyes shut. What does it pick up with its bill when a small prey animal’s muscles contract?",
+      "correctCompletion": "Tiny electrical signals",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/explore/news-blogs/platypus-electroreception-hunting",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "platypus",
+        "electroreception",
+        "bill"
+      ]
+    },
+    {
+      "id": "general-s5k-060-006",
+      "text": "A tree pangolin is covered in scales made from the same material found in human fingernails. What is that material?",
+      "correctCompletion": "Keratin",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/tree-pangolin",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pangolin",
+        "keratin",
+        "scales"
+      ]
+    },
+    {
+      "id": "general-s5k-072-001",
+      "text": "What shared behaviour did researchers hear spreading eastward through humpback whale populations in the South Pacific?",
+      "correctCompletion": "New versions of their songs",
+      "sourceName": "Current Biology research article",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0960982211002910",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "humpback-whale",
+        "song",
+        "social-learning"
+      ]
+    },
+    {
+      "id": "general-s5k-079-003",
+      "text": "Which finger does Madagascar's aye-aye use to tap rotten wood and pick the grubs out?",
+      "correctCompletion": "Its middle finger",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/explore/ology/ology-cards/131-aye-aye",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lemurs",
+        "madagascar",
+        "anatomy",
+        "foraging"
+      ]
+    },
+    {
+      "id": "general-s5k-088-004",
+      "text": "What does a collared pika make by drying plants in the sun and tucking them between rocks before winter?",
+      "correctCompletion": "A hay pile",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/collared-pika.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pika",
+        "alaska",
+        "winter",
+        "food"
+      ]
+    },
+    {
+      "id": "general-s5k-088-005",
+      "text": "How does the long-necked gerenuk reach leaves too high for a four-footed antelope browsing beside it?",
+      "correctCompletion": "It stands on its hind legs",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/antelope?qt-animals_page_content_tabs=2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "africa",
+        "antelopes",
+        "feeding",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-091-005",
+      "text": "With its grasping tail and little hand-like feet, a kinkajou can look like a monkey. Which animal family is it actually in?",
+      "correctCompletion": "The raccoon family",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/kinkajou",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "taxonomy",
+        "rainforest"
+      ]
+    },
+    {
+      "id": "general-s5k-096-005",
+      "text": "In a mirror test, Happy the Asian elephant saw an X and reached out with her trunk. What did she touch?",
+      "correctCompletion": "The mark on her own head",
+      "sourceName": "Plotnik, de Waal and Reiss, PNAS",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "elephants",
+        "behavior",
+        "cognition",
+        "mirror"
+      ]
+    },
+    {
+      "id": "general-s5k-100-003",
+      "text": "A tree pangolin has big claws, but how does it position them when it shuffles along on its knuckles?",
+      "correctCompletion": "Curled underneath its feet",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/tree-pangolin",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pangolin",
+        "claws",
+        "locomotion",
+        "africa"
+      ]
+    },
+    {
+      "id": "general-s5k-100-004",
+      "text": "The rock hyrax has moist, rubbery foot pads that grip smooth rock by working a bit like what household fastener?",
+      "correctCompletion": "Suction cups",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/rock-hyrax",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hyrax",
+        "climbing",
+        "anatomy",
+        "africa"
+      ]
+    },
+    {
+      "id": "general-s5k-100-005",
+      "text": "What does an adult platypus grind its food with after scooping it up underwater?",
+      "correctCompletion": "Tough grinding pads",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://australian.museum/learn/animals/mammals/platypus/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "platypus",
+        "teeth",
+        "feeding",
+        "australia"
+      ]
+    }
+  ]
+}

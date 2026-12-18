@@ -1,0 +1,1267 @@
+{
+  "contentPackId": "general-technology-engineering-004",
+  "questions": [
+    {
+      "id": "general-s5k-066-004",
+      "text": "Why did Concorde lower its nose when it came in to land?",
+      "correctCompletion": "So the pilots could see the runway",
+      "sourceName": "Smithsonian National Air and Space Museum",
+      "sourceUrl": "https://airandspace.si.edu/stories/editorial/what-happened-concordes",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "concorde",
+        "droop-nose",
+        "cockpit"
+      ]
+    },
+    {
+      "id": "general-s5k-076-002",
+      "text": "On George Clymer’s ornate Columbian printing press, what powerful-looking animal isn’t just decoration but also serves as a counterweight?",
+      "correctCompletion": "An eagle",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8405051/cast-iron-columbian-printing-press",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "columbian",
+        "printing-press",
+        "eagle"
+      ]
+    },
+    {
+      "id": "general-s5k-082-002",
+      "text": "Commuters on Line K of Medellín's Metro travel between Acevedo and Santo Domingo in what kind of vehicle?",
+      "correctCompletion": "A cable car",
+      "sourceName": "Metro de Medellín",
+      "sourceUrl": "https://www.metrodemedellin.gov.co/en/users/integrated-system/line-k",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "transit",
+        "colombia",
+        "cities",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-083-001",
+      "text": "What everyday machine did Jesse Reno demonstrate as a Coney Island ride in 1896?",
+      "correctCompletion": "An early escalator",
+      "sourceName": "National Inventors Hall of Fame",
+      "sourceUrl": "https://www.invent.org/inductees/jesse-wilford-reno",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "amusement",
+        "parks",
+        "elevators",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-083-005",
+      "text": "What animals walked on an endless belt to power the circa-1900 Heebner farm treadmill?",
+      "correctCompletion": "Horses",
+      "sourceName": "The Henry Ford",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/120664",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "farm",
+        "machinery",
+        "animals",
+        "power"
+      ]
+    },
+    {
+      "id": "general-s5k-086-005",
+      "text": "In a 3-D View-Master, how many slightly different photographs were used to make each scene appear three-dimensional?",
+      "correctCompletion": "Two",
+      "sourceName": "Smithsonian Libraries and Archives, Gross thesis repository / William Gruber patent",
+      "sourceUrl": "https://patents.google.com/patent/US2511334A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "photography",
+        "toys",
+        "optics",
+        "stereo"
+      ]
+    },
+    {
+      "id": "general-s5k-087-001",
+      "text": "What did Elisha Otis have cut while he stood on a raised lift in 1854 to show that its safety brake would catch him?",
+      "correctCompletion": "The supporting rope",
+      "sourceName": "Otis Elevator Company",
+      "sourceUrl": "https://www.otis.com/en-GB/our-company/history",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "elevators",
+        "inventions",
+        "demonstrations",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-092-003",
+      "text": "An early typewriter attributed to John Cox had no letter keyboard. What did you turn to choose which character to print?",
+      "correctCompletion": "A knob",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co37735/cox-typewriter-typewriter",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "typewriters",
+        "writing",
+        "victorian",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-092-004",
+      "text": "On many early Remingtons, what extra key let one metal typebar print a capital instead of its lowercase letter?",
+      "correctCompletion": "Shift",
+      "sourceName": "Library of Congress, Evolution of the Typewriter",
+      "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/evolutionoftypew00oden/evolutionoftypew00oden.pdf#page=34",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "typewriter",
+        "keyboard",
+        "shift",
+        "letters"
+      ]
+    },
+    {
+      "id": "general-s5k-095-004",
+      "text": "At Iran's Shushtar hydraulic complex, the Gargar canal sent water through tunnels to power what kind of equipment?",
+      "correctCompletion": "Mills",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/1315/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "iran",
+        "water",
+        "ancient",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-101-003",
+      "text": "What did Percival Everitt's coin-operated machine at British railway stations dispense in 1884, before vending machines became associated with snacks?",
+      "correctCompletion": "Postcards and stamped envelopes",
+      "sourceName": "Science Museum Group, National Railway Museum",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co211019/nestle-vending-machine",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "vending",
+        "railway",
+        "mail",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-103-004",
+      "text": "On an early traffic signal from around 1930 in The Henry Ford's collection, who worked the lever that changed the lights?",
+      "correctCompletion": "A traffic officer",
+      "sourceName": "The Henry Ford",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/101643",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "traffic",
+        "design",
+        "streets",
+        "transport"
+      ]
+    },
+    {
+      "id": "general-s5k-108-005",
+      "text": "When a tire presses a traditional depressible 'cat's eye' road stud down, what common source of water can help clean its reflectors?",
+      "correctCompletion": "Rainwater",
+      "sourceName": "European Patent Office, EP3543404A1",
+      "sourceUrl": "https://data.epo.org/publication-server/rest/v1.0/publication-dates/20190925/patents/EP3543404NWA1/document.pdf#page=2",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "roads",
+        "reflectors",
+        "engineering",
+        "safety"
+      ]
+    },
+    {
+      "id": "general-s5k-111-001",
+      "text": "What did a clockwork Polyphon play in place of a grooved vinyl record to make music?",
+      "correctCompletion": "A punched steel disc",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co430038",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "music-box",
+        "mechanical",
+        "audio"
+      ]
+    },
+    {
+      "id": "general-s5k-116-004",
+      "text": "What lets migrating shad get past Holyoke Dam in Massachusetts without having to jump all the way upstream?",
+      "correctCompletion": "A fish elevator",
+      "sourceName": "U.S. Fish and Wildlife Service",
+      "sourceUrl": "https://www.fws.gov/story/2022-05/finding-fish-move",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "dams",
+        "shad",
+        "rivers",
+        "ecology",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-124-002",
+      "text": "In Bernard Sadow’s 1972 rolling-luggage patent, what did the traveler pull to tow the suitcase?",
+      "correctCompletion": "A flexible strap",
+      "sourceName": "U.S. patent 3,653,474",
+      "sourceUrl": "https://patents.google.com/patent/US3653474A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "luggage",
+        "travel",
+        "patents",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-124-003",
+      "text": "What advantage of shipping containers let the same loaded box go on a truck, train and ship without workers opening it at every transfer?",
+      "correctCompletion": "It fit all three transport systems",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/ru/node/30202",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "shipping",
+        "containers",
+        "logistics",
+        "trade"
+      ]
+    },
+    {
+      "id": "general-s5k-125-001",
+      "text": "What had to be redesigned to cope with the steep grades and tight bends of Austria's nineteenth-century Semmering Railway?",
+      "correctCompletion": "The steam locomotive",
+      "sourceName": "UNESCO World Heritage nomination, Semmering Railway",
+      "sourceUrl": "https://whc.unesco.org/uploads/nominations/785.pdf#page=27",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "austria",
+        "trains",
+        "mountain",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-130-001",
+      "text": "The giant joints on the Netherlands’ Maeslant flood barrier resemble which joint in the human body?",
+      "correctCompletion": "A hip",
+      "sourceName": "Rijkswaterstaat",
+      "sourceUrl": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/maeslant-barrier",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "netherlands",
+        "flood",
+        "engineering",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-133-001",
+      "text": "Before an inventor adapted Edison's electric pen for tattooing, what was the pen's needle meant to make in sheets of paper?",
+      "correctCompletion": "Stencils for copying",
+      "sourceName": "Smithsonian Lemelson Center",
+      "sourceUrl": "https://invention.si.edu/invention-stories/whats-edison-got-do-tattoos",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "edison",
+        "duplication",
+        "tattoo",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-135-001",
+      "text": "At England's Anderton Boat Lift, what holds a boat as it is lifted from the river to the higher canal?",
+      "correctCompletion": "A tank full of water",
+      "sourceName": "Canal & River Trust",
+      "sourceUrl": "https://canalrivertrust.org.uk/things-to-do/museums-and-attractions/anderton-boat-lift-and-visitor-centre-cheshire/visitor-centre-at-anderton-boat-lift",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "canal",
+        "boat",
+        "lift",
+        "waterways",
+        "england"
+      ]
+    },
+    {
+      "id": "general-s5k-140-001",
+      "text": "What did Fred Schmidt's early automatic bowling machine use to pick up pins before setting them back down?",
+      "correctCompletion": "Suction cups",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/ne/collections/object/nmah_1435704",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "bowling",
+        "pins",
+        "automation",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-151-003",
+      "text": "What liquid metal let some heavy lighthouse lenses float and spin more freely?",
+      "correctCompletion": "Mercury",
+      "sourceName": "National Park Service, Au Sable Light Station Historic Structure Report",
+      "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2193862?filename=2009_HSRAncillaryStructures.pdf#page=30",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "lighthouses",
+        "optics",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-167-003",
+      "text": "Besides its sails and propeller, what distinctive means of propulsion did Brunel’s Great Eastern have?",
+      "correctCompletion": "Paddle wheels",
+      "sourceName": "Royal Museums Greenwich, Great Eastern, 1858",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-70824",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ships",
+        "brunel",
+        "propulsion"
+      ]
+    },
+    {
+      "id": "general-s5k-181-002",
+      "text": "What lightweight metal gave a French-made bicycle sold as the Lu-Mi-Num in 1896 its name?",
+      "correctCompletion": "Aluminium",
+      "sourceName": "Science Museum Group, Lu-Mi-Num Safety Bicycle",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8409228/lu-mi-num-safety-bicycle-bicycle",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "bicycles",
+        "metallurgy",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-181-003",
+      "text": "To bring a traditional San Francisco cable car to a stop, what must the operator do to the moving cable before setting the brake?",
+      "correctCompletion": "Release the grip on it",
+      "sourceName": "National Park Service, San Francisco Cable Cars landmark nomination",
+      "sourceUrl": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000233_text#page=2",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "cable-cars",
+        "transit",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-191-003",
+      "text": "As the Eiffel Tower’s historic elevators follow its sloping legs, what does their leveling system keep horizontal?",
+      "correctCompletion": "The passenger cabin",
+      "sourceName": "Société d’Exploitation de la Tour Eiffel, Eiffel Tower’s elevators",
+      "sourceUrl": "https://www.toureiffel.paris/en/the-monument/lifts",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "eiffel-tower",
+        "elevators",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-210-002",
+      "text": "In Elias Howe’s patent sewing machine, what carried a second thread through a loop formed by the needle?",
+      "correctCompletion": "A shuttle",
+      "sourceName": "Smithsonian National Museum of American History, 1846 Elias Howe Jr. Sewing Machine Patent Model",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_630930",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "sewing",
+        "invention",
+        "textiles"
+      ]
+    },
+    {
+      "id": "general-s5k-240-003",
+      "text": "In a Siemens steam-engine governor from the 1840s, which way did the spinning weights swing if the engine ran too fast?",
+      "correctCompletion": "Outward",
+      "sourceName": "Science Museum Group, Governor for Steam Engines",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co51286/governor-for-steam-engines",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "steam",
+        "engines",
+        "governors",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-285-001",
+      "text": "How did New Zealand’s Fell locomotives get extra grip on the steep Remutaka Incline?",
+      "correctCompletion": "Sideways wheels gripped a centre rail",
+      "sourceName": "Te Ara / Archives New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/video/21377/fell-engine",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "newzealand",
+        "train",
+        "rail",
+        "traction"
+      ]
+    },
+    {
+      "id": "general-s5k-286-002",
+      "text": "The Imperial Paper Mills ran a steam locomotive without lighting a fire aboard. Where did its steam come from?",
+      "correctCompletion": "The factory’s steam mains",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co205802/fireless-locomotive-named-imperial-steam-locomotive",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "steam",
+        "trains",
+        "industry",
+        "paper",
+        "mills"
+      ]
+    },
+    {
+      "id": "general-s5k-293-003",
+      "text": "After a Zamboni shaves the old ice, what does a towel behind it spread across the rink?",
+      "correctCompletion": "A thin layer of water",
+      "sourceName": "Zamboni Company",
+      "sourceUrl": "https://zamboni.com/about/how-it-works/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ice",
+        "rink",
+        "resurfacer",
+        "zamboni",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-296-003",
+      "text": "When London’s Tower Bridge opens, which way do the giant counterweights below the towers swing?",
+      "correctCompletion": "Down",
+      "sourceName": "Tower Bridge",
+      "sourceUrl": "https://www.towerbridge.org.uk/stories/the-bascule-chambers",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "tower",
+        "bridge",
+        "counterweights",
+        "bridges",
+        "london"
+      ]
+    },
+    {
+      "id": "general-s5k-301-001",
+      "text": "What unusual liquid helped the deep-diving bathyscaphe Trieste stay buoyant?",
+      "correctCompletion": "Aviation gasoline",
+      "sourceName": "U.S. Naval History and Heritage Command",
+      "sourceUrl": "https://www.history.navy.mil/content/history/nhhc/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "bathyscaphe",
+        "deepsea",
+        "buoyancy",
+        "trieste"
+      ]
+    },
+    {
+      "id": "general-s5k-301-002",
+      "text": "What extra step did Garrett Morgan’s 1923 traffic signal insert between letting one direction go and the next?",
+      "correctCompletion": "Stopping traffic in every direction",
+      "sourceName": "United States Patent and Trademark Office",
+      "sourceUrl": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/courage-and-caution",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "traffic",
+        "signal",
+        "garrett",
+        "morgan",
+        "road",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-318-001",
+      "text": "How many little whistles make the familiar call in the German Clock Museum’s mechanical cuckoo-clock model?",
+      "correctCompletion": "Two",
+      "sourceName": "Deutsches Uhrenmuseum",
+      "sourceUrl": "https://blog.deutsches-uhrenmuseum.de/2019/05/30/explore-science-2019/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "cuckoo",
+        "clock",
+        "whistles",
+        "timekeeping",
+        "germany"
+      ]
+    },
+    {
+      "id": "general-s5k-331-003",
+      "text": "At the Dutch Kinderdijk windmill network, the mill machinery was not mainly for flour. What did it move?",
+      "correctCompletion": "Water out of low-lying land",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/818/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "kinderdijk",
+        "windmills",
+        "dutch",
+        "drainage"
+      ]
+    },
+    {
+      "id": "general-s5k-334-002",
+      "text": "Orin Hosmer patented a sewing machine in 1874 to repair holes in what everyday clothes?",
+      "correctCompletion": "Socks and stockings",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1069924",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "sewing",
+        "repair",
+        "socks",
+        "patent",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-337-002",
+      "text": "What did the water-powered hammers in a fulling mill beat instead of metal?",
+      "correctCompletion": "Woollen cloth",
+      "sourceName": "Historic England Heritage Gateway",
+      "sourceUrl": "https://historicengland.org.uk/listing/heritage-gateway/results/record/1f885988-2bef-42e5-ba07-140dde779795/MCH6727",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "fulling",
+        "mill",
+        "wool",
+        "textiles",
+        "waterpower"
+      ]
+    },
+    {
+      "id": "general-s5k-345-001",
+      "text": "Oscar Simler’s 1929 car signal distinguished slowing from stopping. What did the driver press with the brake to trigger the stop signal?",
+      "correctCompletion": "The clutch",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1448933",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "simler",
+        "automobile",
+        "signal",
+        "brake",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-349-002",
+      "text": "The mechanical wings over the Milwaukee Art Museum can close automatically. What outdoor condition triggers their sensors?",
+      "correctCompletion": "High wind speed",
+      "sourceName": "Milwaukee Art Museum",
+      "sourceUrl": "https://mam.org/visit/burke-brise-soleil/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "milwaukee",
+        "moving",
+        "architecture",
+        "wind",
+        "sunscreen"
+      ]
+    },
+    {
+      "id": "general-s5k-352-001",
+      "text": "Why did railway engineers make trains loop through spiral tunnels at Canada’s Kicking Horse Pass instead of taking a shorter line?",
+      "correctCompletion": "To make the climb less steep",
+      "sourceName": "Parks Canada",
+      "sourceUrl": "https://parks.canada.ca/pn-np/bc/yoho/gestion-mgmt/plans/~/media/4AB328FA8A5B4DD4A05471D2FE259C79.ashx#page=7",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "kicking",
+        "horse",
+        "pass",
+        "rail",
+        "spiral",
+        "tunnel"
+      ]
+    },
+    {
+      "id": "general-s5k-359-001",
+      "text": "In the first Pullman sleeping-car design, what pieces swung together to make the lower bed?",
+      "correctCompletion": "The seat backs",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/pull/learn/management/upload/Pullman_HRS_Access3-2-1-131_compressed_508-compressed.pdf#page=43",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "pullman",
+        "sleeping",
+        "car",
+        "seats",
+        "lower",
+        "berth"
+      ]
+    },
+    {
+      "id": "general-s5k-365-001",
+      "text": "An Archimedes screw turns a spiral inside a housing. What was its classic job when one end was set lower than the other?",
+      "correctCompletion": "Lifting water uphill",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1184203",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "archimedes",
+        "screw",
+        "water",
+        "pump",
+        "historical"
+      ]
+    },
+    {
+      "id": "general-s5k-368-003",
+      "text": "Why use both steel and brass rods in a clock’s gridiron pendulum instead of just one metal rod?",
+      "correctCompletion": "Their expansion effects cancel",
+      "sourceName": "The Physics Teacher",
+      "sourceUrl": "https://doi.org/10.1119/1.5095374",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "gridiron",
+        "pendulum",
+        "clock",
+        "temperature",
+        "metals"
+      ]
+    },
+    {
+      "id": "general-s5k-375-001",
+      "text": "The Nilgiri Mountain Railway has ordinary running rails. What does the extra rail have that lets the locomotive climb the steepest section?",
+      "correctCompletion": "Teeth for a cog to grip",
+      "sourceName": "Mountain Railways of India UNESCO nomination dossier",
+      "sourceUrl": "https://whc.unesco.org/uploads/nominations/944bis.pdf#page=183",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "nilgiri",
+        "india",
+        "rack",
+        "railway",
+        "trains"
+      ]
+    },
+    {
+      "id": "general-s5k-383-001",
+      "text": "One person turning a single crank could operate all the spindles on a Smithsonian model of Hargreaves’s spinning jenny. How many spindles does the model have?",
+      "correctCompletion": "Twelve",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_625460",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "spinning",
+        "jenny",
+        "textiles",
+        "hargreaves",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-386-002",
+      "text": "Once the huge gates of the Maeslant Barrier swing across the waterway, what makes them sink into their closed position?",
+      "correctCompletion": "They fill with water",
+      "sourceName": "Rijkswaterstaat",
+      "sourceUrl": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/maeslant-barrier",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "maeslant",
+        "flood",
+        "barrier",
+        "water",
+        "ballast"
+      ]
+    },
+    {
+      "id": "general-s5k-394-003",
+      "text": "What familiar bicycle mechanism did the Wright brothers adapt to send engine power to the 1903 Flyer’s propellers?",
+      "correctCompletion": "A chain and sprockets",
+      "sourceName": "Smithsonian National Air and Space Museum",
+      "sourceUrl": "https://airandspace.si.edu/explore/stories/researching-wright-way",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "wright",
+        "flyer",
+        "bicycle",
+        "chain",
+        "sprocket"
+      ]
+    },
+    {
+      "id": "general-s5k-400-001",
+      "text": "How did some British express trains drop passengers at smaller stations without the locomotive stopping?",
+      "correctCompletion": "They uncoupled a carriage in motion",
+      "sourceName": "Didcot Railway Centre",
+      "sourceUrl": "https://didcotrailwaycentre.org.uk/article.php/582/going-loco-december-2023",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "railways",
+        "slip-coach",
+        "transport"
+      ]
+    },
+    {
+      "id": "general-s5k-412-003",
+      "text": "After London’s Big Ben bell cracked, what did engineers do to the bell itself so the hammer would strike a different spot?",
+      "correctCompletion": "Turned it a quarter turn",
+      "sourceName": "UK Parliament",
+      "sourceUrl": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/building-clock-tower/constructing-the-most-accurate-clock-in-the-world/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "big-ben",
+        "bells",
+        "london"
+      ]
+    },
+    {
+      "id": "general-s5k-466-003",
+      "text": "What did the packing crate turn into when Isaac Singer’s early commercial sewing machine was set up for work?",
+      "correctCompletion": "A stand with a foot treadle",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/1851-isaac-singers-sewing-machine-patent-model%3Anmah_1071133",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "sewing-machines",
+        "isaac-singer",
+        "treadles"
+      ]
+    },
+    {
+      "id": "general-s5k-509-001",
+      "text": "An 1895 mechanical taximeter could charge based on distance even before motor cabs became widespread. What could it measure and charge for while the vehicle stood still?",
+      "correctCompletion": "Waiting time",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co26113/taximeter-or-taxi-fare-indicator",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "taximeter",
+        "taxi",
+        "technology-history"
+      ]
+    },
+    {
+      "id": "general-s5k-537-001",
+      "text": "The pointed nose of Japan’s 500-series Shinkansen was inspired by what diving bird’s beak?",
+      "correctCompletion": "A kingfisher’s",
+      "sourceName": "Japan Society of Mechanical Engineers, Eiji Nakatsu paper",
+      "sourceUrl": "https://www.jstage.jst.go.jp/article/jsmemecj/2018/0/2018_W20200/_pdf/-char/ja#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "shinkansen",
+        "biomimicry",
+        "kingfisher"
+      ]
+    },
+    {
+      "id": "general-s5k-544-001",
+      "text": "To rise from the depths without a propeller, an Argo ocean-monitoring float pumps oil out of a tank and into what?",
+      "correctCompletion": "An inflatable bladder",
+      "sourceName": "Woods Hole Oceanographic Institution: Argo",
+      "sourceUrl": "https://www2.whoi.edu/site/argo/technology/how-do-the-floats-work/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "physics",
+        "instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-544-003",
+      "text": "At the English country house Polesden Lacey, a room's call button made what move behind the glass on the staff's bell board?",
+      "correctCompletion": "A pendulum",
+      "sourceName": "National Trust: Bell Indicator Board 1247988",
+      "sourceUrl": "https://www.nationaltrustcollections.org.uk/object/1247988",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "country",
+        "house",
+        "electricity",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-548-002",
+      "text": "In a Greek design from Heron of Alexandria, what was supposed to trigger temple doors to open?",
+      "correctCompletion": "Lighting the altar fire",
+      "sourceName": "Herakleidon Museum: Collection",
+      "sourceUrl": "https://www.herakleidon-gr.org/collection",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ancient",
+        "hydraulics",
+        "automation"
+      ]
+    },
+    {
+      "id": "general-s5k-564-001",
+      "text": "An 1874 Remington typewriter came mounted on a sewing-machine stand. What did its foot pedal do?",
+      "correctCompletion": "Move to the next line",
+      "sourceName": "Smithsonian National Museum of American History: Sholes & Glidden Type Writer",
+      "sourceUrl": "https://www.si.edu/object/sholes-gildden-type-writer%3Anmah_850542",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "typewriter",
+        "machinery",
+        "workplace"
+      ]
+    },
+    {
+      "id": "general-s5k-575-004",
+      "text": "When a Yamaha Silent Piano is in headphone mode, what do the keys' hammers stop hitting?",
+      "correctCompletion": "The strings",
+      "sourceName": "Yamaha Australia: Piano Teacher’s Guide to Silent Pianos",
+      "sourceUrl": "https://au.yamaha.com/en/education/greatstart/articles/for-everyone/silent-piano.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "piano",
+        "music",
+        "technology"
+      ]
+    },
+    {
+      "id": "general-s5k-598-002",
+      "text": "Malaysia's National Museum shows a model of a floating tin dredge. What moved around in a chain to scoop up the material from the lake bed?",
+      "correctCompletion": "Heavy buckets",
+      "sourceName": "National Museum of Malaysia: Model of a Tin Dredge",
+      "sourceUrl": "https://www.muziumnegara.gov.my/en/model-tin-dredge",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "malaysia",
+        "tin",
+        "mining",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-609-003",
+      "text": "A nineteenth-century Spencer & Perkins device clipped to a belt and looked like a pocket watch. Instead of hours, what did its weighted mechanism count?",
+      "correctCompletion": "Steps",
+      "sourceName": "Science Museum Group: Pedometer by Spencer & Perkins",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co52890/pedometer-by-spencer-perkins",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "pedometer",
+        "watches",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-664-003",
+      "text": "Which part of Melbourne's No. 1041 tram had pressure pads connected to its door safety system?",
+      "correctCompletion": "The doorsteps",
+      "sourceName": "Melbourne Tram Museum",
+      "sourceUrl": "https://www.trammuseum.org.au/trams/mmtb1041.htm",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "tram",
+        "pressure",
+        "safety"
+      ]
+    },
+    {
+      "id": "general-s5k-666-001",
+      "text": "Some miners carried their canary in a cage with a little cylinder on top. What gas was inside to revive the bird?",
+      "correctCompletion": "Oxygen",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8412250/cage-for-reviving-canary-resuscitation-equipment",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "canary",
+        "mining",
+        "safety"
+      ]
+    },
+    {
+      "id": "general-s5k-671-002",
+      "text": "For curling's ‘Eye on the Hog’ system, what is hidden in the ice at the line to tell the stone's sensor where it is?",
+      "correctCompletion": "A magnetic strip",
+      "sourceName": "World Curling Technical Officials Manual",
+      "sourceUrl": "https://worldcurling.org/wp-content/uploads/2020/11/Technical-Officials-Manual.pdf#page=54",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "curling",
+        "sensors",
+        "ice"
+      ]
+    },
+    {
+      "id": "general-s5k-673-001",
+      "text": "The Washington Monument's first public elevator took about 12 minutes to reach the top. What powered it before the electric one arrived?",
+      "correctCompletion": "Steam",
+      "sourceName": "National Park Service historic register documentation",
+      "sourceUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000035.pdf#page=188",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "washington-monument",
+        "elevator",
+        "steam"
+      ]
+    },
+    {
+      "id": "general-s5k-686-003",
+      "text": "In the Met’s drawing of al-Jazari’s Elephant Clock, what did the bird on top do every half hour?",
+      "correctCompletion": "Whistle",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/451402",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "elephant",
+        "clock",
+        "al-jazari"
+      ]
+    },
+    {
+      "id": "general-s5k-691-002",
+      "text": "A ‘sleeping’ yo-yo keeps spinning at the end of its string. In a simple loop-string design, which part spins inside that loose loop?",
+      "correctCompletion": "The axle",
+      "sourceName": "U.S. Patent 5,184,972",
+      "sourceUrl": "https://patents.google.com/patent/US5184972A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "yo-yo",
+        "toy",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "general-s5k-695-001",
+      "text": "What powered some of New Zealand's first mechanical sheep shearers in the late 1880s?",
+      "correctCompletion": "A steam engine",
+      "sourceName": "Te Ara Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/shearing/page-2",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "new",
+        "zealand",
+        "sheep",
+        "shearing"
+      ]
+    },
+    {
+      "id": "general-s5k-752-001",
+      "text": "On some early manual parking meters, dropping in a coin wasn't enough. What extra action started the mechanism?",
+      "correctCompletion": "Turning the handle",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/it/collections/object/nmah_763114",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "parking",
+        "meter",
+        "industrial",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-753-003",
+      "text": "A Smithsonian tall-case clock could help plan a trip before streets were well lit. What natural cycle did its extra dial show?",
+      "correctCompletion": "The Moon's phases",
+      "sourceName": "Smithsonian National Museum of American History, On Time",
+      "sourceUrl": "https://americanhistory.si.edu/ontime/marking/nature.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "tall",
+        "case",
+        "clock",
+        "moon",
+        "dial"
+      ]
+    },
+    {
+      "id": "general-s5k-773-003",
+      "text": "On Thimonnier’s 1830 sewing machine, why did the needle have a hook instead of an eye?",
+      "correctCompletion": "To pull up a loop of thread",
+      "sourceName": "Smithsonian Institution Press, Grace Rogers Cooper",
+      "sourceUrl": "https://www.sil.si.edu/DigitalCollections/hst/cooper/pdf/Cooper1976sewing.pdf#page=25",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "thimonnier",
+        "sewing",
+        "machine",
+        "chain-stitch",
+        "needles"
+      ]
+    },
+    {
+      "id": "general-s5k-795-003",
+      "text": "At some locks on Canada’s historic Rideau Canal the gates aren’t opened electrically. What piece of hand-operated equipment cranks them open?",
+      "correctCompletion": "A hand winch",
+      "sourceName": "Parks Canada",
+      "sourceUrl": "https://parks.canada.ca/lhn-nhs/on/rideau/visit/navigation/ecluser-lock-through",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "rideau-canal",
+        "lock",
+        "gates",
+        "winch"
+      ]
+    },
+    {
+      "id": "general-s5k-823-003",
+      "text": "Scottish Canals compares one turn of the giant Falkirk Wheel boat lift to boiling roughly how many kettles of water?",
+      "correctCompletion": "Eight",
+      "sourceName": "Scottish Canals",
+      "sourceUrl": "https://www.scottishcanals.co.uk/news/scotlands-canal-network-announce-journey-to-net-zero",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "falkirk-wheel",
+        "energy",
+        "kettles",
+        "boatlift"
+      ]
+    },
+    {
+      "id": "general-s5k-837-002",
+      "text": "During a seven-minute Shinkansen turnaround at Tokyo Station, cleaners deal with litter and floors. What do they also do to the rows of seats before the train heads back?",
+      "correctCompletion": "Turn them to face the other way",
+      "sourceName": "Government of Japan, Highlighting Japan",
+      "sourceUrl": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201412/201412_08_en.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "shinkansen",
+        "turnaround",
+        "rotating",
+        "seats",
+        "rail"
+      ]
+    },
+    {
+      "id": "generator-mechanical-electricity",
+      "text": "An electric generator converts mechanical energy into electrical ____.",
+      "correctCompletion": "energy",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "engineering",
+        "generators"
+      ]
+    },
+    {
+      "id": "robot-feedback-sensors",
+      "text": "A robot uses ____ to measure aspects of its environment or internal state.",
+      "correctCompletion": "sensors",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "robotics",
+        "control"
+      ]
+    },
+    {
+      "id": "solar-cell-photovoltaic",
+      "text": "A device that converts light directly into electrical energy by the photovoltaic effect is a ____ cell.",
+      "correctCompletion": "solar",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "energy",
+        "photovoltaics"
+      ]
+    },
+    {
+      "id": "eiffel-expansion",
+      "text": "The Eiffel Tower can grow slightly taller on hot days because...",
+      "correctCompletion": "its iron expands as it warms",
+      "sourceName": "Eiffel Tower official site",
+      "sourceUrl": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+      "category": "engineering",
+      "difficulty": "medium",
+      "tags": [
+        "landmarks",
+        "physics"
+      ]
+    },
+    {
+      "id": "elizabeth-tower-minute-hand-distance",
+      "text": "UK Parliament says the Elizabeth Tower clock's minute hands travel the equivalent of about ____ kilometres per year.",
+      "correctCompletion": "190",
+      "sourceName": "UK Parliament — Facts and Figures: Big Ben and Elizabeth Tower",
+      "sourceUrl": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/",
+      "category": "engineering",
+      "difficulty": "hard",
+      "tags": [
+        "clocks",
+        "measurement",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-001-001",
+      "text": "In Meghalaya, bridge builders guide living roots across a stream through hollowed betel nut trunks or tubes made from what plant?",
+      "correctCompletion": "Bamboo",
+      "sourceName": "Meghalaya Biodiversity Board — Living Root Bridges",
+      "sourceUrl": "https://megbiodiversity.nic.in/living-root-bridges",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "living-bridges",
+        "construction",
+        "india"
+      ]
+    },
+    {
+      "id": "general-s5k-001-010",
+      "text": "Britain’s seven-sided 50p coin has gently curved sides. What does that let it do inside a vending machine?",
+      "correctCompletion": "Roll without getting stuck",
+      "sourceName": "Royal Mint Museum — 50p Fact File",
+      "sourceUrl": "https://www.royalmintmuseum.org.uk/siteassets/learning/teaching-resources/designing-the-50p/50p-fact-sheet.pdf#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "coins",
+        "vending",
+        "machines",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-002-001",
+      "text": "RIMOWA says the ridges on its hard-shell suitcases were inspired by the metal skin of a very different way to travel. What kind of vehicle?",
+      "correctCompletion": "An airplane",
+      "sourceName": "RIMOWA — Our Story",
+      "sourceUrl": "https://www.rimowa.com/us/en/heritage",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "luggage",
+        "aircraft",
+        "industrial-design"
+      ]
+    },
+    {
+      "id": "general-s5k-002-006",
+      "text": "Early LEGO bricks were hollow underneath and models could fall apart. What shape did LEGO add under the bricks for the studs to grip?",
+      "correctCompletion": "Tubes",
+      "sourceName": "LEGO — The Stud and Tube Principle",
+      "sourceUrl": "https://www.lego.com/en-us/history/articles/d-the-stud-and-tube-principle",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "toys",
+        "design",
+        "patents"
+      ]
+    },
+    {
+      "id": "general-s5k-003-002",
+      "text": "When Hoover Dam’s concrete was curing, a refrigeration plant sent something through pipes inside the dam. What did it pump through them?",
+      "correctCompletion": "Chilled water",
+      "sourceName": "U.S. Bureau of Reclamation — Hoover Dam: Concrete",
+      "sourceUrl": "https://www.usbr.gov/lc/hooverdam/history/essays/concrete.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "dams",
+        "concrete",
+        "civil-engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-003-007",
+      "text": "After a walk, the inventor of Velcro looked at burrs from his dog’s fur under a microscope. What tiny feature gave him the idea for the fastener?",
+      "correctCompletion": "Hooks",
+      "sourceName": "National Inventors Hall of Fame — How a Walk in the Woods Led to Velcro",
+      "sourceUrl": "https://www.invent.org/blog/inventors/walk-in-the-woods-velcro",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "velcro",
+        "inventions",
+        "plants"
+      ]
+    }
+  ]
+}

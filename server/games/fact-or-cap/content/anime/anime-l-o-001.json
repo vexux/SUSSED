@@ -1,0 +1,1126 @@
+{
+  "contentPackId": "anime-l-o-001",
+  "questions": [
+    {
+      "id": "anime-s5k-269-002",
+      "text": "What did director Shoji Kawamori accidentally crack in real life that became a symbol of the heroine’s fractured identity in Labyrinth?",
+      "correctCompletion": "His own phone screen",
+      "sourceName": "Crunchyroll: Shoji Kawamori interview on Labyrinth",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2026/5/10/shoji-kawamori-labyrinth-anime-movie-interview",
+      "category": "labyrinth",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "inspiration",
+        "technology"
+      ]
+    },
+    {
+      "id": "anime-s5k-273-004",
+      "text": "In Labyrinth, director Shoji Kawamori modeled the world inside a phone on underground Yokohama. What moving feature did he take particular care to reproduce?",
+      "correctCompletion": "The escalators",
+      "sourceName": "Animation World Network: Labyrinth director Shoji Kawamori interview",
+      "sourceUrl": "https://www.awn.com/animationworld/labyrinth-cautionary-tale-built-dreams-and-psychology",
+      "category": "labyrinth",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "inspiration",
+        "backgrounds"
+      ]
+    },
+    {
+      "id": "anime-s5k-070-002",
+      "text": "To make the lead robot pilot of Lagrange: The Flower of Rin-ne less like a polished heroine, the chief director suggested putting her in a ____.",
+      "correctCompletion": "tracksuit",
+      "sourceName": "Anime Diet: Tatsuo Sato press conference transcript",
+      "sourceUrl": "https://animediet.net/conventions/tatsuo-sato-press-conference-transcript",
+      "category": "lagrange-the-flower-of-rin-ne",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "mecha",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-034",
+      "text": "During a Laid-Back Camp recording session, the cast smelled food through the studio door. What dish from the episode was the staff cooking nearby?",
+      "correctCompletion": "hamburger steaks",
+      "sourceName": "Animate Times: Laid-Back Camp Season 3 Cast Interview, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1713835595&p=2",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "recording-studio",
+        "food-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-207-002",
+      "text": "In Laid-Back Camp, Rin and Ayano decide to take a scenic motorcycle route to camp. What kind of crossings does Ayano want to visit along the river?",
+      "correctCompletion": "Suspension bridges",
+      "sourceName": "Laid-Back Camp season 3 official episode 3",
+      "sourceUrl": "https://yurucamp.jp/third/episodes/ep03.php",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "travel",
+        "camping"
+      ]
+    },
+    {
+      "id": "anime-s5k-208-003",
+      "text": "The campers’ story starts to sound made up in Laid-Back Camp when someone who never came on the trip shows up in the flashback. Who makes the surprise cameo?",
+      "correctCompletion": "Chikuwa the dog",
+      "sourceName": "Laid-Back Camp season 3 official episode 7",
+      "sourceUrl": "https://yurucamp.jp/third/episodes/ep07.php",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "camping",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-053-003",
+      "text": "Land of the Lustrous uses computer models for the characters’ bodies. What part did Studio Orange still draw by hand?",
+      "correctCompletion": "Eyes and facial expressions",
+      "sourceName": "Anime News Network: Interview with BEASTARS Director Shinichi Matsumi",
+      "sourceUrl": "https://my.worldacg.com/interview/2020-05-30/beastars-director-shinichi-matsumi/.159723",
+      "category": "land-of-the-lustrous",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "faces",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-111-001",
+      "text": "Studio Orange tried making the gem hair in Land of the Lustrous literally see-through, but the result showed something inside it the crew didn’t want visible. What was it?",
+      "correctCompletion": "The shape of the head",
+      "sourceName": "CGWORLD: Land of the Lustrous production, Phos’s hair",
+      "sourceUrl": "https://cgworld.jp/feature/201710-cgw231T2-houseki.html",
+      "category": "land-of-the-lustrous",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "production",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-111-002",
+      "text": "In Land of the Lustrous, the gem people have stylized faces, but the director was fine with certain creatures looking almost photorealistic. Which slow-moving animals were an example?",
+      "correctCompletion": "Snails",
+      "sourceName": "CGWORLD: Land of the Lustrous production, Phos’s hair",
+      "sourceUrl": "https://cgworld.jp/feature/201710-cgw231T2-houseki.html",
+      "category": "land-of-the-lustrous",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "animals",
+        "visual-style"
+      ]
+    },
+    {
+      "id": "anime-s5k-056-004",
+      "text": "Last Exile is full of ships flying through the sky. Where did the team first plan to set the story before deciding they didn’t want the characters in sterile suits?",
+      "correctCompletion": "Outer space",
+      "sourceName": "Anime News Network: 2005 Interview with Range Murata",
+      "sourceUrl": "https://my.worldacg.com/feature/2005-02-28",
+      "category": "last-exile",
+      "difficulty": "medium",
+      "tags": [
+        "early-plans",
+        "setting",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-025-007",
+      "text": "For a key song in Lazarus, the director asked electronic musician Bonobo to sound like Robert Johnson. Bonobo said he couldn’t imitate him but offered his own take on what genre?",
+      "correctCompletion": "Blues",
+      "sourceName": "ele-king: Shinichiro Watanabe on the Lazarus soundtrack",
+      "sourceUrl": "https://www.ele-king.net/interviews/012120/index-2.php",
+      "category": "lazarus",
+      "difficulty": "medium",
+      "tags": [
+        "composer-reversal",
+        "genre-change"
+      ]
+    },
+    {
+      "id": "anime-s5k-025-008",
+      "text": "Shinichiro Watanabe says his ideas for Lazarus clicked together after he rediscovered a 1993 song. What role did he give that old recording in the anime?",
+      "correctCompletion": "The ending theme",
+      "sourceName": "MANTANWEB: Shinichiro Watanabe interview, part 2, on the music of Lazarus",
+      "sourceUrl": "https://mantan-web.jp/article/20250405dog00m200018000c.html",
+      "category": "lazarus",
+      "difficulty": "medium",
+      "tags": [
+        "preexisting-song",
+        "story-catalyst"
+      ]
+    },
+    {
+      "id": "anime-s5k-042-001",
+      "text": "The team behind Lazarus studied live-action films for its use of shadows. Which James Bond movie did a crew member point to as one of the lighting references?",
+      "correctCompletion": "Skyfall",
+      "sourceName": "Too: MAPPA staff presentation on the visuals of Lazarus",
+      "sourceUrl": "https://www.too.com/dc/report/2512_atsuc2025_mappa_lazarus/",
+      "category": "lazarus",
+      "difficulty": "medium",
+      "tags": [
+        "cinematography-reference",
+        "live-action-lighting"
+      ]
+    },
+    {
+      "id": "anime-s5k-124-006",
+      "text": "Viewers might assume Lazarus borrowed its global health crisis from COVID-19. When did the director say the story was actually written?",
+      "correctCompletion": "Before the pandemic",
+      "sourceName": "Anime Corner interview with Shinichiro Watanabe on his creation process and Lazarus",
+      "sourceUrl": "https://animecorner.me/interview-shinichiro-watanabe-on-creation-process-flamenco-idea-lazarus-more/",
+      "category": "lazarus",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-171-003",
+      "text": "In Le Chevalier D’Eon, the color designer quietly hints that Durand admires Maximilien by giving them a matching piece of footwear. What do they both wear?",
+      "correctCompletion": "White boots",
+      "sourceName": "Production I.G: Le Chevalier D’Eon color design with Idumi Hirose",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000667.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "costume",
+        "design",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-171-004",
+      "text": "In Le Chevalier D’Eon, a single character sometimes needed 20 to 30 color schemes for one episode. What kept changing enough to make the crew need them?",
+      "correctCompletion": "The location and time of day",
+      "sourceName": "Production I.G: Le Chevalier D’Eon color design with Idumi Hirose",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000667.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "color",
+        "production",
+        "settings"
+      ]
+    },
+    {
+      "id": "anime-s5k-171-005",
+      "text": "For the fancy lace on dresses in Le Chevalier D’Eon, what normally black part of the drawing did the director want the painters to color too?",
+      "correctCompletion": "The outlines",
+      "sourceName": "Production I.G: Le Chevalier D’Eon color design with Idumi Hirose",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000667.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "easy",
+      "tags": [
+        "costume",
+        "animation",
+        "color"
+      ]
+    },
+    {
+      "id": "anime-s5k-226-003",
+      "text": "In the period anime Le Chevalier D’Eon, Count Guercy’s look came from an American comedy set in a classroom. Which film did the designer borrow from?",
+      "correctCompletion": "School of Rock",
+      "sourceName": "Production I.G interview with character designer Tomomi Ozaki",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000579.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "count-guercy",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-226-004",
+      "text": "In Le Chevalier D’Eon, the character designer gave D’Eon a detail that made him look more like his sister Lia when he glanced up. What was it?",
+      "correctCompletion": "A lock of hair over his forehead",
+      "sourceName": "Production I.G interview with character designer Tomomi Ozaki",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000579.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "lia",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-235-002",
+      "text": "In Le Chevalier D’Eon, what piece of Teillagory’s costume started as a design detail and ended up becoming a treasured keepsake with a past?",
+      "correctCompletion": "His hat",
+      "sourceName": "Production I.G interview with character designer Tomomi Ozaki",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000579.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "costume-design",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-262-001",
+      "text": "For Le Chevalier D’Eon, the art director could only find photos of the queen’s chamber and king’s study from one direction. What did he use to imagine the reverse angle?",
+      "correctCompletion": "Photos of another room",
+      "sourceName": "Production I.G: Hiroshi Ono art director interview",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000596.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "backgrounds",
+        "history"
+      ]
+    },
+    {
+      "id": "anime-s5k-262-002",
+      "text": "When a performance in Le Chevalier D’Eon didn’t fit, the sound team sometimes told the actor what had happened in their character’s past. What else did they reveal?",
+      "correctCompletion": "What would happen to them later",
+      "sourceName": "Production I.G: Hozumi Goda sound director interview",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000692.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-b009-letsplay-bus-stop",
+      "text": "What specifically American location detail did the Let’s Play anime director look up while adapting the webtoon?",
+      "correctCompletion": "what an American bus stop should look like",
+      "sourceName": "Anime Trending - Let’s Play anime interview",
+      "sourceUrl": "https://anitrendz.net/news/2025/07/16/lets-play-interview/",
+      "category": "lets-play",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "adaptation-detail"
+      ]
+    },
+    {
+      "id": "anime-b009-letsplay-legitimacy",
+      "text": "What made Let’s Play creator Leeanne M. Krecic feel that the anime adaptation had become real?",
+      "correctCompletion": "hearing the characters speak Japanese",
+      "sourceName": "Anime Trending - Let’s Play anime interview",
+      "sourceUrl": "https://anitrendz.net/news/2025/07/16/lets-play-interview/",
+      "category": "lets-play",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "adaptation-reaction"
+      ]
+    },
+    {
+      "id": "anime-b009-letsplay-stream-research",
+      "text": "What did the Let’s Play anime director watch to understand the culture around the series’ gaming content?",
+      "correctCompletion": "independent game streams",
+      "sourceName": "Anime Trending - Let’s Play anime interview",
+      "sourceUrl": "https://anitrendz.net/news/2025/07/16/lets-play-interview/",
+      "category": "lets-play",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "production-research"
+      ]
+    },
+    {
+      "id": "anime-s5k-025-002",
+      "text": "For a bedroom shot in the computer-animated Leviathan, the director drew a missing item of clothing onto Alek frame by frame. What was missing?",
+      "correctCompletion": "his socks",
+      "sourceName": "Popverse: Leviathan interviews with Christophe Ferreira and Scott Westerfeld",
+      "sourceUrl": "https://www.thepopverse.com/tv-anime-popverse-jump-netflix-leviathan-interview-qubic-orange-july-2025",
+      "category": "leviathan",
+      "difficulty": "medium",
+      "tags": [
+        "hand-drawn-fix",
+        "wardrobe"
+      ]
+    },
+    {
+      "id": "anime-s5k-025-005",
+      "text": "Before Netflix made Leviathan as an anime, the novels about a flying whale airship were optioned for what kind of show that never got made?",
+      "correctCompletion": "A live-action series",
+      "sourceName": "Popverse: Leviathan interviews with Christophe Ferreira and Scott Westerfeld",
+      "sourceUrl": "https://www.thepopverse.com/tv-anime-popverse-jump-netflix-leviathan-interview-qubic-orange-july-2025",
+      "category": "leviathan",
+      "difficulty": "medium",
+      "tags": [
+        "abandoned-adaptation",
+        "format-change"
+      ]
+    },
+    {
+      "id": "anime-s5k-059-003",
+      "text": "In Life Lessons with Uramichi Oniisan, the host wakes up with a stiff neck. What motion does he then have to demonstrate in a safety-video reshoot?",
+      "correctCompletion": "Looking both ways",
+      "sourceName": "TV Tokyo: Life Lessons with Uramichi Oniisan episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/uramichi/episodes/",
+      "category": "life-lessons-with-uramichi-oniisan",
+      "difficulty": "medium",
+      "tags": [
+        "workplace",
+        "timing",
+        "physical-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-059-005",
+      "text": "The crew in Life Lessons with Uramichi Oniisan films a summery video at the beach in the dead of winter. What stands in for a watermelon?",
+      "correctCompletion": "A winter melon",
+      "sourceName": "TV Tokyo: Life Lessons with Uramichi Oniisan episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/uramichi/episodes/",
+      "category": "life-lessons-with-uramichi-oniisan",
+      "difficulty": "medium",
+      "tags": [
+        "props",
+        "filming",
+        "seasonal"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-030",
+      "text": "In Little Witch Academia, detention means cleaning a tower for Akko and Amanda. What unexpected occupants do they find inside?",
+      "correctCompletion": "dragons",
+      "sourceName": "Netflix: Little Witch Academia Episode Guide",
+      "sourceUrl": "https://www.netflix.com/ph-en/title/80156387",
+      "category": "little-witch-academia",
+      "difficulty": "easy",
+      "tags": [
+        "detention",
+        "fantasy-surprise"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-033",
+      "text": "In Little Witch Academia, Sucy lets a magical bee loose at a party. What happens to people it stings?",
+      "correctCompletion": "they fall head over heels",
+      "sourceName": "Netflix: Little Witch Academia Episode Guide",
+      "sourceUrl": "https://www.netflix.com/ph-en/title/80156387",
+      "category": "little-witch-academia",
+      "difficulty": "medium",
+      "tags": [
+        "odd-magic",
+        "party-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-036",
+      "text": "Akko enters Sucy’s dream in Little Witch Academia to wake her up. What fills the dream landscape?",
+      "correctCompletion": "mushrooms",
+      "sourceName": "Netflix: Little Witch Academia Episode Guide",
+      "sourceUrl": "https://www.netflix.com/ph-en/title/80156387",
+      "category": "little-witch-academia",
+      "difficulty": "medium",
+      "tags": [
+        "dream-logic",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-032",
+      "text": "The beginner witches in the original Little Witch Academia were modeled on real beginners in which profession?",
+      "correctCompletion": "animation",
+      "sourceName": "Animate Times: Little Witch Academia Director Yoh Yoshinari on the Series’ Origins",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1498470707",
+      "category": "little-witch-academia",
+      "difficulty": "medium",
+      "tags": [
+        "production-origins",
+        "creative-metaphor"
+      ]
+    },
+    {
+      "id": "anime-s5k-088-003",
+      "text": "Lotte sneaks out to a book launch in Little Witch Academia. What job does the author hand her before vanishing?",
+      "correctCompletion": "Write the rest of the series",
+      "sourceName": "Apple TV: Little Witch Academia season 1 episode guide",
+      "sourceUrl": "https://tv.apple.com/us/show/little-witch-academia/umc.cmc.2dri38l29o9a77j7fv5nv9h2n",
+      "category": "little-witch-academia",
+      "difficulty": "medium",
+      "tags": [
+        "books",
+        "character",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-101-004",
+      "text": "In Little Witch Academia, Akko tries to bribe a teacher for a passing grade, then accidentally drops the teacher down a drain. What kind of animal is the teacher?",
+      "correctCompletion": "A fish",
+      "sourceName": "Apple TV: Little Witch Academia, Orange Submariner",
+      "sourceUrl": "https://tv.apple.com/us/episode/orange-submariner/umc.cmc.59getb7jajskv1cb92j0qqjlk?showId=umc.cmc.2dri38l29o9a77j7fv5nv9h2n",
+      "category": "little-witch-academia",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "school",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-101-005",
+      "text": "On a school trip in Little Witch Academia, Akko breaks the no-magic rule and accidentally gives the group something to chase. What does she bring back to life?",
+      "correctCompletion": "A skeleton",
+      "sourceName": "Netflix: Little Witch Academia episode guide",
+      "sourceUrl": "https://www.netflix.com/title/80156387?ad=true",
+      "category": "little-witch-academia",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "magic",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-128-004",
+      "text": "In Little Witch Academia: The Enchanted Parade, Akko and her friends get stuck in a historical reenactment as punishment. What must the witches reenact?",
+      "correctCompletion": "Witch hunts",
+      "sourceName": "Little Witch Academia: The Enchanted Parade official story",
+      "sourceUrl": "https://littlewitchacademia.jp/sp/story/",
+      "category": "little-witch-academia",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "witchcraft",
+        "history"
+      ]
+    },
+    {
+      "id": "anime-s5k-246-001",
+      "text": "What kind of everyday movement did Little Witch Academia’s director say was harder to animate convincingly than a magical move?",
+      "correctCompletion": "A real animal moving",
+      "sourceName": "Anime! Anime! interview with director Yoh Yoshinari",
+      "sourceUrl": "https://s.animeanime.jp/article/2016/12/26/31933.html",
+      "category": "little-witch-academia",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "creature-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-167-003",
+      "text": "The Russian artist who designed the castle in Lonely Castle in the Mirror also designed characters for which futuristic cyberpunk anime franchise?",
+      "correctCompletion": "Ghost in the Shell",
+      "sourceName": "Animation for Adults: Interview with director Keiichi Hara",
+      "sourceUrl": "https://www.animationforadults.com/2023/06/an-interview-with-keiichi-hara-director.html",
+      "category": "lonely-castle-in-the-mirror",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "architecture",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-221-003",
+      "text": "In Lonely Castle in the Mirror, seven kids can use the castle as a hideout, but they can’t stay past curfew. What is supposed to happen if they do?",
+      "correctCompletion": "A wolf will eat them",
+      "sourceName": "Animation World Network interview and film synopsis",
+      "sourceUrl": "https://www.awn.com/animationworld/lonely-castle-mirror-reflects-japans-ugly-rise-child-suicide-and-bullying",
+      "category": "lonely-castle-in-the-mirror",
+      "difficulty": "medium",
+      "tags": [
+        "curfew",
+        "fairy-tale"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-020",
+      "text": "The Look Back team liked Kyomoto’s audition tape better than her voice in the studio. What did they ask the actor to stop doing?",
+      "correctCompletion": "practicing",
+      "sourceName": "Animate Times: Look Back Cast Interview With Yuumi Kawai and Mizuki Yoshida, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1719967624&p=2",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "audition",
+        "odd-direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-044-004",
+      "text": "Look Back’s composer was already part of Tatsuki Fujimoto’s creative routine before the anime. What was Fujimoto doing when he’d listen to that musician?",
+      "correctCompletion": "Drawing manga",
+      "sourceName": "Cartoon Brew: Look Back producer Ryo Ohyama interview",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/ryo-ohyama-chainsaw-man-fujimoto-17-to-26-257945.html",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "composer-link",
+        "creative-routine"
+      ]
+    },
+    {
+      "id": "anime-s5k-093-003",
+      "text": "What did Look Back’s director leave visible in some finished shots, even where the drawing shows a part of the body hidden behind another?",
+      "correctCompletion": "Rough construction lines",
+      "sourceName": "Mantan Web: Kiyotaka Oshiyama on Look Back, part 2",
+      "sourceUrl": "https://mantan-web.jp/article/20240726dog00m200073000c.html",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "production",
+        "art"
+      ]
+    },
+    {
+      "id": "anime-s5k-135-001",
+      "text": "Look Back runs just under an hour. Some U.S. and Chinese screenings brought the program up to around 70 minutes by adding what instead of extra scenes?",
+      "correctCompletion": "An interview with the director",
+      "sourceName": "Anime! Anime!: Look Back producer Ryō Ōyama interview",
+      "sourceUrl": "https://s.animeanime.jp/article/2025/03/07/89724.html?pickup_list_click2=true",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "distribution",
+        "interviews"
+      ]
+    },
+    {
+      "id": "anime-s5k-135-002",
+      "text": "Look Back’s animators drew extra reflections on desks and even in the characters’ eyes. What ordinary thing used by the young manga artists appears in those reflections?",
+      "correctCompletion": "Paper",
+      "sourceName": "Anime! Anime!: Oshiyama and Inoue's Look Back commentary",
+      "sourceUrl": "https://s.animeanime.jp/article/2024/10/09/87019.html",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "animation",
+        "drawing"
+      ]
+    },
+    {
+      "id": "anime-s5k-180-001",
+      "text": "The director of Look Back named his studio after a fruit he loves because it divides opinion much like his art. What fruit?",
+      "correctCompletion": "Durian",
+      "sourceName": "Kawaii Kakkoii Sugoi: Kiyotaka Oshiyama interview",
+      "sourceUrl": "https://www.kawaiikakkoiisugoi.com/interview-kiyotaka-oshiyama-looks-back-on-the-past-and-to-the-future/56857/",
+      "category": "look-back",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "names",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-210-001",
+      "text": "Aqours pull off two performances in Love Live! Sunshine!! but spend nearly the whole club budget. How much money do they have left?",
+      "correctCompletion": "Five yen",
+      "sourceName": "Love Live! Sunshine!! official anime story guide",
+      "sourceUrl": "https://www.lovelive-anime.jp/uranohoshi/story.php",
+      "category": "love-live",
+      "difficulty": "easy",
+      "tags": [
+        "idol",
+        "budgets"
+      ]
+    },
+    {
+      "id": "anime-s5k-014-004",
+      "text": "The director of Lu Over the Wall wanted his mermaid to sound slightly inhuman. Along with marine animals, what singing style did he suggest as a reference?",
+      "correctCompletion": "Mongolian throat singing",
+      "sourceName": "GIGAZINE: Masaaki Yuasa interview on Lu Over the Wall",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20170417-masaaki-yuasa-interview",
+      "category": "lu-over-the-wall",
+      "difficulty": "hard",
+      "tags": [
+        "voice-design",
+        "musical-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-026-002",
+      "text": "Years before Lu Over the Wall became a mermaid story, its director was thinking of a very different supernatural creature. What was it?",
+      "correctCompletion": "a vampire",
+      "sourceName": "Cartoon Brew: Director Masaaki Yuasa on Lu Over the Wall",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/interview-masaaki-yuasa-on-his-creative-process-for-lu-over-the-wall-158275.html",
+      "category": "lu-over-the-wall",
+      "difficulty": "medium",
+      "tags": [
+        "genre-switch",
+        "character-origins"
+      ]
+    },
+    {
+      "id": "anime-s5k-116-006",
+      "text": "In Lu Over the Wall, Kai lives with his grandfather in a little fishing village. What does his grandfather make for a living instead of fishing?",
+      "correctCompletion": "Sun umbrellas",
+      "sourceName": "Fuji Television’s official Lu Over the Wall synopsis",
+      "sourceUrl": "https://www.fujitv.com/movie/lu-over-the-wall/",
+      "category": "lu-over-the-wall",
+      "difficulty": "medium",
+      "tags": [
+        "props",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-157-005",
+      "text": "The crew of Lu Over the Wall planned to mix sound effects into the mermaid’s father’s voice. What made them drop the idea?",
+      "correctCompletion": "The actor’s voice already fit",
+      "sourceName": "GIGAZINE: Interview with Masaaki Yuasa",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20170417-masaaki-yuasa-interview",
+      "category": "lu-over-the-wall",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "sound-design",
+        "mermaids"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-018",
+      "text": "The villain design team on Lupin the IIIrd: The Immortal Bloodline took Muom in a very different direction from the first idea. Which Ridley Scott science-fiction film supplied that starting point?",
+      "correctCompletion": "Prometheus",
+      "sourceName": "Cartoon Brew: Takeshi Koike on Redline and Lupin III",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/takeshi-koike-lupin-iii-redline-256426.html",
+      "category": "lupin-iii",
+      "difficulty": "hard",
+      "tags": [
+        "character-design",
+        "film-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-007",
+      "text": "Hayao Miyazaki’s starting image for The Castle of Cagliostro was an old car hurtling past with an unlikely driver. Who did he picture at the wheel?",
+      "correctCompletion": "A bride",
+      "sourceName": "Hayao Miyazaki on The Castle of Cagliostro, January 1981",
+      "sourceUrl": "https://sites.google.com/site/lupinthethirdcom/anime/films/-1979-the-castle-of-cagliostro/interviews/1981-january-hayao-miyazaki",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "discarded-idea",
+        "costume-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-022-001",
+      "text": "Miyazaki gave the animator of The Castle of Cagliostro’s opening chase a rough drawing to help him with something he’d never drawn before. What was it?",
+      "correctCompletion": "Cars",
+      "sourceName": "Bukuro Souken: Kazuhide Tomonaga interview about Lupin the Third",
+      "sourceUrl": "https://bukuro-souken.com/en/article/12518/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "production-first",
+        "car-chase"
+      ]
+    },
+    {
+      "id": "anime-s5k-050-004",
+      "text": "The animators of Lupin III: The First needed a special control most human characters don’t get. What body part had to jut forward for Lupin’s monkey-like expression?",
+      "correctCompletion": "His upper lip",
+      "sourceName": "Cartoon Brew: Lupin III: The First, translating the classic franchise to CG",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/lupin-iii-the-first-interview-the-joys-and-challenges-of-translating-the-classic-franchise-to-cg-199352.html",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "expression",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-172-001",
+      "text": "The director of Lupin Zero said Lupin III Part 4’s thick, scratchy lines could hide an oddly specific change between drawings. What facial feature could change its number of tufts?",
+      "correctCompletion": "Lupin’s sideburns",
+      "sourceName": "Animate Times: Lupin Zero director and head writer interview, page 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1671684214&p=2",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "character",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-172-002",
+      "text": "Lupin Zero hired a voice actor who had already played Lupin III in a 1987 movie. Which relative did they cast him as this time?",
+      "correctCompletion": "His father",
+      "sourceName": "Animate Times: Lupin Zero director and head writer interview, page 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1671684214&p=2",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "voice",
+        "acting",
+        "casting"
+      ]
+    },
+    {
+      "id": "anime-s5k-237-001",
+      "text": "Lupin III animator Yasuo Otsuka kept putting a little Fiat 500 into the show. How did he know the car well enough to make it move convincingly?",
+      "correctCompletion": "He had driven one",
+      "sourceName": "Yasuo Otsuka interview in Lupin III Perfect Book, translated by Full Frontal",
+      "sourceUrl": "https://fullfrontal.moe/yasuo-otsuka-special-interview/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "vehicle-animation",
+        "real-world-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-242-003",
+      "text": "When Hayao Miyazaki and Isao Takahata were brought in to reshape the first Lupin III TV series mid-broadcast, what condition did they put on taking the job?",
+      "correctCompletion": "They would work anonymously",
+      "sourceName": "Yasuo Otsuka interview in Lupin III Perfect Book, translated by Full Frontal",
+      "sourceUrl": "https://fullfrontal.moe/yasuo-otsuka-special-interview/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "directing",
+        "credit"
+      ]
+    },
+    {
+      "id": "anime-s5k-016-003",
+      "text": "Instead of writing a conventional script for a Lycoris Recoil short, what did the character designer turn in for the animators to adapt?",
+      "correctCompletion": "A rough comic",
+      "sourceName": "Dengeki Online: Lycoris Recoil short films interview with Shingo Adachi and Imigimuru",
+      "sourceUrl": "https://dengekionline.com/article/202504/37100",
+      "category": "lycoris-recoil",
+      "difficulty": "medium",
+      "tags": [
+        "format-switch",
+        "character-designer"
+      ]
+    },
+    {
+      "id": "anime-b009-macross-smartphone-mech",
+      "text": "What kind of giant machines did Shoji Kawamori compare smartphones with when discussing their reach and influence?",
+      "correctCompletion": "giant robots such as Macross Valkyries",
+      "sourceName": "Nerd Reactor - Shoji Kawamori on smartphones and giant robots",
+      "sourceUrl": "https://nerdreactor.com/shoji-kawamori-on-smartphones-giant-robots-and-the-hidden-power-of-the-digital-age/",
+      "category": "macross",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "technology-comparison"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-001",
+      "text": "For Macross Plus, a voice actor had to sound like a pilot under heavy G-forces. Where did he and the sound director rehearse?",
+      "correctCompletion": "on an amusement park drop ride",
+      "sourceName": "Japan Foundation JFF Theater: Masafumi Mima on creating sound for anime",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/masafumimima/",
+      "category": "macross",
+      "difficulty": "medium",
+      "tags": [
+        "voice-training",
+        "physical-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-161-004",
+      "text": "The idea for a pop idol in Macross started with a sketch of a girl singing. What was her original day job in the sketch’s concept?",
+      "correctCompletion": "Waitress at a Chinese restaurant",
+      "sourceName": "Honey’s Anime: Interview with Shoji Kawamori",
+      "sourceUrl": "https://honeysanime.com/honeys-anime-interview-shoji-kawamori-director-mecha-designer-the-father-of-the-macross-franchise/",
+      "category": "macross",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "music",
+        "idol"
+      ]
+    },
+    {
+      "id": "anime-s5k-161-005",
+      "text": "Shoji Kawamori cited ‘Lili Marleen’ as a real-life inspiration for Minmay’s music in Macross. During which war had the song reached listeners on opposing sides?",
+      "correctCompletion": "World War II",
+      "sourceName": "Honey’s Anime: Interview with Shoji Kawamori",
+      "sourceUrl": "https://honeysanime.com/honeys-anime-interview-shoji-kawamori-director-mecha-designer-the-father-of-the-macross-franchise/",
+      "category": "macross",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "history",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-002",
+      "text": "On the first day recording Made in Abyss, Kevin Penkin was nervous because he was doing what orchestral job for the first time?",
+      "correctCompletion": "conducting",
+      "sourceName": "Livedoor News: Made in Abyss Music Producer Hiromitsu Iijima Interview",
+      "sourceUrl": "https://news.livedoor.com/article/detail/13674117/",
+      "category": "made-in-abyss",
+      "difficulty": "medium",
+      "tags": [
+        "recording-session",
+        "orchestra"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-005",
+      "text": "The Made in Abyss soundtrack was recorded far from the Japanese animation studio. In what European city did the musicians record the score?",
+      "correctCompletion": "Vienna",
+      "sourceName": "Livedoor News: Made in Abyss Music Producer Hiromitsu Iijima Interview",
+      "sourceUrl": "https://news.livedoor.com/article/detail/13674117/",
+      "category": "made-in-abyss",
+      "difficulty": "medium",
+      "tags": [
+        "recording-location",
+        "orchestra"
+      ]
+    },
+    {
+      "id": "anime-s5k-053-007",
+      "text": "Why did the Made in Abyss season-two team break up a long flashback and move pieces of it earlier? They didn’t want three straight episodes without ____.",
+      "correctCompletion": "the main adventuring trio",
+      "sourceName": "Anime News Network: Made in Abyss Director and Screenwriter Discuss the Horrors and Wonders of Season 2",
+      "sourceUrl": "https://my.worldacg.com/interview/2022-10-17/made-in-abyss-director-and-screenwriter-discuss-the-horrors-and-wonders-of-season-2/.190459",
+      "category": "made-in-abyss",
+      "difficulty": "medium",
+      "tags": [
+        "flashbacks",
+        "adaptation",
+        "structure"
+      ]
+    },
+    {
+      "id": "anime-s5k-115-001",
+      "text": "The creator of Made in Abyss stopped borrowing stock fantasy monsters after a museum visit. The exhibit showed him how many creatures can live in what?",
+      "correctCompletion": "A single tree",
+      "sourceName": "Made in Abyss official bilingual staff and cast Q&A",
+      "sourceUrl": "https://miabyss.com/images/special/001/qa01.pdf",
+      "category": "made-in-abyss",
+      "difficulty": "medium",
+      "tags": [
+        "worldbuilding",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-115-002",
+      "text": "Why would trying to translate the sung lyrics of Made in Abyss’s “Hanezeve Caradhina” literally into Japanese be a dead end?",
+      "correctCompletion": "They’re in an invented language",
+      "sourceName": "Made in Abyss official bilingual staff and cast Q&A",
+      "sourceUrl": "https://miabyss.com/images/special/001/qa01.pdf",
+      "category": "made-in-abyss",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "vocals"
+      ]
+    },
+    {
+      "id": "anime-s5k-115-003",
+      "text": "The director of Made in Abyss was asked why he added white fog to a scene in Dawn of the Deep Soul. When did he actually decide what it meant?",
+      "correctCompletion": "After drawing the storyboard",
+      "sourceName": "Made in Abyss official bilingual staff and cast Q&A",
+      "sourceUrl": "https://miabyss.com/images/special/001/qa01.pdf",
+      "category": "made-in-abyss",
+      "difficulty": "medium",
+      "tags": [
+        "storyboards",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-050",
+      "text": "The director of the Magical Destroyers opening was surprised when a human vocal track arrived. What had sung the demo?",
+      "correctCompletion": "a Vocaloid",
+      "sourceName": "Anime Trending: Magical Destroyers Opening Director Kenichi Kutsuna",
+      "sourceUrl": "https://anitrendz.net/news/2023/10/10/interview-magical-destroyers-opening-director-kenichi-kutsuna/",
+      "category": "magical-destroyers",
+      "difficulty": "medium",
+      "tags": [
+        "demo-recording",
+        "opening-and-ending"
+      ]
+    },
+    {
+      "id": "anime-s5k-060-003",
+      "text": "In Mai Mai Miracle, what distinctive feature of Shinko’s hair did the author of the original book share?",
+      "correctCompletion": "a swirl at the forehead",
+      "sourceName": "Ani-Gamers: Sunao Katabuchi at Otakon 2014",
+      "sourceUrl": "https://anigamers.com/posts/sunao-katabuchi-at-otakon-2014-in-this-corner-of-the-world/",
+      "category": "mai-mai-miracle",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "childhood",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-116-002",
+      "text": "When Mari Okada began storyboarding Maquia, she found herself wondering why the writer had given a character a particular line. Who was that writer?",
+      "correctCompletion": "Mari Okada herself",
+      "sourceName": "Cartoon Brew interview with Mari Okada on Maquia",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/maquia-director-mari-okada-on-the-challenges-of-being-a-first-time-animation-director-162083.html",
+      "category": "maquia",
+      "difficulty": "easy",
+      "tags": [
+        "writing",
+        "storyboards"
+      ]
+    },
+    {
+      "id": "anime-s5k-116-003",
+      "text": "Maquia’s art director had a surprising suggestion for how he and the team should start making a great film together. What did he tell them to start with?",
+      "correctCompletion": "A fight",
+      "sourceName": "Ani-Gamers interview with Mari Okada and Kenji Horikawa",
+      "sourceUrl": "https://anigamers.com/interviews/throwing-words-mari-okada-and-kenji-horikawa-discuss-maquia/",
+      "category": "maquia",
+      "difficulty": "medium",
+      "tags": [
+        "art-direction",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-260-002",
+      "text": "In March Comes in Like a Lion, Nikaidou makes a shogi picture book to teach two sisters how to play. What animals fill the book?",
+      "correctCompletion": "Cats",
+      "sourceName": "Aniplex of America: March Comes in Like a Lion Episode 8",
+      "sourceUrl": "https://3lion-usa.com/sp/story/08.html",
+      "category": "march-comes-in-like-a-lion",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "games",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-076-001",
+      "text": "The new studio behind Mary and the Witch’s Flower didn’t have an office yet. Where did its director and producer hold their early planning meetings?",
+      "correctCompletion": "Family restaurants and coffee shops",
+      "sourceName": "Studio Ponoc: Mary and the Witch’s Flower production announcement transcript",
+      "sourceUrl": "https://note.com/studioponoc/n/n454e275e26bd?hl=en",
+      "category": "mary-and-the-witchs-flower",
+      "difficulty": "easy",
+      "tags": [
+        "studio-history",
+        "planning",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-076-002",
+      "text": "In Mary and the Witch’s Flower, one of the heroine’s hair decorations comes loose. What does she deliberately take off next to show she’s less self-conscious?",
+      "correctCompletion": "Her other hair ribbon",
+      "sourceName": "Animation World Network: A Practical Guide to Magic: Studio Ponoc’s Mary and the Witch’s Flower",
+      "sourceUrl": "https://www.awn.com/animationworld/practical-guide-magic-studio-ponocs-mary-and-witchs-flower",
+      "category": "mary-and-the-witchs-flower",
+      "difficulty": "medium",
+      "tags": [
+        "character",
+        "visual-storytelling",
+        "costume"
+      ]
+    },
+    {
+      "id": "anime-b007-mashle-doors",
+      "text": "In MASHLE, Mash can crush magic with muscle, yet his official profile lists a simple task as his weakness: ____.",
+      "correctCompletion": "opening and closing doors",
+      "sourceName": "MASHLE — Official English Character Profiles",
+      "sourceUrl": "https://mashleanime.com/character/",
+      "category": "mashle",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-007",
+        "mashle",
+        "irony"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-045",
+      "text": "In Mashle, Mash’s actor uses two different grunts. What on-screen clue tells him to use the goofy one?",
+      "correctCompletion": "Mash’s facial expression",
+      "sourceName": "Animate Times: Mashle cast interview with Chiaki Kobayashi and Reiji Kawashima",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1679389660",
+      "category": "mashle",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-230-001",
+      "text": "Creepy Nuts went all-out on ‘Bling-Bang-Bang-Born’ for Mashle, but they hadn’t imagined the animators would have Mash do what to it?",
+      "correctCompletion": "Dance",
+      "sourceName": "Crunchyroll interview with Creepy Nuts",
+      "sourceUrl": "https://www.crunchyroll.com/pl/news/interviews/2024/3/12/creepy-nuts-mashle-magic-and-muscles-interview",
+      "category": "mashle",
+      "difficulty": "medium",
+      "tags": [
+        "creepy-nuts",
+        "opening"
+      ]
+    },
+    {
+      "id": "anime-b008-mechaude-previz-voices",
+      "text": "During Mecha-Ude previsualization, what does creator-director Okamoto do herself for the characters?",
+      "correctCompletion": "temporarily voices the characters",
+      "sourceName": "ANIPLUS Asia - Interview with Mecha-Ude Director Okamoto",
+      "sourceUrl": "https://www.aniplus-asia.com/news/mecha-ude-mechanical-arms-interview-with-director-okamoto/",
+      "category": "mecha-ude",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-008",
+        "mecha-ude",
+        "production-process"
+      ]
+    },
+    {
+      "id": "anime-s5k-023-001",
+      "text": "In Medalist, a novice skater’s small jump still needed to look impressive. What did the team do with the virtual camera to sell it?",
+      "correctCompletion": "Put it below the skater",
+      "sourceName": "MANTANWEB: Medalist producer Shinpei Yamashita on figure-skating production",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250214dog00m200080000c.html",
+      "category": "medalist",
+      "difficulty": "medium",
+      "tags": [
+        "camera-trick",
+        "sports-animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-051-006",
+      "text": "Megalobox wanted its clean digital drawings to look like older film. The crew deliberately made the pictures smaller, then ____.",
+      "correctCompletion": "blew them back up",
+      "sourceName": "CosmoDNA: Director Conversation, Megalobox and Yamato 2202",
+      "sourceUrl": "https://www.ourstarblazers.com/vault/313a/",
+      "category": "megalo-box",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "aging",
+        "animation"
+      ]
+    }
+  ]
+}

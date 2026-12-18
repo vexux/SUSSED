@@ -1,0 +1,295 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-fictional-worlds-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b003-13-what-would-player1-s-villain-origin-story-be-i",
+      "prompt": "What would {{player1}}’s villain origin story be if the stakes had to stay embarrassingly low?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-001-025",
+      "prompt": "{{player1}} finally meets their childhood imaginary friend. What does the friend hand over without saying a word?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-002-012",
+      "prompt": "The hotel gives {{player1}} two keys to the same room. One works on a door in the minibar. What's behind it?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-005-011",
+      "prompt": "A fortune cookie tells {{player1}} something that already happened. What's the one detail it gets so wrong they complain to the chef?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-006-015",
+      "prompt": "{{player1}} orders a pizza half-and-half. Each half arrives in a different mood. What does the grumpy half refuse to do?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-008-014",
+      "prompt": "{{player1}} borrows a library book that squeaks at one particular word. What word makes them check it out?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-009-012",
+      "prompt": "{{player1}} builds a sandcastle with a doorbell. Who do they wish hadn't rung it?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-011-024",
+      "prompt": "At the junk sale, {{player1}} opens a working music box. What's the one lyric they hear that makes it impossible to bring home?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-013-006",
+      "prompt": "There's one egg left. {{player1}} reaches for it, then a voice inside asks for a minute. Type what the voice says when time's up.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-015-022",
+      "prompt": "The lift opens on the third floor. {{player1}} asks for a floor that has no number. Name it like it's a real button.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-018-011",
+      "prompt": "{{player1}} asks an empty room to keep a secret. The room repeats everything except one word. Type the word it refuses to repeat.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-021-023",
+      "prompt": "Write the termination notice from the blanket {{player1}} keeps kicking off at night. It should sound like the blanket found a better job.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-022-015",
+      "prompt": "It's {{player1}}'s turn to whisper a secret into the giant seashell. Give the seashell's reply that makes it worse when everyone can hear.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-023-012",
+      "prompt": "During the model train demo, {{player1}} puts one tiny obstacle on the tracks. The conductor gets out to deal with it. Name the obstacle.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-023-022",
+      "prompt": "At a spelling lesson, {{player1}} is corrected by a bowl of alphabet soup. Type the word it got wrong on purpose to get their attention.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-025-024",
+      "prompt": "In a hotel room with a mirror on every wall, {{player1}} catches one reflection applauding. Give the line they say to make the other reflections join.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-027-017",
+      "prompt": "“Don't break the seal.” On {{player1}}'s snack, that's not a sticker. Write the animal's opening objection when they reach for it.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-029-014",
+      "prompt": "{{player1}} buys a plant pot with a chalkboard label. After planting a seed, write the ominous name that appears without chalk.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-032-023",
+      "prompt": "On stepping into the empty bakery, {{player1}} hears “The usual?” from the cash drawer. Give the order the drawer is expecting.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-033-021",
+      "prompt": "A fortune teller offers {{player1}} five minutes' advance notice of one minor annoyance. Write the first alert they receive.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-035-022",
+      "prompt": "After the fortune teller asks them to speak to their future self, {{player1}} only requests a favor. Write it in five words or fewer.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-036-001",
+      "prompt": "“Please use the side entrance.” The note is on {{player1}}'s lunch bag. Supply the little sign that greets them when they obey.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-dot-024-005",
+      "prompt": "The magician puts {{player1}}'s watch in a box. A future version of {{player2}} answers from inside. What's their one urgent request?",
+      "requiredPlayers": 2,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    },
+    {
+      "id": "bruh-b002-49-quartet-narrated-kingdom",
+      "prompt": "{{player1}}, {{player2}}, {{player3}}, and {{player4}} found a kingdom where everyone narrates their own actions. What law passes first?",
+      "requiredPlayers": 4,
+      "category": "fictional-worlds",
+      "tags": [
+        "target-group",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fictional-worlds-001"
+    }
+  ]
+}

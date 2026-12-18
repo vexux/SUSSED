@@ -1,0 +1,511 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-fantasy-roles-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-terms-curse",
+      "prompt": "A prophecy says {{player1}} must lift an ancient curse from unread terms and conditions. What oddly specific task breaks it?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-001-021",
+      "prompt": "Walking through walls costs {{player1}} one small item per trip. What keeps piling up outside the bathroom?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-002-022",
+      "prompt": "A giant asks {{player1}} to pull out a tiny splinter. What full-sized object comes out?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-004-010",
+      "prompt": "{{player1}} has to take their haunted umbrella indoors. What does it do that turns the whole lobby against them?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-006-025",
+      "prompt": "{{player1}} lends a spoon to a ghost. It comes back bent. What did the ghost try to scoop?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-008-009",
+      "prompt": "{{player1}} can't leave the castle until someone mistakes them for a painting. What pose finally does it?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-009-004",
+      "prompt": "The king’s sword snaps halfway through knighting {{player1}}. What household item does the king grab to finish the job?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-014-013",
+      "prompt": "{{player1}} is trying to return a haunted toaster. Give us the sentence that makes the clerk want to buy it personally.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-015-007",
+      "prompt": "The town crier has lost their voice. Write today's news on the tiny chalkboard {{player1}} hands them, using six words or fewer.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-016-008",
+      "prompt": "A ghost moves out of {{player1}}'s flat. Write the one reason it gives that isn't to do with noise, rent, or fear.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-016-020",
+      "prompt": "In the prop closet, {{player1}} finds a mirror labeled “For villains only.” Write the one line the mirror says to them that proves why.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-017-015",
+      "prompt": "A tiny tenant in {{player1}}’s snow globe holds up a sign evicting the owner. What’s the reason in the fine print?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-018-004",
+      "prompt": "Every time {{player1}} lies, their sword gets stuck in its sheath. What compliment to the king seals it shut for good?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-019-008",
+      "prompt": "On their first day as a town guard, {{player1}} fines a horse for double parking. Write the horse owner's one-line appeal.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-020-004",
+      "prompt": "At the dragon's lair, {{player1}} can keep the treasure if they also take the dragon's most annoying possession. Identify the dealbreaker.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-021-017",
+      "prompt": "During a tour of the castle, {{player1}} gets put in charge of a completely empty moat. Write the reason given on the official handover form.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-022-013",
+      "prompt": "A ghost wants to join the brunch table. {{player1}} insists it bring something. Give the ghost's one-line offer that gets it a seat.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-025-016",
+      "prompt": "At the lost umbrella stand, one umbrella follows {{player1}} home without being carried. Write the chant they use to make it stay outside.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-025-023",
+      "prompt": "The costume requires {{player1}} to pull a rabbit out of their hat. Nothing's inside yet. Give us the rabbit's text explaining why it's late.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-026-005",
+      "prompt": "Inside a jar of buttons, {{player1}} finds one with a miniature doorbell. Type the words that come from inside their jacket when they ring it.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-026-017",
+      "prompt": "For five minutes, {{player1}} can turn written complaints into objects. Name the first thing that falls out of the building's suggestion box.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-027-013",
+      "prompt": "The innkeeper tells {{player1}} they've been upgraded to a dream instead of a room. Give the one-sentence terms of checkout.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-028-025",
+      "prompt": "A knight orders breakfast from {{player1}} and refuses to remove their helmet. Write the cook's question that convinces them to lift the visor.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-029-003",
+      "prompt": "A giant asks {{player1}} for a hand moving a pebble that won't budge. Give the one sentence that makes the giant stop trying.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-029-010",
+      "prompt": "The game master tries to give {{player1}} a treasure map, but it's written like a recipe. Supply the first instruction that also reads like a direction.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-030-006",
+      "prompt": "A pirate asks {{player1}} to park their ship in the alley, not at the dock. Give the line that gets them to try.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-032-014",
+      "prompt": "The knight thanks {{player1}} for fixing their armor, then realizes the elbows only bend backward. Give the repairer's strongest selling point.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-032-018",
+      "prompt": "The museum lends {{player1}} a sword for a photo but only if they hold it in a pose no knight would use. Describe the pose.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-033-005",
+      "prompt": "A trainee wizard asks {{player1}} to conjure something useful for a burglary, then admits the target is their own locked lunchbox. Name the least dramatic spell.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-034-009",
+      "prompt": "“Don't read the signs out loud.” At the knight's castle, {{player1}} fails once. Give the sign they picked that wasn't a warning.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-035-015",
+      "prompt": "The treasure chest opens only if {{player1}} gives away the ending to a boring story. Type the spoiler that finally works.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-036-010",
+      "prompt": "The magician needs {{player1}} to count to ten. They miscount and the assistant reappears holding one extra object. Name it.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-038-010",
+      "prompt": "The haunted portrait promises to stop watching {{player1}} if they give it something else to look at. Name the offering.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-038-023",
+      "prompt": "A wizard offers {{player1}} the power to stop rain, but only over one object. Name the thing that stays dry instead of their head.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-040-008",
+      "prompt": "A witch gives {{player1}} one spell that can change any sign, but only the punctuation. Pick a very short sign and show the result.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-040-015",
+      "prompt": "A magician secretly pays {{player1}} back with a coin that always lands in somebody else's pocket. Give the receipt line that discloses this.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-b003-36-if-player1-and-player2-were-rival-wizards-what",
+      "prompt": "If {{player1}} and {{player2}} were rival wizards, what petty spell would keep escalating the conflict?",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-003-004",
+      "prompt": "{{player1}} lends {{player2}} a lucky jacket. It works, but only on the jacket. What happens to the jacket at dinner?",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-012-013",
+      "prompt": "{{player1}} can enter any room if {{player2}} can describe it in one word. Which word takes them both somewhere neither meant to go?",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-021-024",
+      "prompt": "The shopkeeper gives {{player1}} one minute to try on a pair of wings. Give us their shouted request to {{player2}} before the minute runs out.",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-028-003",
+      "prompt": "For their duel, {{player1}} and {{player2}} agree to choose weapons from a lost property bin. Name a nonviolent item that makes one surrender on sight.",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    },
+    {
+      "id": "bruh-dot-028-022",
+      "prompt": "At a magic show, {{player1}} volunteers to swap shoes with {{player2}}. Give the warning the magician reads before they can swap back.",
+      "requiredPlayers": 2,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-fantasy-roles-001"
+    }
+  ]
+}

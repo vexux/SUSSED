@@ -1,0 +1,1074 @@
+{
+  "contentPackId": "general-space-astronomy-002",
+  "questions": [
+    {
+      "id": "kuiper-belt-beyond",
+      "text": "The Kuiper Belt lies beyond the orbit of ____.",
+      "correctCompletion": "Neptune",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "kuiper-belt",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "mercury-shortest-year",
+      "text": "A year on Mercury lasts about ____ Earth days.",
+      "correctCompletion": "88",
+      "sourceName": "NASA — Mercury Facts",
+      "sourceUrl": "https://science.nasa.gov/mercury/facts/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "solar-system",
+        "orbit",
+        "Mercury"
+      ]
+    },
+    {
+      "id": "neptune-orbital-period",
+      "text": "One orbit of Neptune around the Sun takes about ____ Earth years.",
+      "correctCompletion": "165",
+      "sourceName": "NASA — Neptune Facts",
+      "sourceUrl": "https://science.nasa.gov/neptune/neptune-facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Neptune",
+        "orbit",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "saturn-megastorm-frequency",
+      "text": "NASA describes a giant storm on Saturn as occurring roughly every 20 to 30 Earth ____.",
+      "correctCompletion": "years",
+      "sourceName": "NASA Science — Planetary Atmospheres",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-planetary-atmospheres/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "saturn",
+        "weather"
+      ]
+    },
+    {
+      "id": "triton-retrograde-orbit",
+      "text": "Neptune’s large moon Triton orbits in the direction opposite to Neptune’s rotation, called a ____ orbit.",
+      "correctCompletion": "retrograde",
+      "sourceName": "NASA Science — Our Solar System’s Most Marvelous Moons",
+      "sourceUrl": "https://science.nasa.gov/solar-system/moons/10-things-about-our-solar-systems-most-marvelous-moons/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "moons",
+        "orbits"
+      ]
+    },
+    {
+      "id": "uranus-21-year-winter",
+      "text": "Because of Uranus’s extreme axial tilt, part of the planet can experience a dark winter lasting about ____ Earth years.",
+      "correctCompletion": "21",
+      "sourceName": "NASA Science — Uranus Facts",
+      "sourceUrl": "https://science.nasa.gov/uranus/facts/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "uranus",
+        "seasons"
+      ]
+    },
+    {
+      "id": "uranus-sideways-spin",
+      "text": "The planet that rotates at a nearly right angle to its orbital plane, appearing to spin on its side, is ____.",
+      "correctCompletion": "Uranus",
+      "sourceName": "NASA — Uranus Facts",
+      "sourceUrl": "https://science.nasa.gov/uranus/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Uranus",
+        "rotation",
+        "planets"
+      ]
+    },
+    {
+      "id": "venus-day",
+      "text": "On Venus, one full rotation takes longer than...",
+      "correctCompletion": "one orbit around the Sun",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/venus/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "planets",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "venus-retrograde-spin",
+      "text": "The planet that spins in the opposite direction from most planets is ____.",
+      "correctCompletion": "Venus",
+      "sourceName": "NASA — Venus Facts",
+      "sourceUrl": "https://science.nasa.gov/venus/venus-facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Venus",
+        "rotation",
+        "planets"
+      ]
+    },
+    {
+      "id": "arrokoth-snowman-shape",
+      "text": "NASA says Arrokoth's double-lobed shape resembles a partially flattened ____.",
+      "correctCompletion": "snowman",
+      "sourceName": "NASA Science — What’s That Space Rock?",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-whats-that-space-rock/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "kuiper-belt",
+        "spacecraft"
+      ]
+    },
+    {
+      "id": "asteroid-belt-location",
+      "text": "Most of the Solar System's main asteroid belt lies between Mars and ____.",
+      "correctCompletion": "Jupiter",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "asteroids",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "ceres-ice-volcanoes",
+      "text": "The dwarf planet Ceres shows signs of active geology, including ice ____.",
+      "correctCompletion": "volcanoes",
+      "sourceName": "NASA Science — What’s That Space Rock?",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-whats-that-space-rock/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "dwarf-planets",
+        "geology"
+      ]
+    },
+    {
+      "id": "earth-seasons-tilt",
+      "text": "Earth's yearly cycle of seasons is caused by the tilt of its ____.",
+      "correctCompletion": "axis",
+      "sourceName": "NASA — Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "Earth",
+        "seasons",
+        "axis"
+      ]
+    },
+    {
+      "id": "enceladus-ocean-plumes",
+      "text": "Saturn’s moon Enceladus sprays water vapor and ice particles from an ocean beneath its icy ____.",
+      "correctCompletion": "crust",
+      "sourceName": "NASA Science — Our Solar System’s Most Marvelous Moons",
+      "sourceUrl": "https://science.nasa.gov/solar-system/moons/10-things-about-our-solar-systems-most-marvelous-moons/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moons",
+        "plumes"
+      ]
+    },
+    {
+      "id": "enceladus-plumes",
+      "text": "Saturn's moon Enceladus sprays water-rich plumes from fractures near its south ____.",
+      "correctCompletion": "pole",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "enceladus",
+        "moons"
+      ]
+    },
+    {
+      "id": "europa-atmosphere",
+      "text": "Europa has a very thin atmosphere composed largely of ____.",
+      "correctCompletion": "oxygen",
+      "sourceName": "NASA Science — Europa Facts",
+      "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moons",
+        "atmospheres"
+      ]
+    },
+    {
+      "id": "europa-subsurface-ocean",
+      "text": "Jupiter's moon Europa is thought to have a global ocean beneath its icy ____.",
+      "correctCompletion": "crust",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "europa",
+        "oceans"
+      ]
+    },
+    {
+      "id": "exoplanet-transit-method",
+      "text": "When an exoplanet crosses its star and causes a slight dip in brightness, astronomers use the ____ method.",
+      "correctCompletion": "transit",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "exoplanets",
+        "methods"
+      ]
+    },
+    {
+      "id": "general-s5k-020-007",
+      "text": "Antarctic glaciers can bring buried meteorites close to the surface. What then strips away enough ice to expose the rocks?",
+      "correctCompletion": "Dry Antarctic winds",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/solar-system/nasa-scientist-collects-bits-of-the-solar-system-from-an-antarctic-glacier/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "antarctica",
+        "meteorites",
+        "glacier"
+      ]
+    },
+    {
+      "id": "general-s5k-090-004",
+      "text": "On which planet did Cassini see a storm stretch around the globe until its head ran into its own tail?",
+      "correctCompletion": "Saturn",
+      "sourceName": "NASA Jet Propulsion Laboratory",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia16639-storm-head-meet-tail/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "cassini",
+        "storms",
+        "astronomy",
+        "planets"
+      ]
+    },
+    {
+      "id": "general-s5k-090-005",
+      "text": "What familiar smell does NASA compare to the hydrogen sulfide detected above Uranus's clouds?",
+      "correctCompletion": "Rotten eggs",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-tour-of-storms-across-the-solar-system/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "uranus",
+        "planets",
+        "smells",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-159-001",
+      "text": "On dusty Mars, what color can the sky immediately around the Sun turn at sunset?",
+      "correctCompletion": "Blue",
+      "sourceName": "NASA Science, Color Variations in the Sky at Sunset",
+      "sourceUrl": "https://science.nasa.gov/resource/color-variations-in-the-sky-at-sunset/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "mars",
+        "sunsets",
+        "light"
+      ]
+    },
+    {
+      "id": "general-s5k-193-001",
+      "text": "Saturn’s main rings stretch for vast distances, but how thick are they typically?",
+      "correctCompletion": "About ten metres",
+      "sourceName": "NASA Science, Saturn Facts",
+      "sourceUrl": "https://science.nasa.gov/saturn/facts/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "saturn",
+        "planetary-rings",
+        "size"
+      ]
+    },
+    {
+      "id": "general-s5k-219-001",
+      "text": "In 1994 telescopes watched the broken-up comet Shoemaker–Levy 9 strike which planet in a series of impacts?",
+      "correctCompletion": "Jupiter",
+      "sourceName": "NASA, Hubble Science Highlights",
+      "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/multimedia/e-books/hubble-science-highlights-20250124-v14.pdf#page=5",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "comets",
+        "jupiter",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-230-003",
+      "text": "NASA used false colors on a close side view of Pluto’s edge to make the layers of what atmospheric feature easier to see?",
+      "correctCompletion": "Haze",
+      "sourceName": "NASA Science, Pluto’s Atmosphere",
+      "sourceUrl": "https://science.nasa.gov/svs/plutos-atmosphere-2/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "pluto",
+        "new-horizons",
+        "planetary-science"
+      ]
+    },
+    {
+      "id": "general-s5k-253-003",
+      "text": "What did some rock fragments ejected from asteroid Bennu do before falling back to its surface?",
+      "correctCompletion": "Briefly orbit the asteroid",
+      "sourceName": "NASA Science, Bennu Facts",
+      "sourceUrl": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/facts/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "asteroids",
+        "bennu",
+        "gravity"
+      ]
+    },
+    {
+      "id": "general-s5k-263-002",
+      "text": "On icy ground on Mars, what creates the network of cracks that divides the surface into polygons?",
+      "correctCompletion": "The frozen ground contracts as it cools",
+      "sourceName": "NASA Science, Hexagons in Icy Terrain",
+      "sourceUrl": "https://science.nasa.gov/photojournal/hexagons-in-icy-terrain/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "mars",
+        "permafrost",
+        "surface",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-273-003",
+      "text": "In which phase does Venus appear brightest to observers on Earth?",
+      "correctCompletion": "The crescent phase",
+      "sourceName": "NASA Science, What’s Up: February 2025 Skywatching Tips",
+      "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/whats-up-february-2025-skywatching-tips-from-nasa/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "venus",
+        "phases",
+        "observing"
+      ]
+    },
+    {
+      "id": "general-s5k-276-001",
+      "text": "What kind of ice turns directly into gas and helps carve spider-like ground patterns near Mars’s south pole?",
+      "correctCompletion": "Carbon dioxide ice",
+      "sourceName": "NASA Science, Jamming with the Spiders from Mars",
+      "sourceUrl": "https://science.nasa.gov/resource/jamming-with-the-spiders-from-mars/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "mars",
+        "dry-ice",
+        "south-pole"
+      ]
+    },
+    {
+      "id": "general-s5k-282-001",
+      "text": "Which metal makes up most of Namibia’s Hoba meteorite, the largest single meteorite ever found?",
+      "correctCompletion": "Iron",
+      "sourceName": "Geological Survey of Namibia",
+      "sourceUrl": "https://www.mme.gov.na/files/publications/6dc_A4_meteorites_en.pdf",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "namibia",
+        "meteorite",
+        "metals"
+      ]
+    },
+    {
+      "id": "general-s5k-358-001",
+      "text": "In the Martian air that Perseverance measured, which travelled faster?",
+      "correctCompletion": "Higher-pitched sounds",
+      "sourceName": "NASA Jet Propulsion Laboratory",
+      "sourceUrl": "https://www.nasa.gov/solar-system/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "mars",
+        "sound",
+        "perseverance",
+        "atmosphere",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-473-001",
+      "text": "What happened to the metal as the triangular patterns formed inside certain iron-nickel meteorites billions of years ago?",
+      "correctCompletion": "It slowly cooled",
+      "sourceName": "NASA Science Photojournal",
+      "sourceUrl": "https://science.nasa.gov/photojournal/iron-nickel-meteorite-from-texas-with-triangle-pattern-texture/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "meteorites",
+        "iron-nickel",
+        "crystal-patterns"
+      ]
+    },
+    {
+      "id": "general-s5k-520-002",
+      "text": "If sunlight has just reached your eyes, roughly how long ago did that light leave the Sun?",
+      "correctCompletion": "About eight minutes",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "sunlight",
+        "light-travel-time",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-638-003",
+      "text": "Pluto's vast Sputnik Planitia glacier is made largely of a frozen substance that is normally a gas in Earth's air. Which one?",
+      "correctCompletion": "Nitrogen",
+      "sourceName": "NASA Science: New Horizons observations of Pluto",
+      "sourceUrl": "https://science.nasa.gov/blogs/science-news/2026/08/05/nasas-new-horizons-finds-evidence-of-recent-liquid-on-plutos-surface/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "pluto",
+        "nitrogen",
+        "ice",
+        "new",
+        "horizons"
+      ]
+    },
+    {
+      "id": "general-s5k-694-002",
+      "text": "What made up most of the bright deposits Dawn spotted in Occator Crater on Ceres?",
+      "correctCompletion": "Salt left by brine",
+      "sourceName": "NASA Dawn mission report",
+      "sourceUrl": "https://www.nasa.gov/missions/dawn/mystery-solved-bright-areas-on-ceres-come-from-salty-water-below/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "ceres",
+        "occator",
+        "salts"
+      ]
+    },
+    {
+      "id": "general-s5k-711-001",
+      "text": "A meteorite found in Antarctica contained tiny traces of a planet's atmosphere trapped in black glass. Viking lander measurements matched which planet?",
+      "correctCompletion": "Mars",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/photojournal/meteorite-linked-to-rock-at-meridiani/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "martian",
+        "meteorites",
+        "viking"
+      ]
+    },
+    {
+      "id": "general-s5k-738-001",
+      "text": "How do the day-to-night temperature swings in suspected Martian cave openings compare with those on nearby ground?",
+      "correctCompletion": "They’re smaller",
+      "sourceName": "NASA Science, NASA Orbiter Finds Possible Cave Skylights on Mars",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/mars/nasa-orbiter-finds-possible-cave-skylights-on-mars/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "mars",
+        "skylight",
+        "thermal",
+        "evidence"
+      ]
+    },
+    {
+      "id": "general-s5k-741-001",
+      "text": "Liberty, Equality, Fraternity and Courage are names given to short, bright arcs in a ring around which planet?",
+      "correctCompletion": "Neptune",
+      "sourceName": "NASA Science, Neptune facts",
+      "sourceUrl": "https://science.nasa.gov/neptune/neptune-facts/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "neptune",
+        "ring",
+        "arcs"
+      ]
+    },
+    {
+      "id": "general-s5k-755-001",
+      "text": "Models of Saturn's interior predict a kind of ‘rain’ deep inside, not water falling from the clouds. What's in those sinking droplets?",
+      "correctCompletion": "Helium",
+      "sourceName": "Nature Communications research on helium separation",
+      "sourceUrl": "https://www.nature.com/articles/s41467-026-77117-8_reference.pdf#page=1",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "saturn",
+        "helium",
+        "rain"
+      ]
+    },
+    {
+      "id": "general-s5k-763-002",
+      "text": "How did the width of Jupiter’s Great Red Spot change between Voyager’s 1979 images and Hubble’s 2014 photos?",
+      "correctCompletion": "It shrank",
+      "sourceName": "NASA Technical Reports Server, Dramatic Change in Jupiter’s Great Red Spot",
+      "sourceUrl": "https://ntrs.nasa.gov/api/citations/20150004427/downloads/20150004427.pdf#page=1",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "jupiter",
+        "great-red-spot",
+        "size"
+      ]
+    },
+    {
+      "id": "general-s5k-779-002",
+      "text": "A Martian dust devil can leave a dark scribble across a pale dune. What did the whirlwind remove to uncover the dark sand?",
+      "correctCompletion": "A layer of pale dust",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/resource/dust-devils-on-mars/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "mars",
+        "dunes",
+        "dust-devils",
+        "sand"
+      ]
+    },
+    {
+      "id": "general-s5k-799-003",
+      "text": "Pluto’s surface has nitrogen and methane frost, but those ices are too weak to hold up its highest mountains. What stronger kind of ice likely forms those peaks?",
+      "correctCompletion": "Water ice",
+      "sourceName": "NASA Science, New Horizons",
+      "sourceUrl": "https://science.nasa.gov/photojournal/the-icy-mountains-of-pluto/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "pluto",
+        "mountains",
+        "water-ice",
+        "new-horizons"
+      ]
+    },
+    {
+      "id": "general-s5k-823-004",
+      "text": "The Hoba meteorite found in Namibia in 1920 is far too heavy to pick up. What mass is listed in the official meteorite database?",
+      "correctCompletion": "60 metric tonnes",
+      "sourceName": "Meteoritical Society, Meteoritical Bulletin Database",
+      "sourceUrl": "https://www.lpi.usra.edu/meteor/metbull.php?code=11890",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "hoba",
+        "meteorite",
+        "namibia",
+        "mass"
+      ]
+    },
+    {
+      "id": "general-s5k-828-003",
+      "text": "One crater named Seuss honors the author of The Cat in the Hat. What planet has the crater?",
+      "correctCompletion": "Mercury",
+      "sourceName": "IAU / USGS Gazetteer of Planetary Nomenclature",
+      "sourceUrl": "https://planetarynames.wr.usgs.gov/Feature/14972",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "mercury",
+        "seuss",
+        "crater",
+        "planetary-names"
+      ]
+    },
+    {
+      "id": "habitable-zone-liquid-water",
+      "text": "The circumstellar region where liquid surface water may be possible is often called the habitable ____.",
+      "correctCompletion": "zone",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "exoplanets",
+        "habitability"
+      ]
+    },
+    {
+      "id": "jupiter-cloud-layers",
+      "text": "NASA describes Jupiter’s clouds as having three main layers involving ammonia, ammonium hydrosulfide, and ____.",
+      "correctCompletion": "water",
+      "sourceName": "NASA Science — Planetary Atmospheres",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-planetary-atmospheres/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "jupiter",
+        "atmospheres"
+      ]
+    },
+    {
+      "id": "jupiter-great-red-spot",
+      "text": "Jupiter's Great Red Spot is a long-lived giant ____.",
+      "correctCompletion": "storm",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "jupiter",
+        "weather"
+      ]
+    },
+    {
+      "id": "jupiter-largest-planet",
+      "text": "The largest planet in our solar system is ____.",
+      "correctCompletion": "Jupiter",
+      "sourceName": "NASA — Planets",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "solar-system",
+        "planets",
+        "Jupiter"
+      ]
+    },
+    {
+      "id": "mars-largest-canyon",
+      "text": "The vast canyon system on Mars is called Valles ____.",
+      "correctCompletion": "Marineris",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "mars",
+        "geology"
+      ]
+    },
+    {
+      "id": "mars-largest-volcano",
+      "text": "The enormous shield volcano on Mars called Olympus Mons is a ____ volcano.",
+      "correctCompletion": "shield",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "mars",
+        "volcanoes"
+      ]
+    },
+    {
+      "id": "mars-red-color",
+      "text": "Iron minerals in Martian rocks and dust appear red because they have ____.",
+      "correctCompletion": "rusted",
+      "sourceName": "NASA — Mars Facts",
+      "sourceUrl": "https://science.nasa.gov/mars/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Mars",
+        "iron",
+        "surface"
+      ]
+    },
+    {
+      "id": "mercury-nearest-sun",
+      "text": "The planet closest to the Sun is ____.",
+      "correctCompletion": "Mercury",
+      "sourceName": "NASA — Planets",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "solar-system",
+        "planets",
+        "Mercury"
+      ]
+    },
+    {
+      "id": "mercury-scarp",
+      "text": "Long cliffs on Mercury formed as the planet cooled and shrank are called ____.",
+      "correctCompletion": "scarps",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "mercury",
+        "geology"
+      ]
+    },
+    {
+      "id": "mimas-herschel-crater",
+      "text": "Saturn’s moon Mimas has a huge impact crater named ____, giving it a resemblance to the fictional Death Star.",
+      "correctCompletion": "Herschel",
+      "sourceName": "NASA Science — Our Solar System’s Most Marvelous Moons",
+      "sourceUrl": "https://science.nasa.gov/solar-system/moons/10-things-about-our-solar-systems-most-marvelous-moons/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moons",
+        "craters"
+      ]
+    },
+    {
+      "id": "moon-rust-earth-oxygen",
+      "text": "Scientists have found evidence of hematite on the Moon, a form of iron oxide commonly called ____.",
+      "correctCompletion": "rust",
+      "sourceName": "NASA — Moon Rust",
+      "sourceUrl": "https://www.nasa.gov/solar-system/nasas-moon-rust-mystery/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "moon",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "neptune-discovery-math",
+      "text": "Neptune's position was predicted mathematically before it was observed through a ____.",
+      "correctCompletion": "telescope",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "neptune",
+        "discovery"
+      ]
+    },
+    {
+      "id": "olympus-mons-volcano",
+      "text": "The largest volcano in the solar system, Olympus Mons, is on ____.",
+      "correctCompletion": "Mars",
+      "sourceName": "NASA — Mars Facts",
+      "sourceUrl": "https://science.nasa.gov/mars/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Mars",
+        "volcanoes",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "phobos-stickney-crater",
+      "text": "The most prominent feature on Mars’s moon Phobos is the large ____ Crater.",
+      "correctCompletion": "Stickney",
+      "sourceName": "NASA Science — Craters We Love",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-greatest-hits-craters-we-love/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moons",
+        "craters"
+      ]
+    },
+    {
+      "id": "planet-magnetic-field-earth",
+      "text": "Among the terrestrial planets, Earth's global magnetic field is generated mainly by motion in its liquid outer ____.",
+      "correctCompletion": "core",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "earth",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "red-giant-star-expansion",
+      "text": "A star like the Sun is expected to expand into a ____ giant late in its life.",
+      "correctCompletion": "red",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "stars",
+        "evolution"
+      ]
+    },
+    {
+      "id": "saturn-density",
+      "text": "Saturn is the only planet in our solar system with an average density lower than ____.",
+      "correctCompletion": "water",
+      "sourceName": "NASA — Saturn Facts",
+      "sourceUrl": "https://science.nasa.gov/saturn/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Saturn",
+        "density",
+        "planets"
+      ]
+    },
+    {
+      "id": "saturn-hexagon-pole",
+      "text": "A six-sided jet-stream pattern encircles the north pole of ____.",
+      "correctCompletion": "Saturn",
+      "sourceName": "NASA Science — Planetary Atmospheres",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-planetary-atmospheres/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "saturn",
+        "weather"
+      ]
+    },
+    {
+      "id": "saturn-ring-material",
+      "text": "Saturn's rings are made mostly of chunks of ____ and rock.",
+      "correctCompletion": "ice",
+      "sourceName": "NASA — Saturn Facts",
+      "sourceUrl": "https://science.nasa.gov/saturn/facts/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "Saturn",
+        "rings",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "saturn-titan-lakes",
+      "text": "The moon Titan has lakes and seas made largely of liquid ____ and ethane.",
+      "correctCompletion": "methane",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "titan",
+        "moons"
+      ]
+    },
+    {
+      "id": "solar-system-dwarf-planet-largest",
+      "text": "The largest recognized dwarf planet in the Solar System is ____.",
+      "correctCompletion": "Pluto",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "dwarf-planets",
+        "pluto"
+      ]
+    },
+    {
+      "id": "solar-system-planet-rings-most-visible",
+      "text": "The planet famous for its broad, bright ring system is ____.",
+      "correctCompletion": "Saturn",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "planets",
+        "rings"
+      ]
+    },
+    {
+      "id": "titan-atmosphere-main-gas",
+      "text": "The main gas in Titan’s atmosphere is ____, as it is in Earth’s atmosphere.",
+      "correctCompletion": "nitrogen",
+      "sourceName": "NASA Science — Titan Facts",
+      "sourceUrl": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moons",
+        "atmospheres"
+      ]
+    },
+    {
+      "id": "titan-dunes",
+      "text": "Vast dark dunes on Titan are concentrated mainly around its ____ regions.",
+      "correctCompletion": "equatorial",
+      "sourceName": "NASA Science — Titan Facts",
+      "sourceUrl": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "moons",
+        "landforms"
+      ]
+    },
+    {
+      "id": "titan-rock-is-ice",
+      "text": "On Titan, water ice behaves much like solid ____ does on Earth.",
+      "correctCompletion": "rock",
+      "sourceName": "NASA Science — Titan Facts",
+      "sourceUrl": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moons",
+        "geology"
+      ]
+    },
+    {
+      "id": "uranus-axis-tilt",
+      "text": "Uranus is unusual because it rotates with an axial tilt of roughly ____ degrees.",
+      "correctCompletion": "98",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "uranus",
+        "rotation"
+      ]
+    },
+    {
+      "id": "uranus-moon-names",
+      "text": "Unlike most planetary moons named after classical mythology, Uranus’s moons are named for characters from Shakespeare and Alexander ____.",
+      "correctCompletion": "Pope",
+      "sourceName": "NASA Science — Uranus Facts",
+      "sourceUrl": "https://science.nasa.gov/uranus/facts/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "uranus",
+        "astronomy-history"
+      ]
+    },
+    {
+      "id": "venus-atmosphere-dominant",
+      "text": "The dominant gas in Venus's atmosphere is carbon ____.",
+      "correctCompletion": "dioxide",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "venus",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "venus-hottest-planet",
+      "text": "The hottest planet in our solar system is ____.",
+      "correctCompletion": "Venus",
+      "sourceName": "NASA — Venus Facts",
+      "sourceUrl": "https://science.nasa.gov/venus/venus-facts/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "solar-system",
+        "planets",
+        "Venus"
+      ]
+    },
+    {
+      "id": "apollo-11-command-module-pilot",
+      "text": "The Apollo 11 astronaut who piloted the command module while Armstrong and Aldrin were on the Moon was ____.",
+      "correctCompletion": "Michael Collins",
+      "sourceName": "NASA — Apollo 11 Mission Overview",
+      "sourceUrl": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Apollo-11",
+        "astronauts",
+        "history"
+      ]
+    },
+    {
+      "id": "apollo-11-launch-date",
+      "text": "Apollo 11 launched on July 16, ____.",
+      "correctCompletion": "1969",
+      "sourceName": "NASA — Apollo 11 Mission Overview",
+      "sourceUrl": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Apollo-11",
+        "spaceflight",
+        "history"
+      ]
+    },
+    {
+      "id": "apollo-11-lunar-landing-site",
+      "text": "Apollo 11's lunar module landed in the Moon's ____ of Tranquility.",
+      "correctCompletion": "Sea",
+      "sourceName": "NASA — Apollo 11 Mission Overview",
+      "sourceUrl": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Apollo-11",
+        "Moon",
+        "history"
+      ]
+    },
+    {
+      "id": "apollo-11-moonwalkers",
+      "text": "The two Apollo 11 astronauts who descended to the lunar surface were Neil Armstrong and ____.",
+      "correctCompletion": "Edwin “Buzz” Aldrin",
+      "sourceName": "NASA — Apollo 11 Mission Overview",
+      "sourceUrl": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+      "category": "history/culture",
+      "difficulty": "easy",
+      "tags": [
+        "Apollo-11",
+        "astronauts",
+        "history"
+      ]
+    },
+    {
+      "id": "apollo-11-tv-audience",
+      "text": "NASA estimated that about ____ million people watched Armstrong's televised Apollo 11 image.",
+      "correctCompletion": "650",
+      "sourceName": "NASA — Apollo 11 Mission Overview",
+      "sourceUrl": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Apollo-11",
+        "television",
+        "history"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1268 @@
+{
+  "contentPackId": "general-physical-sciences-mathematics-001",
+  "questions": [
+    {
+      "id": "acid-donates-protons",
+      "text": "In the Brønsted–Lowry model, an acid is a proton ____.",
+      "correctCompletion": "donor",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "acids",
+        "bases"
+      ]
+    },
+    {
+      "id": "aerogel-mostly-air",
+      "text": "Silica aerogel is an extremely light solid whose volume is mostly ____.",
+      "correctCompletion": "air",
+      "sourceName": "NASA — Aerogel",
+      "sourceUrl": "https://www.jpl.nasa.gov/edu/learn/project/aerogel/",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "materials",
+        "aerogel"
+      ]
+    },
+    {
+      "id": "alkali-metals-group-1",
+      "text": "The alkali metals occupy group ____ of the periodic table.",
+      "correctCompletion": "1",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "periodic-table",
+        "metals"
+      ]
+    },
+    {
+      "id": "ammonia-formula",
+      "text": "The molecular formula for ammonia is ____.",
+      "correctCompletion": "NH3",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "molecules",
+        "compounds"
+      ]
+    },
+    {
+      "id": "anion-negative",
+      "text": "A negatively charged ion is called an ____.",
+      "correctCompletion": "anion",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "ions",
+        "charge"
+      ]
+    },
+    {
+      "id": "baking-soda-formula",
+      "text": "Baking soda is sodium hydrogen carbonate, commonly written ____.",
+      "correctCompletion": "NaHCO3",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "salts",
+        "formulas"
+      ]
+    },
+    {
+      "id": "base-accepts-protons",
+      "text": "In the Brønsted–Lowry model, a base is a proton ____.",
+      "correctCompletion": "acceptor",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "acids",
+        "bases"
+      ]
+    },
+    {
+      "id": "bismuth-rainbow-oxide",
+      "text": "The rainbow colors on a bismuth crystal arise from a thin surface layer of ____.",
+      "correctCompletion": "oxide",
+      "sourceName": "Royal Society of Chemistry — Bismuth",
+      "sourceUrl": "https://periodic-table.rsc.org/element/83/bismuth",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "elements",
+        "crystals"
+      ]
+    },
+    {
+      "id": "calcium-carbonate-formula",
+      "text": "The formula for calcium carbonate, found in limestone and chalk, is ____.",
+      "correctCompletion": "CaCO3",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "minerals",
+        "formulas"
+      ]
+    },
+    {
+      "id": "carbon-atomic-number",
+      "text": "Carbon has atomic number ____.",
+      "correctCompletion": "6",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "carbon"
+      ]
+    },
+    {
+      "id": "carbon-dioxide-formula",
+      "text": "The formula for carbon dioxide is ____.",
+      "correctCompletion": "CO2",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "molecules",
+        "compounds"
+      ]
+    },
+    {
+      "id": "carbon-monoxide-formula",
+      "text": "The formula for carbon monoxide is ____.",
+      "correctCompletion": "CO",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "molecules",
+        "compounds"
+      ]
+    },
+    {
+      "id": "cation-positive",
+      "text": "A positively charged ion is called a ____.",
+      "correctCompletion": "cation",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "ions",
+        "charge"
+      ]
+    },
+    {
+      "id": "chemical-gallium-hand-melt",
+      "text": "Gallium's melting point is 29.7646 ?C, so it melts just under ____ ?C.",
+      "correctCompletion": "30",
+      "sourceName": "Royal Society of Chemistry — Gallium",
+      "sourceUrl": "https://periodic-table.rsc.org/element/31/gallium",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "elements",
+        "melting-points"
+      ]
+    },
+    {
+      "id": "cobalt-name-goblin",
+      "text": "According to the Royal Society of Chemistry, the German word behind cobalt's name refers to which mythical creature?",
+      "correctCompletion": "goblin",
+      "sourceName": "Royal Society of Chemistry — Chemistry in Its Element: Cobalt",
+      "sourceUrl": "https://periodic-table.rsc.org/podcast/27/cobalt",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "chemistry",
+        "elements",
+        "etymology"
+      ]
+    },
+    {
+      "id": "diamond-graphite-allotropes",
+      "text": "Diamond and graphite are different structural forms, or ____, of carbon.",
+      "correctCompletion": "allotropes",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "hard",
+      "tags": [
+        "carbon",
+        "materials"
+      ]
+    },
+    {
+      "id": "dry-ice-sublimation",
+      "text": "At ordinary atmospheric pressure, solid carbon dioxide changes directly into gas by ____.",
+      "correctCompletion": "sublimation",
+      "sourceName": "Royal Society of Chemistry — Carbon",
+      "sourceUrl": "https://periodic-table.rsc.org/element/6/carbon",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "carbon-dioxide",
+        "states-of-matter"
+      ]
+    },
+    {
+      "id": "gallium-expands-freezing",
+      "text": "Gallium contracts as it ____.",
+      "correctCompletion": "melts",
+      "sourceName": "Royal Society of Chemistry â€” Gallium",
+      "sourceUrl": "https://periodic-table.rsc.org/element/31/gallium",
+      "category": "chemistry",
+      "difficulty": "hard",
+      "tags": [
+        "elements",
+        "properties"
+      ]
+    },
+    {
+      "id": "general-s5k-002-003",
+      "text": "Fisher’s Space Pen uses ink that is almost solid until it reaches the tip. What makes it turn fluid while you’re writing?",
+      "correctCompletion": "Friction from the rolling ball",
+      "sourceName": "NASA — Space Pens, Pencils, and How NASA Takes Notes in Space",
+      "sourceUrl": "https://www.nasa.gov/technology/tech-transfer-spinoffs/space-pens-pencils-and-how-nasa-takes-notes-in-space/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "ink",
+        "pens",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-010-009",
+      "text": "The earthenware pots traditionally used for kimchi have walls that let a fermentation gas escape. What gas did Georgia Tech researchers measure?",
+      "correctCompletion": "Carbon dioxide",
+      "sourceName": "Georgia Tech College of Sciences — Want Better Kimchi? Make It Like the Ancients Did",
+      "sourceUrl": "https://sciences.gatech.edu/news/want-better-kimchi-make-it-ancients-did",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "kimchi",
+        "fermentation",
+        "pottery"
+      ]
+    },
+    {
+      "id": "general-s5k-011-010",
+      "text": "A jeweler may call one stone a sapphire, but if the same mineral is red, what gemstone name does it get?",
+      "correctCompletion": "Ruby",
+      "sourceName": "American Museum of Natural History — Star of India",
+      "sourceUrl": "https://www.amnh.org/exhibitions/permanent/gems-minerals/star-of-india2",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "gemstones",
+        "corundum",
+        "minerals"
+      ]
+    },
+    {
+      "id": "general-s5k-012-001",
+      "text": "William Henry Perkin accidentally made a purple dye while trying to synthesize quinine. What disease was quinine then used to treat?",
+      "correctCompletion": "Malaria",
+      "sourceName": "Science History Institute — William Henry Perkin",
+      "sourceUrl": "https://www.sciencehistory.org/education/scientific-biographies/william-henry-perkin/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "perkin",
+        "dye",
+        "chemistry-history"
+      ]
+    },
+    {
+      "id": "general-s5k-012-002",
+      "text": "The gas in Roy Plunkett’s cylinder wouldn’t come out, but the cylinder hadn’t lost weight. What had the gas turned into inside?",
+      "correctCompletion": "A white powder",
+      "sourceName": "Science History Institute — Roy J. Plunkett",
+      "sourceUrl": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "teflon",
+        "materials",
+        "chemical-history"
+      ]
+    },
+    {
+      "id": "general-s5k-025-008",
+      "text": "Before developing Bakelite, Leo Baekeland experimented with substitutes for a natural cable insulator. What resin secreted by an insect was he trying to replace?",
+      "correctCompletion": "Shellac",
+      "sourceName": "American Chemical Society",
+      "sourceUrl": "https://www.acs.org/education/whatischemistry/landmarks/bakelite.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "baekeland",
+        "shellac",
+        "cable-insulation"
+      ]
+    },
+    {
+      "id": "general-s5k-031-004",
+      "text": "The Iron Pillar of Delhi has resisted serious corrosion for centuries. What protects the iron underneath, according to studies of its surface?",
+      "correctCompletion": "A thin, stable layer of corrosion products",
+      "sourceName": "Corrosion Science study, IIT Kanpur author copy",
+      "sourceUrl": "https://home.iitk.ac.in/~bala/journalpaper/journal/journalpaper_17.pdf#page=1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "delhi",
+        "iron-pillar",
+        "corrosion"
+      ]
+    },
+    {
+      "id": "general-s5k-072-005",
+      "text": "In 1982 the U.S. penny changed composition even though it kept a copper colour. What metal then made up most of it?",
+      "correctCompletion": "Zinc",
+      "sourceName": "United States Mint",
+      "sourceUrl": "https://www.usmint.gov/learn/history/historic-coin-production",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "united-states",
+        "penny",
+        "zinc",
+        "core"
+      ]
+    },
+    {
+      "id": "general-s5k-103-002",
+      "text": "At his 1860 Christmas Lectures, Michael Faraday used what familiar source of light to teach chemistry?",
+      "correctCompletion": "A candle",
+      "sourceName": "Royal Institution",
+      "sourceUrl": "https://www.rigb.org/christmas-lectures/history-christmas-lecturesr",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "faraday",
+        "chemistry",
+        "lectures",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-106-002",
+      "text": "Despite its ceramic look, what was original CorningWare cookware first shaped from before it was treated to partly crystallize?",
+      "correctCompletion": "Glass",
+      "sourceName": "Corning",
+      "sourceUrl": "https://www.corning.com/emea/en/innovation/materials-science/glass/history-strengthening-glass.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "cookware",
+        "materials",
+        "corning",
+        "glass"
+      ]
+    },
+    {
+      "id": "general-s5k-158-002",
+      "text": "Cotton lifted from a traditional indigo vat can look yellow at first; what does it meet that turns the dye blue?",
+      "correctCompletion": "Oxygen in the air",
+      "sourceName": "Smithsonian Institution repository, discussion of natural dyeing",
+      "sourceUrl": "https://repository.si.edu/bitstreams/4792936f-5a90-4e20-95bc-d1ed31aed04b/download#page=107",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "dye",
+        "chemistry",
+        "textiles"
+      ]
+    },
+    {
+      "id": "general-s5k-158-003",
+      "text": "When you chop a raw onion, in what form does the irritating substance travel from the onion to your eyes?",
+      "correctCompletion": "A vapor",
+      "sourceName": "American Chemical Society, MacNeill et al., CLEAN Home Indoor Field Study",
+      "sourceUrl": "https://pubs.acs.org/doi/10.1021/acsestair.6c00372",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "kitchen",
+        "chemistry",
+        "onions"
+      ]
+    },
+    {
+      "id": "general-s5k-165-001",
+      "text": "What color do classic uranium-glass serving pieces often glow under ultraviolet light?",
+      "correctCompletion": "Bright green",
+      "sourceName": "ORAU Museum of Radiation and Radioactivity, Vaseline and Uranium Glass",
+      "sourceUrl": "https://www.orau.org/health-physics-museum/collection/consumer/glass/vaseline-uranium-glass.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "glass",
+        "fluorescence",
+        "household-history"
+      ]
+    },
+    {
+      "id": "general-s5k-185-002",
+      "text": "Ancient Egyptian faience may look like glazed pottery, but what was its main ingredient instead of clay?",
+      "correctCompletion": "Quartz",
+      "sourceName": "The Metropolitan Museum of Art, The Art of Ancient Egypt: A Resource for Educators",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=58",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "ceramics",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-216-004",
+      "text": "The red pigment is already in a lobster’s shell. What does heat detach it from to reveal that color?",
+      "correctCompletion": "A protein",
+      "sourceName": "NOAA Fisheries, Fun Facts About Luscious Lobsters",
+      "sourceUrl": "https://cd3-www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-luscious-lobsters",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "cooking",
+        "lobsters",
+        "pigment"
+      ]
+    },
+    {
+      "id": "general-s5k-238-002",
+      "text": "Before modern heat-resistant glass, what mineral could be split into see-through sheets for oven windows and gas lanterns?",
+      "correctCompletion": "Mica",
+      "sourceName": "U.S. Geological Survey, Colorado Industrial Minerals",
+      "sourceUrl": "https://pubs.usgs.gov/circ/1368/C1368.pdf#page=77",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "minerals",
+        "household-materials",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-241-001",
+      "text": "In the original patent for a fizzy hard candy that pops as it dissolves, what gas can be trapped inside to make the pops?",
+      "correctCompletion": "Carbon dioxide",
+      "sourceName": "Kremzner and Mitchell, U.S. Patent 3,012,893, Gasified confection",
+      "sourceUrl": "https://patents.google.com/patent/US3012893A/en",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "candy",
+        "food-science",
+        "bubbles"
+      ]
+    },
+    {
+      "id": "general-s5k-250-002",
+      "text": "An old-fashioned mood ring has no way to read your thoughts. What at your finger changes the color of its liquid crystals?",
+      "correctCompletion": "Temperature",
+      "sourceName": "American Chemical Society, Chemistry in Pictures: Moody goo",
+      "sourceUrl": "https://cen.acs.org/articles/96/web/2018/02/Chemistry-in-Pictures-Moody-goo.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "mood",
+        "rings",
+        "liquid-crystals",
+        "color"
+      ]
+    },
+    {
+      "id": "general-s5k-299-003",
+      "text": "Which bubbly volcanic rock is used to give some denim jeans a worn, stonewashed look?",
+      "correctCompletion": "Pumice",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/centers/national-minerals-information-center/pumice-and-pumicite-statistics-and-information",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "pumice",
+        "denim",
+        "abrasive",
+        "volcanic",
+        "rock"
+      ]
+    },
+    {
+      "id": "general-s5k-304-002",
+      "text": "Cream of tartar, the baking ingredient, is a by-product of making what drink?",
+      "correctCompletion": "Wine",
+      "sourceName": "USDA National Organic Standards Board",
+      "sourceUrl": "https://www.ams.usda.gov/sites/default/files/media/HS2024SunsetRvwFinalReviews.pdf#page=22",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "cream",
+        "of",
+        "tartar",
+        "baking",
+        "winemaking",
+        "crystals"
+      ]
+    },
+    {
+      "id": "general-s5k-304-004",
+      "text": "Which mineral element in hard water reacts with soap and helps leave a stubborn film on the shower walls?",
+      "correctCompletion": "Calcium",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/science/hardness-water",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "water",
+        "hardness",
+        "soap",
+        "scum",
+        "calcium"
+      ]
+    },
+    {
+      "id": "general-s5k-306-002",
+      "text": "If galvanized steel is scratched, what metal in the coating can corrode first and help protect the exposed steel?",
+      "correctCompletion": "Zinc",
+      "sourceName": "American Galvanizers Association",
+      "sourceUrl": "https://galvanizeit.org/uploads/publications/PerformancePub_web1.pdf#page=4",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "metals",
+        "galvanization",
+        "corrosion",
+        "coatings"
+      ]
+    },
+    {
+      "id": "general-s5k-341-002",
+      "text": "What are the pale lumps in some ancient Roman concrete that researchers think could help seal cracks?",
+      "correctCompletion": "Lime",
+      "sourceName": "Massachusetts Institute of Technology",
+      "sourceUrl": "https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "roman",
+        "concrete",
+        "lime",
+        "clasts",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-387-002",
+      "text": "What material in an ordinary pencil can carry electric current even though it isn’t a metal?",
+      "correctCompletion": "Graphite",
+      "sourceName": "Exploratorium",
+      "sourceUrl": "https://www.exploratorium.edu/tinkering/projects/homemade-switches",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "pencil",
+        "graphite",
+        "conductor",
+        "electrical",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-398-002",
+      "text": "‘Nitinol’ begins with the names of nickel and titanium. What does the ‘NOL’ at the end refer to?",
+      "correctCompletion": "Naval Ordnance Laboratory",
+      "sourceName": "NASA Technical Reports Server",
+      "sourceUrl": "https://ntrs.nasa.gov/api/citations/19720022818/downloads/19720022818.pdf#page=9",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "nitinol",
+        "alloy",
+        "name",
+        "materials",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-408-002",
+      "text": "The material sold as Silly Putty came from research into a substitute for what everyday material?",
+      "correctCompletion": "Rubber",
+      "sourceName": "The Strong National Museum of Play",
+      "sourceUrl": "https://www.museumofplay.org/toys/silly-putty/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "silly-putty",
+        "materials",
+        "toys"
+      ]
+    },
+    {
+      "id": "general-s5k-657-003",
+      "text": "A mine in England historically supplied 'black lead' for pencils. Despite that name, what was actually being mined?",
+      "correctCompletion": "Graphite",
+      "sourceName": "Cumbria County History Trust: Seathwaite Plumbago Mine",
+      "sourceUrl": "https://www.cumbriacountyhistory.org.uk/seathwaite-plumbago-mine-background-above-derwent",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "pencil",
+        "graphite",
+        "cumberland",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-673-002",
+      "text": "What gives part of the James Webb Space Telescope’s sunshield its pink tint?",
+      "correctCompletion": "The heat-reflecting coating",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/sunshield-membrane-coatings/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "webb",
+        "sunshield",
+        "pink"
+      ]
+    },
+    {
+      "id": "general-s5k-682-002",
+      "text": "Researchers testing when a wine's grapes grew measured traces left by twentieth-century atmospheric nuclear testing. Which carbon isotope did they check?",
+      "correctCompletion": "Carbon-14",
+      "sourceName": "Povinec and colleagues in Journal of Environmental Radioactivity",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0265931X19309725",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "wine",
+        "vintages",
+        "radiocarbon"
+      ]
+    },
+    {
+      "id": "general-s5k-689-001",
+      "text": "The scientist who introduced the pH scale worked at Carlsberg's research laboratory. What alcoholic drink was that laboratory created to improve?",
+      "correctCompletion": "Beer",
+      "sourceName": "Carlsberg Foundation, Research Laboratory history",
+      "sourceUrl": "https://www.carlsbergfondet.dk/en/about-the-foundation/the-carlsberg-family/carlsberg-research-laboratory/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "ph",
+        "carlsberg",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "general-s5k-705-003",
+      "text": "In a lava lamp from Stephen Hawking's office, the green blobs floating through the liquid are made of what kind of wax?",
+      "correctCompletion": "Paraffin",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8919711/lava-lamp",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "lava",
+        "lamp",
+        "paraffin",
+        "hawking"
+      ]
+    },
+    {
+      "id": "general-s5k-739-002",
+      "text": "At the same temperature and pressure, how does adding salt to water affect the amount of oxygen that can dissolve in it?",
+      "correctCompletion": "It reduces it",
+      "sourceName": "NOAA Estuary Education",
+      "sourceUrl": "https://www.coast.noaa.gov/data/estuaries/pdf/chemistry-in-an-estuary-student-worksheets.pdf#page=8",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "oxygen",
+        "solubility",
+        "salinity"
+      ]
+    },
+    {
+      "id": "general-s5k-765-003",
+      "text": "What does ordinary road salt do to the freezing point of water?",
+      "correctCompletion": "It lowers it",
+      "sourceName": "South Lanarkshire Council, Salt levels and how salt works",
+      "sourceUrl": "https://www.southlanarkshire.gov.uk/roads-lighting-pavements/roads-winter/8",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "road",
+        "salt",
+        "freezing",
+        "point"
+      ]
+    },
+    {
+      "id": "general-s5k-808-002",
+      "text": "Put ordinary tonic water under ultraviolet light and it glows blue-white. Which bitter ingredient is responsible?",
+      "correctCompletion": "Quinine",
+      "sourceName": "Royal Society of Chemistry, Exhibition Chemistry",
+      "sourceUrl": "https://edu.rsc.org/exhibition-chemistry/fluorescence/2020056.article",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "tonic",
+        "water",
+        "quinine",
+        "fluorescence"
+      ]
+    },
+    {
+      "id": "general-s5k-815-001",
+      "text": "An old pocket lighter at the Smithsonian lists ferrocerium as its ‘flint.’ What kind of material is ferrocerium instead of an actual stone?",
+      "correctCompletion": "A metal alloy",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/de/collections/object/nmah_307716",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "pocket-lighter",
+        "flint",
+        "ferrocerium",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-825-001",
+      "text": "What color does purple cabbage juice turn when you add an acid like lemon juice?",
+      "correctCompletion": "Pink",
+      "sourceName": "American Chemical Society",
+      "sourceUrl": "https://www.acs.org/education/activities/red-cabbage-indicator.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "red-cabbage",
+        "indicator",
+        "acidity",
+        "color"
+      ]
+    },
+    {
+      "id": "general-s5k-836-002",
+      "text": "A fiber too small to see can start a trail of bubbles in a glass of sparkling drink. What is already trapped in the fiber before the bubbles grow?",
+      "correctCompletion": "A tiny pocket of gas",
+      "sourceName": "Journal of Physical Chemistry B, Liger-Belair et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16852837/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "bubble",
+        "nucleation",
+        "carbonation",
+        "cellulose-fibers"
+      ]
+    },
+    {
+      "id": "general-s5k-843-002",
+      "text": "What radioactive element made the numbers on some early twentieth-century wristwatches glow?",
+      "correctCompletion": "Radium",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_852360",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "glow",
+        "watches",
+        "radium",
+        "history"
+      ]
+    },
+    {
+      "id": "gold-symbol",
+      "text": "The chemical symbol for gold is ____.",
+      "correctCompletion": "Au",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "graphite-diamond-element",
+      "text": "Diamond and graphite are different forms of the same chemical element: ____.",
+      "correctCompletion": "carbon",
+      "sourceName": "Royal Society of Chemistry — Carbon",
+      "sourceUrl": "https://periodic-table.rsc.org/element/6/C",
+      "category": "science",
+      "difficulty": "medium",
+      "tags": [
+        "chemistry",
+        "materials",
+        "carbon"
+      ]
+    },
+    {
+      "id": "halogens-group-17",
+      "text": "The halogens occupy group ____ of the periodic table.",
+      "correctCompletion": "17",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "periodic-table",
+        "halogens"
+      ]
+    },
+    {
+      "id": "helium-noble-gas",
+      "text": "Helium belongs to the family of elements known as the ____ gases.",
+      "correctCompletion": "noble",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "gases"
+      ]
+    },
+    {
+      "id": "hydrochloric-acid-formula",
+      "text": "The formula for hydrochloric acid is ____.",
+      "correctCompletion": "HCl",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "acids",
+        "formulas"
+      ]
+    },
+    {
+      "id": "hydrogen-peroxide-formula",
+      "text": "The chemical formula for hydrogen peroxide is ____.",
+      "correctCompletion": "H2O2",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "compounds",
+        "formulas"
+      ]
+    },
+    {
+      "id": "ions-electron-charge",
+      "text": "An atom that has gained or lost electrons and carries a net charge is an ____.",
+      "correctCompletion": "ion",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "atoms",
+        "ions"
+      ]
+    },
+    {
+      "id": "iron-symbol",
+      "text": "The chemical symbol for iron is ____.",
+      "correctCompletion": "Fe",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "isotopes-neutrons",
+      "text": "Isotopes of the same element differ in their number of ____.",
+      "correctCompletion": "neutrons",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "atoms",
+        "isotopes"
+      ]
+    },
+    {
+      "id": "lead-symbol",
+      "text": "The chemical symbol for lead is ____.",
+      "correctCompletion": "Pb",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "liquid-nitrogen-boiling",
+      "text": "At standard atmospheric pressure, liquid nitrogen boils at about minus 196 degrees ____.",
+      "correctCompletion": "Celsius",
+      "sourceName": "NIST Chemistry WebBook — Nitrogen",
+      "sourceUrl": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7727379&Mask=4",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "nitrogen",
+        "temperature"
+      ]
+    },
+    {
+      "id": "mercury-symbol",
+      "text": "The chemical symbol for mercury is ____.",
+      "correctCompletion": "Hg",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "methane-formula",
+      "text": "The molecular formula for methane is ____.",
+      "correctCompletion": "CH4",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "molecules",
+        "compounds"
+      ]
+    },
+    {
+      "id": "nitrogen-atomic-number",
+      "text": "Nitrogen has atomic number ____.",
+      "correctCompletion": "7",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "nitrogen"
+      ]
+    },
+    {
+      "id": "noble-gases-group-18",
+      "text": "The noble gases occupy group ____ of the modern periodic table.",
+      "correctCompletion": "18",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "periodic-table",
+        "noble-gases"
+      ]
+    },
+    {
+      "id": "oxidation-electron-loss",
+      "text": "In the mnemonic OIL RIG, oxidation is the ____ of electrons.",
+      "correctCompletion": "loss",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "redox",
+        "electrons"
+      ]
+    },
+    {
+      "id": "oxygen-atomic-number",
+      "text": "Oxygen has atomic number ____.",
+      "correctCompletion": "8",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "ozone-three-oxygen",
+      "text": "An ozone molecule contains ____ oxygen atoms.",
+      "correctCompletion": "three",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "molecules",
+        "ozone"
+      ]
+    },
+    {
+      "id": "periodic-table-atomic-number",
+      "text": "The atomic number of an element equals the number of ____ in its nucleus.",
+      "correctCompletion": "protons",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "atoms",
+        "periodic-table"
+      ]
+    },
+    {
+      "id": "ph-neutral-number",
+      "text": "At 25°C, a neutral aqueous solution has a pH of approximately ____.",
+      "correctCompletion": "7",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "acids",
+        "bases"
+      ]
+    },
+    {
+      "id": "potassium-symbol",
+      "text": "The chemical symbol for potassium is ____.",
+      "correctCompletion": "K",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "room-temperature-liquid-element",
+      "text": "At ordinary room temperature, bromine is a reddish-brown liquid nonmetal; the other liquid element is ____.",
+      "correctCompletion": "mercury",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "elements",
+        "states"
+      ]
+    },
+    {
+      "id": "silver-symbol",
+      "text": "The chemical symbol for silver is ____.",
+      "correctCompletion": "Ag",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "sodium-chloride-formula",
+      "text": "Ordinary table salt is sodium chloride, with the formula ____.",
+      "correctCompletion": "NaCl",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "salts",
+        "formulas"
+      ]
+    },
+    {
+      "id": "sodium-symbol",
+      "text": "The chemical symbol for sodium is ____.",
+      "correctCompletion": "Na",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "sulfuric-acid-formula",
+      "text": "The chemical formula for sulfuric acid is ____.",
+      "correctCompletion": "H2SO4",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "acids",
+        "formulas"
+      ]
+    },
+    {
+      "id": "tin-symbol",
+      "text": "The chemical symbol for tin is ____.",
+      "correctCompletion": "Sn",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "tungsten-symbol",
+      "text": "The chemical symbol for tungsten is ____.",
+      "correctCompletion": "W",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "medium",
+      "tags": [
+        "elements",
+        "symbols"
+      ]
+    },
+    {
+      "id": "water-expands-freezing",
+      "text": "As liquid water freezes, its volume ____.",
+      "correctCompletion": "increases",
+      "sourceName": "MIT News — Revealing water’s secrets",
+      "sourceUrl": "https://news.mit.edu/2011/heavy-water-0801",
+      "category": "science",
+      "difficulty": "medium",
+      "tags": [
+        "water",
+        "chemistry",
+        "phase-changes"
+      ]
+    },
+    {
+      "id": "water-molecular-formula",
+      "text": "The molecular formula for water is ____.",
+      "correctCompletion": "H2O",
+      "sourceName": "Royal Society of Chemistry Periodic Table",
+      "sourceUrl": "https://periodic-table.rsc.org/",
+      "category": "chemistry",
+      "difficulty": "easy",
+      "tags": [
+        "molecules",
+        "water"
+      ]
+    },
+    {
+      "id": "binary-decimal-eight",
+      "text": "The binary number 1000 represents decimal ____.",
+      "correctCompletion": "8",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "number-systems",
+        "binary"
+      ]
+    },
+    {
+      "id": "cone-volume-third",
+      "text": "The volume of a cone is ____ of the volume of a cylinder with the same base and height.",
+      "correctCompletion": "one-third",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "solids"
+      ]
+    },
+    {
+      "id": "correlation-not-causation",
+      "text": "A statistical association between variables does not by itself establish ____.",
+      "correctCompletion": "causation",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "statistics",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "cylinder-volume-base-height",
+      "text": "The volume of a cylinder equals the area of its circular base multiplied by its ____.",
+      "correctCompletion": "height",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "solids"
+      ]
+    },
+    {
+      "id": "derivative-instantaneous-rate",
+      "text": "A derivative describes an instantaneous rate of change or the slope of a curve's tangent ____.",
+      "correctCompletion": "line",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "calculus",
+        "derivatives"
+      ]
+    },
+    {
+      "id": "determinant-square-matrix",
+      "text": "A determinant is defined for a ____ matrix.",
+      "correctCompletion": "square",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "linear-algebra",
+        "matrices"
+      ]
+    }
+  ]
+}

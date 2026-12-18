@@ -1,0 +1,739 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-technology-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-crossing-button",
+      "prompt": "The town hires {{player1}} to redesign its pedestrian crossing button. What needless feature do they add?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-b001-fridge-podcast",
+      "prompt": "A smart fridge launches a podcast hosted by {{player1}}. What wildly confident opinion does it put in episode one?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-b001-self-checkout-case",
+      "prompt": "What charge would {{player1}} argue against after a self-checkout machine files a complaint about them?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-b002-24-phone-reviews-owner",
+      "prompt": "If {{player1}}'s phone could publish one anonymous review of its owner, what would it complain about?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "target-one",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-b003-18-what-would-player1-s-search-history-look-like",
+      "prompt": "What would {{player1}}’s search history look like if it were read aloud by a dramatic courtroom lawyer?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-b003-r09-self-driving-car-command",
+      "prompt": "What unnecessary command would {{player1}} give a self-driving car to prove they are still in charge?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-001-010",
+      "prompt": "Two minutes after {{player1}} becomes family chat admin, Grandma leaves. Copy the newly pinned message.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-002-006",
+      "prompt": "The photo booth prints photos from ten seconds in the future. What makes {{player1}} put the curtain back immediately?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-002-016",
+      "prompt": "{{player1}} gives the dog their phone to get it out of the way. What's the first app the dog opens on purpose?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-003-001",
+      "prompt": "On a video call, {{player1}} forgets to turn off their beach background. What passes behind them that can't possibly be on a beach?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-003-013",
+      "prompt": "{{player1}} can charge their phone by saying one word. Which word makes charging in public impossible?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-004-005",
+      "prompt": "A remote rewinds only what’s on {{player1}}’s breakfast plate. They hit rewind once. What comes back that makes them skip lunch?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-004-013",
+      "prompt": "The robot waiter keeps returning the same plate to {{player1}}. What tiny change makes the robot finally accept that dinner is over?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-005-017",
+      "prompt": "{{player1}} buys a toy cash register. Before it opens, what does it ask them to prove they're old enough to do?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-006-006",
+      "prompt": "{{player1}} records the doorbell greeting in a whisper. What do the neighbors start whispering back before they even ring?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-007-023",
+      "prompt": "{{player1}} pays a kid to beat the last level of a game. What's the kid's one condition, now that they know how bad the player is?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-008-004",
+      "prompt": "{{player1}} sends a robot to pick up a parcel. The robot signs for it and won’t hand it over. What’s its excuse?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-008-015",
+      "prompt": "{{player1}} gets a taxi home, but the driver treats the meter like a game-show score. What makes it count backward?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-010-004",
+      "prompt": "{{player1}} has enough battery for one last photo. They use it to settle an argument in the kitchen. What needs photographic proof?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-010-008",
+      "prompt": "{{player1}} gets a subscription to one minute of silence per day. What do they always wait to mute?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-012-007",
+      "prompt": "{{player1}} pays to skip the tutorial for a new game. Write the pop-up they see as soon as they touch the first button.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-013-017",
+      "prompt": "Someone trains a voice assistant on {{player1}}'s polite laugh. Write the non-joke question that gets the worst possible laugh in reply.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-013-018",
+      "prompt": "The automatic doors only open when they recognize {{player1}}'s mood. Give us the line they use to fake being thrilled about buying toilet paper.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-014-014",
+      "prompt": "Type the push notification that makes {{player1}} turn their broken pedometer back on. It's tracking something they didn't know could be counted.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-014-019",
+      "prompt": "{{player1}} opens their newly automatic curtains. The curtains won't show the view until they hear one compliment. Write the most begrudging compliment.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-016-016",
+      "prompt": "{{player1}} books a table for the wrong year. Write the restaurant's reminder text after they honor the date anyway.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-016-023",
+      "prompt": "Write the line {{player1}} reads when their restaurant beeper goes off in a completely different restaurant.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-017-011",
+      "prompt": "The speed camera sends {{player1}} a fine for going too slowly. Write the appeal that doesn't mention traffic, weather, or the car.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-018-001",
+      "prompt": "The jukebox accepts exactly one word instead of money. {{player1}} finds the word that makes it play only elevator music. Type it.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-018-013",
+      "prompt": "The game won't let {{player1}} pick “Easy” again. Write the new difficulty title that appears between Easy and Normal.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-019-024",
+      "prompt": "Write {{player1}}'s one-line review of the “quiet quitting” alarm clock that gave two weeks' notice and stopped working immediately.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-020-002",
+      "prompt": "{{player1}}’s slow cooker can see seven minutes into the future. What emergency is it already cooking for?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-021-001",
+      "prompt": "A small sign asks visitors not to touch the thermostat. {{player1}} touches the sign instead. Write the building's response.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-021-010",
+      "prompt": "“Slide to continue.” {{player1}} finds this printed on a playground ladder. Write the next instruction that turns it into a frustrating phone setup.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-022-010",
+      "prompt": "Write the complaint {{player1}} sends after a watch repair makes it run backward only when they're bored.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-024-007",
+      "prompt": "At the science museum, {{player1}} gets called a bad example by a motion sensor. Give us the sentence printed on their result slip.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-024-016",
+      "prompt": "At the thrift shop, {{player1}} finds a remote with one giant button labeled “Make it worse.” Name the harmless thing they aim it at first.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-027-019",
+      "prompt": "The fitness watch reports {{player1}} climbed thirty flights of stairs while seated. Write its most patronizing message after it realizes the truth.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-028-014",
+      "prompt": "“What seems to be the problem?” the repairperson asks. {{player1}} demonstrates by clapping once. Write the one sentence spoken by the broken item.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-028-024",
+      "prompt": "Write the line from {{player1}}'s self-checkout receipt that proves the machine thought it was checking them into a hotel.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-029-013",
+      "prompt": "The door code to {{player1}}'s flat is no longer a number. Write the exact complaint the building recognizes as a password.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-030-015",
+      "prompt": "A houseguest takes the batteries out of {{player1}}'s clock and returns them in a bowl of ice. Give the note that explains the maintenance.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-031-005",
+      "prompt": "A coffee machine puts {{player1}} on hold halfway through making a drink. Type its recorded message while the milk waits.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-032-021",
+      "prompt": "The inside of {{player1}}'s fridge says “Welcome back.” Give the next line after they open it for the fifth time in a minute.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-033-008",
+      "prompt": "The bakery takes {{player1}}'s number, then calls it every time someone buys a bun. Write the sentence they finally say when they answer.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-033-017",
+      "prompt": "The office elevator gives {{player1}} feedback on their posture. Write the automatic “well done” message after they fool it with a coat stand.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-034-016",
+      "prompt": "During cleanup, {{player1}} finds a “delete this evening” button in the sink. Give the confirmation text that appears after they press it.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-037-012",
+      "prompt": "At work, {{player1}} clicks “I'm not a robot” and the computer says “Same.” Give the next line that brings the form to a standstill.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-037-020",
+      "prompt": "{{player1}} gets a mystery modem labeled “Don't connect after midnight.” Give the notification that proves the previous owner tried it.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-038-015",
+      "prompt": "The bus shelter has started doing exit interviews. Write {{player1}}'s reason for leaving after missing three buses.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-039-003",
+      "prompt": "“Unsubscribe successful.” {{player1}} gets this on a postcard. Who’s opted out of their life?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-039-012",
+      "prompt": "{{player1}}’s dead phone wakes up with 1% battery left. What does it demand in exchange for one last call?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-040-012",
+      "prompt": "“Say cheese.” {{player1}} refuses because the camera has a food setting. Give the substitute word that somehow gets everyone into focus.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-040-016",
+      "prompt": "The running app congratulates {{player1}} for shaving a minute off “getting up from the sofa.” Give the next goal it sets.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-013-008",
+      "prompt": "With no internet, {{player1}} asks {{player2}} to read the loading message out loud. Make it sound like a real person who's lost patience.",
+      "requiredPlayers": 2,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-013-025",
+      "prompt": "{{player1}} takes care of {{player2}}'s tamagotchi for a weekend. Write the handover note that starts “It's alive, but…”",
+      "requiredPlayers": 2,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-014-008",
+      "prompt": "{{player1}} lends {{player2}} their headphones. The only saved recording isn't music or anything private. Give it a title that creates an awkward silence.",
+      "requiredPlayers": 2,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-015-009",
+      "prompt": "On a video call, {{player1}} leaves exactly one file visible to {{player2}}. Name the file that gets the meeting cancelled out of curiosity.",
+      "requiredPlayers": 2,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-017-016",
+      "prompt": "{{player1}} can only give {{player2}} a spoken hint for the Wi-Fi password. No spelling it out. What clue gets them online?",
+      "requiredPlayers": 2,
+      "category": "technology",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-dot-028-011",
+      "prompt": "{{player1}} presses the help button and hears {{player2}} answer with a mouth full of food. What instruction goes on the button now?",
+      "requiredPlayers": 2,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    },
+    {
+      "id": "bruh-b002-46-trio-emotional-calendar-app",
+      "prompt": "{{player1}}, {{player2}}, and {{player3}} beta-test a calendar app that schedules feelings as meetings. What is the most cursed invite?",
+      "requiredPlayers": 3,
+      "category": "technology",
+      "tags": [
+        "target-group",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-technology-001"
+    }
+  ]
+}

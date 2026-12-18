@@ -1,0 +1,1182 @@
+{
+  "contentPackId": "general-earth-environment-004",
+  "questions": [
+    {
+      "id": "continental-slope-shelf-break",
+      "text": "The steep region descending from the continental shelf toward the deep ocean is the continental ____.",
+      "correctCompletion": "slope",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "seafloor",
+        "geography"
+      ]
+    },
+    {
+      "id": "coral-bleaching-algae-loss",
+      "text": "Coral bleaching occurs when corals lose or expel many of their symbiotic ____.",
+      "correctCompletion": "algae",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "corals",
+        "bleaching"
+      ]
+    },
+    {
+      "id": "coral-reef-building-animal",
+      "text": "Reef-building corals are animals related to sea anemones and ____.",
+      "correctCompletion": "jellyfish",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "corals",
+        "marine-life"
+      ]
+    },
+    {
+      "id": "coral-zooxanthellae-symbiosis",
+      "text": "Many reef-building corals host photosynthetic algae traditionally called ____.",
+      "correctCompletion": "zooxanthellae",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "hard",
+      "tags": [
+        "corals",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "coriolis-effect-ocean-currents",
+      "text": "The apparent deflection of large-scale ocean currents due to Earth's rotation is the ____ effect.",
+      "correctCompletion": "Coriolis",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "currents",
+        "earth-rotation"
+      ]
+    },
+    {
+      "id": "deep-ocean-ooze-coverage",
+      "text": "NOAA notes that smooth, muddy ooze covers about three-quarters of the deep-ocean ____.",
+      "correctCompletion": "floor",
+      "sourceName": "NOAA Ocean Service — What Is Marine Snow?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/marinesnow.html",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "seafloor",
+        "sediment"
+      ]
+    },
+    {
+      "id": "deep-sea-brine-oxygen",
+      "text": "Some deep-sea brine pools are so harsh that their water can be anoxic, meaning it contains almost no dissolved ____.",
+      "correctCompletion": "oxygen",
+      "sourceName": "NOAA Ocean Exploration — Brine Pools",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/facts/brine-pools.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "deep-sea-brine-pools",
+      "text": "Extremely salty underwater pools can be so dense that they form a distinct boundary with surrounding seawater, called a brine ____.",
+      "correctCompletion": "pool",
+      "sourceName": "NOAA Ocean Exploration — Brine Pools",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/facts/brine-pools.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "salinity"
+      ]
+    },
+    {
+      "id": "deep-sea-ooze-accumulation",
+      "text": "The deep-ocean ooze described by NOAA can accumulate as much as six metres every million ____.",
+      "correctCompletion": "years",
+      "sourceName": "NOAA Ocean Service — What Is Marine Snow?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/marinesnow.html",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "seafloor",
+        "sediment"
+      ]
+    },
+    {
+      "id": "deep-sea-pressure-extreme",
+      "text": "At the deepest parts of the ocean, pressure can exceed 1,000 times the pressure at the sea ____.",
+      "correctCompletion": "surface",
+      "sourceName": "NOAA Ocean Exploration — Deep Ocean",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/facts/deep-ocean.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "pressure"
+      ]
+    },
+    {
+      "id": "downwelling-surface-water",
+      "text": "Downwelling moves surface water into deeper parts of the ____.",
+      "correctCompletion": "ocean",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "currents",
+        "downwelling"
+      ]
+    },
+    {
+      "id": "earth-water-in-ocean",
+      "text": "About ____ percent of Earth's water is found in the ocean.",
+      "correctCompletion": "97",
+      "sourceName": "NOAA Ocean Service — How Much Water Is in the Ocean?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/oceanwater.html",
+      "category": "science/nature",
+      "difficulty": "easy",
+      "tags": [
+        "ocean",
+        "Earth",
+        "water"
+      ]
+    },
+    {
+      "id": "estuary-fresh-salt-mixing",
+      "text": "A coastal water body where river freshwater mixes with seawater is an ____.",
+      "correctCompletion": "estuary",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "estuaries",
+        "coasts"
+      ]
+    },
+    {
+      "id": "general-s5k-012-005",
+      "text": "When some of Victoria’s salt lakes turn bright pink, what microscopic life is producing the pigment?",
+      "correctCompletion": "Algae",
+      "sourceName": "Parks Victoria — Everything You Need to Know About Victoria’s Pink Lakes",
+      "sourceUrl": "https://www.parks.vic.gov.au/news/2022/04/20/23/15/everything-you-need-to-know-about-victorias-pink-lakes",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "australia",
+        "lakes",
+        "pigments"
+      ]
+    },
+    {
+      "id": "general-s5k-020-008",
+      "text": "A brinicle is a hollow ice tube hanging under sea ice. What flows downward inside it as it forms?",
+      "correctCompletion": "Extremely cold salt water",
+      "sourceName": "The Cryosphere research article",
+      "sourceUrl": "https://tc.copernicus.org/articles/18/2195/2024/index.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "brinicle",
+        "sea-ice",
+        "brine"
+      ]
+    },
+    {
+      "id": "general-s5k-022-003",
+      "text": "Floating discs of pancake ice have raised rims. What repeatedly happens to the discs that builds up those rims?",
+      "correctCompletion": "They collide with one another",
+      "sourceName": "NOAA Pacific Marine Environmental Laboratory",
+      "sourceUrl": "https://www.pmel.noaa.gov/arctic-zone/essay_wadhams.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "pancake-ice",
+        "sea-ice",
+        "collisions"
+      ]
+    },
+    {
+      "id": "general-s5k-037-006",
+      "text": "What spilled from a cargo ship into the Pacific in 1992, leaving about 29,000 floating objects that people could recognise when they washed ashore?",
+      "correctCompletion": "Floating bath toys",
+      "sourceName": "NOAA Office of National Marine Sanctuaries",
+      "sourceUrl": "https://sanctuaries.noaa.gov/media/docs/20231129-mapping-friendly-floatees-lesson-plan.pdf#page=2",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "friendly-floatees",
+        "ocean-currents",
+        "cargo-spill"
+      ]
+    },
+    {
+      "id": "general-s5k-048-007",
+      "text": "An enormous waterfall flows beneath the sea in the Denmark Strait. What makes its colder water plunge underneath nearby warmer water?",
+      "correctCompletion": "The cold water is denser",
+      "sourceName": "NOAA National Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/largest-waterfall.html?s=09",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "denmark-strait",
+        "underwater-waterfall",
+        "density"
+      ]
+    },
+    {
+      "id": "general-s5k-054-001",
+      "text": "Early sonar operators sometimes saw a ‘seafloor’ that rose towards the surface at night. What were they actually detecting?",
+      "correctCompletion": "A migrating layer of marine animals",
+      "sourceName": "NOAA Ocean Exploration",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/ocean-fact/dsl/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "deep-scattering-layer",
+        "sonar",
+        "migration"
+      ]
+    },
+    {
+      "id": "general-s5k-054-005",
+      "text": "Satellites can hint at the shape of the seafloor without actually seeing through the water. What do their altimeters detect instead?",
+      "correctCompletion": "Bumps and dips in sea level",
+      "sourceName": "NOAA National Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/satellites-ocean.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "satellite-altimetry",
+        "seafloor",
+        "gravity"
+      ]
+    },
+    {
+      "id": "general-s5k-148-003",
+      "text": "When waves make Acadia’s Thunder Hole boom, what gets trapped deep inside the rocky chasm?",
+      "correctCompletion": "Air",
+      "sourceName": "National Park Service, Acadia guides' guide",
+      "sourceUrl": "https://www.nps.gov/parkhistory/online_books/acad/guides_guide.pdf#page=42",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "coasts",
+        "waves",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-154-002",
+      "text": "What gives many Bermuda beaches their pink color?",
+      "correctCompletion": "Remains of single-celled organisms",
+      "sourceName": "NOAA National Ocean Service, How does sand form?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/sand.html",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "bermuda",
+        "beaches",
+        "sand"
+      ]
+    },
+    {
+      "id": "general-s5k-168-004",
+      "text": "After an underwater eruption, how long can some rafts of floating pumice last?",
+      "correctCompletion": "Months to years",
+      "sourceName": "NASA Earth Observatory, Pumice Rafts Encroach on Admiralty Islands",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/pumice-rafts-encroach-on-admiralty-islands/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "pumice",
+        "ocean",
+        "volcanoes"
+      ]
+    },
+    {
+      "id": "general-s5k-176-003",
+      "text": "The Sargasso Sea doesn’t touch land, so what defines where it begins and ends?",
+      "correctCompletion": "Ocean currents",
+      "sourceName": "NOAA National Ocean Service, What is the Sargasso Sea?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/sargassosea.html",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "atlantic",
+        "seas",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-204-001",
+      "text": "Sailors looking for a lull in tidal currents can’t simply rely on the time of high tide. What condition do they need to check for separately?",
+      "correctCompletion": "Slack water",
+      "sourceName": "NOAA Tides and Currents, FAQ",
+      "sourceUrl": "https://www.co-ops.nos.noaa.gov/faq.html",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "tides",
+        "currents",
+        "oceanography"
+      ]
+    },
+    {
+      "id": "general-s5k-278-002",
+      "text": "Why can water at some deep-sea vents stay liquid at temperatures far above its normal boiling point at the surface?",
+      "correctCompletion": "The deep ocean’s high pressure",
+      "sourceName": "NOAA Ocean Exploration, Hydrothermal Vents fact sheet",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/10/hydrothermal-vents-fact-sheet.pdf#page=2",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "hydrothermal",
+        "vents",
+        "pressure",
+        "oceans"
+      ]
+    },
+    {
+      "id": "general-s5k-306-001",
+      "text": "In NASA’s satellite image of sunglint near Crete, what was different about the sea surface in the brightest patches?",
+      "correctCompletion": "It was smoother",
+      "sourceName": "NASA Earth Observatory",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/sunglint-on-the-aegean-and-mediterranean-90532/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "satellites",
+        "sunglint",
+        "ocean",
+        "crete"
+      ]
+    },
+    {
+      "id": "general-s5k-354-002",
+      "text": "A researcher lowers a black-and-white Secchi disk until it disappears. What property of the water does the disappearance depth estimate?",
+      "correctCompletion": "Clarity",
+      "sourceName": "U.S. Environmental Protection Agency",
+      "sourceUrl": "https://www.epa.gov/sites/default/files/2019-03/documents/lake-reservoir-tech-guidance-doc-1998.pdf#page=80",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "secchi",
+        "disk",
+        "transparency",
+        "water",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-386-003",
+      "text": "Instead of disposing of sand dredged from a shipping channel near the Columbia River mouth, what sort of nearby landform was it spread over to replenish it?",
+      "correctCompletion": "An eroding beach",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/programs/cmhrp/news/beach-nourishment-morphodynamics-columbia-river-mouth",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "columbia",
+        "river",
+        "dredging",
+        "sand",
+        "beach",
+        "nourishment"
+      ]
+    },
+    {
+      "id": "general-s5k-408-003",
+      "text": "Why can the ocean suddenly pull away from the shore before some tsunamis come in?",
+      "correctCompletion": "The wave’s trough arrives first",
+      "sourceName": "NOAA JetStream",
+      "sourceUrl": "https://www.noaa.gov/jetstream/tsunamis/tsunami-inundation",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "tsunamis",
+        "waves",
+        "coast"
+      ]
+    },
+    {
+      "id": "general-s5k-437-002",
+      "text": "After bath toys spilled from a cargo ship in the North Pacific in 1992, what was the first coast NOAA says they began washing up on?",
+      "correctCompletion": "Alaska’s coast",
+      "sourceName": "NOAA JetStream",
+      "sourceUrl": "https://www.noaa.gov/jetstream/ocean/circulations",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "ocean-currents",
+        "floatees",
+        "alaska"
+      ]
+    },
+    {
+      "id": "general-s5k-440-002",
+      "text": "What gas is caught inside a cage of water molecules in the seafloor material sometimes called ‘fire ice’?",
+      "correctCompletion": "Methane",
+      "sourceName": "NOAA Ocean Exploration",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/ocean-fact/hydrates/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "methane-hydrate",
+        "seafloor",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "general-s5k-449-001",
+      "text": "The deep sound channel carries whale calls over huge distances. Where in the channel does sound travel most slowly?",
+      "correctCompletion": "Near the center",
+      "sourceName": "NOAA Library, ocean acoustics report",
+      "sourceUrl": "https://repository.library.noaa.gov/view/noaa/12566/noaa_12566_DS1.pdf#page=139",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "sound",
+        "sofar"
+      ]
+    },
+    {
+      "id": "general-s5k-455-002",
+      "text": "What pools on top of Arctic sea ice can help enough sunlight reach the water for a phytoplankton bloom beneath the ice?",
+      "correctCompletion": "Ponds of melted ice",
+      "sourceName": "NASA Scientific Visualization Studio",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010907/10907_Bloom_Discovery_Transcript.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "arctic",
+        "sea-ice",
+        "phytoplankton"
+      ]
+    },
+    {
+      "id": "general-s5k-458-002",
+      "text": "What old New York City vehicles were sunk off Delaware and gave the artificial Redbird Reef its name?",
+      "correctCompletion": "Subway cars",
+      "sourceName": "Delaware Department of Natural Resources and Environmental Control",
+      "sourceUrl": "https://dnrec.delaware.gov/fish-wildlife/fishing/artificial-reefs/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "artificial-reefs",
+        "delaware",
+        "subway"
+      ]
+    },
+    {
+      "id": "general-s5k-459-002",
+      "text": "NOAA’s mysterious underwater sound nicknamed ‘the Bloop’ was eventually attributed to what breaking in Antarctic waters?",
+      "correctCompletion": "Glacial ice",
+      "sourceName": "NOAA National Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/bloop.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "bloop",
+        "icequakes",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-494-003",
+      "text": "After kelp fronds break away, where can some of their stored carbon end up if the fragments sink and are buried?",
+      "correctCompletion": "In seafloor sediment",
+      "sourceName": "Smithsonian Ocean",
+      "sourceUrl": "https://ocean.si.edu/kelp-and-kelp-forests",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "kelp",
+        "blue-carbon",
+        "marine-sediment"
+      ]
+    },
+    {
+      "id": "general-s5k-499-002",
+      "text": "What produces the glow when waves disturb a “blue tear” bloom at night?",
+      "correctCompletion": "Microscopic plankton",
+      "sourceName": "NASA Earth Observatory",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/tracking-blue-tear-blooms-145687/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "bioluminescence",
+        "dinoflagellates",
+        "ocean"
+      ]
+    },
+    {
+      "id": "general-s5k-536-002",
+      "text": "What British research ship gave its name to the deepest known part of the Mariana Trench?",
+      "correctCompletion": "HMS Challenger",
+      "sourceName": "NOAA Ocean Exploration",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/explainers/mapping/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "challenger-deep",
+        "bathymetry",
+        "ocean-history"
+      ]
+    },
+    {
+      "id": "general-s5k-610-004",
+      "text": "In 2008, a volcano in Alaska accidentally fertilized a big patch of the North Pacific. What carried a nutrient from the volcano into the ocean?",
+      "correctCompletion": "Volcanic ash",
+      "sourceName": "Woods Hole Oceanographic Institution: Iron fertilization",
+      "sourceUrl": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/climate-weather/ocean-based-climate-solutions/iron-fertilization/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "alaska",
+        "phytoplankton",
+        "ocean",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-641-001",
+      "text": "At Garaanngaddim, Western Australia's Horizontal Falls, water rushes almost sideways through gaps in the cliffs. What drives that surge?",
+      "correctCompletion": "The tide",
+      "sourceName": "Western Australia: Lalang-gaddam Marine Park joint management plan",
+      "sourceUrl": "https://library.dbca.wa.gov.au/FullTextFiles/202769.pdf#page=83",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "australia",
+        "geology",
+        "tidal",
+        "flow"
+      ]
+    },
+    {
+      "id": "general-s5k-688-004",
+      "text": "When Woods Hole recovered the submersible Alvin after nearly a year on the seafloor, what surprising item from the crew's lunch was still preserved?",
+      "correctCompletion": "A sandwich",
+      "sourceName": "Woods Hole Oceanographic Institution",
+      "sourceUrl": "https://www.whoi.edu/ocean-learning-hub/multimedia/lost-lunch/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "alvin",
+        "deep",
+        "sea",
+        "preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-700-001",
+      "text": "A tide gauge can use a float in a ‘stilling well.’ Which movement is the well designed to filter out?",
+      "correctCompletion": "Short surface waves",
+      "sourceName": "NOAA Tides and Currents Glossary",
+      "sourceUrl": "https://www.tidesandcurrents.noaa.gov/glossary.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "tide",
+        "gauge",
+        "waves",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-784-001",
+      "text": "Satellites can pick up what looks like a city of lights far off Argentina’s coast at night. What are the boats out there trying to catch?",
+      "correctCompletion": "Squid",
+      "sourceName": "NASA Scientific Visualization Studio",
+      "sourceUrl": "https://science.nasa.gov/svs/something-fishy-in-the-atlantic-nightsouth-atlantic-ocean/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "argentina",
+        "squid",
+        "night-fishing",
+        "viirs"
+      ]
+    },
+    {
+      "id": "general-s5k-814-001",
+      "text": "A ‘milky sea’ can glow steadily over a huge area, unlike the brief flashes of a breaking wave. What tiny organisms are thought to make the steady glow?",
+      "correctCompletion": "Luminous bacteria",
+      "sourceName": "Scientific Reports, Miller et al.; NOAA repository",
+      "sourceUrl": "https://repository.library.noaa.gov/view/noaa/41844/noaa_41844_DS1.pdf#page=1",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "milky-seas",
+        "luminous",
+        "bacteria",
+        "ocean"
+      ]
+    },
+    {
+      "id": "general-s5k-842-002",
+      "text": "On New Year’s Day 1995, instruments on Norway’s Draupner platform measured a single huge rogue wave. About how tall was it from trough to crest?",
+      "correctCompletion": "About 80 feet",
+      "sourceName": "National Transportation Safety Board, report hosted by NOAA",
+      "sourceUrl": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=189",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "draupner",
+        "wave",
+        "rogue",
+        "ocean",
+        "measurements"
+      ]
+    },
+    {
+      "id": "general-s5k-846-004",
+      "text": "In ‘spring tide,’ the word spring has nothing to do with a season. What part of the tide’s behavior does the name actually refer to?",
+      "correctCompletion": "The tide springing forth",
+      "sourceName": "NOAA National Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/springtide.html/perigean-spring-tide.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "spring",
+        "tide",
+        "terminology",
+        "oceans"
+      ]
+    },
+    {
+      "id": "gulf-stream-western-boundary",
+      "text": "The Gulf Stream is a warm, fast current along the western side of the North Atlantic ____.",
+      "correctCompletion": "Ocean",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "currents",
+        "atlantic"
+      ]
+    },
+    {
+      "id": "gyre-large-circulation",
+      "text": "A large system of rotating ocean currents is called a ____.",
+      "correctCompletion": "gyre",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "currents",
+        "gyres"
+      ]
+    },
+    {
+      "id": "halocline-salinity-depth",
+      "text": "A water layer where salinity changes rapidly with depth is a ____.",
+      "correctCompletion": "halocline",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "hard",
+      "tags": [
+        "ocean-layers",
+        "salinity"
+      ]
+    },
+    {
+      "id": "hydrothermal-vent-food-chemicals",
+      "text": "At hydrothermal vents, some food webs begin with microbes that obtain energy from chemical reactions instead of ____.",
+      "correctCompletion": "sunlight",
+      "sourceName": "NOAA Ocean Exploration - Hydrothermal Vents Factsheet",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/fact-sheet/hydrothermal-vents-fact-sheet/",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "vents",
+        "chemosynthesis"
+      ]
+    },
+    {
+      "id": "hydrothermal-vents-black-smokers",
+      "text": "Some deep-sea hydrothermal vents emit dark mineral-rich plumes nicknamed ____ smokers.",
+      "correctCompletion": "black",
+      "sourceName": "NOAA Ocean Exploration — Hydrothermal Vents",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/facts/vents.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "vents",
+        "geology"
+      ]
+    },
+    {
+      "id": "hydrothermal-vents-minerals",
+      "text": "Hydrothermal vents release hot, mineral-rich fluids from cracks in the ocean ____.",
+      "correctCompletion": "crust",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "geology"
+      ]
+    },
+    {
+      "id": "hydrothermal-vents-seawater-rock",
+      "text": "Hydrothermal vent fluids form when seawater circulates through hot oceanic ____.",
+      "correctCompletion": "crust",
+      "sourceName": "NOAA Ocean Exploration — Hydrothermal Vents",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/facts/vents.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "vents",
+        "geology"
+      ]
+    },
+    {
+      "id": "kelp-forest-brown-algae",
+      "text": "Kelp forests are formed by large marine ____ algae.",
+      "correctCompletion": "brown",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "kelp",
+        "marine-ecosystems"
+      ]
+    },
+    {
+      "id": "mangroves-tropical-coasts",
+      "text": "Mangrove forests are characteristic of sheltered tropical and subtropical ____ zones.",
+      "correctCompletion": "coastal",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "mangroves",
+        "ecosystems"
+      ]
+    },
+    {
+      "id": "marine-snow-falling-particles",
+      "text": "The shower of organic particles sinking from upper waters into the deep ocean is called marine ____.",
+      "correctCompletion": "snow",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/marinesnow.html",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "carbon"
+      ]
+    },
+    {
+      "id": "marine-snow-flakes-centimeters",
+      "text": "Some marine-snow flakes grow to several ____ across as they sink.",
+      "correctCompletion": "centimeters",
+      "sourceName": "NOAA Ocean Service — What Is Marine Snow?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/marinesnow.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "marine-snow"
+      ]
+    },
+    {
+      "id": "marine-snow-weeks-fall",
+      "text": "Some flakes of marine snow can take several ____ to reach the ocean floor.",
+      "correctCompletion": "weeks",
+      "sourceName": "NOAA Ocean Service â€” What Is Marine Snow?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/marinesnow.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "marine-snow"
+      ]
+    },
+    {
+      "id": "mid-ocean-ridge-seafloor-spreading",
+      "text": "New oceanic crust forms at mid-ocean ridges through seafloor ____.",
+      "correctCompletion": "spreading",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "seafloor",
+        "tectonics"
+      ]
+    },
+    {
+      "id": "neap-tide-quarter-moon",
+      "text": "Neap tides occur near the first- and third-quarter ____ phases.",
+      "correctCompletion": "Moon",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "tides",
+        "moon"
+      ]
+    },
+    {
+      "id": "ocean-average-depth",
+      "text": "NOAA gives the average depth of the ocean as about ____ meters.",
+      "correctCompletion": "3,682",
+      "sourceName": "NOAA Ocean Service — How deep is the ocean?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+      "category": "geography",
+      "difficulty": "hard",
+      "tags": [
+        "ocean",
+        "measurement",
+        "NOAA"
+      ]
+    },
+    {
+      "id": "ocean-average-salinity",
+      "text": "Average ocean salinity is about ____ parts per thousand.",
+      "correctCompletion": "35",
+      "sourceName": "NOAA Ocean Service — Why Is the Ocean Salty?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/whysalty.html",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "salinity",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "ocean-earth-surface",
+      "text": "The ocean covers more than ____ percent of Earth's surface.",
+      "correctCompletion": "70",
+      "sourceName": "NOAA Ocean Service — How Much Water Is in the Ocean?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/oceanwater.html",
+      "category": "science/nature",
+      "difficulty": "easy",
+      "tags": [
+        "ocean",
+        "Earth",
+        "water"
+      ]
+    },
+    {
+      "id": "ocean-hydrothermal-salt-source",
+      "text": "Hot fluids released from seafloor ____ also contribute salts to the ocean.",
+      "correctCompletion": "vents",
+      "sourceName": "NOAA Ocean Service — Why Is the Ocean Salty?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/whysalty.html",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "geology",
+        "hydrothermal-vents"
+      ]
+    },
+    {
+      "id": "ocean-main-dissolved-ions",
+      "text": "Sodium and chloride together make up about ____ percent of the dissolved ions in the ocean.",
+      "correctCompletion": "85",
+      "sourceName": "NOAA Ocean Service — Why Is the Ocean Salty?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/whysalty.html",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "salinity",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "ocean-salinity-psu",
+      "text": "Practical salinity is commonly reported as a dimensionless value in practical salinity ____.",
+      "correctCompletion": "units",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "hard",
+      "tags": [
+        "seawater",
+        "salinity"
+      ]
+    },
+    {
+      "id": "ocean-salinity-sodium-chloride",
+      "text": "The two ions that make up most of the dissolved salts in seawater are sodium and ____.",
+      "correctCompletion": "chloride",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "seawater",
+        "salinity"
+      ]
+    },
+    {
+      "id": "ocean-salt-land-source",
+      "text": "The major source of dissolved salts in seawater is the weathering of ____ on land.",
+      "correctCompletion": "rocks",
+      "sourceName": "NOAA Ocean Service — Why Is the Ocean Salty?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/whysalty.html",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "geology",
+        "salinity"
+      ]
+    },
+    {
+      "id": "ocean-sound-travel",
+      "text": "Sound generally travels faster through seawater than through the ____ at ordinary surface conditions.",
+      "correctCompletion": "air",
+      "sourceName": "NOAA Ocean Service — How Does Sound Travel in the Ocean?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/sound.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "sound",
+        "physics"
+      ]
+    },
+    {
+      "id": "ocean-trench-subduction",
+      "text": "Deep ocean trenches commonly form at subduction ____.",
+      "correctCompletion": "zones",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "seafloor",
+        "tectonics"
+      ]
+    },
+    {
+      "id": "ocean-wave-wavelength",
+      "text": "The horizontal distance between successive wave crests is the ____.",
+      "correctCompletion": "wavelength",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "waves",
+        "physics"
+      ]
+    },
+    {
+      "id": "phytoplankton-photosynthesis",
+      "text": "Microscopic ocean organisms that use sunlight to make organic matter are called ____.",
+      "correctCompletion": "phytoplankton",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "plankton",
+        "food-web"
+      ]
+    },
+    {
+      "id": "pycnocline-density-depth",
+      "text": "A water layer where density changes rapidly with depth is a ____.",
+      "correctCompletion": "pycnocline",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "hard",
+      "tags": [
+        "ocean-layers",
+        "density"
+      ]
+    },
+    {
+      "id": "salt-marsh-intertidal",
+      "text": "A coastal wetland dominated by salt-tolerant grasses and regularly flooded by tides is a salt ____.",
+      "correctCompletion": "marsh",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "wetlands",
+        "coasts"
+      ]
+    },
+    {
+      "id": "seagrass-flowering-plants",
+      "text": "Seagrasses are marine ____ plants, not seaweeds.",
+      "correctCompletion": "flowering",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "seagrass",
+        "marine-ecosystems"
+      ]
+    },
+    {
+      "id": "spring-tide-sun-moon-alignment",
+      "text": "Spring tides occur when the Sun, Earth, and Moon are nearly aligned at new and full ____ phases.",
+      "correctCompletion": "Moon",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "tides",
+        "moon"
+      ]
+    },
+    {
+      "id": "storm-surge-water-level",
+      "text": "An abnormal rise of seawater pushed toward shore by a storm is a storm ____.",
+      "correctCompletion": "surge",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "coasts",
+        "storms"
+      ]
+    },
+    {
+      "id": "thermocline-temperature-depth",
+      "text": "A layer in a body of water where temperature changes rapidly with depth is a ____.",
+      "correctCompletion": "thermocline",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "ocean-layers",
+        "temperature"
+      ]
+    },
+    {
+      "id": "thermohaline-circulation-density",
+      "text": "Large-scale deep-ocean circulation is driven partly by differences in water temperature and ____.",
+      "correctCompletion": "salinity",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "circulation",
+        "thermohaline"
+      ]
+    },
+    {
+      "id": "tidal-range-high-low",
+      "text": "The difference between high tide and low tide is the tidal ____.",
+      "correctCompletion": "range",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "tides",
+        "coasts"
+      ]
+    },
+    {
+      "id": "tides-moon-sun-forces",
+      "text": "Ocean tides respond to forces exerted by the Moon and the ____.",
+      "correctCompletion": "Sun",
+      "sourceName": "NOAA Ocean Service — Introduction to Tides",
+      "sourceUrl": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html",
+      "category": "science/nature",
+      "difficulty": "easy",
+      "tags": [
+        "ocean",
+        "tides",
+        "Moon",
+        "Sun"
+      ]
+    },
+    {
+      "id": "tsunami-seafloor-displacement",
+      "text": "Most tsunamis are generated by sudden displacement of the seafloor during large undersea ____.",
+      "correctCompletion": "earthquakes",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "tsunami",
+        "hazards"
+      ]
+    },
+    {
+      "id": "upwelling-nutrients",
+      "text": "Coastal upwelling often brings cold, nutrient-rich water toward the ocean's ____.",
+      "correctCompletion": "surface",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "currents",
+        "upwelling"
+      ]
+    },
+    {
+      "id": "wave-period-crest-interval",
+      "text": "The time between successive wave crests passing a fixed point is the wave ____.",
+      "correctCompletion": "period",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "medium",
+      "tags": [
+        "waves",
+        "physics"
+      ]
+    },
+    {
+      "id": "zooplankton-drifting-animals",
+      "text": "Drifting animal plankton are called ____.",
+      "correctCompletion": "zooplankton",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/",
+      "category": "oceanography",
+      "difficulty": "easy",
+      "tags": [
+        "plankton",
+        "food-web"
+      ]
+    }
+  ]
+}

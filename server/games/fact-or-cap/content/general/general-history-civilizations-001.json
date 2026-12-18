@@ -1,0 +1,1374 @@
+{
+  "contentPackId": "general-history-civilizations-001",
+  "questions": [
+    {
+      "id": "ancient-chinese-inventions",
+      "text": "Among the inventions credited to ancient China are paper, printing, silk, gunpowder, and the magnetic ____.",
+      "correctCompletion": "compass",
+      "sourceName": "National Geographic Kids — China",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/china",
+      "category": "history/culture",
+      "difficulty": "easy",
+      "tags": [
+        "China",
+        "inventions",
+        "culture"
+      ]
+    },
+    {
+      "id": "general-s5k-094-001",
+      "text": "For divination in ancient China, what patterns did people read after applying heat to turtle shells or ox shoulder blades?",
+      "correctCompletion": "Cracks",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://artistproject.metmuseum.org/toah/ht/02/eac.html",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "china",
+        "writing",
+        "archaeology",
+        "divination"
+      ]
+    },
+    {
+      "id": "general-s5k-094-002",
+      "text": "What did people arrange to make the tiger and dragon mosaics found at Xishuipo in China's Henan Province?",
+      "correctCompletion": "River mussel shells",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://artistproject.metmuseum.org/toah/ht/02/eac.html",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "china",
+        "mosaics",
+        "archaeology",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-252-002",
+      "text": "In an exhibition of Han dynasty artifacts, a princess’s burial suit was assembled from more than two thousand pieces of what stone?",
+      "correctCompletion": "Jade",
+      "sourceName": "The Metropolitan Museum of Art, Age of Empires: Chinese Art of the Qin and Han Dynasties",
+      "sourceUrl": "https://www.metmuseum.org/it/press/exhibitions/2016/age-of-empires",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "han-dynasty",
+        "china",
+        "burial-art"
+      ]
+    },
+    {
+      "id": "general-s5k-266-001",
+      "text": "An ancient Chinese south-pointing chariot kept its figure aimed in one direction even as it turned. What mechanism did the work?",
+      "correctCompletion": "Gears driven by the wheels",
+      "sourceName": "Smithsonian National Museum of American History, South-Pointing Chariot Model",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_845993?form=FUNPYRYGFFP",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "china",
+        "navigation",
+        "mechanical-design"
+      ]
+    },
+    {
+      "id": "general-s5k-276-003",
+      "text": "On a Ming chicken cup at the Met, which color was painted beneath the glaze before the other colored enamels went on top?",
+      "correctCompletion": "Blue",
+      "sourceName": "The Metropolitan Museum of Art, Chicken cup",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/42515?pg=1",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "ming",
+        "porcelain",
+        "ceramic-glazes"
+      ]
+    },
+    {
+      "id": "general-s5k-453-001",
+      "text": "How could a musician get two different notes from a single ancient Chinese zhong bronze bell?",
+      "correctCompletion": "Strike it in two different places",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/essays/music-and-art-of-china",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "ancient-china",
+        "bells",
+        "percussion"
+      ]
+    },
+    {
+      "id": "general-s5k-676-004",
+      "text": "In Zhang Heng's early Chinese earthquake detector, bronze dragons released a ball. Into the mouth of what creature did it drop?",
+      "correctCompletion": "A toad",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/faqs/what-was-first-instrument-actually-recorded-earthquake?items_per_page=6&page=1&qt-news_science_products=4",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "zhang-heng",
+        "earthquakes",
+        "ancient-china"
+      ]
+    },
+    {
+      "id": "qin-first-chinese-empire",
+      "text": "The first Chinese empire began under the ____ dynasty in 221 B.C.",
+      "correctCompletion": "Qin",
+      "sourceName": "National Geographic Kids — China",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/china",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "China",
+        "Qin",
+        "ancient-history"
+      ]
+    },
+    {
+      "id": "ancient-egypt-cat-mummification",
+      "text": "Among the animals mummified in ancient Egypt, one reptile was a ____.",
+      "correctCompletion": "crocodile",
+      "sourceName": "The British Museum — Animal Mummies",
+      "sourceUrl": "https://www.britishmuseum.org/collection/galleries/egyptian-sculpture/animal-mummies",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "ancient-egypt",
+        "mummies"
+      ]
+    },
+    {
+      "id": "egypt-hieroglyph-records",
+      "text": "Ancient Egyptians used hieroglyphic writing for records such as royal decrees and ____.",
+      "correctCompletion": "taxes",
+      "sourceName": "National Geographic Kids — Ancient Egypt",
+      "sourceUrl": "https://kids.nationalgeographic.com/history/article/ancient-egypt",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Egypt",
+        "writing",
+        "ancient-history"
+      ]
+    },
+    {
+      "id": "egypt-pyramid-era",
+      "text": "The Old Kingdom of Egypt is sometimes called the “Age of the ____.”",
+      "correctCompletion": "Pyramids",
+      "sourceName": "National Geographic Kids — Ancient Egypt",
+      "sourceUrl": "https://kids.nationalgeographic.com/history/article/ancient-egypt",
+      "category": "history/culture",
+      "difficulty": "easy",
+      "tags": [
+        "Egypt",
+        "pyramids",
+        "ancient-history"
+      ]
+    },
+    {
+      "id": "egypt-unification-date",
+      "text": "Around 3100 B.C., a king united Upper and Lower ____.",
+      "correctCompletion": "Egypt",
+      "sourceName": "National Geographic Kids — Ancient Egypt",
+      "sourceUrl": "https://kids.nationalgeographic.com/history/article/ancient-egypt",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Egypt",
+        "ancient-history",
+        "civilization"
+      ]
+    },
+    {
+      "id": "general-s5k-001-008",
+      "text": "An ancient Egyptian wooden toy lion at the British Museum had a joint that did more than hold it together. What part of the lion could move?",
+      "correctCompletion": "Its jaw",
+      "sourceName": "British Museum — Egyptian Life and Death gallery guide",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2020-10/R61_Egyptian_life_and_death_large_print_guide.pdf#page=17",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "ancient-toys",
+        "egypt",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-006-002",
+      "text": "On the famous painted bust of Nefertiti, the black pupil and iris of the right eye were made from a substance you could also make a candle from. What substance?",
+      "correctCompletion": "Beeswax",
+      "sourceName": "Staatliche Museen zu Berlin — Description of the Bust of Nefertiti",
+      "sourceUrl": "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/bust-of-nefertiti/the-bust/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "sculpture",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-021-006",
+      "text": "Ancient Egyptian sleepers sometimes rested on a curved support raised on a little column. Which part of the body was the curve shaped to support?",
+      "correctCompletion": "The neck",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/544251",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "headrest",
+        "ancient-furniture"
+      ]
+    },
+    {
+      "id": "general-s5k-087-004",
+      "text": "Which spiny animal's head decorates the prow of a boat carved into the south wall of the Egyptian tomb chapel of Raemkai?",
+      "correctCompletion": "A hedgehog",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/577372",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "carving",
+        "boats",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-090-003",
+      "text": "An ancient Egyptian game at the Met has five pieces with hound heads. What animal heads top the other five?",
+      "correctCompletion": "Jackals",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/543867",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "archaeology",
+        "board",
+        "games"
+      ]
+    },
+    {
+      "id": "general-s5k-093-003",
+      "text": "Where does the water drain from on the Met's ancient Egyptian model water clock shaped like a squatting baboon?",
+      "correctCompletion": "Between its legs",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/549190",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "timekeeping",
+        "animals",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-105-004",
+      "text": "The Met's sphinx of Hatshepsut has a lion's body, but the tail wrapped around its hind leg is from what other animal?",
+      "correctCompletion": "A bull",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/544442",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "pharaoh",
+        "sculpture",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-117-002",
+      "text": "An ancient Egyptian scribe's palette from Thebes has two hollows: one for black ink, and one for what other color?",
+      "correctCompletion": "Red",
+      "sourceName": "Metropolitan Museum of Art Bulletin",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Life_Along_the_Nile_Three_Egyptians_of_Ancient_Thebes_The_Metropolitan_Museum_of_Art_Bulletin_v_60_no_1_Summer_2002.pdf#page=11",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "scribes",
+        "writing",
+        "art"
+      ]
+    },
+    {
+      "id": "general-s5k-119-002",
+      "text": "An ancient Egyptian tomb model shows a bakery with another workshop next door that used similar grain ingredients. What drink was made there?",
+      "correctCompletion": "Beer",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/544258",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "bread",
+        "brewing",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "general-s5k-152-001",
+      "text": "A scan of a Smithsonian mummy shaped like a baboon found scraps of linen wrapped around what instead of an animal?",
+      "correctCompletion": "A wooden stick",
+      "sourceName": "Smithsonian National Museum of Natural History, Mummy, Baboon",
+      "sourceUrl": "https://www.si.edu/object/nmnhanthropology_8297238",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "archaeology",
+        "museum-surprises"
+      ]
+    },
+    {
+      "id": "general-s5k-268-001",
+      "text": "Why were small figures called shabtis put in some Egyptian tombs holding farm tools?",
+      "correctCompletion": "To do the owner’s afterlife work",
+      "sourceName": "The Metropolitan Museum of Art, Shabti of Siptah",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/549280",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "tombs",
+        "beliefs"
+      ]
+    },
+    {
+      "id": "general-s5k-274-001",
+      "text": "On a carved column at the Met, microscopic traces of Egyptian blue gave themselves away by emitting which invisible light during a conservation test?",
+      "correctCompletion": "Infrared light",
+      "sourceName": "The Metropolitan Museum of Art, Petrified Sound and Digital Color",
+      "sourceUrl": "https://www.metmuseum.org/pt/perspectives/hathor-column",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "pigments",
+        "conservation"
+      ]
+    },
+    {
+      "id": "general-s5k-281-001",
+      "text": "Because its inscriptions were hard to copy by hand, how was the Rosetta Stone itself used to make some of the earliest paper copies?",
+      "correctCompletion": "As a printing block",
+      "sourceName": "The British Museum, Hieroglyphs: Unlocking Ancient Egypt",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=25",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "rosetta-stone",
+        "decipherment",
+        "printing"
+      ]
+    },
+    {
+      "id": "general-s5k-313-003",
+      "text": "An underwater discovery showed that the ancient names Thonis and Heracleion referred to the same Egyptian port. What kind of object settled the question?",
+      "correctCompletion": "An inscribed stone slab",
+      "sourceName": "European Institute for Underwater Archaeology / Franck Goddio",
+      "sourceUrl": "https://www.franckgoddio.org/fileadmin/pics/3_5_finds/documents/Franck_Goddio_Stele_Heracleion.pdf#page=5",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "underwater",
+        "archaeology",
+        "stele",
+        "port"
+      ]
+    },
+    {
+      "id": "general-s5k-374-002",
+      "text": "One spell on ancient Egyptian funerary amulets asked what part of the deceased not to speak against them in judgement?",
+      "correctCompletion": "Their heart",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=60",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "funerary",
+        "amulet",
+        "heart",
+        "judgement"
+      ]
+    },
+    {
+      "id": "general-s5k-421-001",
+      "text": "What appeared on some ancient Egyptian royal sandal soles so the ruler could symbolically tread on them?",
+      "correctCompletion": "Images of captured enemies",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/570643",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "ancient-egypt",
+        "sandals",
+        "symbolism"
+      ]
+    },
+    {
+      "id": "general-s5k-432-003",
+      "text": "Which metal gave ancient Egyptian faience its characteristic turquoise-blue glaze, even though the main body was quartz?",
+      "correctCompletion": "Copper",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/essays/egyptian-faience-technology-and-production",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egyptian-faience",
+        "copper",
+        "glaze"
+      ]
+    },
+    {
+      "id": "general-s5k-443-001",
+      "text": "What had to be done to a portable ancient Egyptian shadow clock at noon so it could show afternoon hours?",
+      "correctCompletion": "Turn it the opposite way",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "shadow-clocks",
+        "timekeeping"
+      ]
+    },
+    {
+      "id": "general-s5k-463-001",
+      "text": "Why did conservators cut the ancient temples of Abu Simbel into blocks and put them back together higher up the cliff?",
+      "correctCompletion": "A new reservoir would flood them",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/story-abu-simbel/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "abu-simbel",
+        "temples",
+        "preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-524-001",
+      "text": "Under infrared photography, what forms emerged from two faint tattoos on the upper arm of the British Museum’s Gebelein mummy?",
+      "correctCompletion": "Two horned animals",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2020-06/British-Museum_Egypt_Sudan_Newsletter6_2019_0.pdf#page=7",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "gebelein",
+        "tattoos",
+        "infra-red"
+      ]
+    },
+    {
+      "id": "general-s5k-597-002",
+      "text": "In a New Kingdom Egyptian mirror in the Met, a small figure with a braided wig forms the handle. What's the reflective disc made from?",
+      "correctCompletion": "Bronze",
+      "sourceName": "Metropolitan Museum of Art: Caryatid Mirror Depicting a Young Girl",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/817179",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "archaeology",
+        "metalwork"
+      ]
+    },
+    {
+      "id": "general-s5k-636-001",
+      "text": "In what condition did archaeologists find the wooden boat in a sealed pit beside Khufu’s pyramid?",
+      "correctCompletion": "Dismantled into parts",
+      "sourceName": "Grand Egyptian Museum: Khufu’s Boats Museum",
+      "sourceUrl": "https://gem.eg/collection/khufus-boats-museum/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "pyramids",
+        "boat",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "general-s5k-677-003",
+      "text": "A tiny Middle Kingdom Kamares-style jar from Egypt originally joined several little vessels under one loop handle. How many vessels shared that handle?",
+      "correctCompletion": "Three",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/545718",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "minoan",
+        "pottery",
+        "vessel"
+      ]
+    },
+    {
+      "id": "general-s5k-688-001",
+      "text": "Ancient Egyptian musicians could keep time with wooden clappers carved to look like which body part?",
+      "correctCompletion": "Hands",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/502442",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "ancient",
+        "egypt",
+        "music",
+        "clappers"
+      ]
+    },
+    {
+      "id": "general-s5k-690-002",
+      "text": "Some Egyptian canopic jars were solid inside. Where did embalmers put the organs when jars like these were used?",
+      "correctCompletion": "Back inside the body",
+      "sourceName": "British Museum mummification teacher notes",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2023-10/What_is_mummification_notes_for_teachers.pdf#page=2",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "canopic",
+        "mummification"
+      ]
+    },
+    {
+      "id": "general-s5k-690-004",
+      "text": "An ancient Egyptian woman was buried with a prosthesis replacing a single toe. Which toe did it replace?",
+      "correctCompletion": "The big toe",
+      "sourceName": "Nerlich and colleagues in The Lancet",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11191558/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "prosthesis",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "general-s5k-742-003",
+      "text": "An ancient Egyptian furniture leg at the Met ends in a turquoise-blue sculpted paw. Which animal does the paw represent?",
+      "correctCompletion": "A lion",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/551612",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "egyptian",
+        "furniture",
+        "lion",
+        "paw"
+      ]
+    },
+    {
+      "id": "general-s5k-774-001",
+      "text": "On an ancient Egyptian ruler, how many palm-widths made up one royal cubit?",
+      "correctCompletion": "Seven",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=72",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "cubit",
+        "palms",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-790-002",
+      "text": "In one ancient Egyptian cosmetic palette published by the Met, you would grind your eye makeup on the carved back of what animal?",
+      "correctCompletion": "A turtle",
+      "sourceName": "Metropolitan Museum Journal, Biri Fay",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Egyptian_Duck_Flasks_of_Blue_Anhydrite_The_Metropolitan_Museum_Journal_v_33_1998.pdf#page=1",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "egypt",
+        "cosmetics",
+        "cosmetic-palette",
+        "turtle"
+      ]
+    },
+    {
+      "id": "general-s5k-808-003",
+      "text": "A British Museum ivory senet board carried everything needed for a game. Where were the loose pieces stored?",
+      "correctCompletion": "In a drawer in the board",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2020-10/R61_Egyptian_life_and_death_large_print_guide.pdf#page=17",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "senet",
+        "egypt",
+        "game",
+        "ivory",
+        "drawer"
+      ]
+    },
+    {
+      "id": "general-s5k-842-003",
+      "text": "A cat mummy at the Met is wrapped in two shades of beige linen arranged in what repeating pattern?",
+      "correctCompletion": "A checkerboard",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/552443",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "cat-mummy",
+        "egypt",
+        "linen",
+        "checkerboard"
+      ]
+    },
+    {
+      "id": "mummy-board-cartonnage",
+      "text": "Ancient Egyptian mummy cases could be made from a papier-mâché-like material called ____.",
+      "correctCompletion": "cartonnage",
+      "sourceName": "The British Museum — Cartonnage",
+      "sourceUrl": "https://www.britishmuseum.org/collection/term/x22411",
+      "category": "history",
+      "difficulty": "hard",
+      "tags": [
+        "ancient-egypt",
+        "materials"
+      ]
+    },
+    {
+      "id": "oldest-known-board-game-senet",
+      "text": "An ancient Egyptian board game whose scenes appear on tomb walls and in Book of the Dead illustrations was ____.",
+      "correctCompletion": "Senet",
+      "sourceName": "The Metropolitan Museum of Art ? Board Games from Ancient Egypt and the Near East",
+      "sourceUrl": "https://www.metmuseum.org/essays/board-games-from-ancient-egypt-and-the-near-east",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "games",
+        "ancient-egypt"
+      ]
+    },
+    {
+      "id": "rosetta-stone-three-scripts",
+      "text": "The Rosetta Stone records the same decree in hieroglyphs, Greek, and ____.",
+      "correctCompletion": "Demotic",
+      "sourceName": "Smithsonian Magazine",
+      "sourceUrl": "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/",
+      "category": "history",
+      "difficulty": "hard",
+      "tags": [
+        "egypt",
+        "decipherment"
+      ]
+    },
+    {
+      "id": "ancient-greek-city-states",
+      "text": "In ancient Greece, Athens, Sparta, Thebes, and Corinth were examples of ____-states.",
+      "correctCompletion": "city",
+      "sourceName": "National Geographic Kids — Greece",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/greece",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Greece",
+        "city-states",
+        "ancient-history"
+      ]
+    },
+    {
+      "id": "ancient-olympics-location",
+      "text": "The ancient Olympic Games were held in the Greek city of ____.",
+      "correctCompletion": "Olympia",
+      "sourceName": "National Geographic Kids — Greece",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/greece",
+      "category": "history/culture",
+      "difficulty": "easy",
+      "tags": [
+        "Greece",
+        "Olympics",
+        "ancient-history"
+      ]
+    },
+    {
+      "id": "athenian-democracy-date",
+      "text": "According to National Geographic Kids, Athens instituted a system of democracy in ____ B.C.",
+      "correctCompletion": "508",
+      "sourceName": "National Geographic Kids — Greece",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/greece",
+      "category": "history/culture",
+      "difficulty": "hard",
+      "tags": [
+        "Greece",
+        "democracy",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-024-005",
+      "text": "When ancient Athenians voted on whom to ostracise, what ordinary scraps did they write the names on?",
+      "correctCompletion": "Pieces of broken pottery",
+      "sourceName": "British Museum exhibition guide",
+      "sourceUrl": "https://www.gutenberg.org/files/52081/52081-h/52081-h.htm",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "athens",
+        "ostracism",
+        "pottery"
+      ]
+    },
+    {
+      "id": "general-s5k-029-003",
+      "text": "How did a ‘water thief’ let an ancient Athenian court know when a speaker’s time was up?",
+      "correctCompletion": "Water drained from a pot",
+      "sourceName": "American School of Classical Studies at Athens",
+      "sourceUrl": "https://www.ascsa.edu.gr/uploads/media/oa_ebooks/oa_agora/Agora_XXVIII.pdf#page=51",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "athens",
+        "klepsydra",
+        "court-timing"
+      ]
+    },
+    {
+      "id": "general-s5k-192-003",
+      "text": "An ancient Greek athlete rubbed his skin with oil, then cleaned it with what kind of tool called a strigil?",
+      "correctCompletion": "A metal scraper",
+      "sourceName": "The Metropolitan Museum of Art, Marble stele of Sostratos",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/248113",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "greece",
+        "athletics",
+        "personal-care"
+      ]
+    },
+    {
+      "id": "general-s5k-196-003",
+      "text": "What celestial events were predicted by the symbols on one spiral dial of the ancient Antikythera Mechanism?",
+      "correctCompletion": "Eclipses",
+      "sourceName": "Freeth et al., Nature, Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism",
+      "sourceUrl": "https://www.nature.com/articles/nature07130",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "ancient-greece",
+        "astronomy",
+        "mechanisms"
+      ]
+    },
+    {
+      "id": "general-s5k-220-001",
+      "text": "On an ancient Greek kylix decorated with big painted eyes, whose face stared up from the inside of the cup?",
+      "correctCompletion": "A Gorgon’s face",
+      "sourceName": "The Metropolitan Museum of Art, Terracotta kylix: eye-cup",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/254894",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "ancient-greece",
+        "pottery",
+        "mythology"
+      ]
+    },
+    {
+      "id": "general-s5k-467-002",
+      "text": "What kind of site preserved the ancient Greek geared calculator called the Antikythera Mechanism until it was recovered in modern times?",
+      "correctCompletion": "A sunken cargo ship",
+      "sourceName": "Nature research article",
+      "sourceUrl": "https://www.nature.com/articles/nature05357",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "antikythera",
+        "shipwreck",
+        "ancient-technology"
+      ]
+    },
+    {
+      "id": "general-s5k-483-003",
+      "text": "A Bronze Age cup from Crete likely served guests once and was thrown away. What material was this early disposable cup made of?",
+      "correctCompletion": "Clay pottery",
+      "sourceName": "British Museum Scientific Research newsletter",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2020-05/10304%20Scientific%20Newsletter%206%20PRINT.pdf#page=1",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "minoan",
+        "crete",
+        "disposable-cups"
+      ]
+    },
+    {
+      "id": "general-s5k-699-003",
+      "text": "How did ancient Greek artists add fine details inside the dark shapes on black-figure vases?",
+      "correctCompletion": "Scratched through",
+      "sourceName": "British Museum classical Greece gallery resources",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2019-09/british_museum_classical_greece.pdf#page=3",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "greek",
+        "pottery",
+        "black",
+        "figure"
+      ]
+    },
+    {
+      "id": "general-s5k-765-002",
+      "text": "A little Greek athlete's oil flask had a flared lip rather like a shallow saucer. Why was that lip useful?",
+      "correctCompletion": "It held oil to apply by hand",
+      "sourceName": "The Metropolitan Museum of Art, Nearchos aryballos",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/252451",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "greek",
+        "athlete",
+        "oil",
+        "flask"
+      ]
+    },
+    {
+      "id": "general-s5k-827-002",
+      "text": "Athletes who won at Athens’ Panathenaic festival were given decorated jars as prizes. What valuable liquid filled those jars?",
+      "correctCompletion": "Olive oil",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/254862",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "panathenaic",
+        "games",
+        "prize",
+        "amphora",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "modern-olympics-return",
+      "text": "The Olympic Games began again in ____ in 1896.",
+      "correctCompletion": "Athens",
+      "sourceName": "National Geographic Kids — Greece",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/greece",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Greece",
+        "Olympics",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-088-003",
+      "text": "The decorated side of a reversible Japanese firefighting jacket shows a deity fighting a monster. What does the other side look like?",
+      "correctCompletion": "Plain indigo",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/82175",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "textiles",
+        "uniform",
+        "firefighters"
+      ]
+    },
+    {
+      "id": "general-s5k-186-002",
+      "text": "On a late-Edo Japanese clock that marks seasonal hours, when does the telescoping hand reach its maximum length?",
+      "correctCompletion": "The summer solstice",
+      "sourceName": "Seiko Museum Ginza, Major Types of Traditional Japanese Clocks",
+      "sourceUrl": "https://museum.seiko.co.jp/en/knowledge/relation_17/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "japan",
+        "clockmaking",
+        "timekeeping"
+      ]
+    },
+    {
+      "id": "general-s5k-209-001",
+      "text": "The Yayoi bronze bells called dōtaku look like bells you could swing to ring, but what part inside the bell is missing from late examples?",
+      "correctCompletion": "The clapper",
+      "sourceName": "The Metropolitan Museum of Art, Dōtaku (Bronze Bell)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/44831",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "bronze",
+        "ritual-objects"
+      ]
+    },
+    {
+      "id": "general-s5k-211-003",
+      "text": "How often is Japan’s Ise Grand Shrine ritually renewed in the Shikinen Sengū tradition?",
+      "correctCompletion": "Every 20 years",
+      "sourceName": "Ise Jingu, Rituals and Ceremonies",
+      "sourceUrl": "https://www.isejingu.or.jp/en/ritual/index.html",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "shrine",
+        "traditions"
+      ]
+    },
+    {
+      "id": "general-s5k-667-002",
+      "text": "What makes the “nightingale” floor at Kyoto’s Nijō Castle chirp when you walk on it?",
+      "correctCompletion": "Metal rubbing metal",
+      "sourceName": "Nijō Castle, City of Kyoto",
+      "sourceUrl": "https://nijo-jocastle.city.kyoto.lg.jp/introduction/highlights/ninomaru/?lang=en",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "kyoto",
+        "architecture",
+        "floorboards"
+      ]
+    },
+    {
+      "id": "general-s5k-787-003",
+      "text": "One of Kyoto’s Gion Festival floats has a rear brocade woven in the 1500s. Which European country did that textile come from?",
+      "correctCompletion": "Belgium",
+      "sourceName": "Museum of Kyoto",
+      "sourceUrl": "https://www.bunpaku.or.jp/exhi_special_post_en/special-exhibition-gion-festival-in-kyoto/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "gion",
+        "kyoto",
+        "festival",
+        "belgian",
+        "tapestry",
+        "niwatori"
+      ]
+    },
+    {
+      "id": "general-s5k-816-001",
+      "text": "Japanese byōbu are often beautifully painted folding screens. What practical job does their name literally describe?",
+      "correctCompletion": "Blocking the wind",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Japanese_Art_from_the_Gerry_Collection_in_The_Metropolitan_Museum_of_Art.pdf#page=24",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "byobu",
+        "folding-screen",
+        "japanese",
+        "design"
+      ]
+    },
+    {
+      "id": "japan-isolation-period",
+      "text": "Japan's 17th-century isolation from foreigners lasted more than ____ years.",
+      "correctCompletion": "200",
+      "sourceName": "National Geographic Kids — Japan",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/japan",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Japan",
+        "history",
+        "isolation"
+      ]
+    },
+    {
+      "id": "japan-meiji-restoration-year",
+      "text": "In ____ the shoguns were overthrown and emperors returned to power in Japan.",
+      "correctCompletion": "1868",
+      "sourceName": "National Geographic Kids — Japan",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/japan",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Japan",
+        "history",
+        "modernization"
+      ]
+    },
+    {
+      "id": "japan-shogun-rule",
+      "text": "In the 12th century, military rulers called ____ took control of Japan.",
+      "correctCompletion": "shoguns",
+      "sourceName": "National Geographic Kids — Japan",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/japan",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Japan",
+        "shoguns",
+        "history"
+      ]
+    },
+    {
+      "id": "samurai-armor-lacquer",
+      "text": "The small iron and leather plates in traditional Japanese armor were lacquered and laced together in ____.",
+      "correctCompletion": "silk",
+      "sourceName": "The Metropolitan Museum of Art ? Armor (Yoroi) of Ashikaga Takauji",
+      "sourceUrl": "https://www.metmuseum.org/ja/audio-guide/4436",
+      "category": "culture",
+      "difficulty": "hard",
+      "tags": [
+        "japan",
+        "crafts"
+      ]
+    },
+    {
+      "id": "yayoi-rice-cultivation",
+      "text": "The Yayoi people in Japan began growing rice in flooded ____ fields.",
+      "correctCompletion": "paddy",
+      "sourceName": "National Geographic Kids — Japan",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/japan",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "Japan",
+        "rice",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-007-002",
+      "text": "The Sutton Hoo helmet has a hidden flying creature in its face. Which features turn into the creature’s spread wings?",
+      "correctCompletion": "The eyebrows",
+      "sourceName": "British Museum collection presentation — Helmet from the Ship Burial at Sutton Hoo",
+      "sourceUrl": "https://artsandculture.google.com/asset/helmet-from-the-ship-burial-at-sutton-hoo/0gG-b5Gge93nFg?hl=en",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "anglo-saxon",
+        "sutton-hoo",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-017-008",
+      "text": "When the Sutton Hoo helmet remains reached the British Museum lab, roughly how many rusty iron fragments were mixed in?",
+      "correctCompletion": "300 to 400",
+      "sourceName": "Herbert Maryon, Antiquity",
+      "sourceUrl": "https://www.cambridge.org/core/journals/antiquity/article/abs/sutton-hoo-helmet/F3BCA2742F48D6C25E8FBE1F347BE6FD",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "sutton-hoo",
+        "helmet",
+        "conservation"
+      ]
+    },
+    {
+      "id": "general-s5k-024-002",
+      "text": "What animal supplied the ivory for the medieval Lewis Chessmen shown in the Met’s Game of Kings exhibition?",
+      "correctCompletion": "Walrus",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2011/the-game-of-kings-medieval-ivory-chessmen-from-the-isle-of-lewis?exhshow=art&pg=1&rpp=6",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "lewis-chessmen",
+        "walrus",
+        "ivory"
+      ]
+    },
+    {
+      "id": "general-s5k-041-006",
+      "text": "Sir John Harington’s Tudor booklet The Metamorphosis of Ajax sounds like classical mythology. What new household installation was it actually describing?",
+      "correctCompletion": "A flushing toilet",
+      "sourceName": "English Heritage",
+      "sourceUrl": "https://www.english-heritage.org.uk/visit/inspire-me/ingenious/tudor-and-stuart-ingenuity/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "john-harington",
+        "ajax",
+        "tudor-sanitation"
+      ]
+    },
+    {
+      "id": "general-s5k-129-001",
+      "text": "The Sutton Hoo purse held 37 gold coins and two small ingots. What were the three other pieces that looked like coins but had no design?",
+      "correctCompletion": "Coin-shaped blanks",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2021-06/sutton_hoo_members_supporters_trail.pdf#page=4",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "sutton-hoo",
+        "archaeology",
+        "coins",
+        "anglo-saxon"
+      ]
+    },
+    {
+      "id": "general-s5k-204-002",
+      "text": "What did young Londoners reportedly strap to their feet to skate on the ice in the 1100s, long before modern steel blades?",
+      "correctCompletion": "Cattle shinbones",
+      "sourceName": "British Museum, Thomas Becket: Murder and the Making of a Saint",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2021-05/Thomas_Becket_murder_and_the_making_of_a_saint_large_print-guide.pdf#page=13",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "london",
+        "medieval",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-347-003",
+      "text": "The mysterious London Stone can be seen behind a grille in Cannon Street. What kind of rock is the surviving block?",
+      "correctCompletion": "Limestone",
+      "sourceName": "London Museum",
+      "sourceUrl": "https://www.londonmuseum.org.uk/collections/v/object-491286/london-stone/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "london",
+        "stone",
+        "rock",
+        "city",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-365-002",
+      "text": "On the medieval clock at Wells Cathedral, what contest do little knights act out above the face on the quarter hours?",
+      "correctCompletion": "A joust",
+      "sourceName": "Wells Cathedral",
+      "sourceUrl": "https://www.wellscathedral.org.uk/heritage-conservation/historical-highlights",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "wells",
+        "cathedral",
+        "clock",
+        "joust",
+        "automata"
+      ]
+    },
+    {
+      "id": "general-s5k-542-001",
+      "text": "To sample the thousand-year-old York Gospels without cutting into it, researchers collected crumbs from what everyday stationery item?",
+      "correctCompletion": "An eraser",
+      "sourceName": "University of Cambridge repository: Fiddyment et al.",
+      "sourceUrl": "https://www.repository.cam.ac.uk/items/7af3b75a-5e14-4520-86a2-fd22c256ea5c",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "books",
+        "archaeology",
+        "laboratory"
+      ]
+    },
+    {
+      "id": "general-s5k-649-001",
+      "text": "What bright object did the embroiderers of the Bayeux Tapestry depict in the sky in a scene associated with 1066, showing people looking up in wonder?",
+      "correctCompletion": "Halley’s Comet",
+      "sourceName": "Meteoritical Society meeting paper: The Bayeux Tapestry and the appearance of Halley’s Comet in 1066",
+      "sourceUrl": "https://www.lpi.usra.edu/meetings/metsoc2002/pdf/5125.pdf#page=1",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "bayeux",
+        "tapestry",
+        "astronomy",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-707-003",
+      "text": "A medieval sculpture in the Met has painted lining that imitates a costly gray-and-white fur called vair. What animal did real vair come from?",
+      "correctCompletion": "Squirrels",
+      "sourceName": "The Metropolitan Museum of Art Bulletin, Medieval Sculpture",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Sculpture_at_the_Metropolitan_800_1400_The_Metropolitan_Museum_of_Art_Bulletin_v_62_no_4_Spring_2005.pdf#page=37",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "medieval",
+        "fur",
+        "vair",
+        "sculpture"
+      ]
+    },
+    {
+      "id": "general-s5k-740-003",
+      "text": "A National Trust reconstruction of the Sutton Hoo lyre uses which pale wood for its body?",
+      "correctCompletion": "Maple",
+      "sourceName": "National Trust Collections",
+      "sourceUrl": "https://www.nationaltrustcollections.org.uk/object/1433872",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "sutton",
+        "hoo",
+        "lyre",
+        "reconstruction"
+      ]
+    },
+    {
+      "id": "medieval-book-chain-library",
+      "text": "At Hereford Cathedral's chained library, books could be taken from shelves to read at a desk but not removed from the ____.",
+      "correctCompletion": "bookcase",
+      "sourceName": "Hereford Cathedral — Chained Library",
+      "sourceUrl": "https://www.herefordcathedral.org/chained-library",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "books",
+        "libraries"
+      ]
+    },
+    {
+      "id": "general-s5k-192-002",
+      "text": "What did the Library of Congress note about how the pages of traditional Timbuktu manuscripts were attached to their bindings?",
+      "correctCompletion": "They were left loose",
+      "sourceName": "Library of Congress, Timbuktu: An Islamic Cultural Center",
+      "sourceUrl": "https://www.loc.gov/collections/islamic-manuscripts-from-mali/articles-and-essays/timbuktu-an-islamic-cultural-center/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "timbuktu",
+        "manuscripts",
+        "book-history"
+      ]
+    },
+    {
+      "id": "general-s5k-720-002",
+      "text": "On a royal Benin cuff described by the Met, the same figure has fish where its legs should be. Which fish are they?",
+      "correctCompletion": "Mudfish",
+      "sourceName": "The Metropolitan Museum of Art, African Ivories",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/African_Ivories.pdf#page=20",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "benin",
+        "royal",
+        "cuff",
+        "symbolism"
+      ]
+    },
+    {
+      "id": "mali-empire-mansa-musa",
+      "text": "The 14th-century ruler of the Mali Empire famed for his pilgrimage to Mecca was Mansa ____.",
+      "correctCompletion": "Musa",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/fr/exhibitions/sahel-art-empire-sahara/inside-the-exhibition",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "africa",
+        "medieval"
+      ]
+    },
+    {
+      "id": "american-civil-war-end",
+      "text": "The American Civil War ended in ____.",
+      "correctCompletion": "1865",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "united-states",
+        "civil-war"
+      ]
+    },
+    {
+      "id": "american-declaration-1776",
+      "text": "The United States Declaration of Independence was adopted in ____.",
+      "correctCompletion": "1776",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "united-states",
+        "independence"
+      ]
+    },
+    {
+      "id": "ancient-roman-concrete-seawater",
+      "text": "Some ancient Roman marine concrete became more durable over time as seawater reacted with volcanic ash to form new ____ minerals.",
+      "correctCompletion": "crystalline",
+      "sourceName": "University of Utah — Roman Concrete",
+      "sourceUrl": "https://www.science.utah.edu/roman-concrete/",
+      "category": "history",
+      "difficulty": "hard",
+      "tags": [
+        "engineering",
+        "rome"
+      ]
+    },
+    {
+      "id": "apartheid-end-election",
+      "text": "South Africa held its first all-race democratic national election in ____.",
+      "correctCompletion": "1994",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "south-africa",
+        "democracy"
+      ]
+    },
+    {
+      "id": "athens-democracy-ancient",
+      "text": "The ancient Greek city-state especially associated with early democracy was ____.",
+      "correctCompletion": "Athens",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "greece",
+        "politics"
+      ]
+    },
+    {
+      "id": "berlin-conference-africa",
+      "text": "The Berlin Conference on European colonization of Africa took place in 1884–____.",
+      "correctCompletion": "1885",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "africa",
+        "colonialism"
+      ]
+    },
+    {
+      "id": "berlin-wall-fall",
+      "text": "The Berlin Wall opened and began to fall in ____.",
+      "correctCompletion": "1989",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "germany",
+        "cold-war"
+      ]
+    }
+  ]
+}

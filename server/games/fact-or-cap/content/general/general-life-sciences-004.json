@@ -1,0 +1,1337 @@
+{
+  "contentPackId": "general-life-sciences-004",
+  "questions": [
+    {
+      "id": "myelin-nerve-insulation",
+      "text": "The fatty insulating layer around many axons is called the ____ sheath.",
+      "correctCompletion": "myelin",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "nervous-system",
+        "neurons"
+      ]
+    },
+    {
+      "id": "pancreas-insulin",
+      "text": "The pancreas produces the hormone ____ which helps lower blood glucose.",
+      "correctCompletion": "insulin",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "endocrine",
+        "pancreas"
+      ]
+    },
+    {
+      "id": "pulmonary-artery-deoxygenated",
+      "text": "The pulmonary arteries carry relatively oxygen-poor blood from the heart to the ____.",
+      "correctCompletion": "lungs",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "circulation",
+        "respiration"
+      ]
+    },
+    {
+      "id": "pulmonary-veins-oxygenated",
+      "text": "The pulmonary veins carry oxygen-rich blood from the lungs to the left ____.",
+      "correctCompletion": "atrium",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "circulation",
+        "respiration"
+      ]
+    },
+    {
+      "id": "red-blood-cell-no-nucleus",
+      "text": "Mature human red blood cells lack a cell ____.",
+      "correctCompletion": "nucleus",
+      "sourceName": "NIH MedlinePlus — Blood",
+      "sourceUrl": "https://medlineplus.gov/blood.html",
+      "category": "human-body",
+      "difficulty": "easy",
+      "tags": [
+        "blood",
+        "cells"
+      ]
+    },
+    {
+      "id": "retina-light-detection",
+      "text": "The light-sensitive tissue lining the back of the eye is the ____.",
+      "correctCompletion": "retina",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "senses",
+        "vision"
+      ]
+    },
+    {
+      "id": "semicircular-canals-balance",
+      "text": "The inner-ear semicircular canals help detect rotational movement for ____.",
+      "correctCompletion": "balance",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "senses",
+        "vestibular"
+      ]
+    },
+    {
+      "id": "skin-dermis-collagen",
+      "text": "The skin layer beneath the epidermis contains much of the skin's collagen-rich connective tissue and is the ____.",
+      "correctCompletion": "dermis",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "skin",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "skin-epidermis",
+      "text": "The outermost layer of human skin is the ____.",
+      "correctCompletion": "epidermis",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "skin",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "skin-largest-organ",
+      "text": "The skin is the body’s largest ____.",
+      "correctCompletion": "organ",
+      "sourceName": "NIH MedlinePlus — Skin",
+      "sourceUrl": "https://medlineplus.gov/skinconditions.html",
+      "category": "human-body",
+      "difficulty": "easy",
+      "tags": [
+        "skin",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "small-intestine-nutrient-absorption",
+      "text": "Most nutrient absorption from digested food occurs in the ____ intestine.",
+      "correctCompletion": "small",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "digestion",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "sneeze-eyes-closed-myth",
+      "text": "It is possible to sneeze with your eyes open; the reflex does not make eyelid closure absolutely ____.",
+      "correctCompletion": "necessary",
+      "sourceName": "Cleveland Clinic — Sneezing",
+      "sourceUrl": "https://health.clevelandclinic.org/why-do-we-sneeze",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "reflexes",
+        "myths"
+      ]
+    },
+    {
+      "id": "stapes-vibrates-hearing",
+      "text": "The smallest bone in the human body, the stapes, transmits sound vibrations in the ____ ear.",
+      "correctCompletion": "middle",
+      "sourceName": "NIDCD — How Do We Hear?",
+      "sourceUrl": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "hearing",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "stomach-lining-mucus",
+      "text": "The stomach protects itself from its own acid with a mucus-rich protective ____.",
+      "correctCompletion": "barrier",
+      "sourceName": "NIDDK — Your Digestive System & How It Works",
+      "sourceUrl": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "digestion",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "synapse-neuron-communication",
+      "text": "The junction through which one neuron communicates with another cell is a ____.",
+      "correctCompletion": "synapse",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "nervous-system",
+        "neurons"
+      ]
+    },
+    {
+      "id": "taste-buds-papillae",
+      "text": "Many taste buds are located in structures called lingual ____.",
+      "correctCompletion": "papillae",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "hard",
+      "tags": [
+        "senses",
+        "taste"
+      ]
+    },
+    {
+      "id": "taste-smell-flavor",
+      "text": "Much of what people experience as food flavor depends on the sense of ____.",
+      "correctCompletion": "smell",
+      "sourceName": "NIDCD — Smell Disorders",
+      "sourceUrl": "https://www.nidcd.nih.gov/health/smell-disorders",
+      "category": "human-body",
+      "difficulty": "easy",
+      "tags": [
+        "senses",
+        "food"
+      ]
+    },
+    {
+      "id": "trachea-windpipe",
+      "text": "The airway connecting the larynx to the bronchi is the ____.",
+      "correctCompletion": "trachea",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "respiration",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "urine-ureters",
+      "text": "The tubes that carry urine from the kidneys to the bladder are the ____.",
+      "correctCompletion": "ureters",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "urinary-system",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "urine-urethra",
+      "text": "The tube that carries urine from the bladder out of the body is the ____.",
+      "correctCompletion": "urethra",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "urinary-system",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "veins-toward-heart",
+      "text": "Veins carry blood ____ the heart.",
+      "correctCompletion": "toward",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "circulation",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ant-colony-queen",
+      "text": "In many ant species, the principal reproductive female in a colony is the ____.",
+      "correctCompletion": "queen",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "insects",
+        "social-behavior"
+      ]
+    },
+    {
+      "id": "arachnids-eight-legs",
+      "text": "Spiders and scorpions belong to a group whose adults typically have ____ legs.",
+      "correctCompletion": "eight",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "arachnids",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "butterfly-proboscis",
+      "text": "Many adult butterflies drink nectar using a coiled tube called a ____.",
+      "correctCompletion": "proboscis",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "insects",
+        "feeding"
+      ]
+    },
+    {
+      "id": "butterfly-taste",
+      "text": "A butterfly senses the taste of a plant with...",
+      "correctCompletion": "sensors on its feet",
+      "sourceName": "Encyclopaedia Britannica",
+      "sourceUrl": "https://www.britannica.com/animal/butterfly",
+      "category": "wildlife",
+      "difficulty": "easy",
+      "tags": [
+        "insects",
+        "biology"
+      ]
+    },
+    {
+      "id": "elephant-trunk-fusion",
+      "text": "An elephant's trunk combines the nose and upper ____ into a highly muscular organ.",
+      "correctCompletion": "lip",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "firefly-light-luciferin",
+      "text": "Fireflies produce light through a biochemical reaction involving a compound called ____.",
+      "correctCompletion": "luciferin",
+      "sourceName": "Ask Dr. Universe, Washington State University",
+      "sourceUrl": "https://askdruniverse.wsu.edu/2023/08/31/makes-fireflies-light-night/",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "insects",
+        "bioluminescence"
+      ]
+    },
+    {
+      "id": "general-s5k-032-008",
+      "text": "Migrating monarch butterflies use the Sun as a compass. Which body parts help them tell the time so the moving Sun doesn’t send them off course?",
+      "correctCompletion": "Their antennae",
+      "sourceName": "Science research article, UMass author copy",
+      "sourceUrl": "https://cms-tenant.umassmed.edu/globalassets/reppert-lab/publications/scienceantennapaper.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "monarch",
+        "butterfly",
+        "sun-compass",
+        "antennae"
+      ]
+    },
+    {
+      "id": "general-s5k-043-006",
+      "text": "Unlike many fireflies, male ‘blue ghosts’ don’t blink on and off. What does their light do instead?",
+      "correctCompletion": "Glows steadily for tens of seconds",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/grsm/learn/nature/firefly-flash-patterns.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "blue-ghost",
+        "firefly",
+        "glow"
+      ]
+    },
+    {
+      "id": "general-s5k-059-006",
+      "text": "Army ants have been observed making a temporary bridge across a gap in their trail. What is the bridge made out of?",
+      "correctCompletion": "The ants’ interlocked bodies",
+      "sourceName": "The Science of Nature field research article",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956967/pdf/#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "army-ant",
+        "living-bridge",
+        "aenictus"
+      ]
+    },
+    {
+      "id": "general-s5k-060-004",
+      "text": "Male orchid bees collect fragrances to release later. Where do they store their little perfume supply?",
+      "correctCompletion": "In cavities in their hind legs",
+      "sourceName": "Behavioral Ecology and Sociobiology, Smithsonian author copy",
+      "sourceUrl": "https://repository.si.edu/server/api/core/bitstreams/671786b8-da01-4c57-bd67-1827ee1ca5d8/content#page=1",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "orchid-bees",
+        "perfume",
+        "hind-legs"
+      ]
+    },
+    {
+      "id": "general-s5k-060-005",
+      "text": "An adult atlas moth doesn’t visit flowers for a meal. What is it missing that means it cannot eat?",
+      "correctCompletion": "Working mouthparts",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources/life-science/butterflies-and-beyond",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "atlas-moth",
+        "adult",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-064-006",
+      "text": "If a group of army ants loses the main colony trail and an ‘ant mill’ develops, what do its members do?",
+      "correctCompletion": "Follow one another in a circle",
+      "sourceName": "PLOS Biology research commentary",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC261877/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "army-ant",
+        "circular-mill",
+        "pheromones"
+      ]
+    },
+    {
+      "id": "general-s5k-070-005",
+      "text": "Some tiger moths defend themselves from hunting bats by making ultrasonic clicks. What ability do the clicks interfere with?",
+      "correctCompletion": "The bat’s echolocation",
+      "sourceName": "Science research article, Montana State copy",
+      "sourceUrl": "https://www.montana.edu/screel/teaching/bioe-370/documents/tiger%20moth%20jamming%20science%202009.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "tiger-moth",
+        "ultrasonic-clicks",
+        "bat"
+      ]
+    },
+    {
+      "id": "general-s5k-072-003",
+      "text": "The domesticated adult silk moth still has wings, but what ability did it lose during domestication?",
+      "correctCompletion": "Flight",
+      "sourceName": "Genetics Selection Evolution research article",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11936687/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bombyx",
+        "domestication",
+        "silk-moth"
+      ]
+    },
+    {
+      "id": "general-s5k-084-005",
+      "text": "A New Zealand cave glow-worm snags an insect on one of its sticky threads. How does it bring the catch up?",
+      "correctCompletion": "It reels it in by mouth",
+      "sourceName": "Te Ara, Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/glow-worms",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "insects",
+        "caves",
+        "new-zealand",
+        "hunting"
+      ]
+    },
+    {
+      "id": "general-s5k-097-004",
+      "text": "When ants find an Australian spiny leaf insect's egg, what part can they eat while leaving the young insect able to hatch?",
+      "correctCompletion": "A small knob on the egg",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://australian.museum/learn/animals/insects/care-of-stick-insects/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "insects",
+        "ants",
+        "eggs",
+        "australia"
+      ]
+    },
+    {
+      "id": "general-s5k-097-005",
+      "text": "An ant is climbing out of the pit dug by an antlion larva. What does the antlion flick at it to make escape harder?",
+      "correctCompletion": "Loose sand",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://australian.museum/learn/animals/insects/lacewings-and-antlions-order-neuroptera/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "insect",
+        "hunting",
+        "sand",
+        "antlion"
+      ]
+    },
+    {
+      "id": "general-s5k-127-005",
+      "text": "In a field experiment, what did a lone orchid mantis attract in even greater numbers than the flowers it resembled?",
+      "correctCompletion": "Pollinating insects",
+      "sourceName": "O'Hanlon, Holwell and Herberstein, American Naturalist",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24334741/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "orchid",
+        "mantis",
+        "mimicry",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "general-s5k-138-002",
+      "text": "What gives a blue morpho butterfly its brilliant blue appearance in place of blue pigment?",
+      "correctCompletion": "Tiny structures on its wing scales",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/spotlight-blue-morpho.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "butterflies",
+        "blue",
+        "optics",
+        "structural",
+        "color"
+      ]
+    },
+    {
+      "id": "general-s5k-146-002",
+      "text": "A pond skater's hind legs work like rudders. Which pair pushes it across the surface like oars?",
+      "correctCompletion": "Its middle legs",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/wpy/gallery/2014-skating-on-sunlight",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "water",
+        "strider",
+        "pond",
+        "skater",
+        "locomotion"
+      ]
+    },
+    {
+      "id": "general-s5k-153-002",
+      "text": "In a study of alpine wētā in New Zealand, roughly what fraction of a frozen insect’s body water turned to ice?",
+      "correctCompletion": "About four-fifths",
+      "sourceName": "Wharton and Sinclair, Journal of Insect Physiology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12769972/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "insects",
+        "cold-adaptation",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "general-s5k-156-002",
+      "text": "When a Panamanian tortoise beetle’s gold mirror-like surface loses its internal liquid, what color underneath suddenly shows through?",
+      "correctCompletion": "Red",
+      "sourceName": "Vigneron et al., Switchable reflector in the Panamanian tortoise beetle",
+      "sourceUrl": "https://repository.si.edu/server/api/core/bitstreams/d23a32de-f40a-412c-98dd-994d241f1d23/content#page=1",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "insects",
+        "color",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-170-001",
+      "text": "An underwater dragonfly nymph can dart forward like a jet by squirting water out of which end of its body?",
+      "correctCompletion": "Its rear end",
+      "sourceName": "Smithsonian Miscellaneous Collections, insect morphology",
+      "sourceUrl": "https://repository.si.edu/server/api/core/bitstreams/9daacc4f-b4cb-495c-97e4-17ca1c9db7c0/content#page=30",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dragonflies",
+        "locomotion",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-205-002",
+      "text": "After watching a demonstration with a particular ball, which ball did bumblebees tend to move for a reward when the setup changed?",
+      "correctCompletion": "The one closest to the target",
+      "sourceName": "Loukola et al., Science, Bumblebees show cognitive flexibility",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28232576/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "bumblebees",
+        "animal-learning",
+        "experiments"
+      ]
+    },
+    {
+      "id": "general-s5k-244-001",
+      "text": "After the old colony dies off, where does a new British bumblebee queen typically spend the winter alone?",
+      "correctCompletion": "Just below the soil surface",
+      "sourceName": "Natural History Museum, How to make a log pile to provide shelter for garden wildlife",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/how-to-make-a-log-pile-to-provide-shelter-for-garden-wildlife.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bumblebees",
+        "winter",
+        "life-cycle"
+      ]
+    },
+    {
+      "id": "general-s5k-271-002",
+      "text": "What do the tiny pillars on a glasswing butterfly’s clear wing surface reduce, helping it look transparent instead of shiny?",
+      "correctCompletion": "Light reflection",
+      "sourceName": "Pomerantz et al., Journal of Experimental Biology, Developmental, cellular and biochemical basis of transparency in clearwing butterflies",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34047337/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "glasswing",
+        "optics",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-277-001",
+      "text": "Besides color and smell, what invisible signal can a bumblebee detect around a flower that may change after another bee lands?",
+      "correctCompletion": "Its electrical field",
+      "sourceName": "Clarke et al., Science, Detection and learning of floral electric fields by bumblebees",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23429701/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "bumblebees",
+        "flowers",
+        "sensory-biology"
+      ]
+    },
+    {
+      "id": "general-s5k-292-001",
+      "text": "Researchers concluded that painted lady butterflies found in French Guiana had crossed which ocean?",
+      "correctCompletion": "The Atlantic Ocean",
+      "sourceName": "Suchan et al., Nature Communications",
+      "sourceUrl": "https://www.nature.com/articles/s41467-024-49079-2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "butterfly",
+        "atlantic",
+        "migration",
+        "frenchguiana"
+      ]
+    },
+    {
+      "id": "general-s5k-303-001",
+      "text": "What can a cricket’s chirping rate help you estimate on a summer evening?",
+      "correctCompletion": "The air temperature",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/everyday-mysteries/categories/meteorology-climatology/item/can-you-tell-the-temperature-by-listening-to-the-chirping-of-a-cricket/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "crickets",
+        "temperature",
+        "insect",
+        "sounds",
+        "weather"
+      ]
+    },
+    {
+      "id": "general-s5k-303-002",
+      "text": "A cicada’s clicking can sound like one long whine. What keeps snapping to make those clicks?",
+      "correctCompletion": "Flexible membranes called tymbals",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://www.si.edu/sidedoor/cicadapalooza",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "cicadas",
+        "animal",
+        "sounds",
+        "insects",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-336-002",
+      "text": "Between synchronized bursts of flashes in the Smokies’ Photinus carolinus fireflies, what follows for about eight seconds?",
+      "correctCompletion": "A pause in darkness",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/grsm/learn/nature/fireflies.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fireflies",
+        "synchronous",
+        "flashing",
+        "smokymountains"
+      ]
+    },
+    {
+      "id": "general-s5k-344-001",
+      "text": "The tips of an atlas moth’s wings resemble the head of what animal?",
+      "correctCompletion": "A cobra",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/spotlight-the-atlas-moth.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "atlas",
+        "moth",
+        "wing",
+        "markings",
+        "mimicry"
+      ]
+    },
+    {
+      "id": "general-s5k-347-001",
+      "text": "In the studied mounds of an Indian termite, what happens to the direction of airflow in the outer tunnels after day turns to night?",
+      "correctCompletion": "It reverses",
+      "sourceName": "King, Ocko and Mahadevan, PNAS",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26316023/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "termite",
+        "mound",
+        "airflow",
+        "temperature",
+        "nesting"
+      ]
+    },
+    {
+      "id": "general-s5k-349-001",
+      "text": "Leaf-cutter ants carry bits of leaves underground but don’t eat the leaves themselves. What do they grow on them for food?",
+      "correctCompletion": "Fungus",
+      "sourceName": "Smithsonian Tropical Research Institute",
+      "sourceUrl": "https://stri.si.edu/story/darwinian-diet",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "leafcutter",
+        "ants",
+        "fungus",
+        "gardens",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-355-001",
+      "text": "What do periodical cicadas feed on during the years they spend as nymphs underground?",
+      "correctCompletion": "Sap from tree roots",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources/life-science/periodical-cicadas",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "periodical",
+        "cicadas",
+        "feeding",
+        "roots",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-367-001",
+      "text": "What do honey wasps chew up to make the paperlike walls of their nests?",
+      "correctCompletion": "Wood fibres",
+      "sourceName": "Smithsonian National Museum of Natural History, Sphecos",
+      "sourceUrl": "https://naturalhistory.si.edu/sites/default/files/media/file/sphecos16feb-1988.pdf#page=24",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "honey",
+        "wasps",
+        "nests",
+        "paper",
+        "wood"
+      ]
+    },
+    {
+      "id": "general-s5k-376-003",
+      "text": "A bee-fly resembles a bee, but how many pairs of wings does it actually have?",
+      "correctCompletion": "One pair",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/bee-flies-cute-bee-mimic-with-a-dark-side.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bee-fly",
+        "mimicry",
+        "wings",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-384-001",
+      "text": "On a clear moonless night, what bright band in the sky can help an African dung beetle roll its ball in a straight line?",
+      "correctCompletion": "The Milky Way",
+      "sourceName": "Dacke et al., Current Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23352694/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dung",
+        "beetle",
+        "milky",
+        "way",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-384-002",
+      "text": "For a leaf-cutter ant on a trail, what problem can a huge leaf fragment cause even if the ant is strong enough to carry it?",
+      "correctCompletion": "It blocks parts of its view",
+      "sourceName": "Smithsonian Tropical Research Institute",
+      "sourceUrl": "https://stri.si.edu/story/blind-spots",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "leafcutter",
+        "ants",
+        "blind",
+        "spots",
+        "trails"
+      ]
+    },
+    {
+      "id": "general-s5k-399-001",
+      "text": "What surrounds a Mono Lake alkali fly when it scuttles underwater to feed?",
+      "correctCompletion": "A bubble of air",
+      "sourceName": "Caltech",
+      "sourceUrl": "https://www.caltech.edu/about/news/strange-case-scuba-diving-fly-80435",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "flies",
+        "mono-lake",
+        "animal-behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-436-001",
+      "text": "What unappetizing substance do the black-and-white markings of a citrus swallowtail caterpillar resemble as it rests on a leaf?",
+      "correctCompletion": "Bird droppings",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/spotlight-citrus-swallowtail.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "swallowtail",
+        "caterpillars",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "general-s5k-471-002",
+      "text": "Before a flea jumps, what kind of soft internal material stores energy like a tiny spring?",
+      "correctCompletion": "An elastic protein called resilin",
+      "sourceName": "Stanford Wall Lab, jumping flea biomechanics",
+      "sourceUrl": "https://wall-lab.stanford.edu/2011/02/17/the-biomechanics-of-the-jumping-flea",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "fleas",
+        "jumping",
+        "elasticity"
+      ]
+    },
+    {
+      "id": "general-s5k-472-002",
+      "text": "Scientists gave homebound desert ants tiny stilts. What mistake did the ants make on the way back?",
+      "correctCompletion": "They overshot it",
+      "sourceName": "Science study archived by Penn State CiteSeerX",
+      "sourceUrl": "https://citeseerx.ist.psu.edu/document?doi=cbdac4b7b31d354073e86114026cd985fe1ca092&repid=rep1&type=pdf#page=28",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "desert-ants",
+        "navigation",
+        "stride"
+      ]
+    },
+    {
+      "id": "general-s5k-484-002",
+      "text": "In a flight study, what side of their bodies did insects tend to tilt toward an artificial light, causing many to circle it?",
+      "correctCompletion": "Their backs",
+      "sourceName": "Nature Communications research article",
+      "sourceUrl": "https://www.nature.com/articles/s41467-024-44785-3",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "insects",
+        "artificial-light",
+        "flight"
+      ]
+    },
+    {
+      "id": "general-s5k-509-002",
+      "text": "How do eastern monarch butterflies manage the round trip between Canada and Mexico if many don’t live long enough to finish it?",
+      "correctCompletion": "Several generations share the journey",
+      "sourceName": "USDA Natural Resources Conservation Service",
+      "sourceUrl": "https://www.nrcs.usda.gov/programs-initiatives/environmental-quality-incentives-program/news/monarch-butterfly-migration",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "monarch",
+        "butterflies",
+        "migration"
+      ]
+    },
+    {
+      "id": "general-s5k-509-003",
+      "text": "Once army ants form a bridge out of their bodies, what can the entire bridge do to give the next workers a shorter route?",
+      "correctCompletion": "Shift position to create a shortcut",
+      "sourceName": "PNAS research article hosted by New Jersey Institute of Technology",
+      "sourceUrl": "https://digitalcommons.njit.edu/fac_pubs/6629/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "army-ants",
+        "living-bridges",
+        "foraging"
+      ]
+    },
+    {
+      "id": "general-s5k-522-001",
+      "text": "A woolly bear doesn’t wait out winter as an adult moth or a cocoon. In what life stage does it seek shelter in autumn?",
+      "correctCompletion": "As a caterpillar",
+      "sourceName": "Washington State University Extension",
+      "sourceUrl": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/11/Woolley-Bears.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "woolly-bear",
+        "overwintering",
+        "moths"
+      ]
+    },
+    {
+      "id": "general-s5k-525-003",
+      "text": "Why do some stream-dwelling caddisfly larvae build their portable cases with pebbles rather than lightweight material when the current is strong?",
+      "correctCompletion": "The stones weigh the case down",
+      "sourceName": "University of Barcelona aquatic invertebrate guide",
+      "sourceUrl": "https://www.ub.edu/fem/docs/Riunet/RiuNet_manual_ENG.pdf#page=63",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "caddisflies",
+        "stream-case",
+        "stones"
+      ]
+    },
+    {
+      "id": "general-s5k-532-003",
+      "text": "What tiny structures keep a water strider’s feet from getting soaked as it stands on a pond?",
+      "correctCompletion": "Water-repellent hairs",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/pecies-spotlight-water-strider.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "water-striders",
+        "feet",
+        "surface-tension"
+      ]
+    },
+    {
+      "id": "general-s5k-538-002",
+      "text": "Where can a predaceous diving beetle carry a bubble of air so it can stay underwater and keep breathing?",
+      "correctCompletion": "Under its hard wing covers",
+      "sourceName": "University of Florida IFAS Extension",
+      "sourceUrl": "https://ask.ifas.ufl.edu/publication/FR398.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "diving-beetles",
+        "breathing",
+        "bubbles"
+      ]
+    },
+    {
+      "id": "general-s5k-552-001",
+      "text": "When a bat tracks a luna moth by echolocation, which part of the moth can act as a decoy target?",
+      "correctCompletion": "Its trailing tails",
+      "sourceName": "Barber et al., Proceedings of the National Academy of Sciences",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4352808/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "moths",
+        "bats",
+        "echolocation"
+      ]
+    },
+    {
+      "id": "general-s5k-561-004",
+      "text": "Which body part responds to the sound of another mosquito's wingbeats in studies of Aedes aegypti?",
+      "correctCompletion": "Its antennae",
+      "sourceName": "Arthur et al., Journal of Experimental Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20348350/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mosquitoes",
+        "sound",
+        "sensory",
+        "biology"
+      ]
+    },
+    {
+      "id": "general-s5k-563-002",
+      "text": "Some ants can catapult themselves out of an antlion’s pit. What do they slam shut to launch themselves?",
+      "correctCompletion": "Its jaws",
+      "sourceName": "University of Illinois School of Integrative Biology: Trap-jaw ants escape antlion dens",
+      "sourceUrl": "https://sib.illinois.edu/news/2015-05-13t000000/trap-jaw-ants-jump-their-jaws-escape-antlions-den",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "ants",
+        "jumping",
+        "animal",
+        "defense"
+      ]
+    },
+    {
+      "id": "general-s5k-569-003",
+      "text": "Leaf-cutter ants can vibrate their cutting tool while they slice. What part of their body does the actual cutting?",
+      "correctCompletion": "Their jaws",
+      "sourceName": "Tautz et al., Science: Use of a sound-based vibratome by leaf-cutting ants",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17840064/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "ants",
+        "biomechanics",
+        "leaves"
+      ]
+    },
+    {
+      "id": "general-s5k-581-002",
+      "text": "The snailcase bagworm is a moth caterpillar in disguise. What does it build that makes it resemble a tiny snail?",
+      "correctCompletion": "A spiral case of silk and soil",
+      "sourceName": "Washington State University Cooperative Extension: Bagworms",
+      "sourceUrl": "https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/408/2015/02/PLS-28-Bagworms.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "moths",
+        "caterpillars",
+        "animal",
+        "shelters"
+      ]
+    },
+    {
+      "id": "general-s5k-583-001",
+      "text": "A root spittlebug nymph lives inside a blob of its own foam. In one experiment, what did the foam keep steadier around the insect?",
+      "correctCompletion": "The temperature",
+      "sourceName": "Tonelli et al., Scientific Reports: Spittlebugs produce foam as a thermoregulatory adaptation",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856825/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "insects",
+        "foam",
+        "microclimate"
+      ]
+    },
+    {
+      "id": "general-s5k-585-001",
+      "text": "When a yellow-banded bumblebee colony settles underground, what kind of ready-made home does it often take over?",
+      "correctCompletion": "An abandoned rodent burrow",
+      "sourceName": "U.S. Fish and Wildlife Service: Yellow Banded Bumble Bee",
+      "sourceUrl": "https://www.fws.gov/species/yellow-banded-bumble-bee-bombus-terricola",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "bees",
+        "nesting",
+        "wildlife"
+      ]
+    },
+    {
+      "id": "general-s5k-593-002",
+      "text": "On a fly, what did the rear pair of wings evolve into?",
+      "correctCompletion": "Little gyroscopes that sense turns",
+      "sourceName": "Deora et al., Proceedings of the National Academy of Sciences",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4321282/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "flies",
+        "flight",
+        "senses"
+      ]
+    },
+    {
+      "id": "general-s5k-598-003",
+      "text": "The hearing membranes of a periodical cicada aren't in its head. Where are they?",
+      "correctCompletion": "Underneath its abdomen",
+      "sourceName": "University of Connecticut Periodical Cicada Information Pages: Behavior",
+      "sourceUrl": "https://cicadas.uconn.edu/behavior/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cicadas",
+        "sound",
+        "insect",
+        "senses"
+      ]
+    },
+    {
+      "id": "general-s5k-604-002",
+      "text": "Why are the eyes of a whirligig beetle split into upper and lower halves?",
+      "correctCompletion": "To see above and below water",
+      "sourceName": "Australian Museum magazine: The aquatic adaptations of insects",
+      "sourceUrl": "https://museum-publications.australian.museum/media/dd/documents/AMS370_vXXI_11_lowres.158f6ea.pdf#page=39",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "beetle",
+        "eyes",
+        "freshwater"
+      ]
+    },
+    {
+      "id": "general-s5k-611-002",
+      "text": "In a study of Cretaceous insects trapped in amber, some soft parts weren't simply dried tissues. What had they become?",
+      "correctCompletion": "Mineralized copies",
+      "sourceName": "Widespread mineralization of soft-bodied insects in Cretaceous amber, Geobiology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35212124/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "amber",
+        "insects",
+        "fossils"
+      ]
+    },
+    {
+      "id": "general-s5k-634-001",
+      "text": "In a Queen Mary University experiment, bumblebees kept pushing which small objects around even though there was no food reward for doing it?",
+      "correctCompletion": "Wooden balls",
+      "sourceName": "Queen Mary University of London: Study of bumblebee play",
+      "sourceUrl": "https://www.qmul.ac.uk/news/latest-news/2022/se/first-ever-study-shows-bumble-bees-play.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bees",
+        "play",
+        "animal",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-663-001",
+      "text": "An assassin bug studied for its ‘backpack’ wears a bundle of what to deter jumping spiders?",
+      "correctCompletion": "Dead ants",
+      "sourceName": "Jackson and Pollard research team in Journal of Zoology",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1469-7998.2007.00335.x",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "assassin-bug",
+        "insects",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "general-s5k-674-003",
+      "text": "How do the scales on certain moth wings weaken the echoes a hunting bat would hear?",
+      "correctCompletion": "They absorb sound",
+      "sourceName": "Neil and colleagues in PNAS",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33229524/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "moth",
+        "wings",
+        "echolocation"
+      ]
+    },
+    {
+      "id": "general-s5k-749-001",
+      "text": "Viceroy butterflies were once thought to be tasty mimics of foul-tasting Florida queens. How did red-winged blackbirds react to the mimics in a feeding trial?",
+      "correctCompletion": "They rejected them even more often",
+      "sourceName": "David Ritland in Oecologia",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28312737/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "butterfly",
+        "mimicry",
+        "florida"
+      ]
+    },
+    {
+      "id": "general-s5k-761-003",
+      "text": "When great tits attacked dummy swallowtail butterflies with real wings, which part did they peck most often?",
+      "correctCompletion": "The hindwing tips",
+      "sourceName": "Chotard and colleagues in Proceedings of the Royal Society B",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35611535/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "swallowtail",
+        "mimicry",
+        "tail",
+        "defense"
+      ]
+    },
+    {
+      "id": "general-s5k-771-002",
+      "text": "A Mexican jumping bean can move itself across a warm surface. What's doing the moving inside it?",
+      "correctCompletion": "A moth larva",
+      "sourceName": "Physical Review E, McKee and Tabatabai",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36797892/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "jumping-beans",
+        "mexico",
+        "motion",
+        "larvae"
+      ]
+    },
+    {
+      "id": "general-s5k-790-001",
+      "text": "In lab work on mosquitoes flying in rain, the researchers noted that a raindrop can weigh over how many times as much as the insect?",
+      "correctCompletion": "50 times as much",
+      "sourceName": "Proceedings of the National Academy of Sciences, Dickerson et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22665779/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "mosquito",
+        "flight",
+        "raindrops",
+        "mass"
+      ]
+    },
+    {
+      "id": "general-s5k-798-002",
+      "text": "When a dragonfly zooms up toward a flying insect, the study found it can twist its body to line up. What stays pointed at the insect as it turns?",
+      "correctCompletion": "Its head",
+      "sourceName": "Nature, Mischiati et al.",
+      "sourceUrl": "https://www.nature.com/articles/nature14045",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "dragonfly",
+        "head",
+        "tracking",
+        "prey",
+        "flight"
+      ]
+    },
+    {
+      "id": "general-s5k-802-002",
+      "text": "Northern Australia’s ‘magnetic’ termite mounds shift their alignment between sunny and shady sites. What condition inside the mound did experiments suggest this helps control?",
+      "correctCompletion": "Temperature",
+      "sourceName": "Oecologia, Peter Jacklyn",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28313547/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "magnetic",
+        "termites",
+        "mound",
+        "temperature",
+        "shade"
+      ]
+    },
+    {
+      "id": "general-s5k-809-001",
+      "text": "A lone fire ant can struggle to stay afloat in a flood. What material do many fire ants use to build a raft together?",
+      "correctCompletion": "Their own bodies",
+      "sourceName": "Proceedings of the National Academy of Sciences, Mlot et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21518911/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fire-ants",
+        "rafts",
+        "floods",
+        "collective-behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-815-003",
+      "text": "New Mexico’s White Sands dunes are famous for pale gypsum. About how many species of moth are found there and nowhere else, according to the park?",
+      "correctCompletion": "About forty",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/whsa/learn/nature/white-species.htm",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "white-sands",
+        "moths",
+        "endemic",
+        "dunes"
+      ]
+    },
+    {
+      "id": "honeybee-dance",
+      "text": "A honeybee's waggle dance tells other bees...",
+      "correctCompletion": "where food is and how far away it is",
+      "sourceName": "Encyclopaedia Britannica",
+      "sourceUrl": "https://www.britannica.com/animal/honeybee",
+      "category": "wildlife",
+      "difficulty": "medium",
+      "tags": [
+        "insects",
+        "communication"
+      ]
+    }
+  ]
+}

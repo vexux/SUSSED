@@ -1,0 +1,1153 @@
+{
+  "contentPackId": "anime-d-g-001",
+  "questions": [
+    {
+      "id": "anime-s5k-244-002",
+      "text": "The Japanese Dagashi Kashi Blu-rays turned bonus items into a candy-prize-style challenge. If you had no gold or silver token, how many copper ones did you need to redeem a prize?",
+      "correctCompletion": "Three",
+      "sourceName": "TBS Dagashi Kashi official Blu-ray listing",
+      "sourceUrl": "https://www.tbs.co.jp/anime/dagashi/1st/disc/disc01.html",
+      "category": "dagashi-kashi",
+      "difficulty": "medium",
+      "tags": [
+        "home-video",
+        "marketing"
+      ]
+    },
+    {
+      "id": "anime-s5k-245-001",
+      "text": "In Dagashi Kashi, Tō tells a ghost story that makes Saya scream, but the snack-obsessed Hotaru already knows the ending. Where did he get the story?",
+      "correctCompletion": "A pack of chewing gum",
+      "sourceName": "TBS Dagashi Kashi official episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/dagashi/1st/story/story08.html",
+      "category": "dagashi-kashi",
+      "difficulty": "medium",
+      "tags": [
+        "candy",
+        "ghost-story"
+      ]
+    },
+    {
+      "id": "anime-s5k-059-001",
+      "text": "Hidenori goes to the park at night to pitch a baseball to his dad in Daily Lives of High School Boys. What does his dad swing at it?",
+      "correctCompletion": "A golf club",
+      "sourceName": "TV Tokyo: Daily Lives of High School Boys, High School Boys and Fathers",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/danshinichijyo/episodes/episodes01/index.html",
+      "category": "daily-lives-of-high-school-boys",
+      "difficulty": "medium",
+      "tags": [
+        "sports",
+        "family",
+        "equipment"
+      ]
+    },
+    {
+      "id": "anime-b002-dd-evil-eye-attire",
+      "text": "In DANDADAN, the Evil Eye is described on the official profile as a man wearing only…",
+      "correctCompletion": "briefs",
+      "sourceName": "DANDADAN Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime",
+      "difficulty": "hard",
+      "tags": [
+        "dd",
+        "bizarre-trivia",
+        "source-verified"
+      ]
+    },
+    {
+      "id": "anime-b002-dd-momo-type",
+      "text": "In DANDADAN, Momo’s stated romantic type is a?",
+      "correctCompletion": "hard-boiled tough guy",
+      "sourceName": "DANDADAN Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime",
+      "difficulty": "hard",
+      "tags": [
+        "dd",
+        "bizarre-trivia",
+        "source-verified"
+      ]
+    },
+    {
+      "id": "anime-b002-dd-naki-manners",
+      "text": "In DANDADAN, Naki Kito believes bad manners among residents on her family’s property should be corrected by?",
+      "correctCompletion": "beating those manners into them",
+      "sourceName": "DANDADAN Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "dd",
+        "bizarre-trivia",
+        "source-verified"
+      ]
+    },
+    {
+      "id": "anime-b009-dandadan-color-spotlight",
+      "text": "In the DANDADAN anime, what visual treatment did the director assign to each distinctive yokai and alien?",
+      "correctCompletion": "a specific color that fills the screen when it appears",
+      "sourceName": "Anime Trending - DANDADAN director and producer interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/07/31/interview-dan-da-dans-director-and-producer-discuss-the-upcoming-animes-color-usage-and-biggest-appeal",
+      "category": "dandadan",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "adaptation-choice"
+      ]
+    },
+    {
+      "id": "anime-b009-dandadan-yuasa",
+      "text": "Which director did DANDADAN’s director name as a model for his own work?",
+      "correctCompletion": "Masaaki Yuasa",
+      "sourceName": "Anime Trending - DANDADAN director and producer interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/07/31/interview-dan-da-dans-director-and-producer-discuss-the-upcoming-animes-color-usage-and-biggest-appeal",
+      "category": "dandadan",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-influence"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-031",
+      "text": "In Dan Da Dan, the gang can reshape the material that makes up Momo’s house. What do they build to fight a space monster?",
+      "correctCompletion": "a giant Buddha robot",
+      "sourceName": "Dan Da Dan Official Anime Site: Season 2 Finale Story Guide",
+      "sourceUrl": "https://anime-dandadan.com/story/24-2/",
+      "category": "dandadan",
+      "difficulty": "medium",
+      "tags": [
+        "comic-transformation",
+        "fictional-material"
+      ]
+    },
+    {
+      "id": "anime-s5k-018-008",
+      "text": "Dandadan’s creator got the idea of turning one monster against another from a movie that crossed The Ring with which other horror series?",
+      "correctCompletion": "The Grudge",
+      "sourceName": "MANTANWEB: Dandadan creator Yukinobu Tatsu interview on its origins",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20240928dog00m200028000c.html",
+      "category": "dandadan",
+      "difficulty": "medium",
+      "tags": [
+        "horror-crossover",
+        "monster-matchup"
+      ]
+    },
+    {
+      "id": "anime-s5k-027-007",
+      "text": "In Dan Da Dan, Okarun and Aira go to the school music room to train. What do the classical composers there throw at them?",
+      "correctCompletion": "Exploding musical notes",
+      "sourceName": "Dan Da Dan official anime site: Episode 20",
+      "sourceUrl": "https://anime-dandadan.com/story/20-2/",
+      "category": "dandadan",
+      "difficulty": "medium",
+      "tags": [
+        "supernatural-training",
+        "musical-combat"
+      ]
+    },
+    {
+      "id": "bizarre-dandadan-chiquitita-blood",
+      "text": "According to DANDADAN's official profile, Chiquitita needs to ingest new ____ every day.",
+      "correctCompletion": "blood",
+      "sourceName": "DANDADAN — Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime-canon",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "dandadan",
+        "chiquitita",
+        "biology",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-dandadan-chiquitita-cow",
+      "text": "Chiquitita's life in DANDADAN was saved when Seiko and the others supplied his family with a ____.",
+      "correctCompletion": "cow",
+      "sourceName": "DANDADAN — Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime-canon",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "dandadan",
+        "chiquitita",
+        "creatures",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-dandadan-dover-dis",
+      "text": "The DANDADAN Dover Demon has a bizarre verbal tic: it puts ____ at the end of its sentences.",
+      "correctCompletion": "dis",
+      "sourceName": "DANDADAN — Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime-canon",
+      "difficulty": "hard",
+      "tags": [
+        "dandadan",
+        "dover-demon",
+        "speech",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-dandadan-flatwoods-gills",
+      "text": "The Flatwoods Monster in DANDADAN has large, diamond-shaped ____.",
+      "correctCompletion": "gills",
+      "sourceName": "DANDADAN — Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime-canon",
+      "difficulty": "hard",
+      "tags": [
+        "dandadan",
+        "flatwoods-monster",
+        "creatures",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-dandadan-flatwoods-shape",
+      "text": "The DANDADAN Flatwoods Monster is described as resembling a ____.",
+      "correctCompletion": "sumo wrestler",
+      "sourceName": "DANDADAN — Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime-canon",
+      "difficulty": "medium",
+      "tags": [
+        "dandadan",
+        "flatwoods-monster",
+        "creatures"
+      ]
+    },
+    {
+      "id": "bizarre-dandadan-manjiro-bootuber",
+      "text": "DANDADAN's shrine priest Manjiro secretly wants to become a ____.",
+      "correctCompletion": "BooTuber",
+      "sourceName": "DANDADAN — Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime-canon",
+      "difficulty": "hard",
+      "tags": [
+        "dandadan",
+        "manjiro",
+        "occupation",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-dandadan-serpent-skin-shrine",
+      "text": "The DANDADAN shrine that supposedly worships a Tsuchinoko actually enshrines shed skin from the ____.",
+      "correctCompletion": "Great Serpent",
+      "sourceName": "DANDADAN — Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime-canon",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "dandadan",
+        "manjiro",
+        "shrine",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-dandadan-serpoian-organs",
+      "text": "The Serpoians target human females because they want to regain their ____.",
+      "correctCompletion": "reproductive organs",
+      "sourceName": "DANDADAN — Official Character Profiles",
+      "sourceUrl": "https://anime-dandadan.com/en/character/",
+      "category": "anime-canon",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "dandadan",
+        "serpoians",
+        "aliens",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "anime-s5k-031-007",
+      "text": "An actor’s unscripted little “Ah!” in Dandelion turned into a running joke for the cast. What was his character doing when he first made the sound?",
+      "correctCompletion": "Snapping his fingers",
+      "sourceName": "Animate Times: Dandelion actors Chikahiro Kobayashi and Megumi Han interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1774341589&p=3",
+      "category": "dandelion",
+      "difficulty": "medium",
+      "tags": [
+        "unscripted-sound",
+        "running-joke"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-047",
+      "text": "Asked for one theme for Ryu in DanMachi IV, the composer wrote two. How did he split the two pieces between Bell and Ryu?",
+      "correctCompletion": "One from each character’s perspective",
+      "sourceName": "Animate Times: DanMachi IV interview with Keiji Inai and Saori Hayami",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1677473750&p=2",
+      "category": "danmachi",
+      "difficulty": "medium",
+      "tags": [
+        "score-character-theme",
+        "perspective"
+      ]
+    },
+    {
+      "id": "anime-s5k-191-001",
+      "text": "Future Death Note director Tetsurô Araki brought sketches and films to his interview at Madhouse. What did they ask if he had instead?",
+      "correctCompletion": "A driver’s license",
+      "sourceName": "Full Frontal: Tetsurô Araki interview",
+      "sourceUrl": "https://fullfrontal.moe/tetsuro-araki/",
+      "category": "death-note",
+      "difficulty": "easy",
+      "tags": [
+        "studio-hiring",
+        "director"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-010",
+      "text": "When Decim’s actor returned from Death Billiards for the Death Parade TV series, what was the first thing the sound director flagged about his voice?",
+      "correctCompletion": "his pitch was too low",
+      "sourceName": "Animate Times: Death Parade Interview With Yuzuru Tachikawa and Tomoaki Maeno",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1417206020",
+      "category": "death-parade",
+      "difficulty": "medium",
+      "tags": [
+        "voice-direction",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-010",
+      "text": "In an early plan for the Delicious in Dungeon manga, switching fonts would tell readers that a character had switched ____.",
+      "correctCompletion": "languages",
+      "sourceName": "Anime Trending: Exploring Delicious in Dungeon With Manga Author Ryoko Kui",
+      "sourceUrl": "https://anitrendz.net/news/2024/06/29/exploring-delicious-in-dungeon-with-manga-author-ryoko-kui/",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "discarded-idea",
+        "lettering"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-045",
+      "text": "In Delicious in Dungeon, a monster disguises itself as a pearl necklace. What kind of creature is it?",
+      "correctCompletion": "a centipede",
+      "sourceName": "Delicious in Dungeon Official Anime Site: Monster Encyclopedia, Treasure Insects",
+      "sourceUrl": "https://delicious-in-dungeon.com/monster.html",
+      "category": "delicious-in-dungeon",
+      "difficulty": "easy",
+      "tags": [
+        "monster-mimicry",
+        "fictional-rule"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-021",
+      "text": "In Delicious in Dungeon, Senshi farms underground by growing vegetables on the back of a ____.",
+      "correctCompletion": "golem",
+      "sourceName": "Animate Times: Delicious in Dungeon – Stewed Cabbage and Orcs Episode Preview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1705919009",
+      "category": "delicious-in-dungeon",
+      "difficulty": "easy",
+      "tags": [
+        "monster-ecology",
+        "food-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-024",
+      "text": "In Delicious in Dungeon, Laios thinks he can solve an everyday problem by stepping inside a living painting. What does he hope to get there?",
+      "correctCompletion": "a meal",
+      "sourceName": "Animate Times: Delicious in Dungeon – Court Cuisine and Boiled in Salt Water Official Preview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1707179437",
+      "category": "delicious-in-dungeon",
+      "difficulty": "easy",
+      "tags": [
+        "comic-motive",
+        "magical-art"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-018",
+      "text": "The director and character designer of Delicious in Dungeon did a taste test at a recording session. Which arachnid did they both eat?",
+      "correctCompletion": "scorpions",
+      "sourceName": "Kawaii Kakkoii Sugoi: Delicious in Dungeon director and character designer interview",
+      "sourceUrl": "https://www.kawaiikakkoiisugoi.com/interview-delicious-in-dungeon-yoshihiro-miyajima-naoki-takeda-at-anime-expo-2024/55690/",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "studio-anecdote",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-035-002",
+      "text": "In Delicious in Dungeon, a fake Chilchuck gives himself away while helping with dinner. What does he casually sit on without checking it first?",
+      "correctCompletion": "A wooden box",
+      "sourceName": "Delicious in Dungeon official anime site: Monster Food Recipes",
+      "sourceUrl": "https://delicious-in-dungeon.com/recipe.html",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "impostor-tell",
+        "dungeon-trap"
+      ]
+    },
+    {
+      "id": "anime-s5k-035-005",
+      "text": "In Delicious in Dungeon, Senshi steams a monster in wine. What appears in a mirage above the dish?",
+      "correctCompletion": "the dreams the monster ate",
+      "sourceName": "Delicious in Dungeon official anime site: Monster Food Recipes",
+      "sourceUrl": "https://delicious-in-dungeon.com/recipe.html",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "magical-cooking",
+        "dream-reveal"
+      ]
+    },
+    {
+      "id": "anime-s5k-035-007",
+      "text": "In Delicious in Dungeon, the gang melts an ice golem to get the fish inside. What do they turn the steam into?",
+      "correctCompletion": "a makeshift sauna",
+      "sourceName": "Delicious in Dungeon official anime site: Monster Food Recipes",
+      "sourceUrl": "https://delicious-in-dungeon.com/recipe.html",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "resourcefulness",
+        "dungeon-wellness"
+      ]
+    },
+    {
+      "id": "anime-s5k-104-003",
+      "text": "Before it became a TV show, the future Delicious in Dungeon director had already animated the party for a short project. What was it advertising?",
+      "correctCompletion": "A new volume of the manga",
+      "sourceName": "UK Anime Network: Yoshihiro Miyajima on Delicious in Dungeon",
+      "sourceUrl": "https://www.uk-anime.net/articles/Interview_with_Delicious_in_Dungeon_Director_Yoshihiro_Miyajima.html",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "adaptation",
+        "promotion"
+      ]
+    },
+    {
+      "id": "anime-s5k-122-005",
+      "text": "Marcille spends a week’s worth of food summoning a flying familiar in Delicious in Dungeon. What snack does Laios turn it into?",
+      "correctCompletion": "Skyfish and chips",
+      "sourceName": "Delicious in Dungeon official monster recipe guide",
+      "sourceUrl": "https://delicious-in-dungeon.com/recipe.html",
+      "category": "delicious-in-dungeon",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-122-006",
+      "text": "Senshi serves eggs Benedict in Delicious in Dungeon. The poached egg looks normal enough, but it didn’t come from a chicken. What laid it?",
+      "correctCompletion": "A harpy",
+      "sourceName": "Delicious in Dungeon official monster recipe guide",
+      "sourceUrl": "https://delicious-in-dungeon.com/recipe.html",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "monsters"
+      ]
+    },
+    {
+      "id": "anime-s5k-250-002",
+      "text": "After a cat-eared adventurer joins the party in Delicious in Dungeon, which parts of the anime get new versions to fit her in?",
+      "correctCompletion": "The opening and ending sequences",
+      "sourceName": "Crunchyroll with official Delicious in Dungeon opening and ending uploads",
+      "sourceUrl": "https://www.crunchyroll.com/news/latest/2024/5/17/delicious-in-dungeon-anime-cour-2-opening-ending-theme-videos-izutsumi-version",
+      "category": "delicious-in-dungeon",
+      "difficulty": "medium",
+      "tags": [
+        "opening-credits",
+        "ending-credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-029",
+      "text": "How did the recording team end up having Tanjiro perform his lullaby to Nezuko in Demon Slayer, instead of singing it fully?",
+      "correctCompletion": "almost like spoken dialogue",
+      "sourceName": "Animate Times: Demon Slayer Entertainment District Arc Interview With Natsuki Hanae, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1644422669&p=2",
+      "category": "demon-slayer",
+      "difficulty": "medium",
+      "tags": [
+        "voice-direction",
+        "musical-performance"
+      ]
+    },
+    {
+      "id": "anime-s5k-012-007",
+      "text": "Where does Inosuke’s English voice actor sometimes make eye contact with strangers and laugh in character to warm up for Demon Slayer?",
+      "correctCompletion": "in traffic",
+      "sourceName": "BuzzFeed: English-language Demon Slayer cast interview on recording the anime",
+      "sourceUrl": "https://www.buzzfeed.com/ishabassi/demon-slayer-anime-cast-interview-season-3",
+      "category": "demon-slayer",
+      "difficulty": "medium",
+      "tags": [
+        "actor-ritual",
+        "public-surprise"
+      ]
+    },
+    {
+      "id": "anime-s5k-029-001",
+      "text": "In Demon Slayer: Mugen Train, Rengoku’s actor came back to re-record the same one-word line on multiple days. What was Rengoku doing when he said it?",
+      "correctCompletion": "Eating a boxed lunch",
+      "sourceName": "Movie Walker Press: Demon Slayer – Mugen Train cast interview",
+      "sourceUrl": "https://press.moviewalker.jp/news/article/1010023/p2",
+      "category": "demon-slayer",
+      "difficulty": "medium",
+      "tags": [
+        "voice-retakes",
+        "comic-delivery"
+      ]
+    },
+    {
+      "id": "anime-s5k-211-003",
+      "text": "To tie in with Muichiro’s paper-airplane scene, Demon Slayer released foldable replicas of real passenger jets from which airline?",
+      "correctCompletion": "All Nippon Airways",
+      "sourceName": "Demon Slayer Hashira Training Arc official site, ANA feature",
+      "sourceUrl": "https://kimetsu.com/anime/hashirageikohen/special/tokito/",
+      "category": "demon-slayer",
+      "difficulty": "medium",
+      "tags": [
+        "paper-airplanes",
+        "muichiro"
+      ]
+    },
+    {
+      "id": "anime-s5k-045-005",
+      "text": "In Dennō Coil, the director imagined tiny machines helping the virtual world track positions. What were they mixed into?",
+      "correctCompletion": "the paint on the walls",
+      "sourceName": "GIGAZINE: Mitsuo Iso interview about The Orbital Children and Dennō Coil",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20220204-extra-terrestrial-boys-and-girls-mitsuo-iso-interview/",
+      "category": "den-noh-coil",
+      "difficulty": "hard",
+      "tags": [
+        "fictional-infrastructure",
+        "hidden-technology"
+      ]
+    },
+    {
+      "id": "anime-s5k-177-001",
+      "text": "Animator Toshiyuki Inoue took two weeks off from which Satoshi Kon film to help animate episode two of Dennō Coil?",
+      "correctCompletion": "Paprika",
+      "sourceName": "Full Frontal: Toshiyuki Inoue on working with Mitsuo Iso",
+      "sourceUrl": "https://fullfrontal.moe/toshiyuki-inoue-interview/",
+      "category": "den-noh-coil",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-047",
+      "text": "On the day they recorded Detective Conan: Sunflowers of Inferno, what change did the director make to give Sonoko more to do?",
+      "correctCompletion": "gave her some of Jirokichi’s lines",
+      "sourceName": "Anime! Anime!: Detective Conan – Sunflowers of Inferno Director and Cast Interview, Part 2",
+      "sourceUrl": "https://s.animeanime.jp/article/2015/04/25/23005_2.html",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "last-minute-rewrite",
+        "voice-recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-006-016",
+      "text": "The Night Baron’s mask caught Conan’s English voice actor genuinely off guard. What slipped into her first take that wasn’t in the script?",
+      "correctCompletion": "Swear words",
+      "sourceName": "Anime News Network: A Fresh Cast Brings Detective Conan to a New Audience",
+      "sourceUrl": "https://my.worldacg.com/interview/2026-01-09/a-fresh-cast-brings-the-original-detective-conan-anime-to-a-new-audience/.232110",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "recording-outtake",
+        "english-dub"
+      ]
+    },
+    {
+      "id": "anime-s5k-008-009",
+      "text": "For the Lupin the Third crossover, Detective Conan’s creator was such a Lupin fan that he did part of the work himself. What did he draw for the car chase?",
+      "correctCompletion": "The storyboard",
+      "sourceName": "Nippon TV: Behind the scenes of Lupin the Third vs. Detective Conan",
+      "sourceUrl": "https://kinro.ntv.co.jp/article/detail/20191122",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "crossover",
+        "production-anecdote"
+      ]
+    },
+    {
+      "id": "anime-s5k-022-006",
+      "text": "The Detective Conan cast recorded a later episode before the premiere, which mostly follows Shinichi. What did they want to settle first?",
+      "correctCompletion": "How Conan should sound",
+      "sourceName": "FUN! JAPAN: Firsthand Detective Conan TV anime 30th anniversary opening report",
+      "sourceUrl": "https://www.fun-japan.jp/en/articlesPromotion/14457",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "recording-order",
+        "character-performance"
+      ]
+    },
+    {
+      "id": "anime-s5k-022-007",
+      "text": "What made Detective Conan creator Gosho Aoyama start drawing Mitsuhiko with a cuter face?",
+      "correctCompletion": "hearing his voice in the anime",
+      "sourceName": "FUN! JAPAN: Firsthand Detective Conan TV anime 30th anniversary opening report",
+      "sourceUrl": "https://www.fun-japan.jp/en/articlesPromotion/14457",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation-feedback",
+        "character-redesign"
+      ]
+    },
+    {
+      "id": "anime-s5k-022-008",
+      "text": "Gosho Aoyama helps revise scripts and storyboards for the Detective Conan movies. Where does he say all of their first meetings take place?",
+      "correctCompletion": "At his house",
+      "sourceName": "FUN! JAPAN: Firsthand Detective Conan TV anime 30th anniversary opening report",
+      "sourceUrl": "https://www.fun-japan.jp/en/articlesPromotion/14457",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "creator-involvement",
+        "informal-meeting"
+      ]
+    },
+    {
+      "id": "anime-s5k-050-003",
+      "text": "In Detective Conan, the Junior Detective League gets lost under a mansion and decides to leave a trail like in the Minotaur myth. What do they make the thread from?",
+      "correctCompletion": "Their own clothes",
+      "sourceName": "Yomiuri TV: Detective Conan, The Mysterious Angel’s Mansion, Part 2",
+      "sourceUrl": "https://www.ytv.co.jp/conan/archive/k20050627.html",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "myth",
+        "improvisation",
+        "mystery"
+      ]
+    },
+    {
+      "id": "anime-s5k-097-001",
+      "text": "In Detective Conan’s ‘Man-Eating Classroom’ case, students say their school is haunted by a spirit that acts up unless it gets an offering of what?",
+      "correctCompletion": "Sweets",
+      "sourceName": "Yomiuri TV: Detective Conan episode 1169 case file",
+      "sourceUrl": "https://www.ytv.co.jp/conan/archive/k20250726.html",
+      "category": "detective-conan",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "mystery",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-097-002",
+      "text": "In Detective Conan’s Red Brick Warehouse case, a suspicious man catches the Junior Detective League’s attention by placing what on a nameplate?",
+      "correctCompletion": "A die",
+      "sourceName": "Yomiuri TV: Detective Conan Red Brick Warehouse case file",
+      "sourceUrl": "https://www.ytv.co.jp/conan/archive/k20251213.html",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "mystery",
+        "clues"
+      ]
+    },
+    {
+      "id": "anime-s5k-097-003",
+      "text": "In Detective Conan, a detective’s notebook hides an instruction to wait by a café window. What does the note say to wear?",
+      "correctCompletion": "A red necktie",
+      "sourceName": "Yomiuri TV: Detective Conan, Takagi and Date’s Notebook Promise",
+      "sourceUrl": "https://www.ytv.co.jp/conan/archive/k20240106.html",
+      "category": "detective-conan",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "mystery",
+        "clothes"
+      ]
+    },
+    {
+      "id": "anime-s5k-238-003",
+      "text": "On Detective Conan’s Izu Mystery Tour, a secret computer program is the prize for unmasking the organizer. What storage medium does it come on?",
+      "correctCompletion": "A floppy disk",
+      "sourceName": "Yomiuri TV Detective Conan case archive",
+      "sourceUrl": "https://www.ytv.co.jp/conan/archive/k19970721.html",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "mystery",
+        "retro-tech"
+      ]
+    },
+    {
+      "id": "anime-s5k-247-002",
+      "text": "The kids in Detective Conan win a pizza and split it five ways. The slices go missing, but the damage tells Conan someone was really after what?",
+      "correctCompletion": "The pizza boxes",
+      "sourceName": "Crunchyroll Detective Conan episode synopsis",
+      "sourceUrl": "https://www.crunchyroll.com/watch/GWDU8D0JM/tsuburaya-mitsuhikos-detective-notes",
+      "category": "detective-conan",
+      "difficulty": "medium",
+      "tags": [
+        "mystery",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-b005-devil-is-a-part-timer-job",
+      "text": "After arriving in Tokyo, the Devil King makes ends meet by flipping _____.",
+      "correctCompletion": "burgers",
+      "sourceName": "Disney+ — The Devil Is a Part-Timer!",
+      "sourceUrl": "https://www.disneyplus.com/browse/entity-8534ee83-b681-4dbc-bad9-b9a1d3f08483",
+      "category": "character-trivia",
+      "difficulty": "medium",
+      "tags": [
+        "devil-is-a-part-timer",
+        "batch-005"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-020",
+      "text": "A story about a real nine-year-old in America helped inspire the Digimon Emperor in Digimon Adventure 02. What had the child done?",
+      "correctCompletion": "enrolled in college",
+      "sourceName": "Digimon Official Super Encyclopedia: Seki, Kakudō and Kaizawa",
+      "sourceUrl": "https://digi-lab.blog/digimon-official-super-encyclopedia-interview-with-hiromi-seki-hiroyuki-kakudou-and-yukio-kaizawa/",
+      "category": "digimon",
+      "difficulty": "hard",
+      "tags": [
+        "character-origin",
+        "real-life-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-046",
+      "text": "When hiring a director for Digimon Tamers, the producers wanted someone with a fresh perspective. What had their pick never done?",
+      "correctCompletion": "watched Digimon",
+      "sourceName": "Digimon Official Super Encyclopedia: Seki, Kakudō and Kaizawa",
+      "sourceUrl": "https://digi-lab.blog/digimon-official-super-encyclopedia-interview-with-hiromi-seki-hiroyuki-kakudou-and-yukio-kaizawa/",
+      "category": "digimon",
+      "difficulty": "easy",
+      "tags": [
+        "studio-anecdote",
+        "creative-direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-049",
+      "text": "When the designer made the D-Reaper for Digimon Tamers, what common merchandise requirement didn’t constrain him?",
+      "correctCompletion": "Turning it into a toy",
+      "sourceName": "Digimon Official Super Encyclopedia: Seki, Kakudō and Kaizawa",
+      "sourceUrl": "https://digi-lab.blog/digimon-official-super-encyclopedia-interview-with-hiromi-seki-hiroyuki-kakudou-and-yukio-kaizawa/",
+      "category": "digimon",
+      "difficulty": "medium",
+      "tags": [
+        "monster-design",
+        "merchandising"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-006",
+      "text": "When deciding to include five boys in the original Digimon Adventure group, the producer took her cue from what kind of real group?",
+      "correctCompletion": "a boy band",
+      "sourceName": "Digimon Animation Chronicle: producer and director interview",
+      "sourceUrl": "https://digi-lab.blog/digimon-series-memorial-book-digimon-animation-chronicle-special-interview-with-hiromi-seki-hiroyuki-kakudou-and-yukio-kaizawa/",
+      "category": "digimon",
+      "difficulty": "medium",
+      "tags": [
+        "casting-concept",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "anime-s5k-014-001",
+      "text": "Mamoru Hosoda says a 1970s Spanish film helped shape how kids see monsters in his Digimon films. What classic monster do the sisters in that film see differently?",
+      "correctCompletion": "Frankenstein’s monster",
+      "sourceName": "BFI Sight and Sound: Mamoru Hosoda interview on Mirai and Digimon",
+      "sourceUrl": "https://www.bfi.org.uk/sight-and-sound/interviews/bringing-baby-hosoda-mamoru-mirai",
+      "category": "digimon",
+      "difficulty": "medium",
+      "tags": [
+        "film-influence",
+        "monster-perspective"
+      ]
+    },
+    {
+      "id": "anime-s5k-036-003",
+      "text": "Digimon: The Movie’s English team argued over a single meow. A colleague wanted it to sound like her own cat. Whose take made it in?",
+      "correctCompletion": "The dub director’s first take",
+      "sourceName": "Jeff Nimoy: Digimon: The Movie writing and recording diary",
+      "sourceUrl": "https://medium.com/@jeffnimoy/digimon-the-movie-the-blog-98753ded74f4",
+      "category": "digimon",
+      "difficulty": "medium",
+      "tags": [
+        "recording-retakes",
+        "cat-impression"
+      ]
+    },
+    {
+      "id": "anime-s5k-036-006",
+      "text": "The English-language Digimon: The Movie joined three Japanese films into one. What recurring object did the writers settle on to tie the stories together?",
+      "correctCompletion": "A Digi-Egg",
+      "sourceName": "Jeff Nimoy: Digimon: The Movie writing and recording diary",
+      "sourceUrl": "https://medium.com/@jeffnimoy/digimon-the-movie-the-blog-98753ded74f4",
+      "category": "digimon",
+      "difficulty": "medium",
+      "tags": [
+        "film-compilation",
+        "narrative-link"
+      ]
+    },
+    {
+      "id": "anime-s5k-236-001",
+      "text": "Digimon Ghost Game wanted the kids to feel like equals to their monster partners. What do the humans do alongside their Digimon in battle?",
+      "correctCompletion": "Call out the special moves",
+      "sourceName": "TV Tokyo Plus interview with series director Kimitoshi Chioka",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/260765.html",
+      "category": "digimon",
+      "difficulty": "medium",
+      "tags": [
+        "directing",
+        "character-dynamics"
+      ]
+    },
+    {
+      "id": "anime-s5k-237-003",
+      "text": "The Digimon Ghost Game director pictured Gammamon as more of a brat. What did Miyuki Sawashiro’s performance help change about him?",
+      "correctCompletion": "He came across much younger",
+      "sourceName": "TV Tokyo Plus interview with series director Kimitoshi Chioka",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/260765.html",
+      "category": "digimon",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "character-development"
+      ]
+    },
+    {
+      "id": "anime-s5k-238-004",
+      "text": "Deleting a chain email makes plant Digimon spill out of phones in Digimon Ghost Game. What ordinary thing makes those monsters grow enormous?",
+      "correctCompletion": "Drinking water",
+      "sourceName": "Toei Animation Digimon Ghost Game episode guide",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/digimon_ghost_game/episode/summary/12/",
+      "category": "digimon",
+      "difficulty": "medium",
+      "tags": [
+        "monsters",
+        "episode-plot"
+      ]
+    },
+    {
+      "id": "anime-s5k-009-001",
+      "text": "In Doraemon, a gadget makes figures of speech come true. What flows around Nobita when Doraemon scolds him for wasting time?",
+      "correctCompletion": "money",
+      "sourceName": "TV Asahi: Doraemon, Moving With the Flattening Roller",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0204/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "literal-idiom",
+        "visual-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-009-004",
+      "text": "A cousin in Doraemon offers Nobita and his friends free cake, then tells them what they actually owe him for it. What job have they just agreed to do?",
+      "correctCompletion": "Help him move house",
+      "sourceName": "TV Asahi: Doraemon, Moving With the Flattening Roller",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0204/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "unexpected-payment",
+        "comedy-reversal"
+      ]
+    },
+    {
+      "id": "anime-s5k-009-007",
+      "text": "In Doraemon, Nobita is tired of finishing everything last. What does Doraemon use on his back to speed him up?",
+      "correctCompletion": "a wind-up key",
+      "sourceName": "TV Asahi: Doraemon, Wind Up and Hustle",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0651/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "gadget",
+        "physical-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-005",
+      "text": "When Nobita barely touches his lunch, Doraemon gets his appetite going by feeding him a tiny piece of ____.",
+      "correctCompletion": "a black hole",
+      "sourceName": "TV Asahi: Doraemon, Nobita’s Black Hole and Shizuka’s Age Change",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0934/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "absurd-gadget",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-008",
+      "text": "Doraemon tries to fix a rule Nobita dislikes, and the teacher starts admitting visitors every day. What usually occasional school event is now daily?",
+      "correctCompletion": "Parents’ observation day",
+      "sourceName": "TV Asahi: Doraemon, School Rule Box",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0930/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "rule-change",
+        "school-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-013-004",
+      "text": "In Doraemon, a mix-up with cold medicine has a strange side effect. When Doraemon sneezes inside a closet, what flies out?",
+      "correctCompletion": "the written word for his sneeze",
+      "sourceName": "TV Asahi: Doraemon episode guide, Beware of Sneezes",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0936/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "visual-gag",
+        "wrong-medicine"
+      ]
+    },
+    {
+      "id": "anime-s5k-013-007",
+      "text": "Nobita spends his mom’s errand money on a canned drink. Doraemon has a machine that looks like a vending machine. Instead of selling him something, what does it do?",
+      "correctCompletion": "Buys the drink back",
+      "sourceName": "TV Asahi: Doraemon episode guide, The Automatic Buyback Machine",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon//story/0777/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "gadget-comedy",
+        "reverse-transaction"
+      ]
+    },
+    {
+      "id": "anime-s5k-031-002",
+      "text": "Doraemon taps Nobita’s mom with a gadget that turns her memories into a movie. What part of her body projects it?",
+      "correctCompletion": "Her eyes",
+      "sourceName": "TV Asahi: Doraemon ‘Doraemon Has an Entrance Exam?!’ recap",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0593/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "memory-projection",
+        "gadget-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-050-001",
+      "text": "Nobita can’t stop laughing on the day his mom comes to watch him in class. What had he put on that makes everything the teacher says sound funny?",
+      "correctCompletion": "Earphones he can’t get out",
+      "sourceName": "TV Asahi: Doraemon, Let’s Live Laughing",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon_2017/story/0289/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "gadget",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-050-005",
+      "text": "A rich kid keeps throwing out things that still work in Doraemon. Doraemon burns special incense over the rubbish to turn it into ____.",
+      "correctCompletion": "ghosts",
+      "sourceName": "TV Asahi: Doraemon, Recycling with Ghosts",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon//story/0869/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "household",
+        "recycling",
+        "supernatural"
+      ]
+    },
+    {
+      "id": "anime-s5k-050-007",
+      "text": "In Doraemon, Nobita’s dad tells him he’ll never amount to anything. Who climbs out of the desk drawer with the same complaint about his own dad?",
+      "correctCompletion": "Nobita’s future son",
+      "sourceName": "TV Asahi: Doraemon, Nobita’s Son Runs Away",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon_2017/story/0289/",
+      "category": "doraemon",
+      "difficulty": "medium",
+      "tags": [
+        "family",
+        "time-travel",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-199-001",
+      "text": "Suneo shows off his tropical fish in Doraemon, so Nobita blurts out that he keeps a much bigger animal. What does Doraemon somehow have ready in a tank when the others come to check?",
+      "correctCompletion": "A whale",
+      "sourceName": "TV Asahi: Doraemon October 26 2019 episode guide",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon//story/0575/",
+      "category": "doraemon",
+      "difficulty": "easy",
+      "tags": [
+        "pets",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "anime-s5k-199-002",
+      "text": "In Doraemon, Nobita and Suneo build a working robot copy of Gian. What gadget gives them the parts after they secretly aim it at him?",
+      "correctCompletion": "A camera",
+      "sourceName": "TV Asahi: Doraemon February 16 2018 episode guide",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0512/",
+      "category": "doraemon",
+      "difficulty": "easy",
+      "tags": [
+        "robots",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "anime-s5k-200-001",
+      "text": "Nobita uses a multiplying gadget in Doraemon because he never wants to run out of one snack. What starts doubling every five minutes?",
+      "correctCompletion": "Chestnut buns",
+      "sourceName": "TV Asahi: Doraemon 2009 New Year’s Eve special",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0196/",
+      "category": "doraemon",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-024",
+      "text": "For Dorohedoro’s second-season ending, the songwriter was asked to picture a club performance. Who was supposed to be singing onstage?",
+      "correctCompletion": "a female demon",
+      "sourceName": "Anime Atelier: NIKIIE and Dorohedoro’s Chaotic Music",
+      "sourceUrl": "https://www.anime-atelier.com/interview-nikiie-dorohedoros/",
+      "category": "dorohedoro",
+      "difficulty": "medium",
+      "tags": [
+        "songwriting",
+        "imagined-performer"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-027",
+      "text": "In Dorohedoro’s “Return to Head” ending, Chidarma finally gets up and stretches. What prank has he been pulling for most of the song?",
+      "correctCompletion": "playing dead",
+      "sourceName": "Anime Atelier: NIKIIE and Dorohedoro’s Chaotic Music",
+      "sourceUrl": "https://www.anime-atelier.com/interview-nikiie-dorohedoros/",
+      "category": "dorohedoro",
+      "difficulty": "easy",
+      "tags": [
+        "opening-and-ending",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-030",
+      "text": "On Dorohedoro’s first season, what entire part of designing the shots did the director say he did himself before MAPPA’s art team took it on in season two?",
+      "correctCompletion": "The background layouts",
+      "sourceName": "Anime Trending: MAPPA interview on Dorohedoro Season 2",
+      "sourceUrl": "https://anitrendz.net/news/2026/07/29/dorohedoro-season-2-interview-mappa/",
+      "category": "dorohedoro",
+      "difficulty": "hard",
+      "tags": [
+        "background-art",
+        "studio-anecdote"
+      ]
+    },
+    {
+      "id": "anime-s5k-037-003",
+      "text": "Which instrument pops up all over Dorohedoro’s score because the composer liked making it do jobs he’d normally give to other instruments?",
+      "correctCompletion": "The saxophone",
+      "sourceName": "Anime Atelier: R・O・N interview on Dorohedoro’s music",
+      "sourceUrl": "https://www.anime-atelier.com/interview-ron-know-name-dorohedoro-music/",
+      "category": "dorohedoro",
+      "difficulty": "medium",
+      "tags": [
+        "instrument-role",
+        "soundtrack-experiment"
+      ]
+    },
+    {
+      "id": "anime-s5k-160-005",
+      "text": "What vintage Japanese music style did Dorohedoro’s composer get to try on the track “Dream Mushroom”?",
+      "correctCompletion": "Kayōkyoku",
+      "sourceName": "Anime Atelier: Interview with Dorohedoro composer R・O・N",
+      "sourceUrl": "https://www.anime-atelier.com/interview-ron-know-name-dorohedoro-music/",
+      "category": "dorohedoro",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "retro-pop",
+        "genre"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-045",
+      "text": "Senku wins over villagers with homemade ramen in Dr. Stone. What does he forage to make the noodles?",
+      "correctCompletion": "foxtail grass",
+      "sourceName": "Dr. Stone Official Anime Site: Let There Be the Light of Science",
+      "sourceUrl": "https://dr-stone.jp/story/1st/09/",
+      "category": "dr-stone",
+      "difficulty": "hard",
+      "tags": [
+        "food-workaround",
+        "fictional-invention"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-048",
+      "text": "In Dr. Stone, Gen gets Senku to promise him a taste of the old world. What drink does Senku agree to make?",
+      "correctCompletion": "cola",
+      "sourceName": "Dr. Stone Official Anime Site: Best Episode Staff Comments",
+      "sourceUrl": "https://dr-stone.jp/special/bestep/",
+      "category": "dr-stone",
+      "difficulty": "easy",
+      "tags": [
+        "food-promise",
+        "comic-incentive"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-050",
+      "text": "In Dr. Stone, what flowers snap into focus for Suika when she looks through corrective lenses for the first time?",
+      "correctCompletion": "sunflowers",
+      "sourceName": "Dr. Stone Official Anime Site: Best Episode Staff Comments",
+      "sourceUrl": "https://dr-stone.jp/special/bestep/",
+      "category": "dr-stone",
+      "difficulty": "medium",
+      "tags": [
+        "visual-payoff",
+        "everyday-science"
+      ]
+    }
+  ]
+}

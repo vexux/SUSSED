@@ -1,0 +1,1328 @@
+{
+  "contentPackId": "general-life-sciences-002",
+  "questions": [
+    {
+      "id": "general-s5k-587-003",
+      "text": "A loggerhead shrike has no eagle-like talons for holding prey while it tears off pieces. What does it sometimes use as a natural skewer instead?",
+      "correctCompletion": "A thorn",
+      "sourceName": "Smithsonian National Zoo: Loggerhead shrike",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/loggerhead-shrike",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "songbirds",
+        "feeding",
+        "adaptations"
+      ]
+    },
+    {
+      "id": "general-s5k-589-001",
+      "text": "When do superb fairy-wren chicks begin learning their begging call from their mother?",
+      "correctCompletion": "Before they hatch",
+      "sourceName": "Colombelli-Négrel et al., Current Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23142041/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "birdsong",
+        "embryos",
+        "australia"
+      ]
+    },
+    {
+      "id": "general-s5k-593-001",
+      "text": "A male Costa’s hummingbird can make a high sound swooping past a mate without singing it. What part of its body actually produces that sound?",
+      "correctCompletion": "Its outer tail feathers",
+      "sourceName": "Clark and Feo, The American Naturalist",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19916787/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "hummingbirds",
+        "courtship",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-594-002",
+      "text": "What unusual feature of an ostrich's feet sets it apart from other living birds?",
+      "correctCompletion": "Two toes on each foot",
+      "sourceName": "San Diego Zoo: Ostrich",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/ostrich",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "ostrich",
+        "feet",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-635-003",
+      "text": "The rufa red knot can nearly double its weight in a short Delaware Bay migration stopover. What beachside food fuels this feast?",
+      "correctCompletion": "Horseshoe crab eggs",
+      "sourceName": "U.S. Fish and Wildlife Service: Rufa Red Knot",
+      "sourceUrl": "https://www.fws.gov/species/rufa-red-knot-calidris-canutus-rufa",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "red",
+        "knot",
+        "migration",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-639-004",
+      "text": "When a tawny frogmouth sits motionless in daylight, what does its pose help it pass for?",
+      "correctCompletion": "A piece of tree",
+      "sourceName": "Australian Museum: Tawny Frogmouth",
+      "sourceUrl": "https://australian.museum/learn/animals/birds/tawny-frogmouth/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "australia",
+        "birds",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "general-s5k-643-002",
+      "text": "Before it becomes filling for a duvet, where do Icelandic farmers collect eiderdown?",
+      "correctCompletion": "From the nest",
+      "sourceName": "Embassy of Japan in Iceland: Ambassador’s account of eiderdown",
+      "sourceUrl": "https://www.is.emb-japan.go.jp/itpr_en/ambkitagawa9.html",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "eider",
+        "ducks",
+        "iceland",
+        "textiles"
+      ]
+    },
+    {
+      "id": "general-s5k-674-002",
+      "text": "In a Seattle-area study, birds scolded people wearing a particular mask even if those birds had never been trapped by the masked researchers. What birds were they?",
+      "correctCompletion": "American crows",
+      "sourceName": "Cornell, Marzluff and Pecoraro in Proceedings of the Royal Society B",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21715408/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "crows",
+        "social-learning",
+        "masks"
+      ]
+    },
+    {
+      "id": "general-s5k-684-001",
+      "text": "Nesting chinstrap penguins took thousands of tiny naps in a brain-recording study. How long did each nap last on average?",
+      "correctCompletion": "Four seconds",
+      "sourceName": "Libourel and colleagues in Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38033080/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "chinstrap",
+        "penguin",
+        "sleep"
+      ]
+    },
+    {
+      "id": "general-s5k-704-001",
+      "text": "The nests used in some traditional Chinese bird's nest soup aren't woven from twigs. What does the edible-nest swiftlet use to build them?",
+      "correctCompletion": "Solidified saliva",
+      "sourceName": "Smithsonian Q?rius, Edible-nest Swiftlet",
+      "sourceUrl": "https://qrius.si.edu/browse/object/10841872",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "swiftlet",
+        "edible",
+        "nest",
+        "food"
+      ]
+    },
+    {
+      "id": "general-s5k-711-002",
+      "text": "A ruby-throated hummingbird doesn't walk or hop along branches like many birds. How does it move sideways along a perch?",
+      "correctCompletion": "It shuffles",
+      "sourceName": "Cornell Lab of Ornithology, All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hummingbird",
+        "small",
+        "legs"
+      ]
+    },
+    {
+      "id": "general-s5k-714-001",
+      "text": "A great blue heron uses its fringed middle claw to comb special down, then rubs that down on its feathers. What is it trying to remove?",
+      "correctCompletion": "Fish slime",
+      "sourceName": "Cornell Lab of Ornithology, All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Great_blue_heron",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "heron",
+        "preening",
+        "powder-down"
+      ]
+    },
+    {
+      "id": "general-s5k-722-001",
+      "text": "What does a California condor sometimes do to its own leg in hot weather so evaporation can help cool it down?",
+      "correctCompletion": "Urinates on it",
+      "sourceName": "Cornell Lab of Ornithology, All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/California_Condor/overview/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "condor",
+        "evaporative",
+        "cooling"
+      ]
+    },
+    {
+      "id": "general-s5k-787-001",
+      "text": "When wild green-rumped parrotlet eggs were swapped between nests, whose contact calls most influenced the chicks?",
+      "correctCompletion": "The adults that raised them",
+      "sourceName": "Proceedings of the Royal Society B, Berg et al.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234552/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "parrotlet",
+        "vocal-learning",
+        "birds",
+        "foster-parents"
+      ]
+    },
+    {
+      "id": "general-s5k-802-001",
+      "text": "A tracking study found an Alpine swift could forage and migrate without landing for roughly how long?",
+      "correctCompletion": "About 200 days",
+      "sourceName": "Nature Communications, Liechti et al.",
+      "sourceUrl": "https://www.nature.com/articles/ncomms3554",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "alpine-swift",
+        "flight",
+        "tracking",
+        "migration"
+      ]
+    },
+    {
+      "id": "general-s5k-821-003",
+      "text": "With fossils of New Zealand’s giant moa, researchers sometimes find clusters of polished white stones. What part of the bird held them?",
+      "correctCompletion": "Its gizzard",
+      "sourceName": "Te Ara and Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://teara.govt.nz/en/1966/moa",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "moa",
+        "gizzard",
+        "stones",
+        "new-zealand",
+        "fossils"
+      ]
+    },
+    {
+      "id": "general-s5k-825-003",
+      "text": "During courtship, a superb lyrebird can make it sound like a whole flock is nearby. What does it imitate them doing?",
+      "correctCompletion": "Calling in alarm at a predator",
+      "sourceName": "Current Biology, Dalziell et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33636120/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "lyrebird",
+        "courtship",
+        "alarm",
+        "mimicry"
+      ]
+    },
+    {
+      "id": "general-s5k-826-002",
+      "text": "A Clark’s nutcracker can strip pine cones for seeds and carry them off to bury later. Where does it stash them while flying?",
+      "correctCompletion": "In a pouch under its tongue",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Clarks_nutcracker",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "clarks-nutcracker",
+        "pine-seeds",
+        "pouch",
+        "birds"
+      ]
+    },
+    {
+      "id": "general-s5k-833-003",
+      "text": "When researchers measured woodpeckers hitting trees, what rigid tool did their skulls behave like?",
+      "correctCompletion": "A hammer",
+      "sourceName": "Current Biology, Van Wassenbergh et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35839762/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "woodpecker",
+        "pecking",
+        "biomechanics",
+        "head"
+      ]
+    },
+    {
+      "id": "hummingbird-hovering",
+      "text": "Hummingbirds can hover by rapidly rotating their wings through a broad range of ____.",
+      "correctCompletion": "angles",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "birds",
+        "flight"
+      ]
+    },
+    {
+      "id": "lyrebird-sound-mimicry",
+      "text": "Superb lyrebirds can imitate mechanical sounds such as chainsaws and car ____.",
+      "correctCompletion": "engines",
+      "sourceName": "Australian Museum — Superb Lyrebird",
+      "sourceUrl": "https://australian.museum/learn/animals/birds/superb-lyrebird/",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "birds",
+        "mimicry"
+      ]
+    },
+    {
+      "id": "ostrich-fast-running",
+      "text": "The ostrich is the largest living bird and is adapted for fast ____ rather than flight.",
+      "correctCompletion": "running",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "locomotion"
+      ]
+    },
+    {
+      "id": "owl-head-rotation",
+      "text": "Owls can rotate their heads far around because specialized neck anatomy helps preserve blood flow to the ____.",
+      "correctCompletion": "brain",
+      "sourceName": "Smithsonian National Zoo — Owl",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/owl",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "owls",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "owl-pellets-indigestible",
+      "text": "Owls often regurgitate compact pellets containing fur, feathers, and bones that they cannot ____.",
+      "correctCompletion": "digest",
+      "sourceName": "Cornell Lab of Ornithology — Owl Pellets",
+      "sourceUrl": "https://www.allaboutbirds.org/news/what-is-an-owl-pellet/",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "owls",
+        "feeding"
+      ]
+    },
+    {
+      "id": "owl-silent-flight",
+      "text": "Specialized feather edges help many owls reduce noise during ____.",
+      "correctCompletion": "flight",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "birds",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "penguin-flightless-bird",
+      "text": "Penguins are flightless birds whose wings are adapted into swimming ____.",
+      "correctCompletion": "flippers",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "penguins",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "swift-flight",
+      "text": "Common swifts have been recorded staying airborne for...",
+      "correctCompletion": "more than ten months",
+      "sourceName": "Nature Communications",
+      "sourceUrl": "https://www.nature.com/articles/ncomms3554",
+      "category": "wildlife",
+      "difficulty": "hard",
+      "tags": [
+        "birds",
+        "biology"
+      ]
+    },
+    {
+      "id": "vulture-stomach-acid",
+      "text": "Vultures can safely consume carrion partly because their digestive systems tolerate many pathogens and highly acidic stomach ____.",
+      "correctCompletion": "conditions",
+      "sourceName": "Smithsonian National Zoo — Vultures",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/vulture",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "vultures",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "woodpecker-long-tongue",
+      "text": "Many woodpeckers use a long, extendable ____ to reach insects in wood.",
+      "correctCompletion": "tongue",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "feeding"
+      ]
+    },
+    {
+      "id": "woodpecker-tongue-skull",
+      "text": "A woodpecker’s tongue-supporting hyoid apparatus wraps around the back of the skull in many ____.",
+      "correctCompletion": "species",
+      "sourceName": "Cornell Lab of Ornithology — Woodpeckers",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Downy_Woodpecker/overview",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "woodpeckers",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "antibiotic-bacteria",
+      "text": "Antibiotics are used to treat infections caused by susceptible ____, not viruses.",
+      "correctCompletion": "bacteria",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "medicine",
+        "microbiology"
+      ]
+    },
+    {
+      "id": "archaea-distinct-domain",
+      "text": "Alongside Bacteria and Eukarya, the third domain of life is ____.",
+      "correctCompletion": "Archaea",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "microbiology",
+        "evolution"
+      ]
+    },
+    {
+      "id": "bacteria-prokaryote",
+      "text": "Bacteria are prokaryotes, meaning their cells lack a membrane-bound ____.",
+      "correctCompletion": "nucleus",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "microbiology",
+        "cells"
+      ]
+    },
+    {
+      "id": "cell-membrane-phospholipid",
+      "text": "The basic structure of a cell membrane is a phospholipid ____.",
+      "correctCompletion": "bilayer",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "cells",
+        "membranes"
+      ]
+    },
+    {
+      "id": "cell-mitochondria-atp",
+      "text": "Mitochondria are major sites of aerobic cellular respiration and ATP ____.",
+      "correctCompletion": "production",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "cells",
+        "energy"
+      ]
+    },
+    {
+      "id": "cell-nucleus-dna",
+      "text": "In most eukaryotic cells, most of the DNA is housed in the ____.",
+      "correctCompletion": "nucleus",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "cells",
+        "dna"
+      ]
+    },
+    {
+      "id": "cell-ribosomes-protein",
+      "text": "The cell structures that assemble proteins from amino acids are ____.",
+      "correctCompletion": "ribosomes",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "cells",
+        "proteins"
+      ]
+    },
+    {
+      "id": "cellular-respiration-electron-acceptor",
+      "text": "In aerobic respiration, oxygen serves as the final electron ____.",
+      "correctCompletion": "acceptor",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "hard",
+      "tags": [
+        "cells",
+        "respiration"
+      ]
+    },
+    {
+      "id": "fungus-glowing-wood",
+      "text": "Some fungi emit visible light through a process called fungal ____.",
+      "correctCompletion": "bioluminescence",
+      "sourceName": "Natural History Museum — Glowing Fungi",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/bioluminescent-fungi.html",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "fungi",
+        "light"
+      ]
+    },
+    {
+      "id": "general-s5k-023-006",
+      "text": "Years before Peter Rabbit was widely published, Beatrix Potter grew and tracked what under a microscope on glass plates?",
+      "correctCompletion": "Fungal spores",
+      "sourceName": "Linnean Society of London",
+      "sourceUrl": "https://www.linnean.org/the-society/history-of-science/beatrix-potter-the-tale-of-the-linnean-society?trk=article-ssr-frontend-pulse_little-text-block",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "beatrix-potter",
+        "fungi",
+        "microscopy"
+      ]
+    },
+    {
+      "id": "general-s5k-171-003",
+      "text": "What tiny organisms can give Tanzania’s salty Lake Natron its deep red color as water evaporates?",
+      "correctCompletion": "Cyanobacteria",
+      "sourceName": "NASA Earth Observatory, Lake Natron, Tanzania",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/lake-natron-tanzania-6446/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "salt-lakes",
+        "tanzania",
+        "microbes"
+      ]
+    },
+    {
+      "id": "general-s5k-197-001",
+      "text": "Some bacteria behave like tiny compass needles. Which metal is abundant in the magnetic particles they carry?",
+      "correctCompletion": "Iron",
+      "sourceName": "Blakemore, Science, Magnetotactic bacteria",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/170679/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bacteria",
+        "magnetism",
+        "cell-biology"
+      ]
+    },
+    {
+      "id": "general-s5k-255-001",
+      "text": "When researchers let a slime mold connect food sources arranged like cities around Tokyo, what human-built network did they compare its shape and efficiency to?",
+      "correctCompletion": "Tokyo’s railway network",
+      "sourceName": "Tero et al., Science, Rules for biologically inspired adaptive network design",
+      "sourceUrl": "https://pdodds.w3.uvm.edu/files/papers/others/2010/tero2010a.pdf#page=2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "slime-mold",
+        "networks",
+        "tokyo"
+      ]
+    },
+    {
+      "id": "general-s5k-544-002",
+      "text": "Some microscopic plankton make satellite photos of the ocean look milky turquoise. What mineral in their tiny scales does that?",
+      "correctCompletion": "Calcite",
+      "sourceName": "NASA MODIS: Image of the Day, May 12 2024",
+      "sourceUrl": "https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2024-05-12",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "plankton",
+        "satellite",
+        "minerals"
+      ]
+    },
+    {
+      "id": "photosynthesis-carbon-source",
+      "text": "The carbon incorporated into sugars during photosynthesis comes primarily from atmospheric carbon ____.",
+      "correctCompletion": "dioxide",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "plants",
+        "photosynthesis"
+      ]
+    },
+    {
+      "id": "vaccine-immune-memory",
+      "text": "Vaccines train the immune system to recognize a pathogen and build immune ____.",
+      "correctCompletion": "memory",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "immunity",
+        "vaccines"
+      ]
+    },
+    {
+      "id": "virus-replication-host",
+      "text": "Viruses require a living host cell to replicate; they are obligate intracellular ____.",
+      "correctCompletion": "parasites",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "microbiology",
+        "viruses"
+      ]
+    },
+    {
+      "id": "decomposer-fungi-bacteria",
+      "text": "Fungi and many bacteria act as ecosystem ____, breaking down dead organic matter.",
+      "correctCompletion": "decomposers",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "ecology",
+        "nutrient-cycles"
+      ]
+    },
+    {
+      "id": "ecosystem-primary-producer",
+      "text": "An organism that makes organic matter from inorganic sources is a primary ____.",
+      "correctCompletion": "producer",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "ecology",
+        "food-webs"
+      ]
+    },
+    {
+      "id": "food-web-trophic-level",
+      "text": "An organism's feeding position in a food chain is its trophic ____.",
+      "correctCompletion": "level",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "ecology",
+        "food-webs"
+      ]
+    },
+    {
+      "id": "fungus-ant-zombie",
+      "text": "Some parasitic Ophiocordyceps fungi manipulate the behavior of infected ____.",
+      "correctCompletion": "ants",
+      "sourceName": "Natural History Museum — Zombie Ant Fungus",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/zombie-ant-fungus.html",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "fungi",
+        "parasites"
+      ]
+    },
+    {
+      "id": "fungus-largest-organism",
+      "text": "A famous genetically connected honey fungus in Oregon spreads across a forest through underground fungal ____.",
+      "correctCompletion": "mycelium",
+      "sourceName": "US Forest Service — Armillaria Root Disease",
+      "sourceUrl": "https://www.fs.usda.gov/foresthealth/protecting-forest/forest-health-monitoring/armillaria.shtml",
+      "category": "plants",
+      "difficulty": "hard",
+      "tags": [
+        "fungi",
+        "organisms"
+      ]
+    },
+    {
+      "id": "general-s5k-005-007",
+      "text": "Australia’s cassowary is called the rainforest gardener. What does it leave intact in its dung that can start a new plant?",
+      "correctCompletion": "Seeds",
+      "sourceName": "Wet Tropics Management Authority — Cassowaries",
+      "sourceUrl": "https://www.wettropics.gov.au/learn/what-makes-the-wet-tropics-extraordinary/animals/cassowaries",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cassowary",
+        "rainforest",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-007-008",
+      "text": "New Zealand’s giant moa could grow to three metres tall. What kind of bird was big enough to hunt it?",
+      "correctCompletion": "An eagle",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa — Moa and Haast’s Eagle",
+      "sourceUrl": "https://guide.tepapa.govt.nz/exhibitions/moa/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "new-zealand",
+        "extinct-birds",
+        "predation"
+      ]
+    },
+    {
+      "id": "general-s5k-018-004",
+      "text": "After gnawing open a Brazil nut pod, how can an agouti help the tree even if it never returns for its snack?",
+      "correctCompletion": "It buries nuts that can sprout",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/sites/default/files/2022-09/LSK2-Habitats-pre-and-post-visit-resources.pdf#page=7",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "agouti",
+        "brazil-nut",
+        "seed-dispersal"
+      ]
+    },
+    {
+      "id": "general-s5k-034-002",
+      "text": "Joshua trees depend on a specialist pollinator to produce fertile seeds. What sort of insect does the job?",
+      "correctCompletion": "A moth",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/centers/southwest-biological-science-center/science/eastern-joshua-trees-and-their-sole-pollinators",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "joshua-tree",
+        "yucca-moth",
+        "pollination"
+      ]
+    },
+    {
+      "id": "general-s5k-037-003",
+      "text": "Russian thistle became the classic tumbleweed of the American West. What seed shipment probably carried it to South Dakota?",
+      "correctCompletion": "Flax seed",
+      "sourceName": "University of California Statewide IPM Program",
+      "sourceUrl": "https://ipm.ucanr.edu/home-and-landscape/russian-thistle/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "tumbleweed",
+        "russian-thistle",
+        "flax"
+      ]
+    },
+    {
+      "id": "general-s5k-041-007",
+      "text": "The Svalbard Global Seed Vault keeps duplicates, not the only copies, of seed collections. Who are the copies there to back up?",
+      "correctCompletion": "Seed banks around the world",
+      "sourceName": "Food and Agriculture Organization",
+      "sourceUrl": "https://www.fao.org/plant-treaty/areas-of-work/the-multilateral-system/svalbard/en",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "svalbard",
+        "seed-vault",
+        "backup"
+      ]
+    },
+    {
+      "id": "general-s5k-047-006",
+      "text": "In tests with patterned horse coats, zebra-like stripes made a real difference to which insects trying to land?",
+      "correctCompletion": "Biting horseflies",
+      "sourceName": "Journal of Experimental Biology research article",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10088525/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "zebra",
+        "stripes",
+        "horsefly-avoidance"
+      ]
+    },
+    {
+      "id": "general-s5k-051-001",
+      "text": "When pollen was scarce in an experiment, bumblebees damaged leaves of plants that hadn’t bloomed. What did those plants do next, compared with undamaged ones?",
+      "correctCompletion": "They flowered sooner",
+      "sourceName": "Science research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32439792/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "bumblebees",
+        "leaf-damage",
+        "flowering"
+      ]
+    },
+    {
+      "id": "general-s5k-051-002",
+      "text": "A Madagascar orchid had nectar at the end of a tube nearly a foot long. What kind of pollinator did Darwin predict could reach it?",
+      "correctCompletion": "A moth with a very long tongue",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/sites/default/files/2024-03/15404%20MNG%20Gallery%20Guide%20Pick%20up%20and%20return_A4_V13_KB_AC.pdf#page=17",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "darwin",
+        "orchid",
+        "long-spur",
+        "hawkmoth"
+      ]
+    },
+    {
+      "id": "general-s5k-059-004",
+      "text": "New York Harbor’s Billion Oyster Project embeds leftovers from previous oysters into concrete reef balls. What leftovers does it use?",
+      "correctCompletion": "Oyster shells",
+      "sourceName": "Billion Oyster Project",
+      "sourceUrl": "https://www.billionoysterproject.org/restoration",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "billion-oyster-project",
+        "reef-balls",
+        "shells"
+      ]
+    },
+    {
+      "id": "general-s5k-060-003",
+      "text": "Why do the petals of a snapdragon have microscopic cone-shaped cells where a bee lands?",
+      "correctCompletion": "They give the bee something to grip",
+      "sourceName": "Cambridge University Botanic Garden",
+      "sourceUrl": "https://www.botanic.cam.ac.uk/learning/trails/design-technology/snapdragon-antirrhinum/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "snapdragon",
+        "petal-cells",
+        "bee-grip"
+      ]
+    },
+    {
+      "id": "general-s5k-066-003",
+      "text": "In the Sonoran Desert, a ‘saguaro boot’ starts with a hole that a bird drills into a cactus. What kind of birds make those original holes?",
+      "correctCompletion": "Woodpeckers",
+      "sourceName": "Arizona-Sonora Desert Museum",
+      "sourceUrl": "https://www.desertmuseum.org/books/nhsd_insects_saguaro.php?print=y",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "saguaro",
+        "boot",
+        "cavity",
+        "woodpecker"
+      ]
+    },
+    {
+      "id": "general-s5k-074-002",
+      "text": "Biologists can tell what fish a seal ate by finding its otoliths in the seal’s droppings. What were the otoliths in the living fish?",
+      "correctCompletion": "Ear stones",
+      "sourceName": "Fisheries and Oceans Canada",
+      "sourceUrl": "https://www.dfo-mpo.gc.ca/science/species-especes/otoliths/students/removal-prelevement-eng.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fish",
+        "otoliths",
+        "diet",
+        "seal"
+      ]
+    },
+    {
+      "id": "general-s5k-074-003",
+      "text": "During winter, researchers found yellow meadow ants grooming and storing eggs that belonged to other insects. What were the other insects?",
+      "correctCompletion": "Root aphids",
+      "sourceName": "Research article via PubMed Central",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12308343/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "yellow-meadow-ant",
+        "root-aphid",
+        "eggs"
+      ]
+    },
+    {
+      "id": "general-s5k-093-005",
+      "text": "Where do protective ants take shelter on a swollen-thorn acacia?",
+      "correctCompletion": "Inside its swollen thorns",
+      "sourceName": "Leichty and Poethig, PNAS, NSF repository",
+      "sourceUrl": "https://par.nsf.gov/servlets/purl/10113484#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "plants",
+        "insects",
+        "symbiosis",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-094-003",
+      "text": "The North Cascades can have snow tinted pink or red, nicknamed 'watermelon snow.' What living thing gives it that color?",
+      "correctCompletion": "Algae",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/noca/planyourvisit/hidden-lake-trail.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "snow",
+        "algae",
+        "mountains",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-111-005",
+      "text": "The eyeless fish in Kentucky's Mammoth Cave can look almost colorless. What else besides functional eyes did it lose in the dark?",
+      "correctCompletion": "Most of its skin pigment",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/maca/planyourvisit/mammoth-cave-map-guide.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "caves",
+        "fish",
+        "evolution",
+        "kentucky"
+      ]
+    },
+    {
+      "id": "general-s5k-122-003",
+      "text": "How can a bumblebee get pollen out of a flower before combing it into the little baskets on its legs?",
+      "correctCompletion": "Vibrates its body",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/insect-pollination.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bumblebees",
+        "pollen",
+        "flowers",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-147-002",
+      "text": "When a bird wipes sticky European mistletoe pulp off its bill on a tree branch, what does it sometimes leave there to start a new plant?",
+      "correctCompletion": "A mistletoe seed",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A300881-2/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mistletoe",
+        "plants",
+        "birds",
+        "seed",
+        "dispersal"
+      ]
+    },
+    {
+      "id": "general-s5k-153-003",
+      "text": "In one Rocky Mountain study, beaver dams slowed the summer drop of what underground water level even downstream?",
+      "correctCompletion": "The water table",
+      "sourceName": "Westbrook, Cooper and Baker, Water Resources Research",
+      "sourceUrl": "https://irmadev.nps.gov/DataStore/Reference/Profile/2260211",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "beavers",
+        "groundwater",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-164-003",
+      "text": "What part of a tank bromeliad forms the walls of its tiny pool, which can shelter insects and even frogs?",
+      "correctCompletion": "Its overlapping leaves",
+      "sourceName": "Smithsonian Gardens, Bromeliads: Wonders of the Tropics",
+      "sourceUrl": "https://gardens.si.edu/learn/blog/bromeliads-wonders-of-the-tropics-and-our-indoor-spaces/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bromeliads",
+        "rainforest",
+        "microhabitats"
+      ]
+    },
+    {
+      "id": "general-s5k-270-003",
+      "text": "In the traditional rice fields of Qingtian, China, what animals are raised alongside the rice and help eat larvae and weeds?",
+      "correctCompletion": "Fish, especially carp",
+      "sourceName": "FAO, Climate-Smart Agriculture Sourcebook",
+      "sourceUrl": "https://www.fao.org/4/i3325e/i3325e.pdf#page=193",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "china",
+        "aquaculture",
+        "rice"
+      ]
+    },
+    {
+      "id": "general-s5k-272-003",
+      "text": "Instead of relying on trapped insects, mature pitchers of a Bornean plant called Nepenthes lowii collect a fertilizer left by what small mammal?",
+      "correctCompletion": "A tree shrew",
+      "sourceName": "Clarke et al., Biology Letters, Tree shrew lavatories",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19515656/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "borneo",
+        "pitcher-plants",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "general-s5k-293-001",
+      "text": "Why do conservation staff sometimes dress up as whooping cranes to raise chicks?",
+      "correctCompletion": "To prevent imprinting on humans",
+      "sourceName": "International Crane Foundation",
+      "sourceUrl": "https://savingcranes.org/wp-content/uploads/2024/12/whooping_crane_reintroductions_5page_web.pdf#page=3",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "conservation",
+        "whooping",
+        "cranes",
+        "costumes",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-344-002",
+      "text": "Alfred Russel Wallace drew a line through the Malay Archipelago. What was he dividing?",
+      "correctCompletion": "Regions with different animals",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/who-was-alfred-russel-wallace.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "wallace",
+        "biogeography",
+        "malay",
+        "archipelago",
+        "fauna"
+      ]
+    },
+    {
+      "id": "general-s5k-345-002",
+      "text": "What living things are responsible for many of the bright bands of colour around Yellowstone’s hot springs?",
+      "correctCompletion": "Heat-loving microbes",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/places/000/grand-prismatic-spring.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "yellowstone",
+        "thermophiles",
+        "hot",
+        "springs",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-347-002",
+      "text": "Researchers put glowing fake mushrooms on a Brazilian forest floor. What visitors arrived more often at the lit models?",
+      "correctCompletion": "Insects",
+      "sourceName": "Oliveira et al., Current Biology",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0960982215001608",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fungal",
+        "glow",
+        "mushroom",
+        "experiment",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-367-002",
+      "text": "On Australia’s Christmas Island, special bridges help what migrating animals cross roads without meeting traffic?",
+      "correctCompletion": "Red land crabs",
+      "sourceName": "Parks Australia",
+      "sourceUrl": "https://christmasislandnationalpark.gov.au/static/cdf95f16f14147cd5e86fd84faaef8c1/cinp-document-visitor-guide.pdf#page=10",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "christmas",
+        "island",
+        "migration",
+        "wildlife",
+        "crossings"
+      ]
+    },
+    {
+      "id": "general-s5k-404-003",
+      "text": "According to Parks Canada, what large hoofed animal started using Banff’s highway wildlife crossings even before some were finished?",
+      "correctCompletion": "Elk",
+      "sourceName": "Parks Canada",
+      "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/transport/~/link.aspx?_id=72F083CB7B8544F0895680FF77E0F7A9&_z=z",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "elk",
+        "banff",
+        "wildlife-crossings"
+      ]
+    },
+    {
+      "id": "general-s5k-413-002",
+      "text": "In a study of five western U.S. wildfires, vegetation along streams stayed greener where what animal had built dams?",
+      "correctCompletion": "Beavers",
+      "sourceName": "Ecological Applications research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32881199/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "beavers",
+        "wildfire",
+        "stream-ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-465-001",
+      "text": "In a Kenyan savanna study, what insect-built structures turned out to be hotspots not just for plant growth, but also for nearby insect predators?",
+      "correctCompletion": "Termite mounds",
+      "sourceName": "PLOS Biology research article hosted by Princeton University",
+      "sourceUrl": "https://pringle.princeton.edu/wp-content/uploads/sites/798/2020/10/2010_Pringle-et-al.-PLoS-Biology.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "savanna",
+        "termites",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "general-s5k-481-002",
+      "text": "Why do fish and other wildlife gather in the holes alligators dig in the Everglades during the dry season?",
+      "correctCompletion": "The holes still hold water",
+      "sourceName": "Florida Museum of Natural History",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/alligator-holes/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "everglades",
+        "alligators",
+        "refuges"
+      ]
+    },
+    {
+      "id": "general-s5k-505-001",
+      "text": "What did researchers play through underwater speakers on degraded patches of the Great Barrier Reef to attract more young fish?",
+      "correctCompletion": "Recordings of a healthy reef",
+      "sourceName": "Nature Communications research article",
+      "sourceUrl": "https://www.nature.com/articles/s41467-019-13186-2",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "great-barrier-reef",
+        "fish",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-518-002",
+      "text": "In a long-running experiment at an Alaska stream, nutrients from salmon carcasses spread on the banks later turned up in the needles of what trees?",
+      "correctCompletion": "Spruce trees",
+      "sourceName": "University of Washington College of the Environment",
+      "sourceUrl": "https://environment.uw.edu/news/2018/10/sockeye-carcasses-tossed-on-shore-over-two-decades-spur-tree-growth/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "salmon",
+        "alaska",
+        "forest-nutrients"
+      ]
+    },
+    {
+      "id": "general-s5k-554-003",
+      "text": "The tiny 'eggs' in a bird's-nest fungus are spore packets. What usually knocks them out of the nest?",
+      "correctCompletion": "Falling raindrops",
+      "sourceName": "Centre for Australian National Biodiversity Research: Birds Nest and Cannonball Fungi",
+      "sourceUrl": "https://www.cpbr.gov.au/fungi/birds-nest-cannonball.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fungi",
+        "spores",
+        "rain"
+      ]
+    },
+    {
+      "id": "general-s5k-554-004",
+      "text": "A stinkhorn mushroom's foul smell helps get its spores moving. What carries them away?",
+      "correctCompletion": "Visiting flies",
+      "sourceName": "University of Florida IFAS Extension: Stinkhorn Mushrooms",
+      "sourceUrl": "https://ask.ifas.ufl.edu/publication/pp345",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fungi",
+        "odor",
+        "spores",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-590-003",
+      "text": "Scientists watching the newborn volcanic island of Surtsey saw seeds arrive before trees or roads existed there. What transported some of the early seeds to the island?",
+      "correctCompletion": "Ocean currents",
+      "sourceName": "UNESCO World Heritage Centre: Surtsey",
+      "sourceUrl": "https://whc.unesco.org/en/list/1267/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "iceland",
+        "volcano",
+        "island",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-597-003",
+      "text": "In Florida scrubland, hundreds of other species can use the underground shelters that which reptile digs?",
+      "correctCompletion": "The gopher tortoise",
+      "sourceName": "Florida Fish and Wildlife Conservation Commission: Gopher Tortoise Program",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/wildlife/gopher-tortoise/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "florida",
+        "burrows",
+        "wildlife",
+        "keystone"
+      ]
+    },
+    {
+      "id": "general-s5k-632-001",
+      "text": "In Morocco, tree-climbing goats swallow argan fruit. According to herders and a seed-dispersal study, how do they often get rid of the large nuts?",
+      "correctCompletion": "Spit them out while ruminating",
+      "sourceName": "Delibes et al., Frontiers in Ecology and the Environment: Tree-climbing goats disperse seeds during rumination",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1002/fee.1488/full/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "morocco",
+        "goats",
+        "seed",
+        "dispersal"
+      ]
+    },
+    {
+      "id": "general-s5k-659-003",
+      "text": "The giant 'Humongous Fungus' in Oregon may be hard to spot between mushroom seasons. Where is most of the living fungus then?",
+      "correctCompletion": "In soil and tree roots",
+      "sourceName": "Oregon Encyclopedia: Humongous Fungus",
+      "sourceUrl": "https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "oregon",
+        "fungi",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-682-004",
+      "text": "A Field Museum researcher suggested the little tentacles on male bristlenose catfish snouts may make the males look as if they're already guarding what?",
+      "correctCompletion": "Eggs",
+      "sourceName": "Field Museum press release from a study coauthor",
+      "sourceUrl": "https://www.fieldmuseum.org/about/press/six-new-species-of-hideously-adorable-tentacle-nosed-catfish-discovered-amazon",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "catfish",
+        "fathers",
+        "amazon"
+      ]
+    },
+    {
+      "id": "general-s5k-788-003",
+      "text": "How salty can the water tolerated by Death Valley’s Salt Creek pupfish get compared with seawater?",
+      "correctCompletion": "Several times saltier",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/places/salt-creek.htm",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "pupfish",
+        "death-valley",
+        "salinity",
+        "salt-creek"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 # Bruh wtf? content creation and review guide
 
+For publication, group approved questions by Bruh WTF category ID. See the
+[content directory](../../CONTENT.md#adding-questions) for naming, numbering and pack sizes.
+
 This is an editorial guide, not a generator specification. Research files stay
 outside `content/`; only validated playable JSON packs belong there. Do not
 generate or import production content without a separate editorial review.

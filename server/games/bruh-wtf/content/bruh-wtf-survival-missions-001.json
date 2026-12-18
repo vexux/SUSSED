@@ -1,0 +1,271 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-survival-missions-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-haunted-office-ghost-task",
+      "prompt": "A haunted office refuses to let {{player1}} leave until they finish one routine task. What does the ghost insist they do first?",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-b003-12-what-object-would-player1-become-emotionally-a",
+      "prompt": "What object would {{player1}} become emotionally attached to during a zombie apocalypse?",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-012-023",
+      "prompt": "{{player1}} joins a walking group because it sounded slow. What's the first command that makes them regret the assumption?",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-017-022",
+      "prompt": "No phone, no coins, no lock. {{player1}} still gets trapped inside a photo booth. Write the single instruction they wish they'd read before entering.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-022-005",
+      "prompt": "A squirrel hands {{player1}} a tent peg at 3 a.m. Give their one whispered request to the squirrel that isn't “get out.”",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-022-020",
+      "prompt": "Write the campsite complaint {{player1}} leaves after a raccoon steals nothing but rearranges all the shoes by the tent.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-026-020",
+      "prompt": "During a power cut, {{player1}} offers one battery to the room. Write the one-sentence bid that gets the battery without asking for a flashlight.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-027-002",
+      "prompt": "The hedge maze attendant offers {{player1}} a map with the exit scribbled out. Give the sentence they say about getting their deposit back.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-028-015",
+      "prompt": "The campsite rulebook offers {{player1}} one free night for every terrible animal impression. Type the impression that earns a whole week.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-030-016",
+      "prompt": "At the camping shop, {{player1}} picks up a hat labeled “Contains a compass.” Give the one instruction written under the brim.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-032-003",
+      "prompt": "At summer camp, {{player1}} gets a letter from the parent assigned to chaperone the parents. Give the first complaint about the adults.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-033-001",
+      "prompt": "“We inspect every bag.” Give the guard's next sentence after {{player1}} opens theirs and a smaller guard climbs out.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-033-014",
+      "prompt": "The cartographer marks one hill as “uphill both ways.” {{player1}} tests it. Write the one-line correction they send from the top.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-034-003",
+      "prompt": "There are three candles in the cabin. One calls {{player1}} by a childhood nickname. Give the first thing they say before lighting another.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-035-007",
+      "prompt": "In the campsite bathroom, {{player1}} finds a tiny umbrella over the only dry towel. Give the message the previous camper left.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-036-012",
+      "prompt": "A border guard asks {{player1}} to declare one souvenir that isn't actually theirs yet. Name the thing worth that level of confidence.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-036-014",
+      "prompt": "A campsite sign reads “Do not disturb” outside {{player1}}'s empty sleeping bag. Give the reply when someone knocks anyway.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-039-013",
+      "prompt": "The camping gear is back in the garage, but {{player1}} hears a polite “occupied” from inside the rolled tent. Give their answer.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-039-018",
+      "prompt": "The tour guide has no flashlight. Type the line they whisper to {{player1}} while asking to borrow the glow from their wristwatch.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-040-011",
+      "prompt": "The hiking guide tells {{player1}} that one pebble leads the way as long as nobody laughs. Give the pep talk before they follow it.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-026-018",
+      "prompt": "The badge says “Authorized to approve one shortcut.” {{player1}} writes a new route on {{player2}}'s map. Give the label on the one stop it adds.",
+      "requiredPlayers": 2,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    },
+    {
+      "id": "bruh-dot-013-011",
+      "prompt": "In an escape room, {{player1}} reads the clue, {{player2}} grabs the key, and {{player3}} asks to stay. Give us their reason.",
+      "requiredPlayers": 3,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-survival-missions-001"
+    }
+  ]
+}

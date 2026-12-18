@@ -1,0 +1,1233 @@
+{
+  "contentPackId": "general-technology-engineering-002",
+  "questions": [
+    {
+      "id": "general-s5k-061-002",
+      "text": "Canon engraved a different name on its 1934 trial-built cameras. What was that early name?",
+      "correctCompletion": "Kwanon",
+      "sourceName": "Canon corporate archive",
+      "sourceUrl": "https://global.canon/en/corporate/logo/index.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "canon",
+        "kwanon",
+        "camera-history"
+      ]
+    },
+    {
+      "id": "general-s5k-061-005",
+      "text": "A lighthouse can identify itself by its pattern of light. How far apart were Pigeon Point’s original flashes?",
+      "correctCompletion": "Ten seconds apart",
+      "sourceName": "California State Parks",
+      "sourceUrl": "https://parks.ca.gov/?page_id=22010",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "pigeon-point",
+        "lighthouse",
+        "flash-pattern"
+      ]
+    },
+    {
+      "id": "general-s5k-070-004",
+      "text": "A stretch of Route 66 in New Mexico had a rumble strip installed to play a tune through the tyres. What song did it play?",
+      "correctCompletion": "America the Beautiful",
+      "sourceName": "New Mexico Legislature",
+      "sourceUrl": "https://www.nmlegis.gov/sessions/25%20Regular/final/HM038.PDF#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "route-66",
+        "musical-highway",
+        "tijeras"
+      ]
+    },
+    {
+      "id": "general-s5k-078-004",
+      "text": "What pushed New York City's old underground mail canisters through their tubes at around 35 mph?",
+      "correctCompletion": "Pressurized air",
+      "sourceName": "Smithsonian National Postal Museum",
+      "sourceUrl": "https://postalmuseum.si.edu/pneumatic-tube-mail-canister",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "mail",
+        "new-york",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "general-s5k-089-001",
+      "text": "On a traditional Marshall Islands stick chart, what can a curved strip of wood represent near an island?",
+      "correctCompletion": "A wave pattern",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://www.si.edu/object/stick-chart%3Anmnhanthropology_8503054",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "pacific",
+        "maps",
+        "navigation",
+        "islands"
+      ]
+    },
+    {
+      "id": "general-s5k-091-001",
+      "text": "A forest lookout would aim the Osborne Firefinder toward smoke. What was spread across its round tabletop to help locate the fire?",
+      "correctCompletion": "A topographic map",
+      "sourceName": "U.S. National Park Service, historic register nomination",
+      "sourceUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/64501237.pdf#page=17",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "forest",
+        "fires",
+        "tools",
+        "maps",
+        "lookouts"
+      ]
+    },
+    {
+      "id": "general-s5k-100-001",
+      "text": "What did an 1857 phonautograph scratch sound waves into, long before a recording could be played back with it?",
+      "correctCompletion": "Soot-coated paper",
+      "sourceName": "Library of Congress National Recording Preservation Plan",
+      "sourceUrl": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "sound",
+        "history",
+        "recording",
+        "paper"
+      ]
+    },
+    {
+      "id": "general-s5k-107-003",
+      "text": "The wooden housing on a Bunnell railroad telegraph relay did more than cover the parts. What did it do to the relay's clicks?",
+      "correctCompletion": "Made them louder",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/bunnell-box-telegraph-relay%3Anmah_700668",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "telegraph",
+        "railroad",
+        "audio",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-112-005",
+      "text": "What familiar fireplace tool powered the old foghorn used on the yacht Dolphin, instead of a motor or your lungs?",
+      "correctCompletion": "A bellows",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-17799",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "boats",
+        "fog",
+        "signals",
+        "sound",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-126-002",
+      "text": "When Pony Express riders switched horses, how did they transfer the letters without emptying and repacking their pouches?",
+      "correctCompletion": "Lifted the mail cover off the saddle",
+      "sourceName": "Smithsonian National Postal Museum",
+      "sourceUrl": "https://postalmuseum.si.edu/exhibition/remember-the-pony/the-mochila",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "pony",
+        "express",
+        "mail",
+        "horses",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-128-001",
+      "text": "Before the Point Reyes Lighthouse was automated, what made the massive lens rotate?",
+      "correctCompletion": "A descending weight",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "lighthouses",
+        "point-reyes",
+        "clockwork"
+      ]
+    },
+    {
+      "id": "general-s5k-129-003",
+      "text": "Samuel Morse's 1844 telegraph tape gives someone else credit for suggesting the message. Who was she?",
+      "correctCompletion": "Annie Ellsworth",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/item/mmorse000107/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "telegraph",
+        "morse",
+        "american",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-132-005",
+      "text": "France's first operational Chappe optical telegraph line linked Paris with which city near today's Belgian border?",
+      "correctCompletion": "Lille",
+      "sourceName": "Musée des Arts et Métiers, Paris",
+      "sourceUrl": "https://www.arts-et-metiers.net/musee/modele-telegraphe-optique-systeme-chappe",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "telegraph",
+        "france",
+        "infrastructure",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-134-002",
+      "text": "Without relativistic corrections, roughly how many microseconds a day would GPS satellite clocks gain on Earth clocks?",
+      "correctCompletion": "About 38 microseconds",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "gps",
+        "satellite",
+        "timing",
+        "relativity"
+      ]
+    },
+    {
+      "id": "general-s5k-150-001",
+      "text": "When a cinema showed a Vitaphone movie, what separate object played the soundtrack alongside the picture?",
+      "correctCompletion": "A phonograph record",
+      "sourceName": "Library of Congress, Bob Hope and American Variety: Motion Pictures",
+      "sourceUrl": "https://www.loc.gov/exhibits/bobhope/mopic.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "film",
+        "audio",
+        "recordings"
+      ]
+    },
+    {
+      "id": "general-s5k-173-001",
+      "text": "A heliograph sent Morse code without a wire or a lamp by flashing what naturally available light?",
+      "correctCompletion": "Reflected sunlight",
+      "sourceName": "Library of Congress digitization, Handbook to Poetry",
+      "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbooktopoetry00dura/handbooktopoetry00dura.pdf#page=33",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "communications",
+        "morse",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-175-003",
+      "text": "In 1876, Francis Galton introduced a high-pitched whistle to test the upper hearing limits of which species?",
+      "correctCompletion": "Humans",
+      "sourceName": "Smithsonian National Museum of American History, Galton Whistle",
+      "sourceUrl": "https://www.si.edu/object/galton-whistle%3Anmah_727660",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "acoustics",
+        "hearing",
+        "instrument-history"
+      ]
+    },
+    {
+      "id": "general-s5k-189-001",
+      "text": "Alexander Bain developed an early version of what office machine in 1843, decades before Bell’s telephone patent?",
+      "correctCompletion": "A fax machine",
+      "sourceName": "Smithsonian Science Education Center, Communication Through History",
+      "sourceUrl": "https://ssec.si.edu/sites/default/files/other/sound/G1%20Eng-Communication%20Through%20History%202.pdf#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "telegraphy",
+        "fax",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-201-003",
+      "text": "What instrument did Wilson ‘Snowflake’ Bentley attach to his camera to capture his first successful snow-crystal photographs in 1885?",
+      "correctCompletion": "A microscope",
+      "sourceName": "Smithsonian, Wilson Bentley Photomicrograph of Stellar Snowflake No. 1205",
+      "sourceUrl": "https://www.si.edu/object/wilson-bentley-photomicrograph-stellar-snowflake-no-1205%3Asiris_arc_308063",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "photography",
+        "snow",
+        "instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-218-003",
+      "text": "What tree-derived material insulated the copper wire in the 1850 telegraph cable between Dover and Calais?",
+      "correctCompletion": "Gutta-percha",
+      "sourceName": "Science Museum Group, Submarine cable between Dover and Calais, 1850",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co33795",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "undersea-cable",
+        "telegraph",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-227-003",
+      "text": "How did Emile Berliner avoid having a performer repeat a song every time he wanted another gramophone disc?",
+      "correctCompletion": "He pressed copies from a mold",
+      "sourceName": "Smithsonian Music, Berliner Gramophone Record",
+      "sourceUrl": "https://music.si.edu/object-day/berliner-gramophone-record-0",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "records",
+        "sound",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-228-001",
+      "text": "On some late-nineteenth-century bicycle lamps, red and green side lenses marked left and right, borrowing a convention from what other transport?",
+      "correctCompletion": "Boats",
+      "sourceName": "Smithsonian National Museum of American History, Out after dark",
+      "sourceUrl": "https://americanhistory.si.edu/explore/exhibitions/object-project/online/bicycles/bicycle-lamp",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "cycling",
+        "lighting",
+        "design-history"
+      ]
+    },
+    {
+      "id": "general-s5k-259-003",
+      "text": "Composer George Antheil patented a device that took input from a piano keyboard. What did it record the notes onto?",
+      "correctCompletion": "A moving roll of paper",
+      "sourceName": "Smithsonian Archives Center, Hedy Lamarr and George Antheil Invention Papers",
+      "sourceUrl": "https://sova.si.edu/record/nmah.ac.1590",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "piano",
+        "music",
+        "recording"
+      ]
+    },
+    {
+      "id": "general-s5k-262-003",
+      "text": "Which metal is used in one of the two atomic clock types carried for Europe’s Galileo navigation system, alongside clocks based on hydrogen?",
+      "correctCompletion": "Rubidium",
+      "sourceName": "European Space Agency, Galileo: Principles of the atomic clock",
+      "sourceUrl": "https://www.esa.int/articles/galileo-principles-of-the-atomic-clock",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "galileo",
+        "clocks",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-266-002",
+      "text": "About how long did the original Polaroid SX-70 film take to develop automatically?",
+      "correctCompletion": "About one minute",
+      "sourceName": "Science Museum Group, Polaroid SX-70 Land Camera Model 2",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8085450/polaroid-sx-70-land-camera-model-2",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "polaroid",
+        "photography",
+        "film"
+      ]
+    },
+    {
+      "id": "general-s5k-267-001",
+      "text": "When the light hits a daguerreotype from a different angle, what surprising change can happen to the image itself?",
+      "correctCompletion": "It can look like a negative",
+      "sourceName": "Smithsonian National Portrait Gallery, Securing Martin Van Buren",
+      "sourceUrl": "https://npg.si.edu/blog/do-not-try-home-%E2%80%93-securing-martin-van-buren",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "early-photography",
+        "optics",
+        "daguerreotypes"
+      ]
+    },
+    {
+      "id": "general-s5k-274-002",
+      "text": "How can a black-ink halftone print make one patch of a picture look darker than another without changing the ink?",
+      "correctCompletion": "By printing bigger black dots",
+      "sourceName": "Library of Congress, Illustrated Book Study: Printed Illustrations",
+      "sourceUrl": "https://www.loc.gov/preservation/resources/rt/illbk/index.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "printing",
+        "halftone",
+        "images"
+      ]
+    },
+    {
+      "id": "general-s5k-279-003",
+      "text": "Why could a Lear 8-track cartridge continue playing without the listener turning it over or rewinding it?",
+      "correctCompletion": "Its tape ran in a loop",
+      "sourceName": "Library of Congress, Interview with R. J. King",
+      "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-plan/tools-and-resources/documents/Interview_RJ-King.pdf#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "playback",
+        "8-track",
+        "tape"
+      ]
+    },
+    {
+      "id": "general-s5k-284-001",
+      "text": "On the 19th-century Hansen Writing Ball typewriter, what did you type with your left hand?",
+      "correctCompletion": "Vowels",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co38206/hansens-writing-ball-also-known-as-malling-hansen-writing-ball",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "typewriter",
+        "keyboards",
+        "denmark",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-297-001",
+      "text": "Before phone cameras existed, what piece of glass sat in a Wollaston camera lucida to help an artist draw a landscape?",
+      "correctCompletion": "A prism",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co5030/wollaston-type-camera-lucida",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "camera",
+        "lucida",
+        "prism",
+        "drawing",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-308-003",
+      "text": "Before radar, what did giant concrete ‘mirrors’ on the English coast reflect to help find approaching aircraft?",
+      "correctCompletion": "The sound of their engines",
+      "sourceName": "Historic England",
+      "sourceUrl": "https://historicengland.org.uk/listing/the-list/list-entry/1005119",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "acoustic",
+        "mirror",
+        "aircraft",
+        "hearing",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-321-001",
+      "text": "What thin material wrapped around the metal cylinder of Edison’s early phonograph held the recording?",
+      "correctCompletion": "Tin foil",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "phonograph",
+        "edison",
+        "sound",
+        "recording",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-331-001",
+      "text": "A sailor using a backstaff could measure the Sun’s height without looking directly at it. What did the sailor line up instead?",
+      "correctCompletion": "A shadow cast by sunlight",
+      "sourceName": "The Mariners’ Museum and Park",
+      "sourceUrl": "https://exploration.marinersmuseum.org/object/back-staff/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "backstaff",
+        "sailor",
+        "navigation",
+        "sun",
+        "shadow"
+      ]
+    },
+    {
+      "id": "general-s5k-339-003",
+      "text": "On older hydrographic surveys, what did lowering crews do to a ‘reversing’ thermometer at the depth they wanted to record?",
+      "correctCompletion": "Turned it upside down",
+      "sourceName": "NOAA Office of Coast Survey",
+      "sourceUrl": "https://nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/hydrographic-manual/hydro-man-4th-edition.pdf#page=350",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "survey",
+        "reversing",
+        "thermometer",
+        "historical"
+      ]
+    },
+    {
+      "id": "general-s5k-343-002",
+      "text": "George Shillibeer’s first London omnibus could carry 20 passengers. How many horses pulled one of those buses?",
+      "correctCompletion": "Three",
+      "sourceName": "London Transport Museum Library",
+      "sourceUrl": "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/109",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "london",
+        "horse",
+        "bus",
+        "omnibus",
+        "shillibeer"
+      ]
+    },
+    {
+      "id": "general-s5k-361-001",
+      "text": "On a traditional architectural blueprint, what colour are the lines that were black on the original tracing?",
+      "correctCompletion": "White",
+      "sourceName": "Library of Congress, historical Blueprint Reading manual",
+      "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/blueprintreading00amer/blueprintreading00amer.pdf#page=9",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "blueprint",
+        "engineering",
+        "drawings",
+        "printing"
+      ]
+    },
+    {
+      "id": "general-s5k-362-001",
+      "text": "In a 19th-century set of pocket microscopes, what holds a specimen in place inside the little brass barrel?",
+      "correctCompletion": "A small pin",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_994346",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "pocket",
+        "microscope",
+        "brass",
+        "specimen",
+        "historical"
+      ]
+    },
+    {
+      "id": "general-s5k-364-001",
+      "text": "In one early telephone transmitter Alexander Graham Bell drew, what surrounded the part of the wire that moved when someone spoke?",
+      "correctCompletion": "An electrically conducting liquid",
+      "sourceName": "IEEE History and Alexander Graham Bell Family Papers",
+      "sourceUrl": "https://history.ieee.org/programs/ieee-global-museum/the-telephonic-bell-plain/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "telephone",
+        "alexander",
+        "graham",
+        "bell",
+        "early",
+        "transmitter"
+      ]
+    },
+    {
+      "id": "general-s5k-423-001",
+      "text": "On early Morse telegraph registers, what did the machine feed past an inking pen or embossing stylus to record the dots and dashes?",
+      "correctCompletion": "A narrow strip of paper",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_891491",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "telegraph",
+        "morse-code",
+        "paper"
+      ]
+    },
+    {
+      "id": "general-s5k-428-003",
+      "text": "What everyday noisemaker did researcher Joseph Henry ring with an electromagnet in an 1831 classroom demonstration that foreshadowed the telegraph?",
+      "correctCompletion": "A bell",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_708131",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "electromagnet",
+        "henry",
+        "telegraph"
+      ]
+    },
+    {
+      "id": "general-s5k-439-003",
+      "text": "In a 1995 Freeplay radio, what did the listener wind up by hand to drive the generator instead of replacing batteries?",
+      "correctCompletion": "A clockwork spring",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co432265/baygen-freeplay-wind-up-radio",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "wind-up",
+        "radio",
+        "electricity"
+      ]
+    },
+    {
+      "id": "general-s5k-445-001",
+      "text": "What were the two round lumps mounted beside Lord Kelvin’s ship compass made of to counter the magnetic effect of the vessel’s hull?",
+      "correctCompletion": "Soft iron",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-7116",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "ships",
+        "compasses",
+        "magnetic-deviation"
+      ]
+    },
+    {
+      "id": "general-s5k-454-002",
+      "text": "In 1877, the Holmes Electric Company connected telephones by day using the same lines and plugs as what equipment it ran at night?",
+      "correctCompletion": "A burglar alarm system",
+      "sourceName": "Bell System Technical Journal, Computer History Museum archive",
+      "sourceUrl": "https://bitsavers.computerhistory.org/magazines/Bell_System_Technical_Journal/BSTJ_V37N02_195803.pdf#page=39",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "telephones",
+        "chicago-and-boston",
+        "early-networks"
+      ]
+    },
+    {
+      "id": "general-s5k-455-001",
+      "text": "Before satellite navigation, what did a marine radio direction finder use to tell navigators which way a known landmark or transmitter lay?",
+      "correctCompletion": "Signals from radio beacons",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-43290",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "marine-navigation",
+        "radio",
+        "bearings"
+      ]
+    },
+    {
+      "id": "general-s5k-486-003",
+      "text": "What could owners put in front of a small early television to make the picture look bigger without buying a bigger set?",
+      "correctCompletion": "A liquid-filled magnifying lens",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co34670/liquid-filled-plastic-lens-television-magnifier-1935-1965",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "televisions",
+        "magnifiers",
+        "lenses"
+      ]
+    },
+    {
+      "id": "general-s5k-488-001",
+      "text": "What single Morse-code letter, made of three dots, was sent from Cornwall in Marconi’s famous 1901 transatlantic radio experiment?",
+      "correctCompletion": "S",
+      "sourceName": "Newfoundland and Labrador Heritage, Memorial University",
+      "sourceUrl": "https://www.heritage.nf.ca/articles/society/marconi-guglielmo.php",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "marconi",
+        "morse",
+        "transatlantic-radio"
+      ]
+    },
+    {
+      "id": "general-s5k-495-003",
+      "text": "Around 1900, microscopes could come with immersion oil made from what fragrant wood, better known today for chests and closets?",
+      "correctCompletion": "Cedarwood",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co119771",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "optics",
+        "microscopy",
+        "cedarwood-oil"
+      ]
+    },
+    {
+      "id": "general-s5k-496-003",
+      "text": "What did Point Reyes’s old lighthouse foghorns use to make their warning sound?",
+      "correctCompletion": "Compressed air",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "point-reyes",
+        "foghorns",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-507-002",
+      "text": "What kind of livestock barrier doubled as a telephone line for some neighbors in rural America around 1900?",
+      "correctCompletion": "A barbed-wire fence",
+      "sourceName": "MIT Communications Forum, historical research",
+      "sourceUrl": "https://web.mit.edu/transition/subs/umble.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "rural",
+        "telephone",
+        "fence"
+      ]
+    },
+    {
+      "id": "general-s5k-528-002",
+      "text": "What do flashing amber globes called Belisha beacons draw drivers’ attention to on a British street?",
+      "correctCompletion": "A pedestrian crossing",
+      "sourceName": "U.S. Federal Highway Administration",
+      "sourceUrl": "https://safety.fhwa.dot.gov/ped_bike/univcourse/pdf/swless23.pdf#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "belisha-beacons",
+        "zebra-crossings"
+      ]
+    },
+    {
+      "id": "general-s5k-547-001",
+      "text": "On a Benjamin Rittenhouse surveyor's compass in the Museum of Fine Arts, Houston, which pair of direction labels swap their usual positions?",
+      "correctCompletion": "East and west",
+      "sourceName": "Museum of Fine Arts, Houston: Surveyor’s Plain Compass",
+      "sourceUrl": "https://emuseum.mfah.org/objects/134653/surveyors-plain-compass",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "maps",
+        "tools",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-553-001",
+      "text": "John Harrison's fourth marine timekeeper used gemstones inside the mechanism, not just for show. Which stone was in its tiny escapement pallets?",
+      "correctCompletion": "Diamond",
+      "sourceName": "Jonathan Hird: The Diamond Pallets of John Harrison’s Fourth Longitude Timekeeper",
+      "sourceUrl": "https://www.tandfonline.com/doi/full/10.1080/00033790701619675",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "timekeeping",
+        "navigation",
+        "jewelry"
+      ]
+    },
+    {
+      "id": "general-s5k-574-001",
+      "text": "Valdemar Poulsen made a magnetic voice recording in 1898. What kind of steel wire, usually found in a musical instrument, did he use?",
+      "correctCompletion": "Piano wire",
+      "sourceName": "Computer History Museum: Poulsen records voice on magnetic wire",
+      "sourceUrl": "https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "recording",
+        "magnets",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-574-002",
+      "text": "On Christmas Day in 1926, Kenjiro Takayanagi's experimental television displayed what?",
+      "correctCompletion": "A single Japanese character",
+      "sourceName": "Science Tokyo: Television pioneer Kenjiro Takayanagi",
+      "sourceUrl": "https://www.titech.ac.jp/english/public-relations/about/stories/kenjiro-takayanagi",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "television",
+        "japan",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-580-002",
+      "text": "An early wax cylinder used for office dictation could be rerecorded. What did the operator physically remove to erase the old recording?",
+      "correctCompletion": "A thin layer of wax",
+      "sourceName": "Bill Klinger, Association for Recorded Sound Collections: Library of Congress preservation report",
+      "sourceUrl": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/klinger.pdf#page=4",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "dictation",
+        "history",
+        "recording"
+      ]
+    },
+    {
+      "id": "general-s5k-606-002",
+      "text": "A historic Daboll lighthouse foghorn used compressed air to make which part vibrate?",
+      "correctCompletion": "A reed",
+      "sourceName": "U.S. National Park Service: Register documentation for the fog signal",
+      "sourceUrl": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001360.pdf#page=26",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "lighthouses",
+        "sound",
+        "maritime",
+        "equipment"
+      ]
+    },
+    {
+      "id": "general-s5k-607-001",
+      "text": "Some sailors packed sticky fat into the bottom of a lead weight before lowering it. Besides measuring the depth, what did the sticky bottom bring back?",
+      "correctCompletion": "A sample of the seabed",
+      "sourceName": "Royal Museums Greenwich: Sounding lead and line",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-42888",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "navigation",
+        "lead",
+        "line",
+        "seabed"
+      ]
+    },
+    {
+      "id": "general-s5k-628-003",
+      "text": "Before SOS took over internationally, what three-letter distress call did wireless operators using Marconi’s equipment send?",
+      "correctCompletion": "CQD",
+      "sourceName": "Federal Communications Commission historical report",
+      "sourceUrl": "https://docs.fcc.gov/public/attachments/DOC-308680A1.pdf#page=178",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "morse",
+        "code",
+        "radio",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-658-002",
+      "text": "The Whipple Museum's replicas of Antonie van Leeuwenhoek’s pocket-sized microscope look unusually simple. How many lenses are pinched between the two brass plates?",
+      "correctCompletion": "One",
+      "sourceName": "Whipple Museum: Two Leeuwenhoek-type Microscopes",
+      "sourceUrl": "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/microscopes/dutch-pioneer-antoni-van-leeuwenhoek/two-leeuwenhoek-type",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "microscopes",
+        "netherlands",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-664-001",
+      "text": "What did an early British Travelling Post Office extend beside its carriage to catch mail without stopping the train?",
+      "correctCompletion": "A net",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co205884/replica-grand-junction-railway-travelling-post-office",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "railways",
+        "mail",
+        "logistics"
+      ]
+    },
+    {
+      "id": "general-s5k-672-001",
+      "text": "Two U.S. time-signal stations use different speaking voices, one male and one female. Why are the voices different?",
+      "correctCompletion": "To identify the station",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv/nist-radio-broadcasts-frequently",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "radio",
+        "timekeeping",
+        "stations"
+      ]
+    },
+    {
+      "id": "general-s5k-676-003",
+      "text": "What pattern do the holes form on the spinning Nipkow disk in a mechanical television scanner at the Smithsonian?",
+      "correctCompletion": "Spirals",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_713540",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "early",
+        "television",
+        "scanner"
+      ]
+    },
+    {
+      "id": "general-s5k-687-002",
+      "text": "At Puerto Rico's Arecibo Observatory, how could astronomers aim the giant radio telescope without moving the main dish?",
+      "correctCompletion": "Moved the receivers above it",
+      "sourceName": "Arecibo Observatory forensic engineering report",
+      "sourceUrl": "https://www.naic.edu/arecibo/phil/hardware/telescope/Arecibo-Telescope-Collapse-Forensic-Investigation-508c.pdf#page=62",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "arecibo",
+        "telescope",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-696-001",
+      "text": "When a navigator couldn't see the horizon, an artificial one used with a sextant could provide a reflection. What was the flat reflecting surface on an English example?",
+      "correctCompletion": "Black glass",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1865127",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "sextant",
+        "horizon",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-705-002",
+      "text": "At what wind speed is an FAA-standard windsock designed to extend fully?",
+      "correctCompletion": "15 knots",
+      "sourceName": "Federal Aviation Administration Advisory Circular 150/5345-27F",
+      "sourceUrl": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/150-5345-27F-Wind-Cone.pdf#page=9",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "windsock",
+        "aviation",
+        "airfield"
+      ]
+    },
+    {
+      "id": "general-s5k-706-003",
+      "text": "On a traditional astrolabe, a rotating openwork metal piece sits above a marked plate. What do its little pointers represent?",
+      "correctCompletion": "The positions of stars",
+      "sourceName": "The Metropolitan Museum of Art Islamic Art catalogue",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_from_the_Department_of_Islamic_Art_in_The_Metropolitan_Museum_of_Art.pdf#page=176",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "astrolabe",
+        "rete",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-713-001",
+      "text": "On an early hand-cranked Ericsson telephone, why did both callers turn their cranks again after they had finished talking?",
+      "correctCompletion": "To tell the operator to disconnect",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co33584",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "telephone",
+        "magneto",
+        "operator"
+      ]
+    },
+    {
+      "id": "general-s5k-715-001",
+      "text": "Sony's 1957 ‘pocketable’ TR-63 radio didn't quite fit into an ordinary shirt pocket. What did Sony change for its sales staff?",
+      "correctCompletion": "Their pockets",
+      "sourceName": "Sony corporate history Time Capsule vol. 7",
+      "sourceUrl": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/capsule/07/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "sony",
+        "transistor",
+        "radio",
+        "marketing"
+      ]
+    },
+    {
+      "id": "general-s5k-717-002",
+      "text": "Niépce's surviving early photograph View from the Window at Le Gras isn't on paper. What metal was the image plate made from?",
+      "correctCompletion": "Pewter",
+      "sourceName": "The University of Texas at Austin Harry Ransom Center",
+      "sourceUrl": "https://www.hrc.utexas.edu/press/releases/2003/at-first-light-symposium.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "niepce",
+        "photography",
+        "heliography"
+      ]
+    },
+    {
+      "id": "general-s5k-725-003",
+      "text": "John J. Loud’s 1888 rolling-point pen was meant for writing on rough surfaces an ordinary pen struggled with. Which hard surface did he name as an example?",
+      "correctCompletion": "Wood",
+      "sourceName": "John J. Loud, U.S. Patent 392,046",
+      "sourceUrl": "https://patentyogi.com/wp-content/uploads/2015/10/US392046.pdf#page=2",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "rolling-point",
+        "ballpoint",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-737-001",
+      "text": "In aviation's radio alphabet, why is Juliett written with two t's? Speakers of which language might otherwise leave a single final t silent?",
+      "correctCompletion": "French",
+      "sourceName": "International Civil Aviation Organization postal history",
+      "sourceUrl": "https://www.icao.int/sites/default/files/postalhistory/annex_10_aeronautical_telecommunications.htm",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "icao",
+        "spelling",
+        "alphabet"
+      ]
+    },
+    {
+      "id": "general-s5k-747-001",
+      "text": "In William Gray’s 1891 telephone pay station, what signaled that a coin had been paid?",
+      "correctCompletion": "A bell rang",
+      "sourceName": "William Gray, U.S. Patent 454,470",
+      "sourceUrl": "https://patents.google.com/patent/US454470A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "payphone",
+        "coin",
+        "signal"
+      ]
+    },
+    {
+      "id": "general-s5k-748-001",
+      "text": "The 1874 Sholes & Glidden Type Writer had no way to switch case. How did all its letters appear?",
+      "correctCompletion": "All capitals",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/sholes-gildden-type-writer%3Anmah_850542",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "typewriter",
+        "remington",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-750-002",
+      "text": "Why do many U.S. radio-controlled clocks wait until nighttime to check NIST’s WWVB time signal?",
+      "correctCompletion": "The signal is easier to receive then",
+      "sourceName": "NIST, Help with WWVB Radio Controlled Clocks",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwvb/help-wwvb-radio-controlled",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "wwvb",
+        "radio",
+        "clock"
+      ]
+    },
+    {
+      "id": "general-s5k-751-002",
+      "text": "A Bell Labs usability change moved the Model 500's numbers to the outside of the dial holes. What was left inside each hole to show where to put a finger?",
+      "correctCompletion": "A white dot",
+      "sourceName": "Cooper Hewitt, Smithsonian Design Museum",
+      "sourceUrl": "https://www.cooperhewitt.org/2014/11/07/model-500-telephone-henry-dreyfuss/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "rotary",
+        "phone",
+        "dial",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-755-003",
+      "text": "A Smithsonian ‘conversation tube’ carried someone's voice directly to another person's ear. Its mouthpiece and earpiece were made of what animal material?",
+      "correctCompletion": "Bone",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/hearing-aid%3Anmah_1396224",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "conversation",
+        "tube",
+        "hearing",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-761-001",
+      "text": "A ship's precision chronometer was mounted in a gimbal. What did the mounting do when the ship rolled?",
+      "correctCompletion": "Kept the clock level",
+      "sourceName": "Smithsonian Time and Navigation",
+      "sourceUrl": "https://timeandnavigation.si.edu/multimedia-asset/what-makes-a-sea-chronometer-so-precise",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "marine",
+        "chronometer",
+        "gimbal"
+      ]
+    },
+    {
+      "id": "general-s5k-783-004",
+      "text": "An early Morse telegraph left dots and dashes by denting paper instead of writing with ink. What problem was Morse avoiding?",
+      "correctCompletion": "The pens kept clogging",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/nmah_706644",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "morse",
+        "telegraph",
+        "paper-tape",
+        "embossing"
+      ]
+    },
+    {
+      "id": "general-s5k-785-002",
+      "text": "Britain’s mid-century Speaking Clock prototype played recorded time announcements. What material were its three sound-track discs made of?",
+      "correctCompletion": "Glass",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co33313/speaking-clock-prototype-mk-ii",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "speaking-clock",
+        "signal",
+        "sound",
+        "recording"
+      ]
+    },
+    {
+      "id": "general-s5k-795-002",
+      "text": "In a Smithsonian supermarket scanner from 1974, the red laser didn’t point straight at the barcode. What rotating part redirected its beam up through the glass?",
+      "correctCompletion": "A mirror",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/ko/collections/object/nmah_892778",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "supermarket",
+        "scanner",
+        "laser",
+        "optics",
+        "barcode"
+      ]
+    },
+    {
+      "id": "gps-constellation-satellites",
+      "text": "The Global Positioning System determines position using signals from a constellation of ____.",
+      "correctCompletion": "satellites",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "navigation",
+        "gps"
+      ]
+    },
+    {
+      "id": "gps-satellite-navigation",
+      "text": "GPS determines location using signals transmitted by a constellation of ____.",
+      "correctCompletion": "satellites",
+      "sourceName": "GPS.gov — GPS",
+      "sourceUrl": "https://www.gps.gov/gps",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "GPS",
+        "navigation",
+        "satellites"
+      ]
+    },
+    {
+      "id": "lidar-laser-ranging",
+      "text": "A remote-sensing method that measures distance using laser pulses is called ____.",
+      "correctCompletion": "lidar",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "sensors",
+        "remote-sensing"
+      ]
+    },
+    {
+      "id": "qr-code-auto-parts-management",
+      "text": "The first mission of QR Code was to manage the production of automotive ____.",
+      "correctCompletion": "parts",
+      "sourceName": "DENSO WAVE — QR Code 30th anniversary",
+      "sourceUrl": "https://www.denso-wave.com/en/system/qr/qr30th/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "qr-code",
+        "manufacturing",
+        "technology"
+      ]
+    },
+    {
+      "id": "qr-code-two-dimensional",
+      "text": "A QR code is a type of two-dimensional ____ code.",
+      "correctCompletion": "matrix",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "barcodes",
+        "data"
+      ]
+    }
+  ]
+}

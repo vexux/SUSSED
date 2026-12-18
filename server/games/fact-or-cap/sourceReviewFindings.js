@@ -3,8 +3,8 @@ const ID_PATTERN = /^[a-z0-9][a-z0-9-]{0,127}$/u;
 const OUTCOMES = new Set(["observed", "insufficient", "inaccessible"]);
 
 const TASK_10_IDENTITIES = [
-    { gameId: "fact-or-cap", contentPackId: "general-facts-batch-2026-10", questionId: "saturn-ring-material" },
-    { gameId: "fact-or-cap", contentPackId: "wildlife", questionId: "octopus-hearts" },
+    { gameId: "fact-or-cap", contentPackId: "general-space-astronomy-002", questionId: "saturn-ring-material" },
+    { gameId: "fact-or-cap", contentPackId: "general-life-sciences-009", questionId: "octopus-hearts" },
     { gameId: "fact-or-cap-anime", contentPackId: "anime-facts-batch-2026-10", questionId: "spy-family-anya-ability" }
 ];
 

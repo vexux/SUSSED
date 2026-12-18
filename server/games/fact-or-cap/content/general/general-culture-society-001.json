@@ -1,0 +1,1376 @@
+{
+  "contentPackId": "general-culture-society-001",
+  "questions": [
+    {
+      "id": "ancient-roman-purple-dye",
+      "text": "The ancient Phoenicians traded a costly purple dye made from the shells of murex ____.",
+      "correctCompletion": "snails",
+      "sourceName": "The Metropolitan Museum of Art ? Phoenicia and the Bible",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/phoenicia-and-the-bible",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "ancient-rome",
+        "dye"
+      ]
+    },
+    {
+      "id": "call-and-response-music",
+      "text": "A musical pattern in which one performer or group answers another is called call and ____.",
+      "correctCompletion": "response",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "traditions"
+      ]
+    },
+    {
+      "id": "calligraphy-art-writing",
+      "text": "The art of expressive, skillful handwriting is called ____.",
+      "correctCompletion": "calligraphy",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "arts",
+        "writing"
+      ]
+    },
+    {
+      "id": "chinese-shadow-puppetry-leather",
+      "text": "Traditional Chinese shadow puppets were often made from thin treated animal ____.",
+      "correctCompletion": "hide",
+      "sourceName": "UNESCO — Chinese Shadow Puppetry",
+      "sourceUrl": "https://ich.unesco.org/en/RL/chinese-shadow-puppetry-00421",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "theatre",
+        "china"
+      ]
+    },
+    {
+      "id": "crossword-arthur-wynne",
+      "text": "The earliest crossword puzzle is attributed to Arthur ____.",
+      "correctCompletion": "Wynne",
+      "sourceName": "Library of Congress — Free Puzzles: Word Cross, Crosswords, and Acrostics",
+      "sourceUrl": "https://blogs.loc.gov/headlinesandheroes/2021/11/free-puzzles-word-cross-crosswords-and-acrostics/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "puzzles",
+        "newspapers",
+        "history"
+      ]
+    },
+    {
+      "id": "franklin-glass-armonica-mechanism",
+      "text": "Benjamin Franklin's glass armonica makes sound when moistened fingers touch spinning glass ____.",
+      "correctCompletion": "bowls",
+      "sourceName": "The Franklin Institute — Benjamin Franklin's Glass Armonica",
+      "sourceUrl": "https://fi.edu/en/science-and-education/collection/benjamin-franklins-glass-armonica",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "inventions",
+        "sound"
+      ]
+    },
+    {
+      "id": "fresco-wet-plaster",
+      "text": "A traditional fresco is painted onto freshly applied, still-wet ____.",
+      "correctCompletion": "plaster",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "arts",
+        "painting"
+      ]
+    },
+    {
+      "id": "fugue-contrapuntal",
+      "text": "A musical composition built around a theme introduced and developed through imitative counterpoint is a ____.",
+      "correctCompletion": "fugue",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "hard",
+      "tags": [
+        "music",
+        "composition"
+      ]
+    },
+    {
+      "id": "general-s5k-001-007",
+      "text": "Some medieval European churches guarded long spiraling objects they believed were unicorn horns. From what real animal did they come?",
+      "correctCompletion": "Narwhals",
+      "sourceName": "The Metropolitan Museum of Art — Narwhal Tusk",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/479691?searchField=All",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "medieval",
+        "collections",
+        "animal-objects"
+      ]
+    },
+    {
+      "id": "general-s5k-001-009",
+      "text": "Swiss Post once sold a scented stamp as a nod to a famous Swiss export. What did the stamp smell like?",
+      "correctCompletion": "Chocolate",
+      "sourceName": "Swiss Post — PostDoc C: Special Stamps",
+      "sourceUrl": "https://lernmedien.post.ch/file/1601/download?token=9MtX-3ti#page=3",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "postage",
+        "senses",
+        "switzerland"
+      ]
+    },
+    {
+      "id": "general-s5k-002-004",
+      "text": "A Persian garden carpet at the Met shows crisscrossing streams. What creatures did its weavers put in the water?",
+      "correctCompletion": "Fish",
+      "sourceName": "The Metropolitan Museum of Art — Garden Carpet",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/451940",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "persian",
+        "textiles",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-002-008",
+      "text": "Trinidad and Tobago’s national instrument began as a way to play tunes on what discarded industrial container?",
+      "correctCompletion": "A steel drum",
+      "sourceName": "Trinidad and Tobago Ministry of Foreign and CARICOM Affairs — National Instrument",
+      "sourceUrl": "https://foreign.gov.tt/web/ministry-of-foreign-and-caricom-affairs/national-instrument",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "steelpan",
+        "trinidad",
+        "music"
+      ]
+    },
+    {
+      "id": "general-s5k-003-009",
+      "text": "With a traditional kimono, a small carving called a netsuke could hold a hanging pouch in place. What part of the outfit did the carving stop the cord from slipping past?",
+      "correctCompletion": "The obi sash",
+      "sourceName": "The Metropolitan Museum of Art — Netsuke: From Fashion Fobs to Coveted Collectibles",
+      "sourceUrl": "https://www.metmuseum.org/essays/netsuke-from-fashion-fobs-to-coveted-collectibles",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "japan",
+        "clothing",
+        "netsuke"
+      ]
+    },
+    {
+      "id": "general-s5k-004-004",
+      "text": "A traditional Japanese raincoat in the Met isn’t made from fabric. What leftover material from the rice harvest forms the shaggy coat?",
+      "correctCompletion": "Rice straw",
+      "sourceName": "The Metropolitan Museum of Art — Raincoat",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/88255",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "clothing",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-004-008",
+      "text": "Peru’s Q’eswachaka bridge keeps an Inca tradition alive. Instead of just patching the old rope bridge, what do the communities do to it once a year?",
+      "correctCompletion": "Take it down and rebuild it",
+      "sourceName": "Peru Travel — Q’eswachaka, the Last Inca Bridge",
+      "sourceUrl": "https://www.peru.travel/stories/qeswachaka-the-last-inca-bridge",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "andes",
+        "peru",
+        "community-bridge"
+      ]
+    },
+    {
+      "id": "general-s5k-004-009",
+      "text": "Te Papa has a Māori poi with a dyed flax cord and a ball wrapped in raupō. What wetland plant is raupō?",
+      "correctCompletion": "Bulrush",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa — Poi Raupō",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/2036202",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maori",
+        "poi",
+        "new-zealand",
+        "plants"
+      ]
+    },
+    {
+      "id": "general-s5k-005-002",
+      "text": "Before Sweden’s Icehotel had hotel rooms, visitors slept in a building made of ice because every cabin was booked. What was that building originally used as?",
+      "correctCompletion": "An art gallery",
+      "sourceName": "Icehotel — The Story of Icehotel",
+      "sourceUrl": "https://www.icehotel.com/the-story",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "icehotel",
+        "architecture",
+        "sweden"
+      ]
+    },
+    {
+      "id": "general-s5k-005-008",
+      "text": "For one photo, Abelardo Morell projected New York’s skyline onto a wall without a digital projector. What did he cover the room’s windows with before cutting a tiny hole?",
+      "correctCompletion": "Dark plastic",
+      "sourceName": "Smithsonian American Art Museum — Abelardo Morell’s Camera Obscura Image of Manhattan",
+      "sourceUrl": "https://americanart.si.edu/exhibitions/our-america/online/camera-obscura",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "camera-obscura",
+        "optics",
+        "photography"
+      ]
+    },
+    {
+      "id": "general-s5k-006-004",
+      "text": "A medieval bronze lion at the Met looks like a little sculpture, but it held water for a practical job at the table. What was it used for?",
+      "correctCompletion": "Washing hands",
+      "sourceName": "The Metropolitan Museum of Art — Aquamanile in the Form of a Lion",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/469949",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "medieval",
+        "tableware",
+        "vessels"
+      ]
+    },
+    {
+      "id": "general-s5k-006-005",
+      "text": "Petronella Oortman’s miniature house was valued at about as much as a real Amsterdam home. What feature in its tiny kitchen actually worked?",
+      "correctCompletion": "Running water",
+      "sourceName": "Rijksmuseum — 10 Things About Petronella’s Dolls’ House",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/story/10-things-about-petronella-s-doll-house",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "dolls-houses",
+        "amsterdam",
+        "crafts"
+      ]
+    },
+    {
+      "id": "general-s5k-006-009",
+      "text": "Visitors to Poland’s Wieliczka and Bochnia mines can see underground statues carved from something the miners once took out by the load. What was it?",
+      "correctCompletion": "Rock salt",
+      "sourceName": "UNESCO World Heritage Centre — Wieliczka and Bochnia Royal Salt Mines",
+      "sourceUrl": "https://whc.unesco.org/en/list/0032/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "poland",
+        "mining",
+        "sculpture"
+      ]
+    },
+    {
+      "id": "general-s5k-006-010",
+      "text": "On Rapa Nui’s Anakena beach, some moai have a red pukao. What is that part of the statue meant to represent?",
+      "correctCompletion": "A headdress",
+      "sourceName": "Chile Travel — Anakena",
+      "sourceUrl": "https://chile.travel/en/attractions/anakena/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "rapa-nui",
+        "sculpture",
+        "heritage"
+      ]
+    },
+    {
+      "id": "general-s5k-007-003",
+      "text": "Some Renaissance Italian pharmacy jars have a narrow waist. What did that shape make easier when the jars were lined up on a shelf?",
+      "correctCompletion": "Getting a grip on one",
+      "sourceName": "The Metropolitan Museum of Art — Pharmacy Jar (Albarello)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/188540",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pharmacy",
+        "ceramics",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-007-009",
+      "text": "A Yoruba talking drum can imitate the rise and fall of speech. What does the drummer squeeze to change the pitch?",
+      "correctCompletion": "The cords between the drumheads",
+      "sourceName": "Smithsonian Music — Iya Ilu Dundun, ‘Mother’ Talking Drum",
+      "sourceUrl": "https://music.si.edu/object-day/iya-ilu-dundun-mother-talking-drum",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "yoruba",
+        "talking-drum",
+        "music"
+      ]
+    },
+    {
+      "id": "general-s5k-007-010",
+      "text": "Before it became the first painting in the Museum of Bad Art, where was the picture ‘Lucy in the Field with Flowers’ found?",
+      "correctCompletion": "In the trash",
+      "sourceName": "Museum of Bad Art — History",
+      "sourceUrl": "https://museumofbadart.org/history/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "art",
+        "museums",
+        "origins"
+      ]
+    },
+    {
+      "id": "general-s5k-008-002",
+      "text": "In a traditional Mongolian song ritual, herders sing close to a mother camel and an orphan. What are they coaxing the mother to do?",
+      "correctCompletion": "Adopt the orphan",
+      "sourceName": "Mongolian Digital Ethnography Archive — Camel Coaxing Ritual",
+      "sourceUrl": "https://www.digitalmongolia.org/collection/cb9e0c34-13b1-423f-b208-333eab8b1e9f/index-en.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "mongolia",
+        "ritual",
+        "music"
+      ]
+    },
+    {
+      "id": "general-s5k-008-003",
+      "text": "When Jeju’s traditional haenyeo divers surface for air, what distinctive noise tells a listener they’re back above water?",
+      "correctCompletion": "A whistle-like sound",
+      "sourceName": "National Institute of Korean History — Haenyeo, Female Divers in Jeju",
+      "sourceUrl": "https://contents.history.go.kr/front/tz/view.do?levelId=tz_b63",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jeju",
+        "diving",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-008-005",
+      "text": "A fine Chinese glass bottle at the British Museum was painted from the inside through its narrow neck. What was the very thin brush made from?",
+      "correctCompletion": "Bamboo",
+      "sourceName": "British Museum on Google Arts & Culture — Glass Bottle Made by Liu Shou-ben",
+      "sourceUrl": "https://artsandculture.google.com/asset/glass-snuff-bottle-made-by-liu-shou-ben/5wEwWcVDApcISg?hl=en",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "china",
+        "painting",
+        "glass"
+      ]
+    },
+    {
+      "id": "general-s5k-009-003",
+      "text": "Traditional Akan goldweights were used to weigh gold dust. Despite the name, what metal were the weights themselves usually cast from?",
+      "correctCompletion": "Brass",
+      "sourceName": "University of Michigan Museum of Art — Goldweight",
+      "sourceUrl": "https://umma.umich.edu/objects/goldweight-2010-1-187/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "akan",
+        "ghana",
+        "trade"
+      ]
+    },
+    {
+      "id": "general-s5k-009-004",
+      "text": "Traditional Jaipur blue pottery isn’t made like an ordinary clay pot. What crushed mineral makes up a major part of its dough?",
+      "correctCompletion": "Quartz",
+      "sourceName": "India Brand Equity Foundation — Blue Pottery of Jaipur",
+      "sourceUrl": "https://www.ibef.org/experience-india/products/blue-pottery-of-jaipur",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "jaipur",
+        "india",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "general-s5k-009-005",
+      "text": "A South Indian veena’s strings make a buzzing tone called javārī as they vibrate against which flat piece of the instrument?",
+      "correctCompletion": "The bridge",
+      "sourceName": "The Metropolitan Museum of Art — Vina",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/506151",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "veena",
+        "instrument",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-009-009",
+      "text": "A motif on traditional Toda embroidery from the Nilgiris is named for a buffalo’s curved body part. Which part inspired it?",
+      "correctCompletion": "The horns",
+      "sourceName": "Government Museum Chennai — The Embroidered Textiles of the Toda Tribes of the Nilgiris",
+      "sourceUrl": "https://govtmuseumchennai.org/uploads/topics/16527875085346.pdf#page=17",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "toda",
+        "nilgiris",
+        "embroidery"
+      ]
+    },
+    {
+      "id": "general-s5k-010-003",
+      "text": "Mr. ZIP advertised ZIP Codes for the U.S. Postal Service, but the cartoon postman was originally drawn for what kind of business?",
+      "correctCompletion": "A bank",
+      "sourceName": "U.S. Postal Service historian — Mr. ZIP",
+      "sourceUrl": "https://about.usps.com/who/profile/history/pdf/mr-zip.pdf#page=1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "postal",
+        "history",
+        "branding"
+      ]
+    },
+    {
+      "id": "general-s5k-010-008",
+      "text": "Nobody knows for sure what inspired the domed roof of Britain’s K2 red phone box, but the most-cited candidate at Sir John Soane’s Museum is an unusual family structure. What kind?",
+      "correctCompletion": "A tomb",
+      "sourceName": "Sir John Soane’s Museum — Sir John Soane and the Red Telephone Box",
+      "sourceUrl": "https://www.soane.org/features/sir-john-soane-and-red-telephone-box-0",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "telephone-box",
+        "architecture",
+        "london"
+      ]
+    },
+    {
+      "id": "general-s5k-010-010",
+      "text": "The Cupnoodles Museum didn’t draw a bowl of ramen for its logo. Instead it lined up three of what punctuation mark?",
+      "correctCompletion": "Exclamation marks",
+      "sourceName": "Cupnoodles Museum Yokohama — About",
+      "sourceUrl": "https://www.cupnoodles-museum.jp/en/yokohama/about/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cup-noodles",
+        "museum",
+        "logos"
+      ]
+    },
+    {
+      "id": "general-s5k-012-004",
+      "text": "The Met’s Puerto Rican maraca isn’t a metal bell or a wooden box. What hollow plant part forms its body?",
+      "correctCompletion": "A gourd",
+      "sourceName": "The Metropolitan Museum of Art — Maraca (Gourd Rattle)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/502808",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "puerto-rico",
+        "music",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-012-008",
+      "text": "An X-ray of Van Gogh’s ‘Head of a Peasant Woman’ revealed a hidden painting on the reverse. What did the figure on the back almost certainly depict?",
+      "correctCompletion": "Van Gogh himself",
+      "sourceName": "National Galleries of Scotland — Hidden Van Gogh Self-Portrait Discovered",
+      "sourceUrl": "https://www.nationalgalleries.org/art-and-artists/features/hidden-van-gogh-self-portrait-discovered",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "paintings",
+        "conservation",
+        "x-ray"
+      ]
+    },
+    {
+      "id": "general-s5k-012-009",
+      "text": "On Franklin’s glass armonica, each glass bowl had a different pitch. What visual change helped the player tell the notes apart?",
+      "correctCompletion": "Different colors",
+      "sourceName": "The Franklin Institute — Benjamin Franklin’s Glass Armonica",
+      "sourceUrl": "https://fi.edu/en/science-and-education/collection/benjamin-franklins-glass-armonica",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "franklin",
+        "musical-instruments",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-013-008",
+      "text": "John Cage’s 4′33″ can be performed on any instrument. What does the score tell the performer to do?",
+      "correctCompletion": "Remain silent",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://blogs.loc.gov/nls-music-notes/2020/09/embracing-uncertainty-john-cage/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "john-cage",
+        "composition",
+        "silence"
+      ]
+    },
+    {
+      "id": "general-s5k-014-005",
+      "text": "What did the crew tap against the backstage floor to make horse hoofbeats in Orson Welles’s 1936 production of Macbeth?",
+      "correctCompletion": "Coconut shells",
+      "sourceName": "George Mason University Federal Theatre oral history",
+      "sourceUrl": "https://vwpa.gmu.edu/audiocollection/static/data/C0153_B018Dudley_e/C0153_B018Dudley_e.pdf#page=24",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "macbeth",
+        "stage-sound",
+        "hoofbeats"
+      ]
+    },
+    {
+      "id": "general-s5k-014-006",
+      "text": "In Orson Welles’s Macbeth, what did the stage crew tumble inside a drum to mimic rain hitting a tin roof?",
+      "correctCompletion": "Small pebbles",
+      "sourceName": "George Mason University Federal Theatre oral history",
+      "sourceUrl": "https://vwpa.gmu.edu/audiocollection/static/data/C0153_B018Dudley_e/C0153_B018Dudley_e.pdf#page=24",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "macbeth",
+        "stage-sound",
+        "rain-drum"
+      ]
+    },
+    {
+      "id": "general-s5k-014-007",
+      "text": "How does a theremin player change the note without touching the instrument?",
+      "correctCompletion": "By moving a hand near an antenna",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/739621",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "theremin",
+        "pitch",
+        "electronic-music"
+      ]
+    },
+    {
+      "id": "general-s5k-014-008",
+      "text": "The Montreal Symphony’s octobass stands almost 12 feet tall. How does the player press its strings against a fretboard too high to reach?",
+      "correctCompletion": "With a system of levers",
+      "sourceName": "Orchestre symphonique de Montréal",
+      "sourceUrl": "https://osm.ca/en/news/a-world-premiere-an-octobass-makes-its-arrival-at-the-osm/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "octobass",
+        "fretboard",
+        "montreal"
+      ]
+    },
+    {
+      "id": "general-s5k-015-005",
+      "text": "Māori weavers use a coastal sedge called pīkao in patterned wall panels. What colour do its dried leaves contribute?",
+      "correctCompletion": "Bright yellow",
+      "sourceName": "New Zealand Department of Conservation",
+      "sourceUrl": "https://www.doc.govt.nz/pikao",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "pikao",
+        "tukutuku",
+        "maori-weaving"
+      ]
+    },
+    {
+      "id": "general-s5k-017-004",
+      "text": "To remove discoloured adhesive from an old sketch in Udaipur’s City Palace Museum, what did conservators float the separated sections in?",
+      "correctCompletion": "Water",
+      "sourceName": "Smithsonian National Museum of Asian Art conservation publication",
+      "sourceUrl": "https://asia.si.edu/wp-content/uploads/2023/04/Udaipur_Behind-the-Frame.pdf#page=4",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "udaipur",
+        "paper-conservation",
+        "sketch"
+      ]
+    },
+    {
+      "id": "general-s5k-018-003",
+      "text": "An Ethiopian amole could be traded as money or shaved down to flavour dinner. What was the bar made of?",
+      "correctCompletion": "Rock salt",
+      "sourceName": "Cambridge Museum of Archaeology and Anthropology",
+      "sourceUrl": "https://collections.maa.cam.ac.uk/objects/549731/?query=ethiopia",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ethiopia",
+        "amole",
+        "currency"
+      ]
+    },
+    {
+      "id": "general-s5k-019-008",
+      "text": "Artist Hubert Duprat gave aquatic larvae unusual materials to build their protective cases. What made the finished cases look like jewellery?",
+      "correctCompletion": "Gold flakes and gemstones",
+      "sourceName": "Art and Science research article",
+      "sourceUrl": "https://www.openscience.fr/IMG/pdf/iste_artsci22v6n1_2.pdf#page=14",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "hubert-duprat",
+        "caddisfly",
+        "sculpture"
+      ]
+    },
+    {
+      "id": "general-s5k-021-005",
+      "text": "Some ancient mirrors from Çatalhöyük can still reflect a face after thousands of years. What volcanic material was polished to make them?",
+      "correctCompletion": "Obsidian",
+      "sourceName": "Çatalhöyük Research Project",
+      "sourceUrl": "https://www.catalhoyuk.com/sites/default/files/media/pdf/Archive_Report_2012.pdf#page=7",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "catalhoyuk",
+        "obsidian",
+        "ancient-mirror"
+      ]
+    },
+    {
+      "id": "general-s5k-021-007",
+      "text": "A pair of Inuit wooden snow goggles in the National Maritime Museum has no glass lenses. What limits the glare that reaches the wearer’s eyes?",
+      "correctCompletion": "Very narrow viewing slits",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-1165907",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "inuit",
+        "snow-goggles",
+        "glare"
+      ]
+    },
+    {
+      "id": "general-s5k-023-002",
+      "text": "A traditional Asante loom makes kente fabric only about four inches wide at a time. How is a full-size cloth made from it?",
+      "correctCompletion": "Narrow strips are sewn edge to edge",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/894795",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "asante",
+        "kente",
+        "strip-weaving"
+      ]
+    },
+    {
+      "id": "general-s5k-023-005",
+      "text": "In 1833 Elizabeth Philpot drew an ichthyosaur skull in ink extracted from another fossil. What kind of animal supplied the ink?",
+      "correctCompletion": "A fossil squid",
+      "sourceName": "Oxford University Museum of Natural History",
+      "sourceUrl": "https://oumnh.web.ox.ac.uk/learn-mary-annings-ichthyosaur",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "elizabeth-philpot",
+        "fossil-ink",
+        "ichthyosaur"
+      ]
+    },
+    {
+      "id": "general-s5k-025-007",
+      "text": "Frank Gehry’s Wiggle Chair is made from about sixty layers of a material more familiar from shipping boxes. What is it?",
+      "correctCompletion": "Corrugated cardboard",
+      "sourceName": "Design Museum",
+      "sourceUrl": "https://designmuseum.org/design/chairs-1970s",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "gehry",
+        "wiggle-chair",
+        "cardboard"
+      ]
+    },
+    {
+      "id": "general-s5k-026-002",
+      "text": "In Through the Looking-Glass, how does Alice make the backward text of ‘Jabberwocky’ readable?",
+      "correctCompletion": "She holds it up to a mirror",
+      "sourceName": "Lewis Carroll, Through the Looking-Glass",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/12/pg12-images.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "alice",
+        "jabberwocky",
+        "mirror-writing"
+      ]
+    },
+    {
+      "id": "general-s5k-027-007",
+      "text": "A Virginia newspaper in 1916 suggested dressing what common household clips up as Santa to fasten little presents on a Christmas tree?",
+      "correctCompletion": "Clothespins",
+      "sourceName": "Big Stone Gap Post via the Library of Congress",
+      "sourceUrl": "https://tile.loc.gov/storage-services/service/ndnp/vi/batch_vi_jade_ver01/data/sn88061179/00175033853/1916121301/0215.pdf#page=1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "christmas-tree",
+        "ornaments",
+        "clothespins"
+      ]
+    },
+    {
+      "id": "general-s5k-027-008",
+      "text": "What did Frida Kahlo’s mother put above her bed so she could paint self-portraits after her accident?",
+      "correctCompletion": "A mirror",
+      "sourceName": "Museo Frida Kahlo",
+      "sourceUrl": "https://www.museofridakahlo.org.mx/museo/?lang=en",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "frida-kahlo",
+        "casa-azul",
+        "mirror"
+      ]
+    },
+    {
+      "id": "general-s5k-028-005",
+      "text": "When Britain went decimal, its old sixpence didn’t disappear immediately. How much was it worth in new pence?",
+      "correctCompletion": "2½ pence",
+      "sourceName": "University of Nottingham Manuscripts and Special Collections",
+      "sourceUrl": "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/weightsandmeasures/money.aspx",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "sixpence",
+        "decimalisation",
+        "sterling-history"
+      ]
+    },
+    {
+      "id": "general-s5k-028-006",
+      "text": "The Prado’s early copy of the Mona Lisa once appeared to have a plain black background. What was hiding under the later paint?",
+      "correctCompletion": "A landscape",
+      "sourceName": "Museo Nacional del Prado exhibition guide",
+      "sourceUrl": "https://diario.madrid.es/wp-content/uploads/2021/09/210917_PRADO_LEO_Folleto-Fisico_2-1.pdf#page=2",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "prado",
+        "mona-lisa",
+        "restoration"
+      ]
+    },
+    {
+      "id": "general-s5k-030-006",
+      "text": "Historical paint recipes treated ‘mummy brown’ as a literal name. What went into that version of the pigment?",
+      "correctCompletion": "Ground remains from Egyptian mummies",
+      "sourceName": "Getty Research publication",
+      "sourceUrl": "https://www.getty.edu/publications/artists-things/things/color-box/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "mummy-brown",
+        "historical-pigment",
+        "egypt"
+      ]
+    },
+    {
+      "id": "general-s5k-031-001",
+      "text": "What do residents of Djenné traditionally work together to renew on the outside of the Great Mosque every year?",
+      "correctCompletion": "Its mud plaster",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/urban-heritage-atlas/djenne/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "djenne",
+        "great-mosque",
+        "mud-plaster"
+      ]
+    },
+    {
+      "id": "general-s5k-031-006",
+      "text": "What part of the body did Gulf pearl divers clamp with a small tool called an al fatam?",
+      "correctCompletion": "The nose",
+      "sourceName": "Qatar Museums",
+      "sourceUrl": "https://collections.qm.org.qa/en/objects/divers-nose-clip-qnm2015667",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pearl-diving",
+        "al-fatam",
+        "gulf"
+      ]
+    },
+    {
+      "id": "general-s5k-032-001",
+      "text": "A traditional Japanese Raku tea bowl doesn’t start out spinning on a potter’s wheel. How is its shape formed?",
+      "correctCompletion": "It is moulded by hand",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/62898",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "raku",
+        "tea-bowl",
+        "japanese-ceramics"
+      ]
+    },
+    {
+      "id": "general-s5k-032-002",
+      "text": "Look closely at the leaves of the National Palace Museum’s Jadeite Cabbage. What tiny creatures did its sculptor hide there?",
+      "correctCompletion": "A katydid and a locust",
+      "sourceName": "National Palace Museum",
+      "sourceUrl": "https://south.npm.gov.tw/english/ExhibitionsDetailE003110.aspx?Cond=e14a32a8-fc0a-4ea1-a089-13b02c853c36&State=2&appname=Exhibition3113EN",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "jadeite-cabbage",
+        "qing",
+        "stone-carving"
+      ]
+    },
+    {
+      "id": "general-s5k-032-003",
+      "text": "What mineral pigment did Chinese porcelain makers import from Iran to paint some of their blue-and-white wares?",
+      "correctCompletion": "Cobalt blue",
+      "sourceName": "Museum for Islamic Art, Berlin State Museums",
+      "sourceUrl": "https://islamic-art.smb.museum/en/story/europeans-in-persian-pottery?lang=en",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "porcelain",
+        "cobalt",
+        "iran",
+        "china"
+      ]
+    },
+    {
+      "id": "general-s5k-032-005",
+      "text": "In Korea’s Jultagi tradition, who trades jokes from the ground with a performer balancing on the tightrope?",
+      "correctCompletion": "A clown",
+      "sourceName": "UNESCO Intangible Cultural Heritage committee",
+      "sourceUrl": "https://ich.unesco.org/doc/src/17331-EN.pdf#page=130",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jultagi",
+        "korean",
+        "tightrope"
+      ]
+    },
+    {
+      "id": "general-s5k-035-001",
+      "text": "Arthur Conan Doyle wrote a tiny book by hand for Queen Mary’s Dolls’ House. In it, which character tries to copy Sherlock Holmes’s methods?",
+      "correctCompletion": "Dr Watson",
+      "sourceName": "Royal Collection Trust",
+      "sourceUrl": "https://www.rct.uk/articles/queen-marys-dolls-house-library",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "queen-mary",
+        "dolls-house",
+        "conan-doyle"
+      ]
+    },
+    {
+      "id": "general-s5k-035-005",
+      "text": "Some of Theo Jansen’s wind-powered walking sculptures store air to keep moving. What everyday containers hold that air?",
+      "correctCompletion": "Used lemonade bottles",
+      "sourceName": "TED artist demonstration and biography",
+      "sourceUrl": "https://www.ted.com/speakers/theo_jansen",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "strandbeest",
+        "theo-jansen",
+        "air-storage"
+      ]
+    },
+    {
+      "id": "general-s5k-036-002",
+      "text": "Some of the oldest musical instruments excavated in Vietnam worked like a xylophone, but the notes came from plates made of what?",
+      "correctCompletion": "Stone",
+      "sourceName": "Antiquity archaeological research article",
+      "sourceUrl": "https://www.cambridge.org/core/journals/antiquity/article/in-search-of-a-musical-past-evidence-for-early-chordophones-from-vietnam/7A195B3ACFA44E291A9DF2B8EDFFD03A",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "vietnam",
+        "lithophone",
+        "percussion"
+      ]
+    },
+    {
+      "id": "general-s5k-036-004",
+      "text": "Philippines’ Las Piñas Bamboo Organ has more than a thousand pipes. What are the ones that aren’t bamboo made of?",
+      "correctCompletion": "Metal",
+      "sourceName": "City of Las Piñas",
+      "sourceUrl": "https://laspinascity.gov.ph/lifestyle/18/index",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "las-pinas",
+        "bamboo-organ",
+        "metal"
+      ]
+    },
+    {
+      "id": "general-s5k-036-005",
+      "text": "A dark mirror linked to Elizabeth I’s adviser John Dee is now in the British Museum. Chemical tests traced the volcanic glass to what modern country?",
+      "correctCompletion": "Mexico",
+      "sourceName": "Antiquity archaeological research article",
+      "sourceUrl": "https://www.cambridge.org/core/journals/antiquity/article/mirror-the-magus-and-more-reflections-on-john-dees-obsidian-mirror/38D4BFEA2CB9766973791029C2EE1289",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "john-dee",
+        "obsidian-mirror",
+        "mexico"
+      ]
+    },
+    {
+      "id": "general-s5k-038-004",
+      "text": "An ethnographer in Cape Town’s Crossroads watched children build toy cars with wire frames. What did the children cut up to make the wheels?",
+      "correctCompletion": "Plastic bottles",
+      "sourceName": "University of Cape Town ethnographic study",
+      "sourceUrl": "https://open.uct.ac.za/server/api/core/bitstreams/e7873d4b-3359-482d-8610-7aa24c5eac8a/content#page=171",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "crossroads",
+        "wire-cars",
+        "south-africa"
+      ]
+    },
+    {
+      "id": "general-s5k-038-005",
+      "text": "A Ghanaian artist in a funeral museum’s collection made wooden models of a KLM airliner, a lobster and a shallot. What were they designed to be?",
+      "correctCompletion": "Coffins",
+      "sourceName": "National Museum of Funeral History",
+      "sourceUrl": "https://nmfh.org/portfolio-item/a-life-well-lived-fantasy-coffins-from-ghana/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ghana",
+        "kane-quaye",
+        "fantasy-coffins"
+      ]
+    },
+    {
+      "id": "general-s5k-038-006",
+      "text": "An Indonesian batik artist draws dots and lines on fabric with a tool resembling a little pen. What flows out of the pen?",
+      "correctCompletion": "Hot wax",
+      "sourceName": "UNESCO Indonesian batik inscription documentation",
+      "sourceUrl": "https://ich.unesco.org/doc/src/06910-EN.pdf#page=18",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "indonesian",
+        "batik",
+        "canting",
+        "wax"
+      ]
+    },
+    {
+      "id": "general-s5k-039-002",
+      "text": "In Kanazawa’s Kenrokuen Garden, trees get cones of rope hung from tall poles before winter. What do the ropes prevent?",
+      "correctCompletion": "Branches snapping under heavy snow",
+      "sourceName": "Kanazawa official visitor guide",
+      "sourceUrl": "https://visitkanazawa.jp/en/spot/detail_50425.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kanazawa",
+        "yukitsuri",
+        "winter-garden"
+      ]
+    },
+    {
+      "id": "general-s5k-039-003",
+      "text": "To get through the tiny nijiriguchi entrance of a traditional Japanese tea room, what must guests do?",
+      "correctCompletion": "Crouch or go in on their knees",
+      "sourceName": "Journal of Philosophy of Education research article",
+      "sourceUrl": "https://academic.oup.com/jope/article/58/5/697/7754098",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "nijiriguchi",
+        "japanese-tea",
+        "architecture"
+      ]
+    },
+    {
+      "id": "general-s5k-040-007",
+      "text": "Britain’s K2 phone box became famous in red. What colour did its designer Giles Gilbert Scott originally suggest for the outside?",
+      "correctCompletion": "Silver",
+      "sourceName": "BT Archives",
+      "sourceUrl": "https://www.bt.com/bt-plc/assets/documents/about-bt/our-history/bt-archives/information-sheets-and-timelines/telephone-kiosks.pdf#page=2",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "k2",
+        "telephone-box",
+        "gilbert-scott",
+        "paint"
+      ]
+    },
+    {
+      "id": "general-s5k-040-008",
+      "text": "Tourists can collect Japanese cards that celebrate small works of public art under their feet. What objects appear on them?",
+      "correctCompletion": "Decorated manhole covers",
+      "sourceName": "Government of Japan public relations publication",
+      "sourceUrl": "https://www.gov-online.go.jp/en/assets/hj_october_2025_all.pdf#page=22",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "manhole-cards",
+        "street-design"
+      ]
+    },
+    {
+      "id": "general-s5k-042-004",
+      "text": "Tilt a 12-sided British £1 coin and its little security image changes from a pound sign into what?",
+      "correctCompletion": "The number 1",
+      "sourceName": "Royal Mint",
+      "sourceUrl": "https://www.royalmint.com/corporate/circulating-coin/newonepoundcoin/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pound-coin",
+        "security-image",
+        "royal-mint"
+      ]
+    },
+    {
+      "id": "general-s5k-044-004",
+      "text": "In 1937 Levi’s started sewing denim over the copper rivets on back pockets. What problem were customers complaining about?",
+      "correctCompletion": "The rivets scratched seats and saddles",
+      "sourceName": "Levi Strauss & Co. archive",
+      "sourceUrl": "https://www.levistrauss.com/2017/01/12/pockets-full-history/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "levis",
+        "hidden-rivets",
+        "jeans"
+      ]
+    },
+    {
+      "id": "general-s5k-045-001",
+      "text": "A long pale smear at the bottom of Holbein’s The Ambassadors turns into a recognisable object if you look from the side. What is it?",
+      "correctCompletion": "A skull",
+      "sourceName": "National Gallery, London",
+      "sourceUrl": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "holbein",
+        "ambassadors",
+        "anamorphosis"
+      ]
+    },
+    {
+      "id": "general-s5k-045-003",
+      "text": "Illustrator John Callcott Horsley personalised the 1843 Christmas card he sent Henry Cole. What did he draw in the corner instead of signing his name?",
+      "correctCompletion": "A tiny self-portrait",
+      "sourceName": "Victoria and Albert Museum",
+      "sourceUrl": "https://www.vam.ac.uk/articles/the-first-christmas-card",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "christmas-card",
+        "horsley",
+        "henry-cole"
+      ]
+    },
+    {
+      "id": "general-s5k-048-008",
+      "text": "Laurel and Hardy’s 1927 silent short The Battle of the Century ends with an out-of-control fight. What are people throwing?",
+      "correctCompletion": "Pies",
+      "sourceName": "Library of Congress National Film Registry",
+      "sourceUrl": "https://blogs.loc.gov/loc/2020/12/the-battle-of-the-century-laurel-and-hardys-lost-classic-enters-the-national-film-registry/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "laurel-and-hardy",
+        "silent-film",
+        "pie-fight"
+      ]
+    },
+    {
+      "id": "general-s5k-048-009",
+      "text": "How did an early colour version of Georges Méliès’s 1902 film A Trip to the Moon get its colour long before colour film stock?",
+      "correctCompletion": "Individual frames were painted by hand",
+      "sourceName": "Kinema film history article",
+      "sourceUrl": "https://openjournals.uwaterloo.ca/kinema/article/download/1280/1649/2936#page=1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "melies",
+        "trip-to-the-moon",
+        "hand-colour"
+      ]
+    },
+    {
+      "id": "general-s5k-049-003",
+      "text": "Tipu Sultan’s near-life-size wooden tiger has a hinged flap in its side. What mechanical instrument is hidden under it?",
+      "correctCompletion": "An organ",
+      "sourceName": "Victoria and Albert Museum",
+      "sourceUrl": "https://www.vam.ac.uk/articles/tipus-tiger",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tipu-sultan",
+        "wooden-tiger",
+        "automaton"
+      ]
+    },
+    {
+      "id": "general-s5k-051-005",
+      "text": "What did Robert Louis Stevenson and his stepson make for fun before he started writing Treasure Island?",
+      "correctCompletion": "A hand-drawn island map",
+      "sourceName": "National Library of Israel",
+      "sourceUrl": "https://blog.nli.org.il/en/robert_louis_stevenson/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "treasure-island",
+        "stevenson",
+        "osbourne"
+      ]
+    },
+    {
+      "id": "general-s5k-052-001",
+      "text": "A ‘mermaid’ in the British Museum has a real fish tail attached to the upper body of what animal?",
+      "correctCompletion": "A monkey",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2020-10/Membership_highlight_trail_British_Museum.pdf#page=9",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "british-museum",
+        "mermaid",
+        "curiosity"
+      ]
+    },
+    {
+      "id": "general-s5k-052-003",
+      "text": "When someone presses a key on Virginia’s Great Stalacpipe Organ, what does the key make a little mallet strike?",
+      "correctCompletion": "A cave stalactite",
+      "sourceName": "Luray Caverns",
+      "sourceUrl": "https://luraycaverns.com/news/the-great-stalacpipe-organ/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "stalacpipe-organ",
+        "luray",
+        "caverns"
+      ]
+    },
+    {
+      "id": "general-s5k-052-004",
+      "text": "The ancient flutes found at Jiahu in China were made from the wing bones of what bird?",
+      "correctCompletion": "Red-crowned crane",
+      "sourceName": "Nature archaeological research article",
+      "sourceUrl": "https://www.nature.com/articles/43865",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "jiahu",
+        "flute",
+        "crane-bone"
+      ]
+    },
+    {
+      "id": "general-s5k-053-004",
+      "text": "How did an early player piano know which notes to play from a strip of paper?",
+      "correctCompletion": "It read holes punched in the paper",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8034538",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pianola",
+        "paper-roll",
+        "self-playing"
+      ]
+    },
+    {
+      "id": "general-s5k-054-006",
+      "text": "A naturally golden cape exhibited at the V&A took material gathered from over a million animals in Madagascar. What were the animals?",
+      "correctCompletion": "Golden orb-weaver spiders",
+      "sourceName": "Victoria and Albert Museum",
+      "sourceUrl": "https://www.vam.ac.uk/articles/golden-spider-silk",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "spider-silk",
+        "cape",
+        "madagascar"
+      ]
+    },
+    {
+      "id": "general-s5k-054-007",
+      "text": "A Victorian wreath in the Met looks like a little lyre decorated with flowers. What material went into making those finely woven decorations?",
+      "correctCompletion": "Human hair",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/903057",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "victorian",
+        "hairwork",
+        "lyre",
+        "wreath"
+      ]
+    },
+    {
+      "id": "general-s5k-055-006",
+      "text": "The Ethiopian calendar adds a short final month after its twelve 30-day months. How long is that extra month?",
+      "correctCompletion": "Five or six days",
+      "sourceName": "Embassy of Ethiopia",
+      "sourceUrl": "https://ethiopianembassy.org/ethiopian-time/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ethiopian-calendar",
+        "geez",
+        "pagumen"
+      ]
+    },
+    {
+      "id": "general-s5k-056-001",
+      "text": "For the 30th anniversary of Star Wars in 2007, what character did the U.S. Postal Service make hundreds of ordinary mailboxes resemble?",
+      "correctCompletion": "R2-D2",
+      "sourceName": "United States Postal Service history",
+      "sourceUrl": "https://about.usps.com/who/profile/history/pdf/mail-collection-boxes.pdf#page=11",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "star-wars",
+        "r2d2",
+        "usps-mailbox"
+      ]
+    },
+    {
+      "id": "general-s5k-057-003",
+      "text": "Japanese artist Takashi Naraha set light-coloured shapes into a dark cave-like metro station in Stockholm. What shapes stick out of the ceiling and platform?",
+      "correctCompletion": "Cubes",
+      "sourceName": "Visit Stockholm city guide",
+      "sourceUrl": "https://www.visitstockholm.com/o/solna-strand-subway-station/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "solna-strand",
+        "takashi-naraha",
+        "subway-art"
+      ]
+    },
+    {
+      "id": "general-s5k-064-001",
+      "text": "Christo and Jeanne-Claude’s saffron-coloured Gates filled Central Park with fabric in 2005. How long did the finished installation stay up?",
+      "correctCompletion": "16 days",
+      "sourceName": "Christo and Jeanne-Claude official archive",
+      "sourceUrl": "https://christojeanneclaude.net/artworks/the-gates/?view=info",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "christo",
+        "jeanne-claude",
+        "the-gates"
+      ]
+    },
+    {
+      "id": "general-s5k-064-002",
+      "text": "The silver fabric Christo and Jeanne-Claude used to wrap the Reichstag had an everyday industrial use. What was it normally used in?",
+      "correctCompletion": "Water filters",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8647838/six-silver-fabric-samples-from-wrapped-reichstag-by-christo-and-jeanne-claude-materials",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "wrapped-reichstag",
+        "christo",
+        "silver-fabric"
+      ]
+    },
+    {
+      "id": "general-s5k-064-003",
+      "text": "The Bayeux Tapestry has a misleading name. If its pictures were stitched onto cloth already woven, what kind of textile is it technically?",
+      "correctCompletion": "Embroidery",
+      "sourceName": "Bayeux Museum",
+      "sourceUrl": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/tapestry-or-embroidery/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "bayeux",
+        "tapestry",
+        "embroidery"
+      ]
+    },
+    {
+      "id": "general-s5k-064-004",
+      "text": "In 2015, visitors to Bamiyan saw one of the missing Buddha figures appear in its empty niche. What made that temporary recreation possible?",
+      "correctCompletion": "A light projection",
+      "sourceName": "Maxwell Museum of Anthropology",
+      "sourceUrl": "https://maxwellmuseum.unm.edu/sites/default/files/public/online-exhibits/Iconoclasm%20July%2016%202020%20The%20Maxwell%20Museum%20of%20Anthropology.pdf#page=14",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "bamiyan",
+        "buddhas",
+        "projection"
+      ]
+    },
+    {
+      "id": "general-s5k-065-003",
+      "text": "Anna Atkins made blue photographic images of algae in the 1840s without pointing a camera at them. Where did she put each specimen?",
+      "correctCompletion": "Directly onto the photographic paper",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/anna-atkins-cyanotypes-the-first-book-of-photographs.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "anna-atkins",
+        "cyanotype",
+        "algae"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1341 @@
+{
+  "contentPackId": "anime-t-z-001",
+  "questions": [
+    {
+      "id": "anime-s5k-231-001",
+      "text": "Some shots in Mamoru Oshii’s fast-food mockumentary Tachigui look like old archive footage. What were those shots actually made with?",
+      "correctCompletion": "3D computer animation",
+      "sourceName": "Production I.G, Tachigui overview and making of",
+      "sourceUrl": "https://productionig.com/contents/works_sp/35_/index.html",
+      "category": "tachigui",
+      "difficulty": "medium",
+      "tags": [
+        "mockumentary",
+        "fake-archive"
+      ]
+    },
+    {
+      "id": "anime-s5k-231-002",
+      "text": "Making Tachigui’s cutout-like cast started with Mamoru Oshii and a photographer taking roughly how many photos?",
+      "correctCompletion": "More than 30,000",
+      "sourceName": "Production I.G, Tachigui overview and making of",
+      "sourceUrl": "https://productionig.com/contents/works_sp/35_/index.html",
+      "category": "tachigui",
+      "difficulty": "medium",
+      "tags": [
+        "superlivemation",
+        "photography"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-035",
+      "text": "Before storyboarding Tamako Love Story, what unusual mountain ritual did Naoko Yamada reportedly try?",
+      "correctCompletion": "standing under a waterfall",
+      "sourceName": "Animate Times: Tamako Love Story Staff Stage Greeting Report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1401535119",
+      "category": "tamako-market",
+      "difficulty": "medium",
+      "tags": [
+        "creator-ritual",
+        "storyboarding"
+      ]
+    },
+    {
+      "id": "anime-s5k-032-003",
+      "text": "During the first animation meetings for Tamako Love Story, the director was still struggling to storyboard scenes for one character. Whose scenes were missing?",
+      "correctCompletion": "Tamako’s",
+      "sourceName": "Tamako Love Story official film site: Director Naoko Yamada interview",
+      "sourceUrl": "https://tamakolovestory.com/special/interview/",
+      "category": "tamako-market",
+      "difficulty": "medium",
+      "tags": [
+        "storyboard-holdback",
+        "lead-character"
+      ]
+    },
+    {
+      "id": "anime-s5k-024-003",
+      "text": "To make Kyoto feel recognizable in The Tatami Galaxy, Masaaki Yuasa mixed the drawn city with what real-world material?",
+      "correctCompletion": "Actual photographs of Kyoto",
+      "sourceName": "Masaaki Yuasa interview: The Tatami Galaxy, part 1, translated archival interview",
+      "sourceUrl": "https://seizonsenryaku1.wordpress.com/2017/09/16/masaaki-yuasa-interview-on-the-tatami-galaxy-part-12/",
+      "category": "tatami-galaxy",
+      "difficulty": "medium",
+      "tags": [
+        "mixed-media",
+        "location-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-096-003",
+      "text": "The original Tatami Galaxy novel uses just four parallel worlds. How often does the TV adaptation give its college student a different one?",
+      "correctCompletion": "Every episode",
+      "sourceName": "All the Anime: Tomihiko Morimi interview",
+      "sourceUrl": "https://blog.alltheanime.com/interview-tomihiko-morimi/",
+      "category": "tatami-galaxy",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "story",
+        "structure"
+      ]
+    },
+    {
+      "id": "anime-b009-fujimoto-handdrawn",
+      "text": "Which technique did the director insist on for Masatoshi’s jump-through-a-window scene?",
+      "correctCompletion": "hand-drawn animation only",
+      "sourceName": "Anime Trending - Interview about adapting Tatsuki Fujimoto 17-26",
+      "sourceUrl": "https://www.anitrendz.com/news/2025/11/07/inside-tatsuki-fujimoto-17-26-directors-and-producer-on-adapting-the-chainsaw-man-creators-early-works",
+      "category": "tatsuki-fujimoto-17-26",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "animation-process"
+      ]
+    },
+    {
+      "id": "anime-b009-fujimoto-no-memory",
+      "text": "When the Love Is Blind adaptation director sent Tatsuki Fujimoto about 20 questions about his old one-shot, what did Fujimoto reply?",
+      "correctCompletion": "that he did not remember",
+      "sourceName": "Anime Trending - Interview about adapting Tatsuki Fujimoto 17-26",
+      "sourceUrl": "https://www.anitrendz.com/news/2025/11/07/inside-tatsuki-fujimoto-17-26-directors-and-producer-on-adapting-the-chainsaw-man-creators-early-works",
+      "category": "tatsuki-fujimoto-17-26",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "adaptation-anecdote"
+      ]
+    },
+    {
+      "id": "anime-b009-fujimoto-whale",
+      "text": "What did Love Is Blind director Nobuyuki Takeuchi add at the beginning and end of his adaptation?",
+      "correctCompletion": "a whale scene",
+      "sourceName": "Anime Trending - Interview about adapting Tatsuki Fujimoto 17-26",
+      "sourceUrl": "https://www.anitrendz.com/news/2025/11/07/inside-tatsuki-fujimoto-17-26-directors-and-producer-on-adapting-the-chainsaw-man-creators-early-works",
+      "category": "tatsuki-fujimoto-17-26",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "adaptation-choice"
+      ]
+    },
+    {
+      "id": "anime-s5k-042-003",
+      "text": "In the chicken-disguise short from Tatsuki Fujimoto 17–26, the compositing team deliberately warped a shape to make it look more hand-drawn. What part did they change?",
+      "correctCompletion": "The round chicken heads",
+      "sourceName": "WebNewtype: Director Seishiro Nagaya on Tatsuki Fujimoto 17–26’s chicken short",
+      "sourceUrl": "https://webnewtype.com/report/cast/entry-37060.html",
+      "category": "tatsuki-fujimoto-17-26",
+      "difficulty": "medium",
+      "tags": [
+        "shape-distortion",
+        "hand-drawn-look"
+      ]
+    },
+    {
+      "id": "anime-s5k-099-001",
+      "text": "The director of Tekkonkinkreet drew on his photos of Hong Kong and Taiwan for Treasure Town. Which South Asian island nation was also in his reference notebooks?",
+      "correctCompletion": "Sri Lanka",
+      "sourceName": "Anime Trending: Michael Arias and Anthony Weintraub on Tekkonkinkreet",
+      "sourceUrl": "https://anitrendz.net/news/2026/05/30/the-return-of-tekkonkinkreet-michael-arias-anthony-weintraub-on-the-films-lasting-message-4k-revival-two-decades-later/",
+      "category": "tekkonkinkreet",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "locations",
+        "research"
+      ]
+    },
+    {
+      "id": "anime-s5k-099-002",
+      "text": "The original theatrical print of Tekkonkinkreet didn’t look the way its director remembered it. What version did he say the 4K remaster finally looks like?",
+      "correctCompletion": "The footage shown inside the studio",
+      "sourceName": "Anime Corner: Michael Arias and Anthony Weintraub on Tekkonkinkreet",
+      "sourceUrl": "https://animecorner.me/interview-tekkonkinkreet-director-michael-arias-screenwriter-anthony-weintraub/",
+      "category": "tekkonkinkreet",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "remaster",
+        "art"
+      ]
+    },
+    {
+      "id": "anime-s5k-239-001",
+      "text": "The Tekkonkinkreet script sounded so different when it was translated back into Japanese that the crew had to revisit the manga. What edition had the director worked from?",
+      "correctCompletion": "His own English translation",
+      "sourceName": "Animation World Network interview with Studio 4°C producer Eiko Tanaka",
+      "sourceUrl": "https://www.awn.com/animationworld/studio-behind-all-you-need-kill-eiko-tanaka-interview",
+      "category": "tekkonkinkreet",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "translation"
+      ]
+    },
+    {
+      "id": "anime-b008-tengoku-grad-school",
+      "text": "Before applying for an assistant episode-director opening at Toei just out of curiosity, Hirotaka Mori had already been accepted to what?",
+      "correctCompletion": "graduate school",
+      "sourceName": "Anime Trending - Tengoku-Daimakyo Director Interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/12/01/tengoku-daimakyo-director-highlights-creative-process-behind-hit-anime-series",
+      "category": "tengoku-daimakyo",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-008",
+        "tengoku-daimakyo",
+        "career-detour"
+      ]
+    },
+    {
+      "id": "anime-b008-tengoku-red-scene-trash",
+      "text": "A scene in Tengoku-Daimakyo Episode 3 was nearly lost after its director discarded it. What did director Hirotaka Mori spot it in before bringing it back?",
+      "correctCompletion": "a trash bin",
+      "sourceName": "Anime Trending - Tengoku-Daimakyo Director Interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/12/01/tengoku-daimakyo-director-highlights-creative-process-behind-hit-anime-series",
+      "category": "tengoku-daimakyo",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-008",
+        "tengoku-daimakyo",
+        "production-anecdote"
+      ]
+    },
+    {
+      "id": "anime-s5k-247-001",
+      "text": "In Late Night! The Genius Bakabon, Papa decides to get rich as a manga artist. What does he want to buy for his son with the money?",
+      "correctCompletion": "A prime-time TV slot",
+      "sourceName": "Apple TV licensed Late Night! The Genius Bakabon episode guide",
+      "sourceUrl": "https://tv.apple.com/us/show/late-night-the-genius-bakabon/umc.cmc.6nemv29stu53gxrblno75a4pw",
+      "category": "tensai-bakabon",
+      "difficulty": "medium",
+      "tags": [
+        "meta-humor",
+        "manga-making"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-046",
+      "text": "How bad does Shion’s cooking smell in That Time I Got Reincarnated as a Slime: Scarlet Bond? Even what flying monster faints after one sniff?",
+      "correctCompletion": "a wyvern",
+      "sourceName": "Animate Times: Miho Okasaki on That Time I Got Reincarnated as a Slime: Scarlet Bond",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1670425747",
+      "category": "that-time-i-got-reincarnated-as-a-slime",
+      "difficulty": "medium",
+      "tags": [
+        "food-gag",
+        "fantasy-creature"
+      ]
+    },
+    {
+      "id": "anime-b006-ancient-magus-studio-kafka",
+      "text": "Which studio was created to work on The Ancient Magus' Bride Season 2?",
+      "correctCompletion": "Studio Kafka",
+      "sourceName": "Crunchyroll interview with Studio Kafka staff",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2023/7/25/the-ancient-magus-bride-season-2-staff-new-season-interview",
+      "category": "the-ancient-magus-bride",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "the-ancient-magus-bride"
+      ]
+    },
+    {
+      "id": "anime-b009-magus-cookie-metaphor",
+      "text": "What dessert did Kore Yamazaki compare Chise to when describing how she built the character from other people’s difficult experiences?",
+      "correctCompletion": "a cookie",
+      "sourceName": "Anime Trending - The Ancient Magus’ Bride creator and editor interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/04/22/interview-the-ancient-magus-brides-creator-and-editor-dive-into-its-mythological-aspects-and-success",
+      "category": "the-ancient-magus-bride",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-metaphor"
+      ]
+    },
+    {
+      "id": "anime-b009-magus-expression",
+      "text": "What does Yamazaki reportedly copy before drawing a character’s facial expression?",
+      "correctCompletion": "the expression herself",
+      "sourceName": "Anime Trending - The Ancient Magus’ Bride creator and editor interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/04/22/interview-the-ancient-magus-brides-creator-and-editor-dive-into-its-mythological-aspects-and-success",
+      "category": "the-ancient-magus-bride",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "art-process"
+      ]
+    },
+    {
+      "id": "anime-s5k-147-001",
+      "text": "For The Animatrix, Shinichirō Watanabe studied the live-action Kid’s mannerisms but invented a hobby the films never showed him doing. What was it?",
+      "correctCompletion": "Skateboarding",
+      "sourceName": "MatrixFans: Shinichiro Watanabe interview transcript",
+      "sourceUrl": "https://www.matrixfans.net/interview-with-shinichiro-watanabe-director-kids-story-and-a-detective-story-from-the-animatrix-2003/",
+      "category": "the-animatrix",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "live-reference",
+        "character"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-032",
+      "text": "In The Colors Within, a teenage band travels to a remote island to rehearse. What building doubles as their practice room?",
+      "correctCompletion": "an old church",
+      "sourceName": "GKIDS: The Colors Within",
+      "sourceUrl": "https://gkids.com/films/the-colors-within/",
+      "category": "the-colors-within",
+      "difficulty": "medium",
+      "tags": [
+        "practice-space",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-032-007",
+      "text": "For a scene about breaking school rules in The Colors Within, the composer sent over a softer cover of Underworld’s ‘Born Slippy.’ What did the director initially mistake it for?",
+      "correctCompletion": "A new song by the composer",
+      "sourceName": "Anime News Network: The Colors Within interview with Naoko Yamada and Kensuke Ushio",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-11-01/making-the-colors-within-an-with-director-naoko-yamada-and-compos/.217385",
+      "category": "the-colors-within",
+      "difficulty": "medium",
+      "tags": [
+        "cover-version",
+        "soundtrack-mixup"
+      ]
+    },
+    {
+      "id": "anime-s5k-034-007",
+      "text": "In The Colors Within, the school chapel and the band’s rehearsal church each sound a little different. What did the composer measure at the real locations?",
+      "correctCompletion": "How sound echoed inside them",
+      "sourceName": "Animate Times: The Colors Within composer Kensuke Ushio interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1724130413&p=2",
+      "category": "the-colors-within",
+      "difficulty": "medium",
+      "tags": [
+        "field-measurement",
+        "church-acoustics"
+      ]
+    },
+    {
+      "id": "anime-s5k-093-004",
+      "text": "In the teen band in The Colors Within, Rui plays an electronic instrument without touching it. What is it?",
+      "correctCompletion": "A theremin",
+      "sourceName": "Autumn Wright: interview transcripts with Naoko Yamada and Kensuke Ushio",
+      "sourceUrl": "https://autumn-wright.com/the-transcripts-naoko-yamada-and-kensuke-ushio/",
+      "category": "the-colors-within",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-130-005",
+      "text": "The director and composer of The Colors Within trade poems and pictures to find a film’s mood. What could they also share that looks more at home on a scientist’s blackboard?",
+      "correctCompletion": "Mathematical formulas",
+      "sourceName": "Autumn Wright: interviews with Naoko Yamada and Kensuke Ushio",
+      "sourceUrl": "https://autumn-wright.com/the-transcripts-naoko-yamada-and-kensuke-ushio/",
+      "category": "the-colors-within",
+      "difficulty": "hard",
+      "tags": [
+        "anime",
+        "music",
+        "development"
+      ]
+    },
+    {
+      "id": "anime-s5k-168-004",
+      "text": "In The Colors Within, two teens meet their future bandmate Rui in a shop where nobody is there to buy music. What kind of shop is it?",
+      "correctCompletion": "A used bookstore",
+      "sourceName": "Anime Corner: Naoko Yamada on The Colors Within",
+      "sourceUrl": "https://animecorner.me/interview-naoko-yamada-on-the-colors-within/",
+      "category": "the-colors-within",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "shops",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-045-001",
+      "text": "The shop in The Concierge caters exclusively to animals. Without naming it in the dialogue, what famous vessel did the director want the department store to evoke?",
+      "correctCompletion": "Noah’s Ark",
+      "sourceName": "Goggler: The Concierge interview with director Yoshimi Itazu",
+      "sourceUrl": "https://goggler.my/the-concierge-itazu-yoshimi-interview/",
+      "category": "the-concierge",
+      "difficulty": "medium",
+      "tags": [
+        "visual-metaphor",
+        "animal-store"
+      ]
+    },
+    {
+      "id": "anime-s5k-045-007",
+      "text": "The Concierge has two-legged animals shopping in a department store, yet the director made a different group move in a more exaggerated, cartoony way. Who?",
+      "correctCompletion": "The humans",
+      "sourceName": "Goggler: The Concierge interview with director Yoshimi Itazu",
+      "sourceUrl": "https://goggler.my/the-concierge-itazu-yoshimi-interview/",
+      "category": "the-concierge",
+      "difficulty": "medium",
+      "tags": [
+        "movement-style",
+        "role-reversal"
+      ]
+    },
+    {
+      "id": "anime-s5k-093-001",
+      "text": "What did the director of The Concierge ask the composer to make the department store’s theme song sound like?",
+      "correctCompletion": "An old Japanese TV commercial",
+      "sourceName": "Animate Times: The Concierge at Fantasia",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1691023447",
+      "category": "the-concierge",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-093-002",
+      "text": "In The Concierge, Woolly is a woolly mammoth who makes a living working with what surprisingly delicate material?",
+      "correctCompletion": "Glass",
+      "sourceName": "Animate Times: The Concierge music feature",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1698209869",
+      "category": "the-concierge",
+      "difficulty": "easy",
+      "tags": [
+        "characters",
+        "art"
+      ]
+    },
+    {
+      "id": "anime-s5k-244-003",
+      "text": "In The Concierge, a department store only serves animals. What gets a species classified as a V.I.A., or Very Important Animal?",
+      "correctCompletion": "Being extinct",
+      "sourceName": "Aniplex official synopsis for The Concierge",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/hokkyoku/",
+      "category": "the-concierge",
+      "difficulty": "easy",
+      "tags": [
+        "worldbuilding",
+        "animal-characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-208-001",
+      "text": "Ichikawa worries he’ll stop seeing Yamada in the library in The Dangers in My Heart. What does a new sign there ban?",
+      "correctCompletion": "Food and drinks",
+      "sourceName": "The Dangers in My Heart official episode 6",
+      "sourceUrl": "https://www.bokuyaba-anime.com/story/detail/?id=1001192",
+      "category": "the-dangers-in-my-heart",
+      "difficulty": "easy",
+      "tags": [
+        "library",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-208-002",
+      "text": "What career opportunity is Yamada ready to give up because it falls on the last day of the school trip in The Dangers in My Heart?",
+      "correctCompletion": "An audition for a TV drama",
+      "sourceName": "The Dangers in My Heart official series finale",
+      "sourceUrl": "https://www.bokuyaba-anime.com/story/detail/?id=1001323",
+      "category": "the-dangers-in-my-heart",
+      "difficulty": "easy",
+      "tags": [
+        "auditions",
+        "school-trip"
+      ]
+    },
+    {
+      "id": "anime-s5k-031-004",
+      "text": "In The Demon Girl Next Door, a clue to Shamiko’s missing father is sitting in her living room. What has her family been using as a table?",
+      "correctCompletion": "A cardboard box",
+      "sourceName": "TBS: The Demon Girl Next Door season two, episode 2",
+      "sourceUrl": "https://www.tbs.co.jp/anime/machikado/story/story02.html",
+      "category": "the-demon-girl-next-door",
+      "difficulty": "medium",
+      "tags": [
+        "household-clue",
+        "makeshift-furniture"
+      ]
+    },
+    {
+      "id": "anime-b008-saiki-nendo-unreadable",
+      "text": "In The Disastrous Life of Saiki K., which classmate acts without thinking and is therefore one of the few whose thoughts Saiki cannot read?",
+      "correctCompletion": "Riki Nendo",
+      "sourceName": "TV Tokyo - The Disastrous Life of Saiki K. Character Profiles",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/chara/",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-008",
+        "the-disastrous-life-of-saiki-k",
+        "character-quirk"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-034",
+      "text": "In The Disastrous Life of Saiki K.: Reawakened, Saiki slips away from his friends before a group outing. Where were they headed?",
+      "correctCompletion": "an escape room",
+      "sourceName": "Netflix: The Disastrous Life of Saiki K.: Reawakened – Episode Guide",
+      "sourceUrl": "https://www.netflix.com/title/81054849",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "comic-wordplay",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-022",
+      "text": "In The Disastrous Life of Saiki K., what bribe gets Kusuo to open his door to friends who want to copy his summer homework?",
+      "correctCompletion": "coffee jelly",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. Episode Guide, Summer Homework and Circus Segments",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "food-bribe",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-025",
+      "text": "In The Disastrous Life of Saiki K., Saiki agrees to fill in at a circus. What disguise does he hope will fool his friends?",
+      "correctCompletion": "a clown costume",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. Episode Guide, Summer Homework and Circus Segments",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "disguise",
+        "comic-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-006-002",
+      "text": "In The Disastrous Life of Saiki K., Saiki’s parents want to know which of them is more in love. What does he make with telepathy to judge the contest?",
+      "correctCompletion": "a love meter",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. Season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "psychic-gag",
+        "family"
+      ]
+    },
+    {
+      "id": "anime-s5k-027-001",
+      "text": "On a school trip in The Disastrous Life of Saiki K., an entire hotel vanishes. What suddenly appears in front of Saiki on the beach?",
+      "correctCompletion": "an old shipwreck",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K., first-season episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo2016/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "school-trip",
+        "supernatural-displacement"
+      ]
+    },
+    {
+      "id": "anime-s5k-027-004",
+      "text": "When Saiki’s favorite manga suddenly gets worse in The Disastrous Life of Saiki K., who turns out to be giving its creator bad advice?",
+      "correctCompletion": "Saiki’s dad",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K., second-season episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "manga-within-anime",
+        "family-meddling"
+      ]
+    },
+    {
+      "id": "anime-s5k-048-001",
+      "text": "In The Disastrous Life of Saiki K., a psychic starts granting wishes for 100 yen apiece. What did he see on a TV shopping channel that made him need the money?",
+      "correctCompletion": "A jelly maker",
+      "sourceName": "Saiki K. official guide: Season 2, The 100-Yen Man",
+      "sourceUrl": "https://www.saikikusuo.com/story/backnumber5.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "television",
+        "shopping",
+        "psychic"
+      ]
+    },
+    {
+      "id": "anime-s5k-048-004",
+      "text": "Locked inside the school equipment shed in The Disastrous Life of Saiki K., Nendo announces he knows who can open the door. Who does he expect to rescue them?",
+      "correctCompletion": "His pet hamster",
+      "sourceName": "Saiki K. official guide: Season 2, episodes 13–16",
+      "sourceUrl": "https://www.saikikusuo.com/story/backnumber4.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "animals",
+        "rescue",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-048-009",
+      "text": "For a paired portrait assignment in The Disastrous Life of Saiki K., why does Saiki want to draw someone with an ordinary face?",
+      "correctCompletion": "To pass off someone else’s drawing",
+      "sourceName": "Saiki K. official guide: Season 2, episodes 13–16",
+      "sourceUrl": "https://www.saikikusuo.com/story/backnumber4.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "art",
+        "school",
+        "shortcuts"
+      ]
+    },
+    {
+      "id": "anime-s5k-054-005",
+      "text": "An older viewer wrote in because The Disastrous Life of Saiki K. talks too fast for them. Who would fill in the lines they missed?",
+      "correctCompletion": "Their grandson",
+      "sourceName": "Anime Anime Global: Nobunaga Shimazaki on Recording The Disastrous Life of Saiki K.",
+      "sourceUrl": "https://animeanime.global/?p=17919",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "audience",
+        "comedy",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "anime-s5k-063-001",
+      "text": "In The Disastrous Life of Saiki K., what were three to five actors sometimes asked to do, even though it made them hard to understand in the booth?",
+      "correctCompletion": "Read their lines at once",
+      "sourceName": "Anime!Anime!: Interview with Nobunaga Shimazaki",
+      "sourceUrl": "https://animeanime.global/2020/01/23/51040.html/amp",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "recording",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-094-005",
+      "text": "In The Disastrous Life of Saiki K., Kaido puts a lot of work into his Halloween party. When his guests show up in bad costumes or ordinary clothes, what prop does he shut himself inside?",
+      "correctCompletion": "A coffin",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. 2016 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo2016/episodes/index.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "holiday"
+      ]
+    },
+    {
+      "id": "anime-s5k-094-006",
+      "text": "In The Disastrous Life of Saiki K., Teruhashi’s amusement park date unexpectedly includes a little boy. What does he want to see instead of going on the rides?",
+      "correctCompletion": "A live superhero show",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. 2016 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo2016/episodes/index.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "outing"
+      ]
+    },
+    {
+      "id": "anime-s5k-133-003",
+      "text": "Left home alone in The Disastrous Life of Saiki K., Saiki uses telekinesis to lift his furniture. What boring chore is he trying to finish?",
+      "correctCompletion": "Vacuuming",
+      "sourceName": "The Disastrous Life of Saiki K. official season-one guide",
+      "sourceUrl": "https://www.saikikusuo.com/season1/story/index.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "psychic-powers",
+        "chores"
+      ]
+    },
+    {
+      "id": "anime-s5k-133-004",
+      "text": "In The Disastrous Life of Saiki K., what does Saiki try to do early in a dodgeball game to keep his psychic powers secret?",
+      "correctCompletion": "Get hit by the ball",
+      "sourceName": "The Disastrous Life of Saiki K. official season-one guide",
+      "sourceUrl": "https://www.saikikusuo.com/season1/story/index.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "school",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-133-005",
+      "text": "A street magician wants to entertain Saiki in The Disastrous Life of Saiki K. Which power lets Saiki see how the tricks are done?",
+      "correctCompletion": "X-ray vision",
+      "sourceName": "The Disastrous Life of Saiki K. official season-one guide",
+      "sourceUrl": "https://www.saikikusuo.com/season1/story/index.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "psychic-powers",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-146-001",
+      "text": "In The Disastrous Life of Saiki K., why does the telepath prefer a school reading room whose monitors barely read books?",
+      "correctCompletion": "Fewer spoilers from reading their minds",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. Season 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "telepathy",
+        "books"
+      ]
+    },
+    {
+      "id": "anime-s5k-146-002",
+      "text": "In The Disastrous Life of Saiki K., what fake romance does the school paper report to pressure Saiki into giving an interview?",
+      "correctCompletion": "Saiki and Nendo are dating",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. Season 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "newspaper",
+        "rumors"
+      ]
+    },
+    {
+      "id": "anime-s5k-169-001",
+      "text": "Instead of buying a replacement, Saiki spends three years rewinding time on a broken piece of electronics in The Disastrous Life of Saiki K. What does he keep bringing back to life?",
+      "correctCompletion": "His TV",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K., 2016 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo2016/episodes/index.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "easy",
+      "tags": [
+        "technology",
+        "powers",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-169-004",
+      "text": "A shop on Saiki’s Okinawa school trip makes just five servings of his dream dessert a day. What flavor tempts him to ditch his group in The Disastrous Life of Saiki K.?",
+      "correctCompletion": "Coffee",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K., 2016 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo2016/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "travel",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-214-003",
+      "text": "While playing tag across London in The Disastrous Life of Saiki K., the boys try to put distance between themselves and the chaser by taking the Tube. What foils the plan?",
+      "correctCompletion": "A strike",
+      "sourceName": "TV Tokyo, The Disastrous Life of Saiki K. 2016 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo2016/episodes/index.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "london",
+        "tag"
+      ]
+    },
+    {
+      "id": "anime-s5k-254-003",
+      "text": "When Aiura and Toritsuka get noisy at a café in The Disastrous Life of Saiki K., Saiki uses telekinesis to shove what table item into their mouths?",
+      "correctCompletion": "Damp hand towels",
+      "sourceName": "TV Tokyo The Disastrous Life of Saiki K. official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "category": "the-disastrous-life-of-saiki-k",
+      "difficulty": "medium",
+      "tags": [
+        "psychic-powers",
+        "cafe-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-223-001",
+      "text": "To promote The Elusive Samurai, Aniplex made it look like its famously good escape artist ran off his own advertisement. What Tokyo neighborhood were fans told to look for him in?",
+      "correctCompletion": "Shibuya",
+      "sourceName": "Aniplex, pre-broadcast Elusive Samurai campaign",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/nigewaka/news/detail/?id=65452",
+      "category": "the-elusive-samurai",
+      "difficulty": "medium",
+      "tags": [
+        "advertising",
+        "tokyo"
+      ]
+    },
+    {
+      "id": "anime-s5k-064-001",
+      "text": "In The Fable, an assassin's boss orders him to get a pet as part of living like an ordinary person. What kind of animal does he bring home?",
+      "correctCompletion": "A parakeet",
+      "sourceName": "Dengeki Online: The Fable, Episode 3 advance synopsis",
+      "sourceUrl": "https://dengekionline.com/article/202404/2313",
+      "category": "the-fable",
+      "difficulty": "medium",
+      "tags": [
+        "character",
+        "comedy",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-094-007",
+      "text": "In The Fable, the hitman Akira genuinely looks up to a TV personality named Jackal Tomioka. What kind of entertainer is Jackal?",
+      "correctCompletion": "A solo comedian",
+      "sourceName": "VAP: The Fable official character guide",
+      "sourceUrl": "https://www.vap.co.jp/the-fable-anime/character/",
+      "category": "the-fable",
+      "difficulty": "easy",
+      "tags": [
+        "characters",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-034-003",
+      "text": "A melody came to Yuki Kajiura so clearly that she stopped what she was doing to write the main theme for The Garden of Sinners. What had she been doing?",
+      "correctCompletion": "Reading the original novel",
+      "sourceName": "GIGAZINE: Yuki Kajiura’s Machi Asobi panel on The Garden of Sinners",
+      "sourceUrl": "https://gigazine.net/news/20131108-yuki-kajiura-20th-machiasobi11/",
+      "category": "the-garden-of-sinners",
+      "difficulty": "medium",
+      "tags": [
+        "composition-interruption",
+        "source-material"
+      ]
+    },
+    {
+      "id": "anime-s5k-144-004",
+      "text": "While researching The Garden of Words, Makoto Shinkai visited people who made shoes for a living. What surprised him about their own footwear at work?",
+      "correctCompletion": "They worked barefoot",
+      "sourceName": "Zoom Japan: Makoto Shinkai on The Garden of Words",
+      "sourceUrl": "https://zoomjapan.info/2013/12/10/no17-shinkai-makotos-words/",
+      "category": "the-garden-of-words",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "research",
+        "footwear"
+      ]
+    },
+    {
+      "id": "anime-s5k-144-005",
+      "text": "Makoto Shinkai didn’t want to pad The Garden of Words to feature length just to get it into theaters. What home releases did the team launch alongside the screenings?",
+      "correctCompletion": "DVD and Blu-ray",
+      "sourceName": "Zoom Japan: Makoto Shinkai on The Garden of Words",
+      "sourceUrl": "https://zoomjapan.info/2013/12/10/no17-shinkai-makotos-words/",
+      "category": "the-garden-of-words",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "distribution",
+        "home-video"
+      ]
+    },
+    {
+      "id": "anime-s5k-215-001",
+      "text": "While figuring out what a teenager’s bedroom should look like in The Girl Who Leapt Through Time, the filmmakers watched a documentary about a girls’ team in what sport?",
+      "correctCompletion": "Volleyball",
+      "sourceName": "Ian Condry, The Soul of Anime (Duke University Press)",
+      "sourceUrl": "https://www.dukeupress.edu/The-Soul-of-Anime",
+      "category": "the-girl-who-leapt-through-time",
+      "difficulty": "medium",
+      "tags": [
+        "visual-research",
+        "bedrooms"
+      ]
+    },
+    {
+      "id": "anime-s5k-215-002",
+      "text": "Asked why Makoto doesn’t leap centuries into the future or the past in The Girl Who Leapt Through Time, Hosoda said which anime had already done a lot of that?",
+      "correctCompletion": "Doraemon",
+      "sourceName": "Cartoon Brew interview with Mamoru Hosoda",
+      "sourceUrl": "https://www.cartoonbrew.com/feature-film/interview-mamoru-hosoda-on-the-profoundly-personal-making-of-mirai-167192.html",
+      "category": "the-girl-who-leapt-through-time",
+      "difficulty": "medium",
+      "tags": [
+        "mamoru-hosoda",
+        "time-travel"
+      ]
+    },
+    {
+      "id": "anime-s5k-089-001",
+      "text": "While the editors of The Great Passage polish their dictionary’s definitions, a parallel project takes about a year. Which part of the physical book do they develop from scratch?",
+      "correctCompletion": "The paper",
+      "sourceName": "Apple TV: The Great Passage, episode 9",
+      "sourceUrl": "https://tv.apple.com/us/episode/episode-9/umc.cmc.6qgqenz00euhfpkl5s5km7ece?showId=umc.cmc.7hrfaqetrayrud2rpgel5wz8f",
+      "category": "the-great-passage",
+      "difficulty": "easy",
+      "tags": [
+        "books",
+        "design",
+        "publishing"
+      ]
+    },
+    {
+      "id": "anime-s5k-159-001",
+      "text": "The French studio that gave The Imaginary its digital shadows had used similar tools on which animated Christmas movie?",
+      "correctCompletion": "Klaus",
+      "sourceName": "Animation World Network: Interview with Yoshiaki Nishimura",
+      "sourceUrl": "https://www.awn.com/animationworld/how-yoshiaki-nishimuras-imaginary-reflects-studio-ponocs-noble-mission",
+      "category": "the-imaginary",
+      "difficulty": "medium",
+      "tags": [
+        "lighting",
+        "hand-drawn",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "anime-s5k-159-002",
+      "text": "Alongside the new digital lighting in The Imaginary, what traditional Japanese printmaking technique did the producer say the crew incorporated into the process?",
+      "correctCompletion": "Woodblock printing",
+      "sourceName": "DNEG: Yoshiaki Nishimura’s London studio talk",
+      "sourceUrl": "https://www.dneg.com/news/yoshiaki-nishimura-inspires-at-dneg-london",
+      "category": "the-imaginary",
+      "difficulty": "medium",
+      "tags": [
+        "printmaking",
+        "animation",
+        "techniques"
+      ]
+    },
+    {
+      "id": "anime-s5k-246-003",
+      "text": "When the producer let Shinsaku Kōzuma choose any track for a Captain Tylor music video, what kind of music did the animator known for action pick?",
+      "correctCompletion": "The one quiet piano piece",
+      "sourceName": "Full Frontal interview with animator Shinsaku Kōzuma",
+      "sourceUrl": "https://fullfrontal.moe/kozuma-shinsaku/",
+      "category": "the-irresponsible-captain-tylor",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "anime-promotion"
+      ]
+    },
+    {
+      "id": "anime-s5k-265-003",
+      "text": "For an Irresponsible Captain Tylor music video, Shinsaku Kôzuma recreated the look of a Japanese painting he loved. What does that painting depict?",
+      "correctCompletion": "Fallen leaves",
+      "sourceName": "Full Frontal: Shinsaku Kôzuma long interview",
+      "sourceUrl": "https://fullfrontal.moe/shinsaku-kozuma/",
+      "category": "the-irresponsible-captain-tylor",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "backgrounds",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-098-001",
+      "text": "The talking flower in The Last Blossom is a garden balsam. What does a balsam’s ripe seed pod do when touched, the quirk that made the director pick it?",
+      "correctCompletion": "Bursts and scatters its seeds",
+      "sourceName": "Tokyo International Film Festival: Baku Kinoshita on The Last Blossom",
+      "sourceUrl": "https://2025.tiff-jp.net/news/en/?p=19950",
+      "category": "the-last-blossom",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "plants",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-098-002",
+      "text": "The Last Blossom’s director wanted the talking flower to sound wiser than a human. Roughly how old did he imagine it to be?",
+      "correctCompletion": "More than 100 years old",
+      "sourceName": "Animation World Network: Baku Kinoshita on Odd Taxi and The Last Blossom",
+      "sourceUrl": "https://www.awn.com/animationworld/walrus-taxi-driver-and-talking-plant-baku-kinoshita-interview",
+      "category": "the-last-blossom",
+      "difficulty": "medium",
+      "tags": [
+        "characters",
+        "voices",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-158-003",
+      "text": "The Last Blossom has a talking flower, but its editing and pace reminded its director of a different kind of Japanese film. What type of actors did he approach as a result?",
+      "correctCompletion": "Live-action actors",
+      "sourceName": "Animation World Network: Interview with Baku Kinoshita",
+      "sourceUrl": "https://www.awn.com/animationworld/walrus-taxi-driver-and-talking-plant-baku-kinoshita-interview",
+      "category": "the-last-blossom",
+      "difficulty": "medium",
+      "tags": [
+        "casting",
+        "filmmaking",
+        "performance"
+      ]
+    },
+    {
+      "id": "anime-b007-little-lies-rikka-powers",
+      "text": "In The Little Lies We All Tell, Rikka's episode-three powers are described as only mildly threatening to ____.",
+      "correctCompletion": "the entire human race",
+      "sourceName": "Prime Video — The Little Lies We All Tell, Episode 3 synopsis",
+      "sourceUrl": "https://www.primevideo.com/-/id/detail/0M3U0O11LPM5EYVT4K8FIQMFUL?tr=in",
+      "category": "the-little-lies-we-all-tell",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-007",
+        "the-little-lies-we-all-tell",
+        "power-oddity"
+      ]
+    },
+    {
+      "id": "anime-s5k-082-001",
+      "text": "Rikka’s pet in The Little Lies We All Tell makes its prey see something irresistible before it pounces. What does it make them see?",
+      "correctCompletion": "Their ideal romantic partner",
+      "sourceName": "BS Asahi: The Little Lies We All Tell, ‘Find Fuku-chan!’",
+      "sourceUrl": "https://www.bs-asahi.co.jp/4uso-anime/lineup/prg_009/",
+      "category": "the-little-lies-we-all-tell",
+      "difficulty": "medium",
+      "tags": [
+        "creatures",
+        "fictional-rules",
+        "romance"
+      ]
+    },
+    {
+      "id": "anime-s5k-082-002",
+      "text": "In The Little Lies We All Tell, four friends get together for an octopus-ball party. Things get out of hand when one ingredient turns out to be ____.",
+      "correctCompletion": "a ghost pepper",
+      "sourceName": "BS Asahi: The Little Lies We All Tell, ‘Sleepover’",
+      "sourceUrl": "https://www.bs-asahi.co.jp/4uso-anime/lineup/prg_006/",
+      "category": "the-little-lies-we-all-tell",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "comedy",
+        "social"
+      ]
+    },
+    {
+      "id": "anime-s5k-272-003",
+      "text": "In The Masterful Cat Is Depressed Again Today, a human-sized cat volunteers to clean up somewhere that isn’t his own home. Where does Yukichi pitch in?",
+      "correctCompletion": "The neighborhood park",
+      "sourceName": "Crunchyroll: The Masterful Cat Is Depressed Again Today, A Masterful Cat Is Popular",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G14U49QV4/a-masterful-cat-is-popular",
+      "category": "the-masterful-cat-is-depressed-again-today",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-274-005",
+      "text": "In The Masterful Cat Is Depressed Again Today, Yukichi gets rid of the heated table after Saku spills a drink into an outlet. What did she spill?",
+      "correctCompletion": "Beer",
+      "sourceName": "The Masterful Cat Is Depressed Again Today official site: Episode 6",
+      "sourceUrl": "https://dekineko-anime.com/story/story06/",
+      "category": "the-masterful-cat-is-depressed-again-today",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "home"
+      ]
+    },
+    {
+      "id": "anime-s5k-006-001",
+      "text": "The director of Night Is Short, Walk on Girl struggled to make a string of absurd coincidences work. What did he turn that part of the film into?",
+      "correctCompletion": "a musical",
+      "sourceName": "GIGAZINE: Masaaki Yuasa on Night Is Short, Walk on Girl and Lu Over the Wall",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20170417-masaaki-yuasa-interview/",
+      "category": "the-night-is-short-walk-on-girl",
+      "difficulty": "medium",
+      "tags": [
+        "genre-switch",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-096-004",
+      "text": "The huge animated gulps in Night Is Short, Walk on Girl came from a gag in The Tatami Galaxy. What was Akashi swallowing in the earlier show?",
+      "correctCompletion": "Grilled meat",
+      "sourceName": "Gigazine: Masaaki Yuasa on Night Is Short, Walk on Girl and Lu Over the Wall",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20170417-masaaki-yuasa-interview",
+      "category": "the-night-is-short-walk-on-girl",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "production",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-096-005",
+      "text": "Ozu, the college troublemaker from The Tatami Galaxy, shows up in Night Is Short, Walk on Girl in a different guise. What did the director turn him into?",
+      "correctCompletion": "A little boy",
+      "sourceName": "All the Anime: Tomihiko Morimi interview",
+      "sourceUrl": "https://blog.alltheanime.com/interview-tomihiko-morimi/",
+      "category": "the-night-is-short-walk-on-girl",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "crossover",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-126-004",
+      "text": "When the director of The Night Is Short, Walk on Girl wrote one of the movie’s silly impromptu songs, how did he get the tune across to the composer?",
+      "correctCompletion": "He hummed it",
+      "sourceName": "Anime Limited interview with Masaaki Yuasa",
+      "sourceUrl": "https://blog.alltheanime.com/interview-masaaki-yuasa/",
+      "category": "the-night-is-short-walk-on-girl",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "comedy",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-045-004",
+      "text": "The director of The Orbital Children figured young people would want internet access in space. What familiar shop did he put up there for them too?",
+      "correctCompletion": "a convenience store",
+      "sourceName": "GIGAZINE: The Orbital Children director Mitsuo Iso interview",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20220204-extra-terrestrial-boys-and-girls-mitsuo-iso-interview/",
+      "category": "the-orbital-children",
+      "difficulty": "medium",
+      "tags": [
+        "space-setting",
+        "everyday-amenity"
+      ]
+    },
+    {
+      "id": "anime-s5k-070-001",
+      "text": "The director of The Orbital Children hated losing one scene from the first episode: Miina’s visit to a zero-gravity ____.",
+      "correctCompletion": "toilet",
+      "sourceName": "GIGAZINE: Interview with The Orbital Children director Mitsuo Iso",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20220204-extra-terrestrial-boys-and-girls-mitsuo-iso-interview/",
+      "category": "the-orbital-children",
+      "difficulty": "medium",
+      "tags": [
+        "deleted-scene",
+        "science-fiction",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-189-001",
+      "text": "The designer of The Orbital Children wanted a spacesuit that didn’t look like one from NASA or Gundam. What everyday piece of outerwear got him there?",
+      "correctCompletion": "A parka",
+      "sourceName": "Full Frontal: Ken’ichi Yoshida design interview",
+      "sourceUrl": "https://fullfrontal.moe/the-god-of-anime-designs-long-interview-with-kenichi-yoshida/",
+      "category": "the-orbital-children",
+      "difficulty": "easy",
+      "tags": [
+        "costume-design",
+        "space"
+      ]
+    },
+    {
+      "id": "anime-s5k-052-001",
+      "text": "In The Prince of Tennis, rival schools settle in for an all-you-can-eat barbecue contest. What does the rulebook make everyone do after ten plates?",
+      "correctCompletion": "Drink Inui’s special juice",
+      "sourceName": "TV Tokyo: The Prince of Tennis Best Match, episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/tenipri-best/episodes/episodes01/index.html",
+      "category": "the-prince-of-tennis",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "contest",
+        "special-rules"
+      ]
+    },
+    {
+      "id": "anime-s5k-052-004",
+      "text": "What do the Shitenhoji doubles players keep changing into mid-match that throws their opponents off in The Prince of Tennis?",
+      "correctCompletion": "Comedy costumes and wigs",
+      "sourceName": "TV Tokyo: The Prince of Tennis Best Match, episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/tenipri-best/episodes/episodes01/index.html",
+      "category": "the-prince-of-tennis",
+      "difficulty": "medium",
+      "tags": [
+        "tennis",
+        "costumes",
+        "tactics"
+      ]
+    },
+    {
+      "id": "anime-s5k-140-001",
+      "text": "In The Prince of Tennis, the team follows a mysterious map expecting another challenge. What sport have their coach and vice-captain actually arranged for them to play?",
+      "correctCompletion": "Bowling",
+      "sourceName": "TV Tokyo: The Prince of Tennis original series, story archive 18",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/tennipri/story/story_18.html",
+      "category": "the-prince-of-tennis",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "sports",
+        "team-outing"
+      ]
+    },
+    {
+      "id": "anime-s5k-140-002",
+      "text": "In a Prince of Tennis short where the team plays one family, Dad’s secret savings are discovered. Where does the rest of the family go to spend them?",
+      "correctCompletion": "A department store",
+      "sourceName": "TV Tokyo: The Prince of Tennis original series, story archive 26",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/tennipri/story/story_26.html",
+      "category": "the-prince-of-tennis",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "comedy",
+        "shopping"
+      ]
+    },
+    {
+      "id": "anime-s5k-140-003",
+      "text": "After finally losing a game in the national doubles final in The Prince of Tennis, what training equipment do Marui and Jackal take off to play at full strength?",
+      "correctCompletion": "Wrist weights",
+      "sourceName": "TV Tokyo: The Prince of Tennis National Tournament selection",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/tenipri-zenkoku/episodes/",
+      "category": "the-prince-of-tennis",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "sports",
+        "doubles"
+      ]
+    },
+    {
+      "id": "anime-s5k-190-001",
+      "text": "At a tennis training camp in The New Prince of Tennis, the coach gives each player a scented balloon. What are they supposed to stop from popping it?",
+      "correctCompletion": "An eagle",
+      "sourceName": "TV Tokyo: The New Prince of Tennis episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shin-tenipri/episodes/episodes01/index.html",
+      "category": "the-prince-of-tennis",
+      "difficulty": "medium",
+      "tags": [
+        "tennis",
+        "training"
+      ]
+    },
+    {
+      "id": "anime-s5k-190-002",
+      "text": "In The New Prince of Tennis, a late-night training-camp mission sends three players past a series of traps. What is their coach after in the staff lounge?",
+      "correctCompletion": "Top-shelf liquor",
+      "sourceName": "TV Tokyo: The New Prince of Tennis episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shin-tenipri/episodes/episodes01/index.html",
+      "category": "the-prince-of-tennis",
+      "difficulty": "medium",
+      "tags": [
+        "tennis",
+        "training"
+      ]
+    },
+    {
+      "id": "anime-b006-anime-ova-crowdfunding",
+      "text": "A producer suggested crowdfunding is more feasible for a limited anime release format than a full TV run. Which format?",
+      "correctCompletion": "an OVA",
+      "sourceName": "Crunchyroll producer AMA summary",
+      "sourceUrl": "https://www.crunchyroll.com/news/features/2019/2/11/the-rising-of-the-shield-hero-anime-producer-answers-fans-burning-questions-in-reddit-ask-me-anything-session",
+      "category": "anime-production",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "anime-production"
+      ]
+    },
+    {
+      "id": "anime-s5k-047-004",
+      "text": "When a producer asked for louder sound in The Sky Crawlers, what did the sound team suggest waiting for before redoing it?",
+      "correctCompletion": "For the producer to leave",
+      "sourceName": "Kyoto Seika University: Director Mamoru Oshii’s Animation Department Lecture",
+      "sourceUrl": "https://note.com/kyotoseika/n/n52edbb054849?hl=en",
+      "category": "the-sky-crawlers",
+      "difficulty": "medium",
+      "tags": [
+        "audio",
+        "production",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-180-002",
+      "text": "In The Sky Crawlers, one pilot quotes a French-language novel at the start of a conversation and the other recognizes it. Which Albert Camus novel is it?",
+      "correctCompletion": "The Stranger",
+      "sourceName": "Production I.G: Mamoru Oshii, The Venezia Tapes",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/64_/s08_/001019.html",
+      "category": "the-sky-crawlers",
+      "difficulty": "medium",
+      "tags": [
+        "literature",
+        "dialogue",
+        "filmmaking"
+      ]
+    },
+    {
+      "id": "anime-s5k-180-003",
+      "text": "The Sky Crawlers director says a quietly seated old man represents a possible future for the main pilot. Where does that old man sit?",
+      "correctCompletion": "On the steps outside a diner",
+      "sourceName": "Production I.G: Mamoru Oshii, The Venezia Tapes",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/64_/s08_/001019.html",
+      "category": "the-sky-crawlers",
+      "difficulty": "medium",
+      "tags": [
+        "locations",
+        "cinema",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-273-002",
+      "text": "The Sky Crawlers was Chihiro Ito’s first animated feature. What kind of movie did Mamoru Oshii tell her to write it as, to put her at ease?",
+      "correctCompletion": "A live-action movie",
+      "sourceName": "Production I.G: The Sky Crawlers, interview with Chihiro Ito (1)",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/64_/s08_/000860.html",
+      "category": "the-sky-crawlers",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "writing",
+        "filmmaking"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1236 @@
+{
+  "contentPackId": "general-technology-engineering-005",
+  "questions": [
+    {
+      "id": "general-s5k-003-008",
+      "text": "Post-it co-inventor Art Fry wanted a bookmark that wouldn’t fall out while he sang in his church choir. What kind of book was he marking?",
+      "correctCompletion": "A hymnal",
+      "sourceName": "National Inventors Hall of Fame — How Did Art Fry Co-Invent Post-it Notes?",
+      "sourceUrl": "https://www.invent.org/blog/inventors/art-fry-post-it-notes",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "post-it",
+        "office",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-010-002",
+      "text": "Paper bags were often shaped like envelopes until Margaret Knight figured out how to mass-produce a more useful version. What feature did she give the bottom?",
+      "correctCompletion": "A flat base",
+      "sourceName": "National Inventors Hall of Fame — Margaret Knight",
+      "sourceUrl": "https://www.invent.org/inductees/margaret-e-knight",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "grocery-bags",
+        "inventions",
+        "patents"
+      ]
+    },
+    {
+      "id": "general-s5k-012-003",
+      "text": "Before Gore-Tex became famous for rain jackets, its first commercial outdoor product gave campers a roof for the night. What was it?",
+      "correctCompletion": "A tent",
+      "sourceName": "Science History Institute — Bob Gore’s Cozy Revolution",
+      "sourceUrl": "https://www.sciencehistory.org/stories/magazine/bob-gores-cozy-revolution/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "gore-tex",
+        "camping",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-016-003",
+      "text": "Why do many old Amsterdam houses have a beam or hook sticking out near the top of the facade?",
+      "correctCompletion": "To hoist goods to upper floors",
+      "sourceName": "Getty Conservation Institute publication",
+      "sourceUrl": "https://media.getty.edu/Text/1acebb74-1da7-5375-9846-436417e25640.pdf#page=185",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "amsterdam",
+        "canal-house",
+        "hoist"
+      ]
+    },
+    {
+      "id": "general-s5k-016-004",
+      "text": "What fuel did the original machinery at London’s Tower Bridge burn to raise the roadway for passing ships?",
+      "correctCompletion": "Coal",
+      "sourceName": "Tower Bridge",
+      "sourceUrl": "https://www.towerbridge.org.uk/stories/how-did-the-engine-rooms-work",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "tower-bridge",
+        "steam",
+        "hydraulics"
+      ]
+    },
+    {
+      "id": "general-s5k-016-008",
+      "text": "The Newport Transporter Bridge leaves room for tall ships. How does it get vehicles across without a conventional road deck?",
+      "correctCompletion": "It carries them on a suspended platform",
+      "sourceName": "Royal Commission on the Ancient and Historical Monuments of Wales",
+      "sourceUrl": "https://coflein.gov.uk/en/sites/43157",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "newport",
+        "transporter-bridge",
+        "gondola"
+      ]
+    },
+    {
+      "id": "general-s5k-022-001",
+      "text": "For roughly how many years did conservators spray Sweden’s raised Vasa ship with a water-soluble wax to stop the wood shrinking and cracking?",
+      "correctCompletion": "17 years",
+      "sourceName": "Vasa Museum",
+      "sourceUrl": "https://www.vasamuseet.se/en/explore/research/sa-bevarar-vi-vasa/the-preservation-work-then-and-now",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "vasa",
+        "shipwreck",
+        "preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-028-008",
+      "text": "What shape was the original Tetra Pak carton, the one that gave the company its name?",
+      "correctCompletion": "A tetrahedron",
+      "sourceName": "Tetra Pak corporate archive",
+      "sourceUrl": "https://www.tetrapak.com/en-us/about-tetra-pak/news-and-events/logotypes",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "tetra-pak",
+        "tetrahedron",
+        "carton"
+      ]
+    },
+    {
+      "id": "general-s5k-029-004",
+      "text": "The Roman Pont du Gard looks like a giant bridge, but what did its highest level actually carry across the river?",
+      "correctCompletion": "Water for Nîmes",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/pg.cfm?cid=31&id_site=344",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "pont-du-gard",
+        "roman-aqueduct",
+        "nimes"
+      ]
+    },
+    {
+      "id": "general-s5k-030-002",
+      "text": "The Golden Gate Bridge’s architect was inspired by a colour he saw on the unfinished steel. What was he looking at?",
+      "correctCompletion": "The steel’s protective red primer",
+      "sourceName": "Golden Gate Bridge Highway and Transportation District",
+      "sourceUrl": "https://www.goldengate.org/bridge/history-research/bridge-features/color-art-deco-styling/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "golden-gate",
+        "international-orange",
+        "primer"
+      ]
+    },
+    {
+      "id": "general-s5k-030-003",
+      "text": "The Sydney Opera House’s roof shells look different, but the builders could derive every curve from the surface of what one shape?",
+      "correctCompletion": "A sphere",
+      "sourceName": "Sydney Opera House",
+      "sourceUrl": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "sydney-opera-house",
+        "spherical-solution",
+        "roof"
+      ]
+    },
+    {
+      "id": "general-s5k-030-004",
+      "text": "Why does the Washington Monument change shade partway up?",
+      "correctCompletion": "The upper marble came from another quarry",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/wamo/faqs.htm?stream=top",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "washington-monument",
+        "marble",
+        "quarry"
+      ]
+    },
+    {
+      "id": "general-s5k-031-002",
+      "text": "The Hawa Mahal in Jaipur is covered in small windows fitted with lattices. What could royal women do from behind them?",
+      "correctCompletion": "Watch the street without being seen",
+      "sourceName": "India Cine Hub, Government of India",
+      "sourceUrl": "https://indiacinehub.gov.in/location/hawa-mahal-jaipur",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "hawa-mahal",
+        "jaipur",
+        "jharokha"
+      ]
+    },
+    {
+      "id": "general-s5k-034-003",
+      "text": "At a research station in Chile’s Atacama Desert, what do tall sheets of mesh harvest from the air?",
+      "correctCompletion": "Water droplets from fog",
+      "sourceName": "Pontificia Universidad Católica de Chile",
+      "sourceUrl": "https://www.uc.cl/en/news/uc-chile-atacama-station-a-role-model-in-the-study-of-fog/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "atacama",
+        "fog-harvesting",
+        "mesh"
+      ]
+    },
+    {
+      "id": "general-s5k-035-006",
+      "text": "Stonehenge’s horizontal blocks don’t simply rest on smooth stone tops. What familiar woodworking trick locks them onto the uprights?",
+      "correctCompletion": "Projections fitted into matching holes",
+      "sourceName": "English Heritage",
+      "sourceUrl": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/?lang=en",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "stonehenge",
+        "lintels",
+        "mortise"
+      ]
+    },
+    {
+      "id": "general-s5k-038-003",
+      "text": "The churches of Lalibela have doors, columns and roofs like other buildings. How were the main structures created without piling up blocks?",
+      "correctCompletion": "They were carved out of living rock",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/pg.cfm?cid=31&id_site=18",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "lalibela",
+        "rock-hewn",
+        "ethiopia"
+      ]
+    },
+    {
+      "id": "general-s5k-039-005",
+      "text": "Alvar Aalto gave the lecture hall ceiling at Vyborg Library an undulating wooden shape. What was that shape intended to improve?",
+      "correctCompletion": "How sound carries through the hall",
+      "sourceName": "Alvar Aalto Foundation",
+      "sourceUrl": "https://www.alvaraalto.fi/en/architecture/alvar-aalto-library/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "aalto",
+        "library",
+        "vyborg",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-039-008",
+      "text": "People in ancient Mesoamerica mixed rubber-tree latex with juice from a flowering vine. Which vine did they use?",
+      "correctCompletion": "Morning glory",
+      "sourceName": "MIT Materials Science and Material Culture",
+      "sourceUrl": "https://web.mit.edu/materialculture/www/rubberprocessing.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "mesoamerica",
+        "rubber",
+        "morning-glory"
+      ]
+    },
+    {
+      "id": "general-s5k-043-002",
+      "text": "Bubble Wrap ended up protecting packages. What household decoration were its inventors originally trying to make?",
+      "correctCompletion": "Textured wallpaper",
+      "sourceName": "Sealed Air corporate history",
+      "sourceUrl": "https://www.sealedair.com/company/our-company/who-we-are",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "bubble-wrap",
+        "wallpaper",
+        "packaging"
+      ]
+    },
+    {
+      "id": "general-s5k-046-002",
+      "text": "Two tunnels that diverted the Colorado River while Hoover Dam was built later became outlets. What water do those particular tunnels carry away?",
+      "correctCompletion": "Overflow from the spillways",
+      "sourceName": "U.S. Bureau of Reclamation",
+      "sourceUrl": "https://www.usbr.gov/lc/hooverdam/faqs/tunlfaqs.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "hoover-dam",
+        "diversion-tunnel",
+        "spillway"
+      ]
+    },
+    {
+      "id": "general-s5k-047-001",
+      "text": "Some historic English kitchen gardens had hollow walls with channels connected to furnaces. What were the gardeners trying to help grow against the warm walls?",
+      "correctCompletion": "Tender fruit such as peaches",
+      "sourceName": "Historic England",
+      "sourceUrl": "https://historicengland.org.uk/images-books/publications/dlsg-garden-park-structures/heag108-garden-and-park-structures-lsg.pdf#page=9",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "heated-garden-wall",
+        "historic-horticulture"
+      ]
+    },
+    {
+      "id": "general-s5k-054-003",
+      "text": "China’s Bailong Elevator in Zhangjiajie has glass sides and rises hundreds of metres. What natural structure is its exposed upper section built against?",
+      "correctCompletion": "A quartzite cliff",
+      "sourceName": "Guinness World Records",
+      "sourceUrl": "https://www.guinnessworldrecords.com/world-records/106876-tallest-outdoor-elevator",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "bailong",
+        "elevator",
+        "zhangjiajie"
+      ]
+    },
+    {
+      "id": "general-s5k-057-005",
+      "text": "Engineers put trees through wind-tunnel tests for Milan’s Bosco Verticale towers. Where did the finished building put those trees?",
+      "correctCompletion": "On apartment balconies",
+      "sourceName": "Arup engineering project record",
+      "sourceUrl": "https://www.arup.com/en-us/projects/bosco-verticale/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "bosco-verticale",
+        "trees",
+        "wind-testing"
+      ]
+    },
+    {
+      "id": "general-s5k-057-006",
+      "text": "A small hole high in a wall of Milan Cathedral sends a beam onto a brass line. What moment was the line built to mark?",
+      "correctCompletion": "Solar noon",
+      "sourceName": "Milan Cathedral official guide",
+      "sourceUrl": "https://duomo.milano.it/en/interior.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "milan-duomo",
+        "meridian",
+        "solar-noon"
+      ]
+    },
+    {
+      "id": "general-s5k-057-007",
+      "text": "Copenhagen’s bright orange ‘Bicycle Snake’ replaced an awkward shared staircase. Who was the bridge built for?",
+      "correctCompletion": "Cyclists only",
+      "sourceName": "Danish Architecture Center",
+      "sourceUrl": "https://dac.dk/en/magazine/places/cykelslangen-a-friendly-snake-for-bicycles-23",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "cykelslangen",
+        "copenhagen",
+        "bicycle-bridge"
+      ]
+    },
+    {
+      "id": "general-s5k-060-002",
+      "text": "George Washington’s Mount Vernon garden used a hidden walled ditch instead of a visible fence. What was the ditch designed to keep off the lawn?",
+      "correctCompletion": "Livestock",
+      "sourceName": "George Washington’s Mount Vernon",
+      "sourceUrl": "https://www.mountvernon.org/the-estate-gardens/gardens-landscapes/landscape",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "mount-vernon",
+        "haha",
+        "landscape"
+      ]
+    },
+    {
+      "id": "general-s5k-061-004",
+      "text": "In 1999, how did crews move the whole Cape Hatteras Lighthouse to a safer spot without dismantling the tower?",
+      "correctCompletion": "Rolled it along steel tracks",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "cape-hatteras",
+        "lighthouse",
+        "relocation"
+      ]
+    },
+    {
+      "id": "general-s5k-062-001",
+      "text": "Traditional Fujian tulou enclosed a whole community. What did residents find in the centre of the building instead of more enclosed rooms?",
+      "correctCompletion": "An open courtyard",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/1113/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "fujian",
+        "tulou",
+        "courtyard"
+      ]
+    },
+    {
+      "id": "general-s5k-062-002",
+      "text": "Shibam’s early tower houses in Yemen reached up to seven storeys. What were they built from instead of cut stone?",
+      "correctCompletion": "Sun-dried mud bricks",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/pg.cfm?cid=31&id_site=192",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "shibam",
+        "yemen",
+        "tower-houses"
+      ]
+    },
+    {
+      "id": "general-s5k-062-003",
+      "text": "Alberobello’s round stone homes are known for their pointed trullo rooftops. What stone forms the weatherproof outer cone?",
+      "correctCompletion": "Limestone slabs",
+      "sourceName": "UNESCO World Heritage Centre nomination documentation",
+      "sourceUrl": "https://whc.unesco.org/document/222486#page=21",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "alberobello",
+        "trulli",
+        "conical-roof"
+      ]
+    },
+    {
+      "id": "general-s5k-062-005",
+      "text": "Alexander Parkes used an early plastic called Parkesine to imitate ivory. What round game equipment did he make with it?",
+      "correctCompletion": "A billiard ball",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co9014549/ivory-colour-parkesine-billiard-ball",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "parkesine",
+        "alexander-parkes",
+        "billiards"
+      ]
+    },
+    {
+      "id": "general-s5k-064-005",
+      "text": "Thor Heyerdahl’s Kon-Tiki raft travelled from Peru to Polynesia on huge logs. What light wood were the logs made from?",
+      "correctCompletion": "Balsa",
+      "sourceName": "Kon-Tiki Museum",
+      "sourceUrl": "https://www.kon-tiki.no/en/news/the-raft-museums-rejected",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "kon-tiki",
+        "balsa",
+        "raft"
+      ]
+    },
+    {
+      "id": "general-s5k-068-005",
+      "text": "Disneyland’s Matterhorn Bobsleds opened in 1959 with a first for roller coaster tracks. What material formed the tubes the cars ran on?",
+      "correctCompletion": "Steel",
+      "sourceName": "The Walt Disney Company archival feature",
+      "sourceUrl": "https://thewaltdisneycompany.com/news/disneyland-59-65-years-forefront-innovation/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "matterhorn",
+        "bobsleds",
+        "tubular-track"
+      ]
+    },
+    {
+      "id": "general-s5k-069-002",
+      "text": "Blackpool Tower Ballroom didn’t make its wooden floor completely rigid. How was the floor meant to move under people dancing on it?",
+      "correctCompletion": "Bounce gently",
+      "sourceName": "Architectural History research article",
+      "sourceUrl": "https://www.cambridge.org/core/journals/architectural-history/article/dance-halls-towards-an-architectural-and-spatial-history-c-191865/B7585648A64F14572B2AE6BF11775F6F",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "blackpool",
+        "tower-ballroom",
+        "sprung-floor"
+      ]
+    },
+    {
+      "id": "general-s5k-070-001",
+      "text": "Medieval Bologna specified enough headroom under certain covered walkways for what kind of traveller?",
+      "correctCompletion": "A person on horseback",
+      "sourceName": "UNESCO Bologna porticoes nomination",
+      "sourceUrl": "https://whc.unesco.org/document/181034#page=170",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "bologna",
+        "porticoes",
+        "headroom"
+      ]
+    },
+    {
+      "id": "general-s5k-075-003",
+      "text": "Michael Thonet shipped his 1859 café chair flat-packed. How many disassembled chairs could fit in one cubic metre of shipping crate?",
+      "correctCompletion": "36 chairs",
+      "sourceName": "Thonet company design archive",
+      "sourceUrl": "https://www.thonet.de/fileadmin/media/08-company/Press_releases/EN/PR_Thonet_Michael-Thonet_2021_EN.pdf#page=2",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "thonet",
+        "no-14",
+        "flatpack",
+        "chairs"
+      ]
+    },
+    {
+      "id": "general-s5k-076-003",
+      "text": "Montréal’s Habitat 67 apartment blocks are stacked like stairs. What outdoor feature does the stepped arrangement give each home?",
+      "correctCompletion": "Its own roof garden",
+      "sourceName": "McGill University Moshe Safdie Archive",
+      "sourceUrl": "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "habitat-67",
+        "montreal",
+        "stepped-modules"
+      ]
+    },
+    {
+      "id": "general-s5k-077-001",
+      "text": "One of the first uses for the modern zipper was on a type of footwear. What footwear helped give the fastener its familiar name?",
+      "correctCompletion": "Boots",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://postalmuseum.si.edu/object/nmah_860486",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "zipper",
+        "sundback",
+        "goodrich",
+        "boots"
+      ]
+    },
+    {
+      "id": "general-s5k-080-003",
+      "text": "Which bean was processed into a filler for the plastic in some Ford gearshift knobs and horn buttons?",
+      "correctCompletion": "Soybean",
+      "sourceName": "The Henry Ford",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/311298?AssetId=THF222089",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "cars",
+        "materials",
+        "agriculture",
+        "ford"
+      ]
+    },
+    {
+      "id": "general-s5k-082-004",
+      "text": "The historic La Brugeoise cars ran on Buenos Aires's subway for nearly a century. What material gave those original car bodies their distinctive look?",
+      "correctCompletion": "Wood",
+      "sourceName": "Government of Buenos Aires",
+      "sourceUrl": "https://buenosaires.gob.ar/gcaba_historico/noticias/disfruta-de-la-noche-de-los-museos-en-el-subte",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "argentina",
+        "trains",
+        "subway",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-083-002",
+      "text": "What woodworking waste did Alvin J. Fellows propose mixing with shellac to make the case of his 1868 retractable tape measure?",
+      "correctCompletion": "Sawdust",
+      "sourceName": "U.S. patent 79,965",
+      "sourceUrl": "https://patents.google.com/patent/US79965A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "measurement",
+        "patents",
+        "tools",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-084-001",
+      "text": "How does New York arts center The Shed turn the plaza next door into an indoor performance space?",
+      "correctCompletion": "Its shell rolls over the plaza",
+      "sourceName": "Thornton Tomasetti, project engineer",
+      "sourceUrl": "https://www.thorntontomasetti.com/project/shed",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "architecture",
+        "new-york",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-085-002",
+      "text": "The plastic in a vintage comb in the Smithsonian's collection was made with casein. What everyday drink supplied it?",
+      "correctCompletion": "Cow's milk",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_1386770",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "plastic",
+        "hair",
+        "comb",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-087-002",
+      "text": "The Gateway Arch in St. Louis spans 630 feet at ground level. What other measurement of the arch is exactly the same?",
+      "correctCompletion": "Its height",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/jeff/planyourvisit/gateway-arch-fact-sheet.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "st-louis",
+        "architecture",
+        "landmarks",
+        "measurements"
+      ]
+    },
+    {
+      "id": "general-s5k-095-001",
+      "text": "How many separate pours of concrete did Thomas Edison's experimental method call for to cast an entire house in its molds?",
+      "correctCompletion": "One",
+      "sourceName": "U.S. National Park Service historic register nomination",
+      "sourceUrl": "https://npgallery.nps.gov/GetAsset/7093003e-7d08-4f2d-b0c8-78771302fbe8/#page=11",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "building",
+        "concrete",
+        "edison",
+        "patents"
+      ]
+    },
+    {
+      "id": "general-s5k-098-001",
+      "text": "What sits under the legs of Antarctica's Halley VI research station so whole modules can be moved across the ice?",
+      "correctCompletion": "Skis",
+      "sourceName": "British Antarctic Survey",
+      "sourceUrl": "https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/halley/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "antarctica",
+        "engineering",
+        "research",
+        "stations"
+      ]
+    },
+    {
+      "id": "general-s5k-103-003",
+      "text": "At Grand Central Terminal's Whispering Gallery, where should a friend stand to hear you speak softly into one corner?",
+      "correctCompletion": "In the opposite corner",
+      "sourceName": "Grand Central Terminal",
+      "sourceUrl": "https://m.grandcentralterminal.com/what-to-see/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "new-york",
+        "architecture",
+        "sound",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-109-002",
+      "text": "How did Antoni Gaudí build an upside-down model to work out the arches of his Colònia Güell church?",
+      "correctCompletion": "He hung weights from strings",
+      "sourceName": "Museu Nacional d'Art de Catalunya and Sagrada Família",
+      "sourceUrl": "https://www.museunacional.cat/exposicions-en-linia/en/gaudi-the-architect/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "gaudi",
+        "architecture",
+        "models",
+        "geometry"
+      ]
+    },
+    {
+      "id": "general-s5k-114-002",
+      "text": "What is unusual about the central staircase at France's Château de Chambord that lets two people climb separately without crossing paths on the steps?",
+      "correctCompletion": "Two interwoven flights",
+      "sourceName": "Château de Chambord",
+      "sourceUrl": "https://www.chambord.org/en/le-domaine/le-chateau-et-ses-abords/le-chateau/les-incontournables",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "chambord",
+        "architecture",
+        "france",
+        "staircase"
+      ]
+    },
+    {
+      "id": "general-s5k-115-003",
+      "text": "UNESCO describes Fujian tulou that could house hundreds of people. How many entrances did their defensive design typically provide?",
+      "correctCompletion": "One",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/1113/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "china",
+        "fujian",
+        "houses",
+        "community"
+      ]
+    },
+    {
+      "id": "general-s5k-118-001",
+      "text": "The Great Mosque of Djenné has rows of wooden posts sticking out of its walls. What do people use them as when renewing the mud plaster?",
+      "correctCompletion": "Scaffolding",
+      "sourceName": "UNESCO World Heritage Centre, NHK documentary transcript",
+      "sourceUrl": "https://whc.unesco.org/en/documents/6413",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "mali",
+        "mud",
+        "architecture",
+        "conservation"
+      ]
+    },
+    {
+      "id": "general-s5k-120-003",
+      "text": "Some Persian buildings combined a wind-catching tower with a qanat. What did the qanat carry underground to help cool the house?",
+      "correctCompletion": "Water",
+      "sourceName": "Metropolitan Museum Journal",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Wind_Towers_in_Roman_Wall_Paintings_The_Metropolitan_Museum_Journal_v_25_1990.pdf#page=10",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "iran",
+        "architecture",
+        "cooling",
+        "qanat"
+      ]
+    },
+    {
+      "id": "general-s5k-124-001",
+      "text": "Sylvan Goldman's first shopping-cart design held two baskets in a wheeled frame the Smithsonian compares to what piece of furniture?",
+      "correctCompletion": "A folding chair",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_1194184",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "shopping",
+        "cart",
+        "retail",
+        "furniture",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-126-004",
+      "text": "What marks the places where the Chesapeake Bay Bridge-Tunnel changes between bridge spans and underwater tunnels?",
+      "correctCompletion": "Artificial islands",
+      "sourceName": "Chesapeake Bay Bridge-Tunnel Commission",
+      "sourceUrl": "https://www.cbbt.com/explore/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "chesapeake",
+        "bay",
+        "bridges",
+        "tunnels",
+        "usa"
+      ]
+    },
+    {
+      "id": "general-s5k-127-001",
+      "text": "On Hamburg's old warehouse blocks, what was built into the roofline above columns of loading doors to help move cargo up from street or canal level?",
+      "correctCompletion": "Winches in dormers",
+      "sourceName": "ICOMOS evaluation, UNESCO World Heritage",
+      "sourceUrl": "https://whc.unesco.org/document/152744#page=2",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "hamburg",
+        "warehouses",
+        "shipping",
+        "architecture"
+      ]
+    },
+    {
+      "id": "general-s5k-135-002",
+      "text": "Before the Falkirk Wheel lifted boats between Scotland's canals in one half-turn, what did boats pass through at eleven successive levels?",
+      "correctCompletion": "A flight of locks",
+      "sourceName": "Scottish Canals",
+      "sourceUrl": "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "scotland",
+        "canals",
+        "lifts",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "general-s5k-138-003",
+      "text": "What was Eritrea's Fiat Tagliero building used for, despite its concrete wings making it look like a parked airplane?",
+      "correctCompletion": "A gas station",
+      "sourceName": "ICOMOS evaluation published by UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/document/157742#page=81",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "eritrea",
+        "asmara",
+        "architecture",
+        "art-deco"
+      ]
+    },
+    {
+      "id": "general-s5k-139-001",
+      "text": "Why did Alcatraz replace its original low lighthouse with a taller tower in 1909?",
+      "correctCompletion": "The new prison blocked the light",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/places/000/alcatraz-lighthouse.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "alcatraz",
+        "lighthouse",
+        "san-francisco"
+      ]
+    },
+    {
+      "id": "general-s5k-140-004",
+      "text": "According to Maine State Museum's account of Chester Greenwood's earmuffs, what animal's fur did his grandmother sew onto his early wire loops?",
+      "correctCompletion": "Beaver fur",
+      "sourceName": "Maine State Museum, Maine Atlas Project",
+      "sourceUrl": "https://www.maine.gov/sos/maineatlas/explore-the-atlas/chester-greenwood-earmuffs",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "earmuffs",
+        "inventions",
+        "maine",
+        "winter"
+      ]
+    },
+    {
+      "id": "general-s5k-143-004",
+      "text": "According to Kew, the underside structure of what giant floating leaf is said to have inspired Joseph Paxton's Crystal Palace?",
+      "correctCompletion": "A giant water lily pad",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/kew-gardens/whats-in-the-gardens/waterlily-house",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "crystal",
+        "palace",
+        "plants",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-146-004",
+      "text": "What adjustment to the tip of Kikkoman's red-capped soy sauce bottle helped keep it from dripping onto the table?",
+      "correctCompletion": "Angling the tip inward",
+      "sourceName": "Museum of Modern Art",
+      "sourceUrl": "https://www.moma.org/collection/works/90106?package_id=TIFE&page=1&sov_referrer=package",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "soy",
+        "sauce",
+        "japan",
+        "bottle",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-147-001",
+      "text": "Narrowboats crossing Wales's Pontcysyllte Aqueduct float in a trough suspended above the valley. What metal is that trough made of?",
+      "correctCompletion": "Cast iron",
+      "sourceName": "ICOMOS industrial-heritage study, UNESCO",
+      "sourceUrl": "https://whc.unesco.org/archive/ind-study01.pdf#page=114",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "wales",
+        "canals",
+        "aqueduct",
+        "construction"
+      ]
+    },
+    {
+      "id": "general-s5k-183-001",
+      "text": "What musical-instrument material was woven into the wheels of Apollo 15’s lunar rover instead of using inflated rubber tires?",
+      "correctCompletion": "Piano wire",
+      "sourceName": "NASA, Apollo 15 lunar rover wheel–soil interaction report",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/19730008090_1973008090.pdf#page=11",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "moon",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-184-002",
+      "text": "What breakfast appliance inspired the patterned sole of an early Nike running shoe?",
+      "correctCompletion": "A waffle iron",
+      "sourceName": "Smithsonian National Museum of American History, Nike LDV with waffle sole",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1413776",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "shoes",
+        "sports",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-187-002",
+      "text": "Why were the Canal du Midi’s original straight-sided lock chambers redesigned with curved walls?",
+      "correctCompletion": "To better withstand pressure from earth",
+      "sourceName": "Canal du Midi, The locks: key engineering structures",
+      "sourceUrl": "https://www.canal-du-midi.com/en/history-and-heritage/technological-achievement/locks/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "canals",
+        "masonry",
+        "civil-engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-198-003",
+      "text": "How were the granite blocks of Segovia’s Roman aqueduct joined together?",
+      "correctCompletion": "Stacked dry without mortar",
+      "sourceName": "UNESCO World Heritage Centre, NHK World Heritage 100 Series: Segovia",
+      "sourceUrl": "https://whc.unesco.org/en/documents/6461",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "segovia",
+        "roman",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-206-001",
+      "text": "What part of a coconut supplied thread strong enough to stitch traditional Tahitian sailing-canoe planks together?",
+      "correctCompletion": "The husk",
+      "sourceName": "Te Papa, Model Tipaerua (sailing canoe)",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/648721",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "tahiti",
+        "boats",
+        "woodwork"
+      ]
+    },
+    {
+      "id": "general-s5k-216-001",
+      "text": "In Charles Hull’s early stereolithography patent, what solidified each new layer of liquid as a three-dimensional object was built?",
+      "correctCompletion": "Ultraviolet light",
+      "sourceName": "Charles W. Hull, U.S. Patent 4,575,330",
+      "sourceUrl": "https://patents.google.com/patent/US4575330",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "3d-printing",
+        "patents",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "general-s5k-221-001",
+      "text": "What did traditional Ojibwe canoe builders stitch their sheets of birch bark together with?",
+      "correctCompletion": "Split roots",
+      "sourceName": "Smithsonian Miscellaneous Collections, 1917 field-work report",
+      "sourceUrl": "https://repository.si.edu/server/api/core/bitstreams/6f8d2d10-0d8b-47bd-93b6-432438e4df9c/content#page=106",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "canoes",
+        "ojibwe",
+        "craft"
+      ]
+    },
+    {
+      "id": "general-s5k-222-003",
+      "text": "What dense metal was used to weigh down the boots on a twentieth-century Siebe Gorman deep-sea diving suit?",
+      "correctCompletion": "Lead",
+      "sourceName": "Science Museum Group, Full size dummy figure fitted as Deep-sea Diver",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co41150",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "diving",
+        "engineering",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-223-003",
+      "text": "Henry Adler’s 1878 combination ruler had a cone at one end for what desk task?",
+      "correctCompletion": "Sharpening a pencil",
+      "sourceName": "Smithsonian National Museum of American History, Patent Model for Rule Invented by Henry Adler",
+      "sourceUrl": "https://www.americanhistory.si.edu/es/collections/object/nmah_1214922",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "stationery",
+        "patents",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-229-003",
+      "text": "Before designing his famous Paris tower, who designed the inner iron framework that supports the Statue of Liberty’s copper skin?",
+      "correctCompletion": "Gustave Eiffel",
+      "sourceName": "Statue of Liberty–Ellis Island Foundation, Overview and History",
+      "sourceUrl": "https://www.statueofliberty.org/statue-of-liberty/overview-history/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "statue-of-liberty",
+        "landmarks",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-234-001",
+      "text": "In Lewis Waterman’s divided fountain-pen feed, what moves opposite the ink to keep it flowing to the nib?",
+      "correctCompletion": "Air",
+      "sourceName": "Smithsonian Libraries, Fountain Pens from Christmas Past",
+      "sourceUrl": "https://blog.library.si.edu/blog/2019/12/19/fountain-pens-from-christmas-past/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "pens",
+        "engineering",
+        "writing"
+      ]
+    },
+    {
+      "id": "general-s5k-239-003",
+      "text": "What did McMurdo Station traditionally use in place of a permanent dock for unloading ships in Antarctica?",
+      "correctCompletion": "An ice pier",
+      "sourceName": "National Science Foundation, U.S. Antarctic Program Blue Ribbon Panel Report",
+      "sourceUrl": "https://nsf-gov-resources.nsf.gov/files/antarctica-07232012.pdf#page=48",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "antarctica",
+        "ports",
+        "cold-engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-242-001",
+      "text": "What weather problem does the exceptionally steep thatched roof of a Japanese gasshō-style house help prevent?",
+      "correctCompletion": "Snow piling up on the roof",
+      "sourceName": "UNESCO World Heritage Centre, NHK World Heritage 100 Series: Shirakawa-go and Gokayama",
+      "sourceUrl": "https://whc.unesco.org/en/documents/6441",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "vernacular-architecture",
+        "snow"
+      ]
+    },
+    {
+      "id": "general-s5k-248-002",
+      "text": "Why did John Deere polish the soil-facing surfaces of his early plow for use on the prairie?",
+      "correctCompletion": "So sticky soil would slide off",
+      "sourceName": "Smithsonian, John Deere’s Steel Plow",
+      "sourceUrl": "https://repository.si.edu/server/api/core/bitstreams/7282b810-0717-4106-b64f-75221ec68b6f/content#page=2",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "agriculture",
+        "materials",
+        "invention-history"
+      ]
+    },
+    {
+      "id": "general-s5k-251-003",
+      "text": "In early nineteenth-century road construction, why did John Loudon McAdam give the roadbed a slight crown in the middle?",
+      "correctCompletion": "To drain rainwater sideways",
+      "sourceName": "U.S. National Park Service, Marsh-Billings-Rockefeller historical documentation",
+      "sourceUrl": "https://npgallery.nps.gov/GetAsset/989c70c1-ad1a-42cd-a875-79e449c7ccc8#page=99",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "roads",
+        "mcadam",
+        "civil-engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-258-001",
+      "text": "How are the hull planks arranged on a traditional Nordic clinker-built boat?",
+      "correctCompletion": "They overlap like roof tiles",
+      "sourceName": "UNESCO, Nordic clinker boat traditions",
+      "sourceUrl": "https://ich.unesco.org/en/RL/nordic-clinker-boat-traditions-01686?RL=01686",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "nordic",
+        "shipbuilding",
+        "wooden-boats"
+      ]
+    },
+    {
+      "id": "general-s5k-286-001",
+      "text": "Why can a wavy garden wall use fewer bricks than a shorter, straight wall?",
+      "correctCompletion": "The curves let it be thinner",
+      "sourceName": "Historic England",
+      "sourceUrl": "https://historicengland.org.uk/listing/the-list/list-entry/1488516?section=overview",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "architecture",
+        "brick",
+        "engineering",
+        "gardens"
+      ]
+    },
+    {
+      "id": "general-s5k-288-001",
+      "text": "The first pull tabs came right off beverage cans. What did the later ‘ecology tab’ do differently?",
+      "correctCompletion": "It stayed attached to the can",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1421966",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "packaging",
+        "beverage",
+        "aluminium",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-294-002",
+      "text": "Visitors see water right around Brunel’s SS Great Britain, so why is the iron hull below it still dry?",
+      "correctCompletion": "The water sits on glass",
+      "sourceName": "WSP engineering project team",
+      "sourceUrl": "https://www.wsp.com/en-gb/projects/ss-great-britain",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "ss",
+        "great",
+        "britain",
+        "ship",
+        "dry",
+        "dock",
+        "conservation"
+      ]
+    },
+    {
+      "id": "general-s5k-295-001",
+      "text": "What painting job inspired a 3M engineer to develop masking tape?",
+      "correctCompletion": "Painting cars in two colours",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1461592",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "cars",
+        "painting",
+        "history",
+        "adhesive",
+        "tape"
+      ]
+    },
+    {
+      "id": "general-s5k-296-001",
+      "text": "Instead of arches, what spans the piers of the old Postbridge crossing on Dartmoor?",
+      "correctCompletion": "Flat granite slabs",
+      "sourceName": "Dartmoor National Park Authority",
+      "sourceUrl": "https://www.dartmoor.gov.uk/enjoy-dartmoor/places/postbridge",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "dartmoor",
+        "bridges",
+        "granite",
+        "historic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-307-003",
+      "text": "Why were glass panels set into the pavement outside 162 New Bond Street in London?",
+      "correctCompletion": "To daylight the basement",
+      "sourceName": "Historic England Archive",
+      "sourceUrl": "https://historicengland.org.uk/images-books/photos/item/BL20373A",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "victorian",
+        "buildings",
+        "glass",
+        "sidewalk",
+        "pavement"
+      ]
+    },
+    {
+      "id": "general-s5k-311-002",
+      "text": "Before Charles and Ray Eames became famous for their chairs, what piece of medical gear did they make from moulded plywood?",
+      "correctCompletion": "A splint",
+      "sourceName": "Eames Office",
+      "sourceUrl": "https://www.eamesoffice.com/about/biography/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "eames",
+        "plywood",
+        "design",
+        "furniture",
+        "history"
+      ]
+    }
+  ]
+}
