@@ -1,5 +1,8 @@
 # General Fact-or-Cap Question Generation Guide
 
+For publication, group approved questions by General topic ID. See the
+[content directory](../../CONTENT.md#adding-questions) for naming, numbering and pack sizes.
+
 This guide is an editorial planning aid for future General Fact-or-Cap
 questions. The published JSON packs remain the runtime source of questions.
 The companion `general-topic-ledger.json` is a provisional topic and claim index
@@ -161,14 +164,14 @@ classifications and human-authored repetition notes are preserved; the tool
 does not retire records or resolve suspected overlaps.
 
 From `server/`, prepare a classification JSON file outside the runtime content
-directories, for example `games/fact-or-cap/incoming/general-batch-001-ledger.json`:
+directories, for example `games/fact-or-cap/incoming/general-space-astronomy-005-ledger.json`:
 
 ```json
 {
   "manifestVersion": 1,
   "classifications": [
     {
-      "contentPackId": "general-space-batch-2026-11-001",
+      "contentPackId": "general-space-astronomy-005",
       "questionId": "saturn-rings-ice-particles",
       "topicId": "space-astronomy",
       "subtopicId": "solar-system-objects",
@@ -214,17 +217,17 @@ editorial reason. The complete workflow from `server/` is:
 
 ```sh
 # 1. Preview a candidate (read-only).
-npm run questions:preview -- --target fact-or-cap --input games/fact-or-cap/incoming/general-batch-001.json
+npm run questions:preview -- --target fact-or-cap --input games/fact-or-cap/incoming/general-space-astronomy-005.json
 
 # 2. Import only after evidence, editorial, and rights review.
-npm run questions:import -- --target fact-or-cap --input games/fact-or-cap/incoming/general-batch-001.json
+npm run questions:import -- --target fact-or-cap --input games/fact-or-cap/incoming/general-space-astronomy-005.json
 
 # 3. Validate the published pack.
 npm run validate:questions -- fact-or-cap games/fact-or-cap/content/general/<content-pack-id>.json
 
 # 4. Prepare the classification manifest described above; preview, inspect, then explicitly apply.
-npm run update:general-topic-ledger -- --classifications games/fact-or-cap/incoming/general-batch-001-ledger.json
-npm run update:general-topic-ledger -- --classifications games/fact-or-cap/incoming/general-batch-001-ledger.json --apply
+npm run update:general-topic-ledger -- --classifications games/fact-or-cap/incoming/general-space-astronomy-005-ledger.json
+npm run update:general-topic-ledger -- --classifications games/fact-or-cap/incoming/general-space-astronomy-005-ledger.json --apply
 
 # 5. Reconcile coverage and inspect the inventory across both banks.
 npm run report:general-content-coverage

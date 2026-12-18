@@ -9,10 +9,10 @@ one-to-one legacy links are in `content-migration-pilot-manifest.json`.
 
 | Legacy ID | Game / source pack | Canonical mapping |
 |---|---|---|
-| `mercury-nearest-sun` | `fact-or-cap` / `general-facts-batch-2026-10` | `entity:mercury` and `entity:sun`; claim `claim:mercury-nearest-sun`; answer resolves to the full entity name `Mercury`. |
-| `mercury-shortest-year` | `fact-or-cap` / `general-facts-batch-2026-10` | Reuses `entity:mercury`, relates it to `entity:earth`, and has a separate orbital-period claim. Completion `88` is literal because it is numeric, not an entity display name. |
-| `ocean-earth-surface` | `fact-or-cap` / `general-facts-batch-2026-10` | `entity:ocean` and `entity:earth`; a distinct surface-coverage claim with literal completion `70`. |
-| `octopus-ink-defense` | `fact-or-cap` / `general-facts-batch-2026-10` | `entity:common-octopus` and `entity:ink`; completion resolves to the exact display name `ink`. |
+| `mercury-nearest-sun` | `fact-or-cap` / `general-space-astronomy-002` | `entity:mercury` and `entity:sun`; claim `claim:mercury-nearest-sun`; answer resolves to the full entity name `Mercury`. |
+| `mercury-shortest-year` | `fact-or-cap` / `general-space-astronomy-002` | Reuses `entity:mercury`, relates it to `entity:earth`, and has a separate orbital-period claim. Completion `88` is literal because it is numeric, not an entity display name. |
+| `ocean-earth-surface` | `fact-or-cap` / `general-earth-environment-004` | `entity:ocean` and `entity:earth`; a distinct surface-coverage claim with literal completion `70`. |
+| `octopus-ink-defense` | `fact-or-cap` / `general-life-sciences-009` | `entity:common-octopus` and `entity:ink`; completion resolves to the exact display name `ink`. |
 | `one-piece-nami` | `fact-or-cap-anime` / `anime-facts-batch-2026-10` | Reuses the One Piece series entity for `entity:nami` and `entity:straw-hat-crew`; completion resolves to the exact display name `Nami`. |
 
 All five prompts, completions, categories, tags, difficulty values, source

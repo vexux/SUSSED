@@ -1,0 +1,931 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-creative-chaos-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-almost-worked-museum",
+      "prompt": "The museum {{player1}} opens is dedicated to objects that almost worked. Which exhibit gets its own velvet rope?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-b003-03-what-would-player1-be-weirdly-overqualified-to",
+      "prompt": "What would {{player1}} be weirdly overqualified to teach in a class nobody asked for?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-001-008",
+      "prompt": "A crane lifts {{player1}}’s balcony right up to the penthouse hot tub. How do they introduce themselves?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-001-018",
+      "prompt": "A sock traps {{player1}} in a revolving door. By lap six, how do they make it look intentional?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-002-001",
+      "prompt": "{{player1}} promised a quiet entrance to the surprise party. What rolls through the door before they do?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-002-003",
+      "prompt": "In the middle of a handshake, {{player1}} realizes the other person has wet paint on their hand. Where do they leave their mark?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-002-015",
+      "prompt": "{{player1}} has to carry a full mug across a bouncy castle. Where does the mug land, completely upright?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-003-011",
+      "prompt": "{{player1}} wins a raffle to rename a park bench. What's on the plaque when the first tired person sits down?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-003-018",
+      "prompt": "A marching band has to follow {{player1}}'s footsteps exactly. What route finally makes them break formation?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-004-002",
+      "prompt": "{{player1}} paints a fake parking spot to save a space. What parks there that proves the markings worked too well?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-004-007",
+      "prompt": "A shoe comes down the playground slide before {{player1}} does. Then something else arrives that makes a parent run over. Name it.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-004-025",
+      "prompt": "{{player1}} falls asleep while holding a balloon at a street fair. What do they wake up advertising?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-005-004",
+      "prompt": "{{player1}} volunteers to hold the kite “for ten seconds.” A minute later the kite has a new job. What is it doing?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-006-005",
+      "prompt": "{{player1}} goes to a dance, trips, and lands in the middle of someone else's circle. What move makes everyone think it was intentional?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-008-010",
+      "prompt": "{{player1}} narrates the weather for people already standing in the rain. What line finally gets them to look up?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-008-016",
+      "prompt": "{{player1}} arrives at the costume party as a traffic cone. The venue puts them to work. What's their first assignment?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-009-007",
+      "prompt": "{{player1}} is handed a hot potato during an awkward toast. What do they manage to say while juggling it?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-010-025",
+      "prompt": "After the science fair, {{player1}} walks home with a volcano still bubbling. What does a stranger drop in that finally stops it?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-011-001",
+      "prompt": "A balloon keeps sinking toward {{player1}}’s birthday cake. What does someone shout that makes it freeze in midair?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-013-020",
+      "prompt": "“I'm not a morning person” doesn't work on the roosters outside {{player1}}'s window. Give us the first line of the song they sing back.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-014-022",
+      "prompt": "Finish the lifeguard's whistle announcement: “Whoever taught {{player1}} to swim like that, please stay behind and explain…”",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-015-014",
+      "prompt": "When the lights come back on, {{player1}} is standing on the coffee table in the same pose as the lamp. Give us the line they use to stay up there.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-016-005",
+      "prompt": "On picture day, {{player1}} asks to be photographed from their good side. The photo gets taken from inside a cupboard. Give us the photographer's excuse.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-016-017",
+      "prompt": "“Speak now or forever hold your peace,” says {{player1}}. They're not at a wedding. Write the interruption that explains where they are.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-016-025",
+      "prompt": "{{player1}} has been told to “act natural” for the garden photo. Write the confused bird's one-line review of their performance.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-017-005",
+      "prompt": "The train café is out of coffee. {{player1}} starts a chant to get the next station to bring some aboard. Give us the first line.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-018-012",
+      "prompt": "A leaf lands upright in {{player1}}’s coffee. What does it look like that makes the barista ask for a photo?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-018-017",
+      "prompt": "Before the bus arrives, {{player1}} has time to teach a stranger one word in a made-up language. Write its oddly useful translation.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-019-023",
+      "prompt": "A parade starts exactly one minute after {{player1}} tells a kid, “You can have my spot.” Give us the kid's first line from their new spot in the parade.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-020-008",
+      "prompt": "{{player1}} has caused a traffic jam in a living room. No vehicles involved. Give the live traffic report.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-020-025",
+      "prompt": "Write the sign on {{player1}}'s side of the blanket fort after they lose the right to use the main entrance.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-022-004",
+      "prompt": "The sign at the lake says “No boats.” What does {{player1}} add to a boat to convince the ranger it’s technically something else?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-022-014",
+      "prompt": "“I learned this in a hotel,” says {{player1}}, about to do something with a towel. Give us the line someone yells to stop them.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-022-022",
+      "prompt": "One window on {{player1}}'s gingerbread house is edible; the other is an actual window. Write the tiny sign the estate agent puts outside.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-023-004",
+      "prompt": "{{player1}} rescues a bowl of punch from falling off a table. Type the complaint from the inflatable pool it was about to land in.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-023-011",
+      "prompt": "The beach lifeguard blows the whistle because {{player1}} is getting too much attention, not breaking a rule. Give the short announcement.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-023-013",
+      "prompt": "At a very quiet poetry night, {{player1}} sneezes and gets asked to do an encore. Give the first line of the poem they commit to.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-026-007",
+      "prompt": "Halfway through a cooking class, {{player1}} realizes the instructor has been using the words “knead” and “need” interchangeably. Give the strangest order.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-027-014",
+      "prompt": "Guests applaud when {{player1}} falls through a chair. Give the formal closing bow line that saves the moment.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-027-021",
+      "prompt": "At dawn, the crow borrows {{player1}}'s alarm clock. Write the neighborhood announcement the crow makes when it hits snooze.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-027-025",
+      "prompt": "Someone asks {{player1}} for a jump scare they can do with no sound and both hands in their pockets. Describe the shortest version.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-028-001",
+      "prompt": "“Could you take our picture?” {{player1}} gets handed a paintbrush. What do they paint first that makes the couple walk away?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-029-020",
+      "prompt": "At the school fair, {{player1}} gets assigned to pop a balloon by paying it a compliment. Write the one compliment that does the job.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-031-001",
+      "prompt": "At a dance class, a bell rings every time {{player1}} accidentally gets a step right. Give their reply when the teacher asks where the bell went.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-031-009",
+      "prompt": "A toy store runs out of batteries. Name the old-fashioned trick {{player1}} uses to keep the tiny train moving while the kids watch.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-031-018",
+      "prompt": "Under a poster that says “Pick up after your dog,” {{player1}} reads a second instruction from the dog. Write the small print.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-032-007",
+      "prompt": "At their dog's birthday, {{player1}} reads out one RSVP from the cat next door. Write the condition the cat gives for attending.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-032-011",
+      "prompt": "A parade emcee asks {{player1}} to describe a float they haven't seen. Give the first thing they say after hearing its noise.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-032-013",
+      "prompt": "“Don't try this at home.” Give the next line of {{player1}}'s after-school craft tutorial, after they realize the viewers are already doing it successfully.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-033-011",
+      "prompt": "“Next of spin.” {{player1}} has to nominate someone to keep their spot on the merry-go-round. Give their one-line message to the reluctant replacement.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-033-018",
+      "prompt": "“This picture was taken right before…” Finish the caption under a shot of {{player1}} being handed both ends of a very long rope.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-033-020",
+      "prompt": "Even the dinosaur mural stops smiling when {{player1}} lays out the school picture day props. Give the photographer's line as they pick the worst one.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-034-011",
+      "prompt": "The parade marching orders say “stay in step unless there's a good reason.” Give the explanation {{player1}} yells from a completely stationary float.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-034-021",
+      "prompt": "The pancake lands on {{player1}}'s head. Give the host's introduction after deciding they must be tonight's entertainment.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-035-018",
+      "prompt": "At a lantern festival, {{player1}} realizes the wish on their lantern is someone else's to-do list. Give the item that looks most like a wish.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-036-017",
+      "prompt": "“First time on roller skates?” {{player1}} answers in a whisper. Give the line that makes the rest of the rink move to the edges.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-036-019",
+      "prompt": "The chef asks {{player1}} to “plate it like you mean it.” Describe the shape they accidentally give the mashed potato.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-038-018",
+      "prompt": "After the instructor says “Listen to your body,” {{player1}} hears a faint hold message. Give the line their knees quietly play back.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-039-023",
+      "prompt": "Every parade float is named after a flower except the one {{player1}} built. What name makes the announcer hesitate?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-040-020",
+      "prompt": "“Cover me.” {{player1}} says this while learning to paint a portrait. Give the instruction they need to add before the other students take it literally.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-b001-office-supply-diner",
+      "prompt": "{{player1}} and {{player2}} open a diner where every dish is inspired by office supplies. What is the signature order?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "target-pair",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-b002-r09-line-waiting-holiday",
+      "prompt": "{{player1}} and {{player2}} invent a holiday that can only be celebrated while waiting in line. What is its tradition?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "target-pair",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-b002-r14-weather-advice-booth",
+      "prompt": "{{player1}} and {{player2}} run an advice booth where every answer must sound like a weather forecast. What forecast do they give for a mildly awkward silence?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "target-pair",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-002-024",
+      "prompt": "{{player1}} photobombed {{player2}}’s passport photo and nobody noticed until border control. Where in the picture is the extra face?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-007-004",
+      "prompt": "{{player1}} demands a substitute for their dance partner. {{player2}} hands over an object that somehow leads better. Name it.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-010-020",
+      "prompt": "{{player1}} beats {{player2}} to the door. What do they convince the courier they’re here to collect instead of deliver?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-011-007",
+      "prompt": "{{player1}} teaches {{player2}} to make a grand entrance. What single household sound ruins the rehearsal every time?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-015-013",
+      "prompt": "Give {{player1}} a new word to yell when stubbing their toe, after {{player2}}'s toddler starts repeating the old one.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-017-021",
+      "prompt": "{{player1}} promises {{player2}} a guided tour of a completely empty room. Give the stop on the tour that gets an actual gasp.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-018-009",
+      "prompt": "{{player1}} tries to learn {{player2}}'s signature move from a screenshot. Give us the movement the still image leaves out.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-019-003",
+      "prompt": "The yoga instructor says “Find a spot on the wall.” {{player1}} points to a framed photo of {{player2}}. Give us the instructor's next instruction.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-019-015",
+      "prompt": "On a fishing trip with {{player2}}, {{player1}} skips the bait and lowers one handwritten invitation. Write the invitation.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-024-015",
+      "prompt": "“Return to sender” appears on the dinner {{player1}} made for {{player2}}. Give the postmark's place name, which is somewhere inside the same house.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-027-006",
+      "prompt": "Before a cartwheel, {{player1}} hands {{player2}} their glasses and one more thing. Name the thing that makes them stop the cartwheel.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-030-007",
+      "prompt": "{{player1}} asks for a portrait. {{player2}} draws a diagram instead. What’s written next to the biggest arrow?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-038-019",
+      "prompt": "On launch day, {{player1}} shows {{player2}} a kite with legal fine print across the tail. Read the one clause that makes them insist on holding the string.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    },
+    {
+      "id": "bruh-dot-038-021",
+      "prompt": "“One at a time.” {{player1}} tries to ride the mechanical horse with {{player2}} without sitting behind or in front. Describe the pose.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-creative-chaos-001"
+    }
+  ]
+}

@@ -1,0 +1,1051 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-ordinary-life-002",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-022-012",
+      "prompt": "At the animal shelter, a pet chooses {{player1}} by stepping on one word in their application. Type the word and nothing else.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-023-001",
+      "prompt": "The velvet rope finally opens for {{player1}}, who has been waiting in the wrong line for an hour. Give the bouncer's spoken welcome.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-023-018",
+      "prompt": "The hotel room has a lever marked “Try me gently.” {{player1}} ignores “gently.” Give us the emergency call they now have to make.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-023-020",
+      "prompt": "Under the coffee cup lid there's a second lid with a signature. Write {{player1}}'s one-line dedication when the barista asks them to sign back.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-023-021",
+      "prompt": "The ferry has two horns: one for leaving, one for {{player1}}. Give us the message the captain reads right before using the second one.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-024-001",
+      "prompt": "At a house party, the host takes {{player1}}'s coat with one hand and returns an apron with the other. Give us the host's sales pitch.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-024-004",
+      "prompt": "“Knock twice if you need help.” {{player1}} knocks three times from inside the changing room. Give the surprisingly specific request that follows.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-024-011",
+      "prompt": "The first cup in a tasting flight is labeled “Before.” {{player1}} skips it and tastes “After.” Give their first sentence to the server.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-024-012",
+      "prompt": "When the waiter says “Anything else?” {{player1}} makes a request so good the whole restaurant orders it. It isn't food. Give the request.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-024-020",
+      "prompt": "The dog parade organizer tells {{player1}} their dog can stay, but its plus-one has to go. Name the dog’s nonhuman guest.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-025-004",
+      "prompt": "A food reviewer takes a bite of the garnish and ignores the rest. Give {{player1}}'s one-line reply as the chef who spent all day on the meal.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-025-010",
+      "prompt": "The car wash attendant waves {{player1}} through on foot. Write the upgrade they get offered before the rollers start.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-025-022",
+      "prompt": "The sofa is marked “For display only.” How does {{player1}} explain being found underneath it?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-026-001",
+      "prompt": "“Name and occupation?” asks the crossing guard. {{player1}} is only trying to cross a puddle. Give the reply that gets them waved through.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-026-012",
+      "prompt": "{{player1}} sticks two notes to their lunch: “Eat me” and one more. Write the second note that makes the first a threat.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-026-013",
+      "prompt": "The pottery wheel is covered in lace when {{player1}} arrives. Give the instructor's deadpan reason that isn't “it's a wedding.”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-027-003",
+      "prompt": "An announcer congratulates {{player1}} for showing up in “full kit.” It's not a sport. Name the ordinary errand they're embarrassingly ready for.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-027-022",
+      "prompt": "The mop bucket has {{player1}}'s name printed next to “Guest of honor.” Give the line where the host invites them to sit.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-028-002",
+      "prompt": "The owner asks {{player1}} for feedback on a famously tiny flat. Give them the exact phrase that sells the lack of a hallway.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-028-004",
+      "prompt": "The hairdresser's dog presses its paws on the chair pedal. Give {{player1}}'s first coherent sentence from much higher than expected.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-028-007",
+      "prompt": "“Your turn to make dessert.” The cooking class gives {{player1}} one onion and a piping bag. Give the dish's name on the final menu.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-028-008",
+      "prompt": "The person in front of {{player1}} asks “Can you save my seat?” then leaves with the actual chair. Give the next person's response.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-028-021",
+      "prompt": "“Family size.” {{player1}} takes one bite and starts calling relatives by completely new titles. Give the title that makes a sibling hang up.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-029-011",
+      "prompt": "During the bus ride, {{player1}} learns the passenger beside them is an etiquette teacher. Give their spontaneous question as somebody snores behind them.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-029-025",
+      "prompt": "“Thanks for holding.” After an hour on the phone, {{player1}} realizes they've been put through to a child's tea party. Give the official welcome.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-030-002",
+      "prompt": "The subway tells {{player1}} to “mind the gap.” The gap answers back. Give us its one sentence that makes them take the stairs.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-030-025",
+      "prompt": "In the school kitchen, {{player1}} opens the emergency cupboard after burning toast. Give the handwritten instructions taped to the first aid box inside.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-031-002",
+      "prompt": "“Honored guests only.” {{player1}} walks right in carrying a folding table. Write the first thing they say when everybody assumes they're catering.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-031-004",
+      "prompt": "The envelope says “It's a boy!” Inside is a picture of {{player1}}'s car. Write the second sentence of the announcement.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-031-010",
+      "prompt": "The babysitter asks {{player1}} for one line to end a bedtime story instantly. Give them a final sentence that won't scare anybody.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-031-016",
+      "prompt": "At the aquarium, {{player1}} volunteers to name the new fish. Give a name that suggests the fish has outstanding paperwork.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-031-020",
+      "prompt": "“That's the before photo.” The gym trainer shows {{player1}} a picture of an empty bench. Give the trainer's line describing the “after.”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-032-005",
+      "prompt": "On the restaurant's “Kids Draw Free” wall, {{player1}} spots a very good drawing of their current meal. Write the kid's more honest menu caption.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-032-022",
+      "prompt": "A sign at the park offers to sharpen one thing for free. {{player1}} has no tools with them. Write the oddly specific thing they ask to sharpen.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-033-002",
+      "prompt": "At a buffet, {{player1}} tucks a napkin into their collar and gets mistaken for someone important. Write the order they give before taking it off.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-033-007",
+      "prompt": "“Lasts up to 24 hours.” Give the review {{player1}} writes after the stick-on mustache stays put all week.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-033-012",
+      "prompt": "The head waiter says {{player1}}'s request is “not something we normally put in a glass.” Give the request without naming a liquid.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-033-022",
+      "prompt": "“We ran out of name tags,” says the reunion organizer. {{player1}} gets a sticker with an apology instead. Write it.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-033-023",
+      "prompt": "The cabbie only takes directions in rhyme. Finish {{player1}}’s couplet. “Take a left at the zoo…”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-033-025",
+      "prompt": "The waiter mistakes {{player1}}'s fancy inhaling sound for a complaint. Give the sentence they say when offered a replacement for the air.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-034-005",
+      "prompt": "At dinner, {{player1}} tries to send the salad back on grounds of identity theft. Give the one detail they allege the salad stole.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-034-007",
+      "prompt": "At the shelter, a dog tries to adopt {{player1}}. Supply its answer to “Why can you provide a good home?”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-034-013",
+      "prompt": "On the bus, the announcement tells {{player1}} to remove one item before exiting. Name the thing nobody thought would count as luggage.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-035-004",
+      "prompt": "At a big family dinner, {{player1}} gets an invitation to sit at the kids' table written like a job offer. Supply its least attractive benefit.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-035-008",
+      "prompt": "The lift speaker knows {{player1}} is only going one floor. Write its teasing announcement before the doors open.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-035-012",
+      "prompt": "The packet claims that once opened, its contents must be used for revenge. Give the ingredient {{player1}} was only trying to add to a salad.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-035-014",
+      "prompt": "“Could we have a clean spoon?” asks {{player1}}. The waiter brings one wrapped in velvet and requests a signature. Give the explanation.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-035-019",
+      "prompt": "The diner has a “regular of the month” wall and one spot for a first-timer. Give {{player1}}'s plaque title after a single ten-minute visit.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-035-023",
+      "prompt": "{{player1}} turns the hotel hair dryer to “Diplomatic.” What does it suggest saying to the couple arguing next door?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-036-005",
+      "prompt": "A bakery order marked “For here” turns up on {{player1}}'s doorstep. Write the note that claims the doorstep is now the bakery.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-036-020",
+      "prompt": "Pinned to the back of {{player1}}'s hoodie is their own shopping list. Write the tiny addition that gets a stranger to comment.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-037-004",
+      "prompt": "During a house viewing, {{player1}} notices a second doorbell two inches above the floor. Give the estate agent's line explaining who uses it.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-037-010",
+      "prompt": "The fishmonger offers a free story with every fish. What opening line makes {{player1}} pay extra for silence?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-037-015",
+      "prompt": "For the school reunion, {{player1}} submits a “Then and Now” picture with no people in either. Describe the bit of the room that got worse.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-037-017",
+      "prompt": "At lunch, {{player1}} asks for a behind-the-scenes tour and gets handed one rubber glove. Give the first instruction the waiter whispers.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-037-022",
+      "prompt": "At the bridge, {{player1}} finds two bells labeled “Someone's coming” and “Good riddance.” Give the message the bridge attendant shouts when both ring.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-037-024",
+      "prompt": "“Just a trim,” says {{player1}}, holding up a curtain instead of a haircut photo. What does the barber quote for the job?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-038-001",
+      "prompt": "“Which one is for here?” The barista holds up two cups, one containing {{player1}}'s house keys. Give the line that gets them both back.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-038-002",
+      "prompt": "The food stall says “Spicy: mild, medium, or personal.” {{player1}} chooses personal. Write the chef's one-sentence warning.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-038-005",
+      "prompt": "“I'm looking for the tiny spoon.” Give the clerk's sarcastic reply when {{player1}} says this at a hardware shop.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-038-012",
+      "prompt": "At the flower stall, {{player1}} chooses a cactus for its “excellent manners.” Give the breeder's quote describing its greatest virtue.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-039-002",
+      "prompt": "The café has a round table nobody can find the head of. Give the phrase {{player1}} says to get everyone turning toward them anyway.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-039-006",
+      "prompt": "Each library card comes with one forbidden genre. Name {{player1}}'s restriction with a genre that couldn't fill an entire shelf.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-039-010",
+      "prompt": "A cat waits by {{player1}}'s door every morning until they say the same sentence. Write the sentence the cat seemingly can't start its day without.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-040-001",
+      "prompt": "The barber says “Trust the process” and hands {{player1}} a pair of binoculars. Give the next instruction that makes them take off the cape.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-040-018",
+      "prompt": "An excited stranger mistakes {{player1}} for the person who taught them a party trick. Give the first thing they say that makes it worth pretending they did.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-040-023",
+      "prompt": "{{player1}} asks an animal shelter for a dog that can keep a secret. Give the staff member's answer after every dog turns to look at one kennel.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-b001-shared-coat",
+      "prompt": "{{player1}} and {{player2}} must share one oversized coat at a formal event. What unreasonable feature does the coat have?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "target-pair",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-b002-40-duo-emotional-lost-found",
+      "prompt": "{{player1}} and {{player2}} open a lost-and-found for things people have misplaced emotionally. What gets claimed first?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "target-pair",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-001-022",
+      "prompt": "For {{player1}}’s birthday, {{player2}} orders a photo cake. Nobody dares make the first cut. Describe the photo.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-003-009",
+      "prompt": "{{player1}} mutes the microwave to sneak a second dinner. {{player2}} hears them anyway. What noise gives them away?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-003-012",
+      "prompt": "{{player1}} borrows a cookbook from {{player2}}. All the bookmarks are in the index. What ingredient were they clearly trying to avoid?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-004-018",
+      "prompt": "{{player1}} labels the leftovers with {{player2}}'s name to keep them safe. What happens that makes the label backfire?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-005-019",
+      "prompt": "{{player1}} brings a giant bag to {{player2}}'s moving day and asks everyone to leave one item out. What gets vetoed?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-009-006",
+      "prompt": "{{player1}} takes one unscheduled stop on a walking tour. What does {{player2}}, the guide, make up about the place to save face?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-010-003",
+      "prompt": "{{player1}} orders an apology dessert for {{player2}}. The server takes one look and refuses to bring it out. What did the kitchen make?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-015-017",
+      "prompt": "At roll call {{player1}} isn't there. Type the sound {{player2}} makes to pass for them without using words.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-016-019",
+      "prompt": "{{player1}} borrows a stapler from {{player2}} and returns it with a note of thanks for something besides stapling. Write the note.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-017-004",
+      "prompt": "“I'm your stunt double,” {{player1}} tells {{player2}} in the supermarket. Name the ordinary shopping action they offer to take over.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-023-005",
+      "prompt": "{{player1}} books a city tour for {{player2}}. The bus goes straight to their house. What’s the fine print on the ticket?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-025-019",
+      "prompt": "“Please don't feed the exhibits.” {{player1}} obeys the sign but {{player2}} drinks from a display. Write the note the curator leaves by the straw.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-026-015",
+      "prompt": "{{player1}} and {{player2}} mistake a moving crew for a walking tour. How does the first mover introduce the sofa?",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-030-011",
+      "prompt": "At the table, {{player1}} asks {{player2}} to take the conversation somewhere else. Give the literal destination the waiter announces.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-032-025",
+      "prompt": "At tea, {{player1}} and {{player2}} both insist the last biscuit belongs to the other person. Give the very polite reason neither will touch it.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-034-018",
+      "prompt": "“Breakfast is included.” {{player1}} finds it in the bedside drawer and turns to {{player2}}. Give the line that makes it seem like a luxury.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-035-025",
+      "prompt": "“You'll want to sit for this.” Give the text {{player1}} sends {{player2}} after a shop finally tells them why their garden chair can't be delivered.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    },
+    {
+      "id": "bruh-dot-039-019",
+      "prompt": "At a hotel buffet, {{player1}} finds a tasting spoon sized for two people. Give the instruction {{player2}} reads on the handle.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-ordinary-life-002"
+    }
+  ]
+}

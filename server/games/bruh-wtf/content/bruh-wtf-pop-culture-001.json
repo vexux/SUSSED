@@ -1,0 +1,907 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-pop-culture-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-flatpack-cooking-show",
+      "prompt": "If {{player1}} hosted a cooking show about assembling flat-pack furniture, what would the show's title be?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-b002-11-nature-documentary-habit",
+      "prompt": "If {{player1}} had a documentary narrated by an overly serious nature presenter, what everyday habit would be studied?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-b002-12-inaccurate-autobiography-title",
+      "prompt": "What would the title of {{player1}}'s wildly inaccurate autobiography be?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-b002-14-thermostat-villain-monologue",
+      "prompt": "What would {{player1}}'s villain monologue be about if they could only control the office thermostat?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-b002-15-unnecessary-tuesday-spinoff",
+      "prompt": "What absurdly minor cliffhanger would end a streaming series about {{player1}}'s least interesting Tuesday?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-001-004",
+      "prompt": "{{player1}} gets a standing ovation at a concert they didn't perform in. What did they do in the audience?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-001-012",
+      "prompt": "Between takes, {{player1}} eats the candy ring meant for a proposal scene. The cameras roll. What goes on the finger instead?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-002-007",
+      "prompt": "{{player1}} gets the worst seat at an outdoor movie. What free entertainment makes them refuse to swap?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-002-018",
+      "prompt": "There’s only one prop left for {{player1}} to play a horse in the school play. What is it?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-003-005",
+      "prompt": "{{player1}} has to improvise a golf commentary for a toddler carrying a full bowl. Give us the call as they approach the sofa.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-003-008",
+      "prompt": "{{player1}} gets a five-second cameo in the trailer. What do they do that makes the whole film look like a different genre?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-004-019",
+      "prompt": "The cue card tells {{player1}} to stall for time on live TV. What do they ask the audience to count?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-005-024",
+      "prompt": "The rehearsal pianist steps out, so {{player1}} sits at the piano despite never playing. What do they do that gets applause anyway?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-006-020",
+      "prompt": "All {{player1}} did was catch a cricket ball in the stands. Now they’re giving a press conference. What’s the opening boast?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-007-021",
+      "prompt": "During the dance lesson, {{player1}} finally gets the turn right. What did the instructor threaten to change about the music?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-009-005",
+      "prompt": "{{player1}} tries to squeeze past a stranger in a cinema row. Halfway through, the film makes them stop. What line did they hear?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-010-002",
+      "prompt": "{{player1}} starts clapping on the wrong beat. The whole crowd copies. What does the performer do to get their song back?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-010-021",
+      "prompt": "{{player1}} tidies the dressing room before the lead actor arrives, but accidentally throws away one thing the actor actually needs. Name it.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-011-005",
+      "prompt": "{{player1}} gets their first autograph, but the celebrity signs it with an arrow pointing somewhere. What's the arrow pointing at?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-012-014",
+      "prompt": "{{player1}} gets handed the microphone to thank a mystery sponsor. What one giveaway in the gift bag tells them who paid?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-012-017",
+      "prompt": "The band lends {{player1}} one silent instrument for a photo. What do they do with it that makes the band ask them to stay?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-013-004",
+      "prompt": "An orchestra conductor gives {{player1}} a triangle and says, “Whatever happens, don't hit it.” Write the one sentence that finally makes them hit it.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-013-019",
+      "prompt": "For five seconds the whole stadium can hear {{player1}}'s phone. Type the navigation instruction that suddenly makes sense as sports advice.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-015-020",
+      "prompt": "A karaoke machine awards {{player1}} points for the silence between songs. Write the title of the silent track they're suddenly famous for.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-016-002",
+      "prompt": "At a drive-in, {{player1}} plays the wrong radio station and the subtitles suddenly match it perfectly. Write one line of the subtitles.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-016-006",
+      "prompt": "A duet with {{player1}} got recorded with the second mic off. Give us the chorus that now sounds like they're arguing with themself.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-018-007",
+      "prompt": "The theater seats won't fold for {{player1}} until they say something nice about the last film. Give us their tiniest possible compliment.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-019-005",
+      "prompt": "At the village festival, someone boos before {{player1}} even opens their mouth. Give the first line of the speech that earns a second, louder boo.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-019-017",
+      "prompt": "{{player1}} needs to get past a bouncer at a door marked “DEFINITELY NOT THE STAGE.” What’s the password?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-020-003",
+      "prompt": "{{player1}} can’t take snacks into the theater, so the snacks get their own red carpet entrance. What does the usher say?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-020-019",
+      "prompt": "The backstage mirror shows {{player1}} wearing tomorrow's outfit. Give the costume note they leave for whoever dressed them.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-021-004",
+      "prompt": "Write {{player1}}'s solo chorus for a choir concert where the choir has refused to sing one very specific word.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-021-009",
+      "prompt": "{{player1}} is playing air drums. The band asks them to turn it down. What’s their comeback?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-022-019",
+      "prompt": "Halfway through a song at the wedding, {{player1}} uses an unplugged microphone to fake a sound check. Write the line people still hear.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-023-007",
+      "prompt": "Under stencil-cut stars, the planetarium operator accidentally projects {{player1}}'s to-do list. Name the new constellation people insist they can see.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-024-002",
+      "prompt": "Taking turns at the wedding microphone, {{player1}} follows a two-hour speech with three words. Type the words that get a longer applause.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-024-013",
+      "prompt": "The cricket commentator accidentally reads {{player1}}'s shopping receipt as a scorecard. Give us the line that gets the crowd cheering.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-024-014",
+      "prompt": "A stand-in actor hasn't got a script, only {{player1}}'s handwritten note to the plumber. Give the line they deliver with tears in their eyes.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-024-024",
+      "prompt": "The stage manager hands {{player1}} a prop torch that lights up the wrong part of the stage. Name the thing the audience sees that it shouldn't.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-025-015",
+      "prompt": "After the toast, the mic picks up {{player1}}'s stomach growling. Give the fake translation they announce before handing it back.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-026-022",
+      "prompt": "Before the documentary crew arrives, {{player1}} gives the neighborhood cats one interview rule. Write it.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-027-009",
+      "prompt": "{{player1}} locks the parade drum in the car boot. What message does it beat out all the way home?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-028-018",
+      "prompt": "The guitar shop offers {{player1}} free lessons only when they play badly enough. Give the ad-lib they sing over a purposely awful chord.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-029-006",
+      "prompt": "Somebody wheels {{player1}} onto a game-show stage in the prize car. They aren't a contestant. Give the host's introduction anyway.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-030-018",
+      "prompt": "{{player1}} sings the menu at karaoke. What does the bartender bring to the stage after mishearing the chorus?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-031-021",
+      "prompt": "Everyone in the front row gets a name card. {{player1}} gets an arrow. Where does it lead?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-031-023",
+      "prompt": "An opera singer on the bus asks {{player1}} for the next stop. Give the stop name they sing back that makes the driver hit the bell.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-032-009",
+      "prompt": "The crew filming a cooking show gives {{player1}} a crisp white apron. Type the caption they put up after it gets a perfect stain.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-034-017",
+      "prompt": "In the school play, {{player1}} is “tree number three.” Type their single line after the leading actor decides to hide behind them.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-035-010",
+      "prompt": "{{player1}} orders water “in the key of C” at karaoke. What does the bartender sing back?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-036-018",
+      "prompt": "An actor thanks {{player1}} for the flowers, but it was just a bunch of parsley. Give the acceptance speech line that makes the parsley feel earned.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-037-003",
+      "prompt": "“Stay in lane.” {{player1}} sees the sign while playing a triangle in an orchestra. Give the thing they were about to do with it.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-037-021",
+      "prompt": "In a puppet theater, the narrator calls {{player1}} up for the closing number without giving them a puppet. Type the first line they sing to their bare hand.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-037-025",
+      "prompt": "When the parade marshal asks for silence, {{player1}} offers the brass section a bowl of noodles. Give the one instruction that actually works.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-038-003",
+      "prompt": "For practice, the piano teacher asks {{player1}} to remove every key they don't use. Name the song they confidently announce with three keys left.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-038-022",
+      "prompt": "The concert ushers ask {{player1}} to stop dancing in the aisle and start doing one other movement instead. Describe it.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-039-008",
+      "prompt": "After a dance audition, a judge tells {{player1}} they moved “like the last page of a book.” Give the title of that book.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-039-020",
+      "prompt": "The game-show rules say {{player1}} can phone a friend exactly once. The host has dialed the wrong number. Give the question they ask anyway.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-040-003",
+      "prompt": "“Lift with your knees.” {{player1}} obeys at a karaoke bar instead of a warehouse. Give the emcee's line once the audience copies them.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-040-014",
+      "prompt": "At a silent film screening, {{player1}} coughs once and the next title card addresses them directly. Give the text.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-040-017",
+      "prompt": "The backstage assistant gives {{player1}} a bucket labeled “Spare lines.” Give one character's line they pull out that derails the scene.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-040-021",
+      "prompt": "A marching band stops playing when {{player1}} loses a glove. Give the conductor's line that puts the entire crowd on the search team.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-001-009",
+      "prompt": "At karaoke, {{player1}} blanks on the lyrics. {{player2}} hands them a grocery receipt. Give us the chorus.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-009-003",
+      "prompt": "{{player1}} is trying to film a cooking tutorial. {{player2}} takes a bite off-camera. What one word ruins the take?",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-012-024",
+      "prompt": "{{player1}} brings flowers to {{player2}}'s stage debut. Name the thing they pull from the bouquet to rescue the scene.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-014-003",
+      "prompt": "A cinema usher catches {{player1}} and {{player2}} rehearsing an argument instead of watching the film. Write the usher's casting note.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-019-006",
+      "prompt": "One screen at the cinema still has intermission. {{player1}} uses it to break some bad news to {{player2}}. Type the text the audience sees.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-021-003",
+      "prompt": "The stadium camera finds {{player1}} and {{player2}} arguing over a seat. Give the caption that makes it look like a dramatic reunion.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-022-025",
+      "prompt": "One photo of {{player1}} and {{player2}} makes the festival photographer delete every other shot. Give the winning photo a caption.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-023-002",
+      "prompt": "“Don't make a scene” was the only instruction. {{player1}} made a scene. Type the clapperboard title that {{player2}} holds up.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-023-023",
+      "prompt": "In an otherwise silent elevator, {{player1}} hears {{player2}} humming their own theme tune. Give the spoken opening that fits it.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-024-023",
+      "prompt": "In an argument over playlist rights, {{player1}} slides {{player2}} a signed contract. Write the small print banning just one kind of song.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-026-010",
+      "prompt": "For the dance recital, {{player1}} asks {{player2}} to bring tap shoes. One shoe plays a tune when stepped on. Give its worst possible song title.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-036-003",
+      "prompt": "{{player1}} and {{player2}} get mistaken for a band. All they have is a leaf blower. What’s the title of their opening number?",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    },
+    {
+      "id": "bruh-dot-039-024",
+      "prompt": "On the cooking show, {{player1}} pulls garlic from their sleeve like a magician. Give host {{player2}} the sentence that gets them to empty the other sleeve.",
+      "requiredPlayers": 2,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-pop-culture-001"
+    }
+  ]
+}

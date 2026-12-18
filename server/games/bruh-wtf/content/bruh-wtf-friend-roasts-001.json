@@ -1,0 +1,1015 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-friend-roasts-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-warning-label",
+      "prompt": "What warning label should be printed on {{player1}} after they turn a tiny inconvenience into a citywide event?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "target-one",
+        "tone-roast",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-b002-08-phrase-before-worsening",
+      "prompt": "What phrase would {{player1}} say right before making a situation noticeably worse?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "target-one",
+        "tone-roast",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-b002-10-ridiculous-debate-hill",
+      "prompt": "What is the most ridiculous hill {{player1}} would defend in a debate nobody wanted to have?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "target-one",
+        "tone-roast",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-b003-01-if-player1-had-a-customer-support-chatbot-for",
+      "prompt": "If {{player1}} had a customer-support chatbot for their personality, what would its most-used canned response be?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-001-001",
+      "prompt": "{{player1}} boos their own wedding slideshow. What just appeared on screen?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-002-013",
+      "prompt": "{{player1}} brings a homemade trophy to an argument about who gets the window seat. What's engraved on the base?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-003-003",
+      "prompt": "{{player1}} starts an argument with a parrot. What does the parrot repeat that wins it the argument?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-008-006",
+      "prompt": "{{player1}} breaks up a fight by turning both people's chairs to face the same thing. What do they end up watching together?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-011-023",
+      "prompt": "{{player1}} holds the door open for so long a line forms behind them. What does the last person think their job is?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-021-011",
+      "prompt": "The baker writes {{player1}}'s apology in icing but doesn't have room for “sorry.” Give us the edited apology.",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-027-001",
+      "prompt": "“Cupholders are for customers only.” At the drive-in, {{player1}} hears that from someone in their own passenger seat. Give the reply.",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-b002-33-duo-fake-habit-award",
+      "prompt": "What fake award would {{player1}} present to {{player2}} for a weirdly specific habit?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "target-pair",
+        "tone-roast",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-b003-33-if-player1-had-to-write-a-reference-letter-for",
+      "prompt": "If {{player1}} had to write a reference letter for {{player2}}, what suspicious skill would they endorse?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-001-006",
+      "prompt": "{{player2}} just ate half of {{player1}}’s sandwich in “one bite.” Write the fine print for the next bite.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-001-015",
+      "prompt": "{{player1}} coaches {{player2}} through a push-up while lying on the same mat. What advice do they give from down there?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-004-003",
+      "prompt": "{{player1}} has to apologize to {{player2}} using only fridge magnets. What mangled sentence is good enough to work?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-004-012",
+      "prompt": "{{player1}} brings a photo of {{player2}} to the barber. The barber says they can do everything except one detail. Which detail?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-006-002",
+      "prompt": "{{player1}} has to sit through a haircut next to {{player2}}, who knows they're wearing a wig. What tip does the friend give the barber?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-006-016",
+      "prompt": "{{player1}} paints a portrait of {{player2}} from memory. What's the only part the sitter demands be made even larger?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-007-018",
+      "prompt": "{{player1}} loses a board game to {{player2}} by one point. What household “rule” do they enforce immediately after?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-007-020",
+      "prompt": "{{player1}} cuts {{player2}}’s sandwich into two wildly unequal pieces. What’s the argument for calling that half?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-008-002",
+      "prompt": "{{player1}} agrees to sell {{player2}} a secret family recipe. What instruction did they add to make sure it never tastes right?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-008-005",
+      "prompt": "{{player1}} wants to leave a boring party. {{player2}} offers to call with a fake emergency, then improvises one on speaker. Give us the opening.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-008-021",
+      "prompt": "{{player1}} parks next to {{player2}}'s car solely to leave a fake “Sorry I hit your car” note. Give us the sentence that reveals the joke.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-009-023",
+      "prompt": "{{player1}} tells {{player2}} not to feed the pigeons. The pigeons side with the wrong person. What do they do to show it?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-009-025",
+      "prompt": "{{player1}} gets asked to pretend to be a stranger so {{player2}} can practice saying no. Give us the request that breaks their resolve.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-010-007",
+      "prompt": "{{player1}} is too short to reach a high shelf. {{player2}} won't help unless they hear a compliment. Which compliment works on the first try?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-012-010",
+      "prompt": "{{player1}} insists the “Do not touch” sign applies only to {{player2}}. Add one handwritten sentence that makes it sound personal.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-013-015",
+      "prompt": "{{player1}} notices {{player2}} stole their picnic sandwich, not their phone. Write the fake “Find My Sandwich” alert they send.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-014-025",
+      "prompt": "Write the last line of {{player1}}'s to-do list after {{player2}} finishes all the chores except the one they actually agreed to do.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-015-021",
+      "prompt": "In the gallery, {{player1}} knows {{player2}} bought the painting only for its frame. Give the one-sentence review they tell the artist.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-016-014",
+      "prompt": "“Suitable for ages 3 and up.” {{player1}} adds one extra line to stop {{player2}} from touching the jigsaw. Write it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-016-021",
+      "prompt": "{{player1}} says they can recognize {{player2}} by their typing alone. Write a one-line text that would make them doubt their own claim.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-017-002",
+      "prompt": "{{player1}} returns {{player2}}'s bike with the bell replaced by a recorded sentence. Type what plays when someone rings it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-017-025",
+      "prompt": "{{player1}} opens with “I'll take it,” before seeing what {{player2}} is offering. Give us their polite line to walk back the deal without using “no.”",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-018-002",
+      "prompt": "{{player1}} gets a cardboard cutout of {{player2}} as a gift. Write the only instruction on the box that makes it feel like a favor.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-018-018",
+      "prompt": "{{player1}} demands the thank-you note {{player2}} promised. It's written entirely as a warning to future borrowers. Give us the best sentence.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-018-023",
+      "prompt": "A volunteer asks {{player1}} to name a star after {{player2}} without using their name. Write the official scientific-sounding answer.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-019-021",
+      "prompt": "Type the next sentence of {{player1}}'s thank-you text after {{player2}} fixes the leaking sink but leaves it pointed at the door.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-020-001",
+      "prompt": "“No, I didn't take your parking spot.” Finish the note {{player1}} leaves for {{player2}} from inside the shopping trolley parked in it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-020-009",
+      "prompt": "“I know the owner,” {{player1}} assures {{player2}} at a terrible restaurant. How does the owner greet them to make it worse?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-020-015",
+      "prompt": "“It's only a game,” says {{player1}}, silently taking {{player2}}'s name off something. Name the place they erase it from.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-021-019",
+      "prompt": "The bedtime story starts “Once upon a time,” then {{player1}} notices {{player2}} drew them into the illustration. Write the caption under their feet.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-022-008",
+      "prompt": "At a school reunion, {{player1}} introduces {{player2}} as a former class pet. Write the detail that makes the rest of the class believe it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-022-023",
+      "prompt": "The hairdresser asks {{player1}} to hold {{player2}}'s fringe during the haircut. Write the solemn reassurance they give it as it comes off.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-023-019",
+      "prompt": "“Show me your emergency contact.” {{player1}} shows {{player2}} a doodle, not a name. Describe the doodle that convinces them it's a good choice.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-023-024",
+      "prompt": "Finish the note {{player1}} slips inside {{player2}}'s clean shoe: “I tried to help with your morning routine. Don't ask about the…”",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-024-003",
+      "prompt": "The group gives {{player1}} and {{player2}} a trophy they have to share. Write the tiny footnote that says which one gets it on weekends.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-024-019",
+      "prompt": "“It's not broken, it's making a point.” {{player1}} tries to explain a crooked bookshelf to {{player2}}. State the point in one sentence.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-025-003",
+      "prompt": "The museum guard thinks {{player1}} is a statue until they ask for {{player2}}. Give the least statue-like description they use to identify their friend.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-025-014",
+      "prompt": "Type the one-word review {{player1}} leaves for {{player2}}'s homemade birthday crown after wearing it into a crowded lift.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-025-025",
+      "prompt": "“Don't worry, it isn't dirty.” Finish the laundry note {{player1}} leaves for {{player2}} about the one shirt in the freezer.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-026-002",
+      "prompt": "At the pool, {{player1}} reserves a deck chair with a photo of {{player2}} instead of a towel. Write the message someone leaves on the photo.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-027-012",
+      "prompt": "“I'm on mute,” {{player1}} mouths to {{player2}} in person. Give the ridiculous next line they use to defend not talking.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-028-006",
+      "prompt": "At the station, {{player1}} gives {{player2}} half of a sandwich wrapped like a going-away present. Write the extremely earnest card.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-029-004",
+      "prompt": "“Keep it casual,” says {{player1}}, turning up to {{player2}}'s gathering with a miniature podium. Give the first announcement from it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-029-009",
+      "prompt": "“It's decorative,” says {{player1}}, explaining a remote taped to {{player2}}'s fridge. Give the tiny plaque they print to prove it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-029-012",
+      "prompt": "“Every photo tells a story.” {{player1}} adds a caption to a shot of {{player2}} standing beside a washing line with nothing on it. Write the caption.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-029-022",
+      "prompt": "In the cinema queue, {{player1}} recognizes {{player2}}'s raincoat on someone else. Write the question they use to verify it's the right coat, not the right person.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-030-014",
+      "prompt": "“Number not saved.” {{player1}} gets a text that only {{player2}} could have sent. Type the oddly specific first sentence.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-031-003",
+      "prompt": "Only {{player1}} can hear the aquarium fish heckling {{player2}}. Type one line of the heckling as the friend waves.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-032-001",
+      "prompt": "“This one's for the fridge.” {{player1}} unveils a perfectly framed sketch of {{player2}} avoiding one chore. Give the portrait its formal title.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-032-008",
+      "prompt": "The tailor asks {{player1}} to stand like {{player2}} for a fitting. Describe the detail that makes the tailor say “that's definitely them.”",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-032-019",
+      "prompt": "With the prize still onstage, {{player1}} hands {{player2}} a fake claim ticket. Print the phrase that ought to give the trick away.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-033-004",
+      "prompt": "In a library, {{player1}} hands {{player2}} a book with every other page missing. Write the handwritten summary that explains the entire missing half.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-033-016",
+      "prompt": "At the window, {{player1}} waves to {{player2}} with a tea towel like a flag. Write the formal surrender terms.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-034-002",
+      "prompt": "At the movies, {{player1}} silently hands {{player2}} a receipt every time they talk. Write the charge on the last receipt.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-034-006",
+      "prompt": "“It's not your favorite anymore.” Write {{player1}}'s follow-up after {{player2}} asks why their song has been removed from their own playlist.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-034-023",
+      "prompt": "“They told me to bring a friend.” {{player1}} brings a sketch of {{player2}} instead. Give the one detail on the drawing the bouncer recognizes.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-035-003",
+      "prompt": "{{player1}} borrows {{player2}}’s coat and the shop staff start calling them “boss.” What’s their first order?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-035-011",
+      "prompt": "{{player1}} swaps lunchboxes with {{player2}} and finds a note written by a very competitive parent. Type the one sentence that proves it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-035-016",
+      "prompt": "“Obviously I didn't write this.” {{player1}} has to explain why the grocery list calls {{player2}} “your majesty.” Give the defense.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-036-007",
+      "prompt": "The rules allow {{player1}} to keep one letter from {{player2}}'s message. Give the line they send explaining why they chose that letter.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-036-016",
+      "prompt": "In a wardrobe of identical black coats, {{player1}} recognizes {{player2}}'s by the sound it makes when shaken. Type the sound.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-037-002",
+      "prompt": "At a flea market, {{player1}} buys a portrait that looks exactly like {{player2}} but claims a different occupation. Read the job on the frame.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-037-016",
+      "prompt": "{{player2}} finds a sandwich in an abandoned locker. How does {{player1}} finish the review that starts “Better with age”?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-037-019",
+      "prompt": "The sign says “Quiet zone.” {{player1}} and {{player2}} both walk through with squeaking shoes. Give the first written accusation they send each other.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-037-023",
+      "prompt": "The dog park gives {{player1}} one minute to convince {{player2}} that dogs started the meeting without them. Write the opening argument.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-038-024",
+      "prompt": "At the gallery, {{player1}} hears a stranger describe {{player2}}'s dropped shopping list as an artwork. Give its new gallery title.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-039-001",
+      "prompt": "Two hotel guests. One pillow. What’s {{player1}}’s opening argument against {{player2}} in pillow court?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-039-009",
+      "prompt": "“No talking during the haircut.” Give the one message {{player1}} writes to {{player2}} on the mirror with a finger.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-039-014",
+      "prompt": "{{player2}}’s birthday present is on trial. {{player1}} jumps up with an objection. What’s the defense for the friend who brought it?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-040-007",
+      "prompt": "The bus route ends at {{player1}}'s sofa. Give the announcement the driver makes when {{player2}} asks to stay on for one more stop.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    },
+    {
+      "id": "bruh-dot-040-010",
+      "prompt": "In the parking lot, {{player1}} asks {{player2}} which empty shopping cart was theirs. Give the one unmistakable mark they point to.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-friend-roasts-001"
+    }
+  ]
+}

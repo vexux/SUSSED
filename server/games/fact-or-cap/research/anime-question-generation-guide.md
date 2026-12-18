@@ -1,5 +1,8 @@
 # Anime Question-Bank Generation Guide
 
+For publication, group approved questions by Anime franchise ID range. See the
+[content directory](../../CONTENT.md#adding-questions) for naming, numbering and pack sizes.
+
 This guide defines the editorial rules for future anime question batches. The
 playable question schema and validation workflow remain defined by the existing
 question-library tools. The franchise ledger at

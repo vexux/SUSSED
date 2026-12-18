@@ -75,10 +75,10 @@ test("manifest retains the exact legacy game, pack, question, and transformation
         [gameId, contentPackId, questionId, transformationId]
     );
     assert.deepEqual(mappings, [
-        ["fact-or-cap", "general-facts-batch-2026-10", "mercury-nearest-sun", "transform:legacy-mercury-nearest-sun"],
-        ["fact-or-cap", "general-facts-batch-2026-10", "mercury-shortest-year", "transform:legacy-mercury-shortest-year"],
-        ["fact-or-cap", "general-facts-batch-2026-10", "ocean-earth-surface", "transform:legacy-ocean-earth-surface"],
-        ["fact-or-cap", "general-facts-batch-2026-10", "octopus-ink-defense", "transform:legacy-octopus-ink-defense"],
+        ["fact-or-cap", "general-space-astronomy-002", "mercury-nearest-sun", "transform:legacy-mercury-nearest-sun"],
+        ["fact-or-cap", "general-space-astronomy-002", "mercury-shortest-year", "transform:legacy-mercury-shortest-year"],
+        ["fact-or-cap", "general-earth-environment-004", "ocean-earth-surface", "transform:legacy-ocean-earth-surface"],
+        ["fact-or-cap", "general-life-sciences-009", "octopus-ink-defense", "transform:legacy-octopus-ink-defense"],
         ["fact-or-cap-anime", "anime-facts-batch-2026-10", "one-piece-nami", "transform:legacy-one-piece-nami"]
     ]);
 });

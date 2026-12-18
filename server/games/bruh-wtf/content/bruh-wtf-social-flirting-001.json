@@ -1,0 +1,955 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-social-flirting-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b002-01-flirting-sandwich-opening",
+      "prompt": "What wildly overconfident opening line would {{player1}} use to flirt with someone clearly just trying to buy a sandwich?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "target-one",
+        "tone-flirty",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-b002-02-date-final-boss-red-flag",
+      "prompt": "What tiny, harmless thing would make {{player1}} decide a date has final-boss energy?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "target-one",
+        "tone-flirty",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-b003-08-what-is-the-worst-possible-thing-for-player1-t",
+      "prompt": "What is the worst possible thing for {{player1}} to say while trying to sound mysterious?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-001-003",
+      "prompt": "{{player1}} swears the empty gift box was romantic. What do they say the space inside is for?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-002-021",
+      "prompt": "{{player1}} puts on a disguise for a blind date they want to leave early. What makes them decide to stay in character?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-004-016",
+      "prompt": "{{player1}} agrees to a date at an aquarium and spends ten minutes staring into an empty tank. What's their excuse?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-007-001",
+      "prompt": "At the wedding, {{player1}} catches the bouquet with a coat hanger. What do they say the hanger was originally for?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-007-014",
+      "prompt": "A psychic tells {{player1}} they've already met the love of their life. What follow-up detail makes them request a refund?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-009-022",
+      "prompt": "{{player1}} asks a crush for the time and gets the exact number of seconds since they last spoke. How do they respond?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-010-001",
+      "prompt": "{{player1}} puts a fancy accent on to order fries. The cashier answers in the same accent. What word makes the whole thing fall apart?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-010-018",
+      "prompt": "{{player1}} brings a stapler to a first date. What's the first thing that makes the other person reach for it?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-011-009",
+      "prompt": "{{player1}} wants to look like a regular at a fancy place. What do they ask for “again” even though it's their first time there?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-011-019",
+      "prompt": "{{player1}} has a date with someone who won't stop using finger quotes. Which quoted word finally makes them ask for the bill?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-012-002",
+      "prompt": "On a first date, {{player1}} learns the other person has been to the restaurant daily for a year. What does the waiter bring without asking?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-013-009",
+      "prompt": "“Please hold for the bride.” It's {{player1}} on the other end, with no bride and no wedding. Give us the line that keeps the caller holding.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-014-017",
+      "prompt": "During a slow dance, {{player1}} trips the sensor and a door starts closing. Type the automated announcement that kills the mood.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-016-013",
+      "prompt": "A bird lands on {{player1}}'s steering wheel at a drive-in. It pecks once for yes. Write the question they'd ask in front of a date.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-017-020",
+      "prompt": "{{player1}}’s blind date signs up for two karaoke songs. The first is a love song. What’s the title of the second that makes the date nervous?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-018-010",
+      "prompt": "The wedding seating chart has {{player1}} at a table for two, but the other chair has no name, just a doodle. Describe the doodle.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-019-002",
+      "prompt": "Two minutes into the blind date, the waiter brings {{player1}} a kids' menu and their date the bill. Give us the date's defense of this arrangement.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-019-016",
+      "prompt": "“Not dishwasher safe” is printed on {{player1}}'s new wedding ring. Give the only explanation the jeweler is willing to put in writing.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-021-014",
+      "prompt": "“Wear something you'd run in,” says {{player1}} before a date. Write the next text making this worse without explaining where they're going.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-022-002",
+      "prompt": "Just when {{player1}} thinks the first date is going well, the waiter returns their high five with a very solemn apology. Write it.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-022-021",
+      "prompt": "The “waterproof” ink on {{player1}}'s love letter isn't. Give us the only words that survived and made the note sound like a business deal.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-024-018",
+      "prompt": "On a blind date, {{player1}} realizes the other person is copying everything they do. Give the line that tests whether they'll copy words too.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-024-021",
+      "prompt": "Beneath {{player1}}'s café chair is a lever that adjusts the tone of the conversation, not the chair. Give the first line after they pull it.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-025-001",
+      "prompt": "“I've brought a visual aid,” says {{player1}}, unzipping a backpack at a breakup. Describe the object they put down like it's evidence.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-026-004",
+      "prompt": "“Any objections?” The officiant looks straight at {{player1}}, who's holding something borrowed and something very wrong. Name the second thing.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-026-011",
+      "prompt": "A florist prints “Get well soon” on the card for {{player1}}'s first date. Finish the message in a way that makes this an intentional flirt.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-028-010",
+      "prompt": "A return address on {{player1}}'s love letter says “inside the cake.” Give us the next line after they finally open it.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-029-002",
+      "prompt": "The bride's family has reserved one chair for a surprise guest. {{player1}} sits there. Write the welcome card they find taped to the seat.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-029-016",
+      "prompt": "{{player1}} gets a love letter addressed to their lunch. What opening line convinces them to hand over the sandwich?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-029-023",
+      "prompt": "After exchanging vows, {{player1}} gets handed a chalkboard marked “Revisions.” Write the first change anyone else at the wedding notices.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-030-001",
+      "prompt": "On a second date, {{player1}} gives away an empty photo frame. What future moment does the little brass plaque promise?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-030-021",
+      "prompt": "The florist lets {{player1}} pay only if the flowers approve of the occasion. Give the occasion the bouquet refuses to be part of.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-031-006",
+      "prompt": "A dating show hands {{player1}} a buzzer for “too honest.” Give the answer to “How was your journey here?” that makes the host use it.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-031-017",
+      "prompt": "“I'll be your plus-one only if…” Finish {{player1}}'s line after seeing on the invite that all the guests have to sit on beanbags.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-035-001",
+      "prompt": "“Congratulations on the hat.” {{player1}} just gave a five-minute wedding toast. Give the next compliment that proves nobody heard a word.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-036-004",
+      "prompt": "“What are you bringing to the relationship?” Someone asks {{player1}} on a first date. They actually unzip a bag. Name its contents.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-036-022",
+      "prompt": "On a date, two people reach for their wallets at once. Write the referee-style commentary {{player1}} gives as neither will back down.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-037-009",
+      "prompt": "On the way to a second date, {{player1}} gets a text that just says “Bring mittens.” Give their reply that forces a reasonable explanation.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-038-007",
+      "prompt": "“Maximum capacity: one argument.” The table in the café wobbles whenever {{player1}} disagrees. Give the concession they finally make.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-039-005",
+      "prompt": "On a blind date, {{player1}} gets handed a name tag saying “Decoy.” Give the line they use to ask who they're supposed to be distracting.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-039-011",
+      "prompt": "Halfway through the vows, {{player1}} draws a blank. What extremely specific dinner promise do they improvise?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-040-024",
+      "prompt": "At a date's apartment, {{player1}} is allowed to look in one drawer but must name it first. Give the safest-sounding name that still gets a laugh.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-b002-32-duo-romantic-autocorrect",
+      "prompt": "{{player1}} sends {{player2}} a romantic text, but autocorrect makes it sound like a formal complaint. What does it say?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "target-pair",
+        "tone-flirty",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-b003-32-what-would-be-the-most-awkward-reason-player1",
+      "prompt": "What would be the most awkward reason {{player1}} and {{player2}} got kicked out of a couples’ game show despite not being a couple?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-001-011",
+      "prompt": "{{player1}} calls the flower shop. Halfway through the order, {{player2}} realizes the bouquet is for them. Quote the giveaway line.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-001-020",
+      "prompt": "At the bowling alley, {{player1}} is hiding a crush on {{player2}}. Type the nickname they regret putting on the scoreboard.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-002-005",
+      "prompt": "{{player1}} insists on a selfie with {{player2}}'s ex, thinking they're famous. What does the ex autograph?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-004-006",
+      "prompt": "{{player1}} asks the DJ to dedicate the next song to {{player2}}. The DJ announces why, word for word. Give us the reason.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-004-023",
+      "prompt": "{{player1}} meets {{player2}} at a silent retreat. What gets slid under the dinner table that makes one of them break the silence?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-005-008",
+      "prompt": "{{player1}} switches seats with {{player2}} on a date. What does the waiter say that makes it clear they think this is a different couple?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-005-023",
+      "prompt": "{{player1}} lends {{player2}} their best pen for a breakup letter. What do they write first to test that the ink works?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-006-022",
+      "prompt": "{{player1}} takes {{player2}} to a scenic overlook. The parking meter says they have six seconds left. Give us the whole romantic speech.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-009-011",
+      "prompt": "{{player1}} books a table for two under {{player2}}'s name. What one word added to the booking makes the restaurant bring out candles?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-010-013",
+      "prompt": "{{player1}} needs to ask {{player2}} out without waking the dog between them. What do they write on the dog biscuit?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-010-015",
+      "prompt": "{{player1}} insists {{player2}} keep their eyes closed for the whole surprise. What's the first smell that makes them open one eye?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-010-023",
+      "prompt": "{{player1}} offers {{player2}} a spare invite to a fancy dinner on one condition. How must they disguise themselves?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-011-010",
+      "prompt": "{{player1}} hires {{player2}} to translate the waiter’s whisper. What do they claim the kitchen knows about the table?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-012-016",
+      "prompt": "{{player1}} has to make a speed-dating name tag for {{player2}} without using their name. Write the one thing they'd put instead.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-012-021",
+      "prompt": "{{player1}} sets up the romantic lighting. {{player2}} reaches for the dimmer and activates something else. What comes on?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-013-005",
+      "prompt": "{{player1}} made a playlist for {{player2}}'s breakup. All the tracks are voice recordings, not songs. Give us the first track title.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-016-012",
+      "prompt": "{{player1}} sends flowers after a fight with {{player2}}, then learns the bouquet is made of something permanent. Write the instruction on the care card.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-017-007",
+      "prompt": "{{player1}} says the bouquet is for {{player2}}, who's clearly just holding the lift. Give us the opening line that makes the handoff feel planned.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-020-007",
+      "prompt": "The crystal ball shows {{player1}} a future date with {{player2}}. Write the one caption that makes this less promising than it sounds.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-021-007",
+      "prompt": "The ferris wheel stops at the top. {{player1}} begs {{player2}} not to ask the attendant for help. Give their reason that has nothing to do with heights.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-022-018",
+      "prompt": "The matchmaker insists {{player1}} and {{player2}} have one thing in common. Name the oddly specific thing they both brought to the date.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-023-009",
+      "prompt": "At a dress fitting, {{player1}} discovers a hidden pocket with {{player2}}'s name sewn onto it. Write the reason the tailor gives for adding it.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-023-016",
+      "prompt": "The restaurant brings {{player1}} two spoons and one soup. Write the text they send {{player2}}, trying to sound like this was their plan.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-025-011",
+      "prompt": "On a stargazing date, {{player1}} points at a plane. {{player2}} nods. Give the romantic line someone uses before it visibly turns.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-026-023",
+      "prompt": "“My treat,” says {{player1}}, pointing to an empty booth. What experience does {{player2}} get instead of a meal?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-027-016",
+      "prompt": "At the ballroom, {{player1}} and {{player2}} can only talk between musical beats. Type the line they finally get across in the silence.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-030-017",
+      "prompt": "A grumpy poet gets the mic at the engagement party for {{player1}} and {{player2}}. What opening line gets the mic taken away?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-032-004",
+      "prompt": "“Not suitable for a first date.” Give {{player1}} the sentence that makes {{player2}} say this about a perfectly normal picnic spot.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-033-003",
+      "prompt": "A couples therapist hands {{player1}} and {{player2}} two spoons and a drum. What rule for using them settles the argument?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-038-016",
+      "prompt": "The maître d' insists {{player1}}'s scarf needs its own chair. Give the order it places while {{player2}} watches.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-040-002",
+      "prompt": "At a wedding, the photographer calls for “all friends of the cake.” {{player1}} and {{player2}} are the only ones who step forward. Give their joint oath.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    },
+    {
+      "id": "bruh-dot-040-019",
+      "prompt": "The barista writes exactly one note on the cup for {{player1}} after {{player2}} asks for coffee “as friendly as possible.” Write it.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-social-flirting-001"
+    }
+  ]
+}

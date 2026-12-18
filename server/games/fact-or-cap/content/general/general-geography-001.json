@@ -1,0 +1,1162 @@
+{
+  "contentPackId": "general-geography-001",
+  "questions": [
+    {
+      "id": "africa-equator-crossing",
+      "text": "The Equator crosses the continent of ____.",
+      "correctCompletion": "Africa",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "continents",
+        "latitude"
+      ]
+    },
+    {
+      "id": "equator-hemispheres",
+      "text": "The Equator divides Earth into the Northern and ____ Hemispheres.",
+      "correctCompletion": "Southern",
+      "sourceName": "National Geographic Education — Equator",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/equator/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "Earth",
+        "hemispheres",
+        "Equator"
+      ]
+    },
+    {
+      "id": "equator-zero-latitude",
+      "text": "The Equator lies at ____ degrees latitude.",
+      "correctCompletion": "0",
+      "sourceName": "National Geographic Education — Equator",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/equator/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "Earth",
+        "latitude",
+        "Equator"
+      ]
+    },
+    {
+      "id": "equatorial-circumference",
+      "text": "Earth's circumference at the Equator is about ____ kilometers.",
+      "correctCompletion": "40,075",
+      "sourceName": "National Geographic Education — Equator",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/equator/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "Earth",
+        "measurement",
+        "Equator"
+      ]
+    },
+    {
+      "id": "general-s5k-011-006",
+      "text": "On a Mercator world map the far north is stretched so much that one island can look larger than all of South America. Which island?",
+      "correctCompletion": "Greenland",
+      "sourceName": "Esri ArcGIS Pro documentation — Mercator",
+      "sourceUrl": "https://doc.esri.com/en/arcgis-pro/latest/help/mapping/properties/mercator.html",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "maps",
+        "projection",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-030-005",
+      "text": "The two legs of the Gateway Arch are aligned along which compass axis?",
+      "correctCompletion": "North–south",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/jeff/planyourvisit/architecture.htm",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "gateway-arch",
+        "orientation",
+        "st-louis"
+      ]
+    },
+    {
+      "id": "general-s5k-050-001",
+      "text": "Britain’s Ordnance Survey published its first map in 1801. Which county did it map first because its coast was considered vulnerable to invasion?",
+      "correctCompletion": "Kent",
+      "sourceName": "Ordnance Survey",
+      "sourceUrl": "https://www.ordnancesurvey.co.uk/about/history",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "ordnance-survey",
+        "kent",
+        "first-map"
+      ]
+    },
+    {
+      "id": "general-s5k-050-002",
+      "text": "The Great Trigonometrical Survey first put Everest’s height at just over 29,000 feet. How many feet over?",
+      "correctCompletion": "Two feet",
+      "sourceName": "Survey of India historical volume",
+      "sourceUrl": "https://pahar.in/pahar/Books%20and%20Articles/Geodesy%20Surveying%20and%20Astronomy/1908%20Sketch%20of%20Geography%20and%20Geology%20of%20Himalaya%20Mountains%20and%20Tibet%20by%20Burrard%20and%20Hayden%20s.pdf#page=32",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "everest",
+        "great-trigonometrical-survey",
+        "elevation"
+      ]
+    },
+    {
+      "id": "general-s5k-050-003",
+      "text": "A brass survey marker near Yellowstone’s Apollinaris Spring reads 7337.580. What does that number record?",
+      "correctCompletion": "Elevation in feet",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/observatories/yvo/news/benchmarking-benchmarks",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "yellowstone",
+        "benchmark",
+        "survey-mark"
+      ]
+    },
+    {
+      "id": "general-s5k-056-002",
+      "text": "At five-mile intervals on the Mason–Dixon Line, larger markers carried two families’ coats of arms. Who was represented alongside Lord Baltimore?",
+      "correctCompletion": "The Penn family",
+      "sourceName": "Delaware Public Archives",
+      "sourceUrl": "https://archivesfiles.delaware.gov/markers/pdfs/NCC-055-04.pdf#page=3",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "mason-dixon",
+        "crownstones",
+        "penn"
+      ]
+    },
+    {
+      "id": "general-s5k-089-002",
+      "text": "Which compass direction goes at the top of al-Idrisi's famous 1154 world map, where most printed maps today put north?",
+      "correctCompletion": "South",
+      "sourceName": "Library of Congress Geography and Map Division",
+      "sourceUrl": "https://blogs.loc.gov/loc/2021/08/the-islamic-world-map-of-1154/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "maps",
+        "cartography",
+        "medieval",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-142-001",
+      "text": "The oldest surviving terrestrial globe was made using painted 'gores.' What are gores in globe-making?",
+      "correctCompletion": "Tapered strips fitted around the sphere",
+      "sourceName": "Library of Congress Geography and Map Division",
+      "sourceUrl": "https://blogs.loc.gov/maps/2025/03/globe-gores/?loclr=blogmap",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "globes",
+        "maps",
+        "cartography",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-187-001",
+      "text": "Navigation distances on the Danube are counted upstream. Which Romanian town marks kilometre zero?",
+      "correctCompletion": "Sulina",
+      "sourceName": "Danube Commission, Statistical Yearbook 2022",
+      "sourceUrl": "https://www.danubecommission.org/uploads/doc/2025/Stat_2022/en_stat_2022.pdf#page=8",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "danube",
+        "nautical-charts",
+        "rivers"
+      ]
+    },
+    {
+      "id": "general-s5k-188-002",
+      "text": "On Harry Beck’s original diagrammatic London Underground map, at what angle to a horizontal line could a diagonal route run?",
+      "correctCompletion": "45 degrees",
+      "sourceName": "London Transport Museum Library, Who designed the diagrammatic Tube map?",
+      "sourceUrl": "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/106",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "london",
+        "maps",
+        "transit-design"
+      ]
+    },
+    {
+      "id": "general-s5k-188-003",
+      "text": "Conservators used a form of radiography to reveal what design hidden within each paper sheet of Waldseemüller’s 1507 world map?",
+      "correctCompletion": "A crown watermark",
+      "sourceName": "Library of Congress, Treatment and Preparation of Waldseemüller’s Map",
+      "sourceUrl": "https://www.loc.gov/loc/lcib/0309/conserve.html",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "cartography",
+        "maps",
+        "conservation"
+      ]
+    },
+    {
+      "id": "general-s5k-189-003",
+      "text": "How much longer than 24 hours does it take a point on Earth to line up with the Moon again?",
+      "correctCompletion": "About 50 minutes",
+      "sourceName": "NOAA National Ocean Service, How frequent are tides?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/tidefrequency.html",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "moon",
+        "tides",
+        "timekeeping"
+      ]
+    },
+    {
+      "id": "general-s5k-193-003",
+      "text": "On a USGS topographic map, tightly packed contour lines warn a hiker to expect what sort of slope?",
+      "correctCompletion": "A steep slope",
+      "sourceName": "U.S. Geological Survey, US Topo Cartographic Specifications",
+      "sourceUrl": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "maps",
+        "landforms",
+        "hiking"
+      ]
+    },
+    {
+      "id": "general-s5k-203-001",
+      "text": "About how far east of the historic Greenwich meridian does a modern satellite navigation system put zero longitude?",
+      "correctCompletion": "About 100 metres",
+      "sourceName": "Malys et al., Journal of Geodesy, Why the Greenwich meridian moved",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s00190-015-0844-y",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "greenwich",
+        "gps",
+        "geodesy"
+      ]
+    },
+    {
+      "id": "general-s5k-225-001",
+      "text": "Across Bolivia’s Salar de Uyuni, used to check satellite altimeters, roughly how much does the surface elevation vary?",
+      "correctCompletion": "Less than one metre",
+      "sourceName": "European Space Agency, Uyuni salt flat, Bolivia",
+      "sourceUrl": "https://www.esa.int/media/uyuni-salt-flat-bolivia-en-376533",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "bolivia",
+        "salt-flats",
+        "satellites"
+      ]
+    },
+    {
+      "id": "general-s5k-225-004",
+      "text": "About how long does the Sun stay below the horizon each winter in Utqiaġvik, Alaska?",
+      "correctCompletion": "About two months",
+      "sourceName": "NASA Earth Observatory, Months in the Midnight Sun",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/months-in-the-midnight-sun-154342/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "alaska",
+        "polar-night",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-237-004",
+      "text": "A traditional mariner’s compass rose splits the circle into finer divisions than north, south, east and west. How many points does the classic full version have?",
+      "correctCompletion": "Thirty-two points",
+      "sourceName": "Smithsonian National Postal Museum, Compass Roses",
+      "sourceUrl": "https://postalmuseum.si.edu/exhibition/allan-lee-collection-of-map-stamps-volume-6/compass-roses",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "navigation",
+        "compass",
+        "maps"
+      ]
+    },
+    {
+      "id": "general-s5k-298-004",
+      "text": "On a USGS topographic map, what landform does a closed contour with little ticks pointing inward represent?",
+      "correctCompletion": "A hollow",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://pubs.usgs.gov/tm/2006/11A02/FGDCgeostdTM11A2_web_allnocharts.pdf#page=154",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "topographic",
+        "maps",
+        "hachures",
+        "terrain",
+        "symbols"
+      ]
+    },
+    {
+      "id": "general-s5k-314-002",
+      "text": "On a nautical chart, what do the little numbers known as ‘soundings’ measure?",
+      "correctCompletion": "Water depth",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/sounding.html",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "nautical",
+        "charts",
+        "sounding",
+        "water",
+        "depth"
+      ]
+    },
+    {
+      "id": "general-s5k-316-001",
+      "text": "What did the spiderweb of straight lines on old portolan sea charts help sailors choose?",
+      "correctCompletion": "A compass heading",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://guides.loc.gov/nautical-charts/portolan-charts",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "portolan",
+        "navigation",
+        "rhumb",
+        "lines",
+        "maps"
+      ]
+    },
+    {
+      "id": "general-s5k-330-001",
+      "text": "On the Sanborn fire insurance map key shown by the Library of Congress, what building material does yellow indicate?",
+      "correctCompletion": "Wood",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://guides.loc.gov/fire-insurance-maps/sanborn-interpreting",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "sanborn",
+        "map",
+        "fire",
+        "insurance",
+        "building",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-350-003",
+      "text": "One international nautical mile is approximately how many ordinary statute miles?",
+      "correctCompletion": "About 1.15 miles",
+      "sourceName": "NOAA Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/nautical-mile-knot.html",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "nautical",
+        "mile",
+        "statute",
+        "mile",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-357-002",
+      "text": "Why do surveyors need old aerial photos to overlap when they want to reconstruct the land’s height in 3D?",
+      "correctCompletion": "To see features from different angles",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://pubs.usgs.gov/publication/tm11C11/full",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "aerial",
+        "photographs",
+        "survey",
+        "mapping",
+        "3d"
+      ]
+    },
+    {
+      "id": "general-s5k-390-002",
+      "text": "A U.S. Civil War map of the area near Atlanta could be folded repeatedly without tearing like paper. What was it drawn on?",
+      "correctCompletion": "Cloth",
+      "sourceName": "Library of Congress Geography and Map Division",
+      "sourceUrl": "https://blogs.loc.gov/maps/2025/08/maps-on-fabric-a-selection-of-textile-cartography/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "atlanta",
+        "historical",
+        "maps",
+        "cloth",
+        "cartography"
+      ]
+    },
+    {
+      "id": "general-s5k-416-001",
+      "text": "Point Nemo is the farthest spot in the ocean from what?",
+      "correctCompletion": "Land",
+      "sourceName": "NOAA National Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/nemo.html",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "point-nemo",
+        "ocean",
+        "remoteness"
+      ]
+    },
+    {
+      "id": "general-s5k-425-003",
+      "text": "In parts of Asia, maps were printed on which handheld object you could also wave to cool yourself?",
+      "correctCompletion": "A fan",
+      "sourceName": "Library of Congress Magazine",
+      "sourceUrl": "https://www.loc.gov/lcm/pdf/LCM_2016_0910.pdf#page=5",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "maps",
+        "fans",
+        "portable-geography"
+      ]
+    },
+    {
+      "id": "general-s5k-456-001",
+      "text": "What city sits at the center of the medieval Christian T–O map in the Library of Congress’s first printed example?",
+      "correctCompletion": "Jerusalem",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://loc.gov/exhibits/exploring-the-early-americas/interactives/heavens-and-earth/earth/artifact6-earth.html",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "medieval-maps",
+        "jerusalem",
+        "cartography"
+      ]
+    },
+    {
+      "id": "general-s5k-460-002",
+      "text": "In Nainoa Thompson’s Hawaiian star compass, the ‘houses’ divide up what circular feature a navigator can see?",
+      "correctCompletion": "The horizon",
+      "sourceName": "Polynesian Voyaging Society",
+      "sourceUrl": "https://worldwidevoyage.hokulea.com/education-at-sea/polynesian-navigation/the-star-compass/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "hawaiian",
+        "wayfinding",
+        "star-compass"
+      ]
+    },
+    {
+      "id": "general-s5k-553-003",
+      "text": "On the 24-hour Shepherd Gate Clock at Greenwich, how many full turns does the hour hand make in a day?",
+      "correctCompletion": "One",
+      "sourceName": "Royal Observatory Greenwich history: The Shepherd Gate Clock",
+      "sourceUrl": "https://www.royalobservatorygreenwich.org/articles.php?article=1085",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "clocks",
+        "greenwich",
+        "timekeeping"
+      ]
+    },
+    {
+      "id": "general-s5k-626-001",
+      "text": "Why do Antarctic crews move the geographic South Pole marker to a freshly surveyed spot each year if the geographic pole itself hasn't moved?",
+      "correctCompletion": "The ice underneath drifts",
+      "sourceName": "United States Antarctic Program Participant Guide, 2026",
+      "sourceUrl": "https://www.usap.gov/usapgov/travelAndDeployment/documents/USAP-Participant-Guide-2026.pdf#page=11",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "south",
+        "pole",
+        "antarctica",
+        "surveying"
+      ]
+    },
+    {
+      "id": "general-s5k-638-002",
+      "text": "A sailor could use a sextant's angle reading to estimate where they were north or south of the equator. What coordinate were they finding?",
+      "correctCompletion": "Latitude",
+      "sourceName": "Royal Museums Greenwich: Sextant",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-43324",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "sextant",
+        "sailing",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-687-001",
+      "text": "More than a hundred Arago medallions set into the pavement of Paris trace what invisible geographic line?",
+      "correctCompletion": "The Paris meridian",
+      "sourceName": "Observatoire de Paris – PSL",
+      "sourceUrl": "https://observatoiredeparis.psl.eu/IMG/article_PDF/Le-M-ridien-de-Paris-Une_a198.pdf#page=2",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "paris",
+        "arago",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-742-002",
+      "text": "The Jefferson Pier Stone in Washington, D.C. was set up to mark an American zero reference for which coordinate?",
+      "correctCompletion": "Longitude",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/places/000/jefferson-pier-stone.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "jefferson",
+        "pier",
+        "surveying"
+      ]
+    },
+    {
+      "id": "general-s5k-781-001",
+      "text": "Most of Arizona leaves its clocks alone in spring. What large tribal nation in the state does switch to daylight saving time?",
+      "correctCompletion": "The Navajo Nation",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "arizona",
+        "daylight-saving",
+        "navajo",
+        "time-zones"
+      ]
+    },
+    {
+      "id": "general-s5k-794-001",
+      "text": "If you sort U.S. land by how far east or west it is of Greenwich, one state comes first on both lists. Which state straddles the 180th meridian?",
+      "correctCompletion": "Alaska",
+      "sourceName": "State of Alaska",
+      "sourceUrl": "https://alaska.gov/kids/learn/aboutgeography.htm",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "alaska",
+        "aleutians",
+        "longitude",
+        "antimeridian"
+      ]
+    },
+    {
+      "id": "international-date-line-pacific",
+      "text": "The International Date Line mostly follows the ____ Ocean.",
+      "correctCompletion": "Pacific",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "time",
+        "zones"
+      ]
+    },
+    {
+      "id": "latitude-parallel-lines",
+      "text": "Lines of latitude are also called ____ because they run parallel to the Equator.",
+      "correctCompletion": "parallels",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "maps",
+        "latitude"
+      ]
+    },
+    {
+      "id": "longitude-meridians",
+      "text": "Lines of longitude are also called ____.",
+      "correctCompletion": "meridians",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "maps",
+        "longitude"
+      ]
+    },
+    {
+      "id": "lowest-land-elevation-dead-sea",
+      "text": "The lowest land elevation on Earth lies in the Jordan Rift Valley beside the ____ Sea.",
+      "correctCompletion": "Dead",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/rift-valley/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "landforms",
+        "elevation"
+      ]
+    },
+    {
+      "id": "mount-scenery-netherlands-high-point",
+      "text": "According to Public Entity Saba, the highest natural point in the Kingdom of the Netherlands is Mount ____.",
+      "correctCompletion": "Scenery",
+      "sourceName": "Public Entity Saba — Island Governor Visits Newly Completed Mount Scenery Tower",
+      "sourceUrl": "https://www.sabagov.nl/news/island-governor-visits-newly-completed-mount-scenery-tower",
+      "category": "geography",
+      "difficulty": "hard",
+      "tags": [
+        "saba",
+        "caribbean",
+        "elevation"
+      ]
+    },
+    {
+      "id": "prime-meridian-longitude",
+      "text": "The Prime Meridian is defined as 0 degrees ____.",
+      "correctCompletion": "longitude",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "maps",
+        "longitude"
+      ]
+    },
+    {
+      "id": "time-zone-earth-rotation",
+      "text": "Time zones are based broadly on Earth's ____.",
+      "correctCompletion": "rotation",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "time",
+        "zones"
+      ]
+    },
+    {
+      "id": "alps-europe",
+      "text": "The Alps are a major mountain range in ____.",
+      "correctCompletion": "Europe",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "mountains",
+        "europe"
+      ]
+    },
+    {
+      "id": "andes-longest-continental-range",
+      "text": "The world's longest continental mountain range on land is the ____.",
+      "correctCompletion": "Andes",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "mountains",
+        "south-america"
+      ]
+    },
+    {
+      "id": "antarctica-largest-desert",
+      "text": "The world's largest desert by area is the ____ Desert.",
+      "correctCompletion": "Antarctic",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "deserts",
+        "antarctica"
+      ]
+    },
+    {
+      "id": "atacama-desert-chile",
+      "text": "The extremely arid Atacama Desert is mainly in northern ____.",
+      "correctCompletion": "Chile",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "deserts",
+        "south-america"
+      ]
+    },
+    {
+      "id": "baffin-island-canada",
+      "text": "Baffin Island is part of ____.",
+      "correctCompletion": "Canada",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "islands",
+        "arctic"
+      ]
+    },
+    {
+      "id": "bosporus-black-sea",
+      "text": "The Bosporus connects the Black Sea with the Sea of ____.",
+      "correctCompletion": "Marmara",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "straits",
+        "turkey"
+      ]
+    },
+    {
+      "id": "caspian-sea-inland",
+      "text": "Despite its name, the Caspian Sea is the world's largest inland body of water, commonly classed as a ____.",
+      "correctCompletion": "lake",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "lakes",
+        "eurasia"
+      ]
+    },
+    {
+      "id": "continent-largest-asia",
+      "text": "The largest continent by land area is ____.",
+      "correctCompletion": "Asia",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "continents",
+        "world"
+      ]
+    },
+    {
+      "id": "continent-smallest-australia",
+      "text": "The smallest continent by conventional continent classification is ____.",
+      "correctCompletion": "Australia",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "continents",
+        "world"
+      ]
+    },
+    {
+      "id": "dead-sea-salinity",
+      "text": "The Dead Sea is exceptionally salty and borders Jordan and ____.",
+      "correctCompletion": "Israel",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "lakes",
+        "middle-east"
+      ]
+    },
+    {
+      "id": "general-s5k-001-011",
+      "text": "The Darjeeling Himalayan Railway loops around and sometimes zigzags. What are those extra turns helping the train gain?",
+      "correctCompletion": "Altitude",
+      "sourceName": "Darjeeling District, Government of West Bengal — Darjeeling Himalayan Railway Joy Ride",
+      "sourceUrl": "https://darjeeling.gov.in/tourist-place/joy-ride-in-darjeeling-himalayan-railway-popularly-known-as-toy-train-from-darjeeling-to-darjeeling-via-batasia-loop-ghoom/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "railways",
+        "himalayas",
+        "india"
+      ]
+    },
+    {
+      "id": "general-s5k-002-005",
+      "text": "Families on Lake Titicaca’s floating Uros Islands have used the same material to make both the islands and their fishing boats. What is it?",
+      "correctCompletion": "Totora reeds",
+      "sourceName": "Peru Travel — Uros, Everything Revolves Around Totora",
+      "sourceUrl": "https://www.peru.travel/attractions/uros-islands",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "peru",
+        "floating-islands",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-006-006",
+      "text": "A thick black line crosses the floor under the shelves of the Haskell Free Library. What real-world line is it marking?",
+      "correctCompletion": "The U.S.–Canada border",
+      "sourceName": "Parks Canada — Haskell Free Library and Opera House",
+      "sourceUrl": "https://parks.canada.ca/culture/cseh-twih/202446",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "libraries",
+        "international-borders"
+      ]
+    },
+    {
+      "id": "general-s5k-006-007",
+      "text": "In Baarle, the Belgium–Netherlands border cuts through some houses. What part of a house generally determines which country its address belongs to?",
+      "correctCompletion": "The front door",
+      "sourceName": "Baarle-Hertog Municipality — Huisnummer",
+      "sourceUrl": "https://www.baarle-hertog.be/producten/detail/84/huisnummer",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "belgium",
+        "netherlands",
+        "borders"
+      ]
+    },
+    {
+      "id": "general-s5k-007-001",
+      "text": "Before a Portland journalist turned a tiny hole in a road median into Mill Ends Park, what was supposed to go in the hole?",
+      "correctCompletion": "A lamppost",
+      "sourceName": "City of Portland — Mill Ends Park",
+      "sourceUrl": "https://www.portland.gov/parks/mill-ends-park",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "portland",
+        "urban-parks",
+        "origins"
+      ]
+    },
+    {
+      "id": "general-s5k-012-010",
+      "text": "Kentucky’s Mammoth Cave wasn’t named because people found mammoths there. What does ‘mammoth’ describe instead?",
+      "correctCompletion": "The size of its passages",
+      "sourceName": "U.S. National Park Service — Mammoth Cave FAQs",
+      "sourceUrl": "https://www.nps.gov/maca/faqs.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "kentucky",
+        "caves",
+        "place-names"
+      ]
+    },
+    {
+      "id": "general-s5k-025-001",
+      "text": "What did workers pump onto an advancing lava flow in 1973 to slow it before it cut off the harbour on Iceland’s Heimaey island?",
+      "correctCompletion": "Seawater",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-what-does-it-take-successfully-divert-a-lava-flow",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "heimaey",
+        "eldfell",
+        "lava-cooling"
+      ]
+    },
+    {
+      "id": "general-s5k-025-002",
+      "text": "What does the Norwegian town of Rjukan use to bring winter sunlight into its normally shaded town square?",
+      "correctCompletion": "Giant mirrors",
+      "sourceName": "Visit Norway",
+      "sourceUrl": "https://www.visitnorway.com/listings/the-giant-sun-mirrors-in-rjukan/16430/?trk=public_post_comment-text",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "rjukan",
+        "winter",
+        "heliostats"
+      ]
+    },
+    {
+      "id": "general-s5k-027-006",
+      "text": "Despite its name, the Bunker Hill Monument in Boston sits on a hill officially known today by what name?",
+      "correctCompletion": "Breed’s Hill",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/articles/000/breeds-v-bunker-hill.htm",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "bunker-hill",
+        "breed-s-hill",
+        "boston"
+      ]
+    },
+    {
+      "id": "general-s5k-031-005",
+      "text": "In Ethiopia’s Konso highlands, what do hillside stone terraces keep from washing downhill while they collect water for crops?",
+      "correctCompletion": "Topsoil",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/1333/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "konso",
+        "stone-terraces",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "general-s5k-044-001",
+      "text": "The ‘Old Man’ in Oregon’s Crater Lake was first tracked in 1896 and is known for floating upright. What is it?",
+      "correctCompletion": "A hemlock log",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/crla/learn/nature/theoldman.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "crater-lake",
+        "old-man",
+        "floating-log"
+      ]
+    },
+    {
+      "id": "general-s5k-044-006",
+      "text": "Iceland’s Bridge Between Continents crosses one fissure. What larger geological feature does that crack belong to?",
+      "correctCompletion": "A broad rift zone",
+      "sourceName": "Visit Iceland UNESCO geopark guide",
+      "sourceUrl": "https://www.visiticeland.com/article/reykjanes-geopark/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "reykjanes",
+        "bridge-between-continents"
+      ]
+    },
+    {
+      "id": "general-s5k-051-004",
+      "text": "Dublin’s name comes from Dubh-linn, one of two old names for the settlement. What did Dubh-linn describe?",
+      "correctCompletion": "A black pool",
+      "sourceName": "Dublin City Council conservation plan",
+      "sourceUrl": "https://www.dublincity.ie/sites/default/files/media/file-uploads/2018-05/Dublin_City_Walls_Defences_Conservation_Plan.pdf#page=8",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "dublin",
+        "dubh-linn",
+        "place-name"
+      ]
+    },
+    {
+      "id": "general-s5k-070-003",
+      "text": "Chester’s medieval shopping ‘Rows’ are reached by climbing steps. Instead of houses, what do shoppers find behind those upper-level walkways?",
+      "correctCompletion": "More shops",
+      "sourceName": "Historic England",
+      "sourceUrl": "https://historicengland.org.uk/listing/the-list/list-entry/1376061",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "chester-rows",
+        "elevated-shops"
+      ]
+    },
+    {
+      "id": "general-s5k-081-003",
+      "text": "Off the coast of which African country is Sanganeb, the Red Sea's only atoll according to UNESCO?",
+      "correctCompletion": "Sudan",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/262/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "geography",
+        "sudan",
+        "red-sea",
+        "reefs"
+      ]
+    },
+    {
+      "id": "general-s5k-096-004",
+      "text": "On Switzerland's Lavaux vineyard terraces, what big body of water reflects sunshine back up toward the vines?",
+      "correctCompletion": "Lake Geneva",
+      "sourceName": "ICOMOS evaluation in UNESCO World Heritage dossier",
+      "sourceUrl": "https://whc.unesco.org/document/152145#page=1",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "switzerland",
+        "vineyards",
+        "lakes",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "general-s5k-098-004",
+      "text": "In Cappadocia's Pigeon Valley, what soft volcanic rock did people carve into to make pigeon houses?",
+      "correctCompletion": "Tuff",
+      "sourceName": "Türkiye Tourism Promotion and Development Agency",
+      "sourceUrl": "https://goturkiye.com/central/touch",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "turkiye",
+        "geology",
+        "architecture",
+        "birds"
+      ]
+    },
+    {
+      "id": "general-s5k-103-005",
+      "text": "What kind of religious building sits on the old Japanese covered bridge in Hội An, Vietnam?",
+      "correctCompletion": "A pagoda",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/948/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "vietnam",
+        "bridges",
+        "architecture",
+        "heritage"
+      ]
+    },
+    {
+      "id": "general-s5k-110-004",
+      "text": "Measured from the deep seafloor, which Hawaiian mountain is taller than Everest is above sea level?",
+      "correctCompletion": "Mauna Kea",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes?qt-news_science_products=0",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "hawaii",
+        "mountains",
+        "volcano",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-114-003",
+      "text": "Why do the colorful round spots in British Columbia's kɬlil̕xʷ, or Spotted Lake, appear most clearly in summer?",
+      "correctCompletion": "Water evaporates, exposing mineral deposits",
+      "sourceName": "Syilx Okanagan Nation, Syilx 101",
+      "sourceUrl": "https://learn.syilx.org/k%C9%AClil%CC%95x%CA%B7-spotted-lake/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "canada",
+        "lakes",
+        "geology",
+        "syilx"
+      ]
+    },
+    {
+      "id": "general-s5k-115-005",
+      "text": "At Mesa Verde's Balcony House cliff dwelling, what narrow feature do visitors crawl through on the way out today?",
+      "correctCompletion": "A stone tunnel",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/meve/learn/historyculture/cp_balcony_house_tour.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "colorado",
+        "ancestral",
+        "pueblo",
+        "architecture"
+      ]
+    },
+    {
+      "id": "general-s5k-125-002",
+      "text": "How many hairpin bends climb Norway's Trollstigen, whose name means 'Troll's Ladder'?",
+      "correctCompletion": "Eleven",
+      "sourceName": "Norwegian Public Roads Administration, National Scenic Routes",
+      "sourceUrl": "https://www.nasjonaleturistveger.no/en/routes/geiranger--trollstigen/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "norway",
+        "roads",
+        "mountains",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-136-001",
+      "text": "The former Vennbahn railway strip cuts the German village of Ruitzhof off from the rest of Germany. Which country owns that strip?",
+      "correctCompletion": "Belgium",
+      "sourceName": "Vennbahn cross-border route authority",
+      "sourceUrl": "https://www.vennbahn.eu/wp-content/uploads/2019/02/Vennbahn-Stories_8_Kalterherberg.pdf#page=1",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "germany",
+        "belgium",
+        "borders",
+        "railway"
+      ]
+    },
+    {
+      "id": "general-s5k-166-002",
+      "text": "In NASA’s imagery of the Arabian Empty Quarter, what star-shaped landforms can grow on top of much longer, straight ridges of the same material?",
+      "correctCompletion": "Sand dunes",
+      "sourceName": "NASA Earth Observatory, Ar Rub’ al Khali Sand Sea",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/ar-rub-al-khali-sand-sea-arabian-peninsula-50744/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "deserts",
+        "landforms",
+        "dunes"
+      ]
+    },
+    {
+      "id": "general-s5k-195-003",
+      "text": "What happens to the vast mudflats of the Wadden Sea during each tidal cycle?",
+      "correctCompletion": "They flood and are exposed again",
+      "sourceName": "UNESCO World Heritage Centre, Wadden Sea",
+      "sourceUrl": "https://whc.unesco.org/en/list/1314/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "wadden-sea",
+        "coasts",
+        "tides"
+      ]
+    },
+    {
+      "id": "general-s5k-197-002",
+      "text": "The chalky tufa towers at California’s Mono Lake now stand in the open air; where did the towers actually form?",
+      "correctCompletion": "Underwater",
+      "sourceName": "U.S. Geological Survey, Long Valley Caldera Field Guide: Mono Lake",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/long-valley-caldera/science/long-valley-caldera-field-guide-mono-lake",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "mono-lake",
+        "rock-formations",
+        "california"
+      ]
+    }
+  ]
+}

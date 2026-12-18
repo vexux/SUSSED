@@ -245,10 +245,9 @@ test("requires an explicit primary source when a claim has multiple sources", ()
 
 test("reports field-by-field differences without rewriting either record", (t) => {
     const root = makeWorkspace(t);
-    const sourcePack = path.join(LEGACY_CONTENT_DIRECTORIES["fact-or-cap"], "general-facts-batch-2026-10.json");
-    const sourceData = JSON.parse(fs.readFileSync(sourcePack, "utf8"));
-    const question = sourceData.questions.find(({ id }) => id === "mercury-nearest-sun");
-    question.contentPackId = "question-level-pack";
+    const source = findQuestion(generalQuestionBank, "mercury-nearest-sun");
+    const question = { ...source, contentPackId: "question-level-pack" };
+    const sourceData = { contentPackId: source.contentPackId, questions: [question] };
     const generalDirectory = path.join(root, "general");
     fs.mkdirSync(generalDirectory);
     fs.writeFileSync(path.join(generalDirectory, "pilot.json"), JSON.stringify(sourceData));
@@ -280,7 +279,7 @@ test("reports field-by-field differences without rewriting either record", (t) =
     transformation.payload.sourceId = "source:changed-attribution";
     const result = validateMigrationManifest({
         schemaVersion: 1,
-        entries: [mapping("fact-or-cap", { ...question, contentPackId: "general-facts-batch-2026-10" }, transformation.id)]
+        entries: [mapping("fact-or-cap", source, transformation.id)]
     }, canonical, {
         contentDirectories: {
             ...LEGACY_CONTENT_DIRECTORIES,

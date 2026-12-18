@@ -1,0 +1,1126 @@
+{
+  "contentPackId": "general-space-astronomy-004",
+  "questions": [
+    {
+      "id": "general-s5k-683-001",
+      "text": "To clean fine dust off the InSight lander's solar panels on Mars, NASA had it scoop up and drop what nearby material?",
+      "correctCompletion": "Martian soil",
+      "sourceName": "NASA Science mission team interview",
+      "sourceUrl": "https://science.nasa.gov/resource/nasas-insight-lander-accomplishes-science-goals-on-mars-as-power-levels-diminish/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "insight",
+        "solar",
+        "panels",
+        "mars"
+      ]
+    },
+    {
+      "id": "general-s5k-683-003",
+      "text": "Which InSight instrument sat on the Martian ground beneath a wind and thermal shield to listen for vibration?",
+      "correctCompletion": "The seismometer",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/mission/insight/science-instruments/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "insight",
+        "marsquakes",
+        "instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-696-002",
+      "text": "Cassini’s insulation blankets looked golden. Which metal was actually under the amber outer layer?",
+      "correctCompletion": "Aluminum",
+      "sourceName": "NASA Science, Cassini Thermal Blankets",
+      "sourceUrl": "https://science.nasa.gov/mission/cassini/thermal-blankets/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "cassini",
+        "thermal",
+        "insulation"
+      ]
+    },
+    {
+      "id": "general-s5k-697-001",
+      "text": "The Morse code stamped into Martian soil by Curiosity's wheels spells the initials of which laboratory?",
+      "correctCompletion": "Jet Propulsion Laboratory",
+      "sourceName": "NASA Science, Curiosity Tracks Its Tracks",
+      "sourceUrl": "https://science.nasa.gov/resource/curiosity-tracks-its-tracks/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "curiosity",
+        "mars",
+        "morse"
+      ]
+    },
+    {
+      "id": "general-s5k-699-001",
+      "text": "Why do some spacesuit chest controls have backward labels? What does the astronaut use to read them?",
+      "correctCompletion": "A wrist mirror",
+      "sourceName": "NASA, The International Space Station: Operating an Outpost in the New Frontier",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2018/04/iss-operating_an_outpost-tagged.pdf#page=322",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "spacesuit",
+        "mirror",
+        "labels"
+      ]
+    },
+    {
+      "id": "general-s5k-702-001",
+      "text": "The LAGEOS satellite carries a plaque with three maps. The oldest shows Earth's continents joined into which supercontinent?",
+      "correctCompletion": "Pangaea",
+      "sourceName": "NASA GSFC LAGEOS Message to the Future",
+      "sourceUrl": "https://earth.gsfc.nasa.gov/geo/missions/lageos/message",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "lageos",
+        "time",
+        "capsule",
+        "earth"
+      ]
+    },
+    {
+      "id": "general-s5k-703-001",
+      "text": "Each Voyager Golden Record was packed with a cartridge and which little part that could physically follow the grooves?",
+      "correctCompletion": "A needle",
+      "sourceName": "NASA Science, Golden Record contents",
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/golden-record-contents/?trk=article-ssr-frontend-pulse_little-text-block",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "voyager",
+        "golden-record",
+        "audio"
+      ]
+    },
+    {
+      "id": "general-s5k-706-002",
+      "text": "Roughly how far did the OSIRIS-REx sampling arm sink into the surprisingly loose surface of asteroid Bennu?",
+      "correctCompletion": "Almost half a meter",
+      "sourceName": "NASA Scientific Visualization Studio",
+      "sourceUrl": "https://science.nasa.gov/svs/asteroid-bennus-surprising-surface-revealed-by-osiris-rex/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "bennu",
+        "sample",
+        "touch-down"
+      ]
+    },
+    {
+      "id": "general-s5k-709-003",
+      "text": "For NASA's Deep Impact experiment at Comet Tempel 1, which metal was used in the probe because scientists didn't expect to find much of it naturally in the comet?",
+      "correctCompletion": "Copper",
+      "sourceName": "NASA Planetary Data System, Deep Impact Impactor",
+      "sourceUrl": "https://pds.nasa.gov/ds-view/pds/viewContext.jsp?identifier=urn%3Anasa%3Apds%3Acontext%3Ainstrument_host%3Aspacecraft.dii&version=1.4",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "deep",
+        "impact",
+        "comet",
+        "spectroscopy"
+      ]
+    },
+    {
+      "id": "general-s5k-712-003",
+      "text": "What supports the fast-spinning wheels inside the Hubble Space Telescope’s gyroscopes in place of ordinary ball bearings?",
+      "correctCompletion": "A thin gas layer",
+      "sourceName": "NASA Hubble gyroscope fact sheet",
+      "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/multimedia/fact-sheets/hubble-fact-sheet-gyroscopes.pdf#page=2",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "hubble",
+        "gyroscope",
+        "bearings"
+      ]
+    },
+    {
+      "id": "general-s5k-716-001",
+      "text": "Mariner 10 flew past Mercury three times. Why did the images still miss much of the opposite hemisphere?",
+      "correctCompletion": "The same side was sunlit",
+      "sourceName": "NASA Science MESSENGER photojournal",
+      "sourceUrl": "https://science.nasa.gov/photojournal/messengers-first-look-at-mercurys-previously-unseen-side/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "mariner",
+        "mercury",
+        "flybys"
+      ]
+    },
+    {
+      "id": "general-s5k-721-003",
+      "text": "In a lab demonstration for NASA's Stardust, a particle entering aerogel leaves a track shaped like what vegetable?",
+      "correctCompletion": "A carrot",
+      "sourceName": "NASA Photojournal, Particle Tracks in Aerogel",
+      "sourceUrl": "https://science.nasa.gov/photojournal/particle-tracks-in-aerogel/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "stardust",
+        "aerogel",
+        "particle",
+        "tracks"
+      ]
+    },
+    {
+      "id": "general-s5k-724-002",
+      "text": "Apollo 12 astronauts walked over to an earlier uncrewed Moon lander and brought its television camera home. Which lander was it?",
+      "correctCompletion": "Surveyor 3",
+      "sourceName": "NASA Science, Apollo 12 and Surveyor 3",
+      "sourceUrl": "https://science.nasa.gov/resource/apollo-12-and-surveyor-3/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "apollo",
+        "12",
+        "surveyor",
+        "moon"
+      ]
+    },
+    {
+      "id": "general-s5k-728-003",
+      "text": "When the MESSENGER spacecraft was nearly out of liquid propellant around Mercury, it briefly used what gas that had originally been carried to pressurize the tanks?",
+      "correctCompletion": "Helium",
+      "sourceName": "NASA Discovery Program history",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2026/10/nasas-discovery-program-21st-c-e-book.pdf?emrc=6af3376805317#page=93",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "messenger",
+        "mercury",
+        "propellant"
+      ]
+    },
+    {
+      "id": "general-s5k-732-002",
+      "text": "NASA’s Echo satellite was basically a giant shiny balloon. How could it relay radio messages without an onboard transmitter?",
+      "correctCompletion": "By reflecting signals",
+      "sourceName": "NASA, Echo First Communications Satellite",
+      "sourceUrl": "https://www.nasa.gov/image-article/echo-nasas-first-communications-satellite/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "echo",
+        "satellite",
+        "communications"
+      ]
+    },
+    {
+      "id": "general-s5k-733-002",
+      "text": "Besides gathering sunlight, the International Space Station can turn its solar arrays to reduce what force resisting its motion?",
+      "correctCompletion": "Drag",
+      "sourceName": "NASA International Space Station Systems Engineering Case Study",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2015/05/design_iss_systems_engineering_case_study.pdf?emrc=faa29d#page=75",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "iss",
+        "solar",
+        "arrays",
+        "drag"
+      ]
+    },
+    {
+      "id": "general-s5k-734-001",
+      "text": "The famous Apollo 11 close-up of a boot print wasn't just a souvenir. Who made the print and photographed it for a planned soil study?",
+      "correctCompletion": "Buzz Aldrin",
+      "sourceName": "NASA Apollo Lunar Surface Journal",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/EDH-ApAn-40-5877-78.html",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "apollo",
+        "11",
+        "boot",
+        "print"
+      ]
+    },
+    {
+      "id": "general-s5k-739-003",
+      "text": "Which part of an Apollo 11 freeze-dried meal kit dispensed measured shots of water so an astronaut could rehydrate dinner?",
+      "correctCompletion": "A water probe",
+      "sourceName": "Smithsonian National Air and Space Museum, Apollo 11 Meal Package",
+      "sourceUrl": "https://www.si.edu/object/space-food-meal-package-day-3-meal-b-apollo-11-white%3Anasm_A19860446000",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "apollo",
+        "food",
+        "rehydration"
+      ]
+    },
+    {
+      "id": "general-s5k-743-003",
+      "text": "What kind of fabric protected NASA’s MESSENGER spacecraft on the side facing the Sun as it orbited Mercury?",
+      "correctCompletion": "Ceramic cloth",
+      "sourceName": "NASA Science, Basics of Space Flight, Onboard Systems",
+      "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "messenger",
+        "mercury",
+        "heat",
+        "shield"
+      ]
+    },
+    {
+      "id": "general-s5k-745-003",
+      "text": "Apollo 16 astronaut Charles Duke left a printed photo on the Moon. Who was pictured in it?",
+      "correctCompletion": "His family",
+      "sourceName": "NASA astronaut biography, Charles M. Duke Jr.",
+      "sourceUrl": "https://www.nasa.gov/former-astronaut-charles-m-duke-jr/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "duke",
+        "family",
+        "photo"
+      ]
+    },
+    {
+      "id": "general-s5k-756-002",
+      "text": "Why did China's far-side Moon lander Chang'e 4 need the Queqiao satellite instead of calling Earth directly?",
+      "correctCompletion": "The Moon blocked the signal",
+      "sourceName": "China National Space Administration",
+      "sourceUrl": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c6801574/content.html",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "change",
+        "four",
+        "lunar",
+        "relay"
+      ]
+    },
+    {
+      "id": "general-s5k-758-002",
+      "text": "The Webb telescope has a grid of tiny doors inside NIRSpec. What do the doors open and close to admit or block?",
+      "correctCompletion": "Light from different targets",
+      "sourceName": "NASA Science, NIRSpec",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/nirspec/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "webb",
+        "nirspec",
+        "microshutters"
+      ]
+    },
+    {
+      "id": "general-s5k-760-003",
+      "text": "In Viking 1's first color photo from Mars, the sky looks reddish. What floating material does NASA point to as the likely cause?",
+      "correctCompletion": "Reddish dust",
+      "sourceName": "NASA Science, First Color Image From Viking Lander 1",
+      "sourceUrl": "https://science.nasa.gov/resource/first-color-image-from-viking-lander-1/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "viking",
+        "sky",
+        "martian",
+        "dust"
+      ]
+    },
+    {
+      "id": "general-s5k-762-001",
+      "text": "Luna 1's upper stage briefly made a visible cloud so astronomers on Earth could photograph it. What element was released to make the cloud?",
+      "correctCompletion": "Sodium",
+      "sourceName": "NASA Deep Space Chronicle",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/monograph24.pdf#page=33",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "luna",
+        "one",
+        "sodium",
+        "cloud"
+      ]
+    },
+    {
+      "id": "general-s5k-764-003",
+      "text": "NASA's Pegasus satellites unfolded giant wings without using them to fly. What tiny objects were the broad surfaces meant to detect?",
+      "correctCompletion": "Micrometeoroids",
+      "sourceName": "NASA history, Pegasus Satellite",
+      "sourceUrl": "https://www.nasa.gov/history/pegasus-satellite/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "pegasus",
+        "satellite",
+        "wings"
+      ]
+    },
+    {
+      "id": "general-s5k-765-001",
+      "text": "On one space station treadmill system, what stretches between the astronaut's harness and the treadmill to keep the runner loaded against the belt?",
+      "correctCompletion": "Bungee cords",
+      "sourceName": "NASA technical publication, comparison of loading devices",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2025/08/De-Witt-Comparison-LMSLD-and-Bungees.pdf?emrc=c51ddc#page=12",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "iss",
+        "treadmill",
+        "exercise"
+      ]
+    },
+    {
+      "id": "general-s5k-767-003",
+      "text": "NASA’s Genesis probe held sapphire, gold and diamond surfaces open in space to collect what?",
+      "correctCompletion": "Solar wind particles",
+      "sourceName": "NASA Jet Propulsion Laboratory",
+      "sourceUrl": "https://www.jpl.nasa.gov/news/nasa-spacecraft-locks-the-vault-on-its-sapphire-diamond/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "genesis",
+        "solar-wind",
+        "space-missions",
+        "collectors"
+      ]
+    },
+    {
+      "id": "general-s5k-773-001",
+      "text": "When the Parker Solar Probe gets close to the Sun, what ordinary liquid does it circulate to stop its solar panels overheating?",
+      "correctCompletion": "Water",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "parker",
+        "solar-probe",
+        "solar-panels",
+        "cooling"
+      ]
+    },
+    {
+      "id": "general-s5k-775-002",
+      "text": "ESA’s Juice probe carries solar wings larger than a modest apartment. How many square metres of panels does it unfold?",
+      "correctCompletion": "85 square metres",
+      "sourceName": "European Space Agency",
+      "sourceUrl": "https://www.esa.int/missions/about-us/directorates/science/juice",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "juice",
+        "esa",
+        "jupiter",
+        "solar-wings"
+      ]
+    },
+    {
+      "id": "general-s5k-777-003",
+      "text": "Apollo crews reported seeing something even with their eyes closed in space. What did it look like?",
+      "correctCompletion": "Flashes of light",
+      "sourceName": "NASA Apollo 17 press kit",
+      "sourceUrl": "https://science.nasa.gov/wp-content/uploads/2023/09/Apollo_17.pdf#page=106",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "light-flashes",
+        "astronauts",
+        "cosmic-rays"
+      ]
+    },
+    {
+      "id": "general-s5k-783-001",
+      "text": "Japan’s Hayabusa2 dropped shiny markers onto an asteroid so it could see where to land. Their loose pellets made them behave like what familiar object?",
+      "correctCompletion": "Beanbags",
+      "sourceName": "JAXA Institute of Space and Astronautical Science",
+      "sourceUrl": "https://www.isas.jaxa.jp/visit/pdf/en/Hayabusa2_1_2.pdf#page=19",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "hayabusa2",
+        "ryugu",
+        "target-marker",
+        "beanbag"
+      ]
+    },
+    {
+      "id": "general-s5k-788-001",
+      "text": "When the Apollo–Soyuz crews struggled to understand each other in training, what change helped?",
+      "correctCompletion": "Each spoke the other’s language",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/apollo-soyuz/apollo-soyuz-an-orbital-partnership-begins/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "apollo-soyuz",
+        "training",
+        "languages",
+        "translation"
+      ]
+    },
+    {
+      "id": "general-s5k-789-001",
+      "text": "JPL staff didn’t want to wait for the first close-up Mars photo to be processed. What did they do to the strips of numbers from Mariner 4 to see it sooner?",
+      "correctCompletion": "Colored them in by hand",
+      "sourceName": "NASA Science, JPL",
+      "sourceUrl": "https://science.nasa.gov/resource/first-tv-image-of-mars-hand-colored/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "mariner-4",
+        "mars",
+        "early-imaging",
+        "ticker-tape"
+      ]
+    },
+    {
+      "id": "general-s5k-792-001",
+      "text": "The outer clothing of Apollo astronauts included Beta cloth that looked like ordinary fabric. What brittle material had been drawn into fine fibers to make it?",
+      "correctCompletion": "Glass",
+      "sourceName": "NASA Spinoff",
+      "sourceUrl": "https://spinoff.nasa.gov/Spinoff2009/ip_2.html",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "spacesuit",
+        "beta-cloth",
+        "fiberglass"
+      ]
+    },
+    {
+      "id": "general-s5k-794-002",
+      "text": "In 1984, the first American woman to spacewalk shared the shuttle with the first American woman to fly in space. Who was doing the spacewalk?",
+      "correctCompletion": "Kathryn Sullivan",
+      "sourceName": "NASA History",
+      "sourceUrl": "https://www.nasa.gov/history/kathryn-sullivan-the-first-american-woman-to-walk-in-space/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "kathryn-sullivan",
+        "spacewalk",
+        "challenger",
+        "nasa"
+      ]
+    },
+    {
+      "id": "general-s5k-799-001",
+      "text": "A circuit-breaker switch broke aboard Apollo 11’s lunar module. What ordinary writing tool did Buzz Aldrin use to activate it before liftoff?",
+      "correctCompletion": "A felt-tip pen",
+      "sourceName": "NASA History",
+      "sourceUrl": "https://www.nasa.gov/history/50-years-ago-apollo-11-the-journey-home/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo-11",
+        "aldrin",
+        "circuit-breaker",
+        "pen"
+      ]
+    },
+    {
+      "id": "general-s5k-803-002",
+      "text": "NASA’s Veggie growth chamber often glows magenta pink. What two light colors are doing most of the work in that glow?",
+      "correctCompletion": "Red and blue",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "veggie",
+        "iss",
+        "grow-lights",
+        "plants"
+      ]
+    },
+    {
+      "id": "general-s5k-806-003",
+      "text": "NASA’s Space Shuttle had four main landing-gear tires. How many flights was a set of these main tires used for?",
+      "correctCompletion": "One flight",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2023/06/space-shuttle-tires-k-12-supplemental.pdf#page=2",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "space-shuttle",
+        "tires",
+        "landing",
+        "reuse",
+        "nasa"
+      ]
+    },
+    {
+      "id": "general-s5k-809-003",
+      "text": "In the 2005 Foton-M2 experiment, how long did some lichens survive exposed to space outside the spacecraft?",
+      "correctCompletion": "15 days",
+      "sourceName": "NASA, STS-122 press kit",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2023/05/203212main-sts122-presskit2.pdf#page=76",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "lichens",
+        "foton",
+        "exposure",
+        "space",
+        "astrobiology"
+      ]
+    },
+    {
+      "id": "general-s5k-818-001",
+      "text": "NASA originally planned to call its first Space Shuttle Constitution. Fans of what television show helped get it renamed Enterprise?",
+      "correctCompletion": "Star Trek",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/image-article/nasa-unveils-enterprise-the-first-space-shuttle/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "enterprise",
+        "shuttle",
+        "constitution",
+        "star-trek"
+      ]
+    },
+    {
+      "id": "general-s5k-821-001",
+      "text": "NASA chose a rotorcraft, not a wheeled rover, to explore Titan. Besides low gravity, what about Titan makes flying there unusually practical?",
+      "correctCompletion": "Its dense atmosphere",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/mission/dragonfly/spacecraft-and-instruments/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "dragonfly",
+        "titan",
+        "rotorcraft",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "general-s5k-824-003",
+      "text": "On the International Space Station, why are sleeping bags fastened to the cabin instead of just laid on a surface?",
+      "correctCompletion": "To keep sleepers from floating away",
+      "sourceName": "NASA, International Space Station Activity Kit",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2020/06/international_space_station_activity_kit.pdf#page=9",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "iss",
+        "sleep-restraint",
+        "microgravity"
+      ]
+    },
+    {
+      "id": "general-s5k-825-002",
+      "text": "John Glenn’s Friendship 7 carried bite-sized tablets of what drink mix that was already popular back on Earth?",
+      "correctCompletion": "Malted milk",
+      "sourceName": "Smithsonian National Air and Space Museum",
+      "sourceUrl": "https://www.si.edu/object/space-food-malted-milk-tablets-mercury-friendship-7%3Anasm_A19670207000",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "friendship-7",
+        "space-food",
+        "malted-milk"
+      ]
+    },
+    {
+      "id": "general-s5k-827-001",
+      "text": "The pattern on NASA’s Perseverance parachute wasn’t just decoration. What three-word motto did its white and orange sections spell in binary?",
+      "correctCompletion": "Dare Mighty Things",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/planetary-science/programs/mars-exploration/rover-basics/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "perseverance",
+        "parachute",
+        "binary",
+        "mars"
+      ]
+    },
+    {
+      "id": "general-s5k-833-001",
+      "text": "Curiosity carries an ordinary piece of pocket change to give its close-up camera a familiar reference. What U.S. coin went to Mars?",
+      "correctCompletion": "A Lincoln penny",
+      "sourceName": "NASA Jet Propulsion Laboratory",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia16131-lincoln-penny-on-mars-in-cameras-calibration-target/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "curiosity",
+        "mars",
+        "penny",
+        "calibration",
+        "camera"
+      ]
+    },
+    {
+      "id": "general-s5k-834-001",
+      "text": "What do Webb engineers deliberately do to some images of stars to check whether the telescope’s mirrors are aligned?",
+      "correctCompletion": "They take deliberately blurry images",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/blogs/webb/2024/11/08/monitoring-webbs-mirrors-for-optimal-optics/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "webb",
+        "nircam",
+        "mirror",
+        "alignment",
+        "defocus"
+      ]
+    },
+    {
+      "id": "general-s5k-837-001",
+      "text": "Mars Pathfinder found that some of the planet’s airborne dust could be held on a tiny test pad. What collected that dust without glue?",
+      "correctCompletion": "Magnets",
+      "sourceName": "NASA National Space Science Data Center",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/marspath_results.html",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "mars-pathfinder",
+        "dust",
+        "magnets",
+        "planetary"
+      ]
+    },
+    {
+      "id": "general-s5k-838-001",
+      "text": "Apollo 8’s Earthrise is famous in color. What kind of film did Bill Anders use for the very first shot in the sequence?",
+      "correctCompletion": "Black and white",
+      "sourceName": "NASA History",
+      "sourceUrl": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "earthrise",
+        "apollo-8",
+        "anders",
+        "film",
+        "photography"
+      ]
+    },
+    {
+      "id": "general-s5k-839-002",
+      "text": "ESA turned measurements of comet 67P’s magnetic oscillations into its ‘song.’ By roughly what factor did it raise the frequencies so people could hear them?",
+      "correctCompletion": "Ten thousand times",
+      "sourceName": "European Space Agency",
+      "sourceUrl": "https://blogs.esa.int/rosetta/2014/11/11/the-singing-comet/index.html",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "rosetta",
+        "comet",
+        "67p",
+        "sonification",
+        "frequencies"
+      ]
+    },
+    {
+      "id": "general-s5k-840-001",
+      "text": "From the International Space Station, roughly how many sunrises can a crew see in one Earth day?",
+      "correctCompletion": "Sixteen",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/station/spot-the-station-frequently-asked-questions/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "iss",
+        "sunrise",
+        "orbital",
+        "period",
+        "nasa"
+      ]
+    },
+    {
+      "id": "moon-mirror",
+      "text": "Apollo astronauts left a special mirror on the Moon so scientists could...",
+      "correctCompletion": "measure the Earth-Moon distance with laser light",
+      "sourceName": "NASA",
+      "sourceUrl": "https://science.nasa.gov/solar-system/moon/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moon",
+        "space-exploration"
+      ]
+    },
+    {
+      "id": "aurora-solar-particles",
+      "text": "Auroras are triggered when charged particles interact with gases in Earth's upper ____.",
+      "correctCompletion": "atmosphere",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "aurora",
+        "space-weather"
+      ]
+    },
+    {
+      "id": "black-hole-event-horizon",
+      "text": "The boundary beyond which light cannot escape a black hole is its ____ horizon.",
+      "correctCompletion": "event",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "black-holes",
+        "gravity"
+      ]
+    },
+    {
+      "id": "comet-tail-solar-wind",
+      "text": "A comet's ion tail generally points away from the ____.",
+      "correctCompletion": "Sun",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "comets",
+        "solar-wind"
+      ]
+    },
+    {
+      "id": "general-s5k-040-002",
+      "text": "One ordinary gas in Earth’s atmosphere can glow green in a lower aurora and red higher up. Which gas is it?",
+      "correctCompletion": "Oxygen",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/sun/auroras/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "aurora",
+        "oxygen",
+        "atmospheric-emission"
+      ]
+    },
+    {
+      "id": "general-s5k-086-004",
+      "text": "In NASA’s comparison, a sugar-cube-sized piece of neutron star material weighs about as much as what landform?",
+      "correctCompletion": "A mountain",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "neutron",
+        "stars",
+        "density",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-089-005",
+      "text": "In traditional Polynesian wayfinding, which reddish star passes almost directly overhead at Hawaiʻi and can serve as its zenith star?",
+      "correctCompletion": "Arcturus",
+      "sourceName": "Te Ara, Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/canoe-navigation/print",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "hawaii",
+        "stars",
+        "navigation",
+        "wayfinding"
+      ]
+    },
+    {
+      "id": "general-s5k-170-003",
+      "text": "In a Spitzer image of Westerhout 40, the nebula looks like a butterfly. What are the two huge wings actually made of?",
+      "correctCompletion": "Bubbles of gas",
+      "sourceName": "NASA Jet Propulsion Laboratory, Space Butterfly Is Home to Hundreds of Baby Stars",
+      "sourceUrl": "https://www.nasa.gov/missions/spitzer/space-butterfly-is-home-to-hundreds-of-baby-stars/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "nebulae",
+        "spitzer",
+        "star-formation"
+      ]
+    },
+    {
+      "id": "general-s5k-209-002",
+      "text": "About how many times does the neutron star in the Crab Nebula spin each second?",
+      "correctCompletion": "Thirty times",
+      "sourceName": "NASA Science, The Crab Nebula",
+      "sourceUrl": "https://science.nasa.gov/missions/hubble/the-crab-nebula/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "pulsars",
+        "rotation",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-226-002",
+      "text": "What force from its nearby star stretches the exoplanet WASP-103b into a shape like a rugby ball?",
+      "correctCompletion": "Tidal forces",
+      "sourceName": "European Space Agency, Cheops reveals a rugby ball-shaped exoplanet",
+      "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/Cheops/Cheops_reveals_a_rugby_ball-shaped_exoplanet",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "exoplanets",
+        "tides",
+        "planet-shapes"
+      ]
+    },
+    {
+      "id": "general-s5k-247-002",
+      "text": "What blocked some of Betelgeuse’s light during its Great Dimming, making the red star look unusually faint from Earth?",
+      "correctCompletion": "A cloud of dust",
+      "sourceName": "NASA Science, What is Betelgeuse?",
+      "sourceUrl": "https://science.nasa.gov/missions/hubble/what-is-betelgeuse-inside-the-strange-volatile-star/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "betelgeuse",
+        "variable-stars",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-626-002",
+      "text": "IceCube detects evidence of neutrinos from space deep beneath the South Pole. What do its sensors actually look for in the ice?",
+      "correctCompletion": "Flashes of light",
+      "sourceName": "IceCube Neutrino Observatory: Frequently Asked Questions",
+      "sourceUrl": "https://icecube.wisc.edu/about-us/faq/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "neutrinos",
+        "antarctica",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-689-002",
+      "text": "The COBE satellite found that the cosmic microwave background fits a temperature of about 2.7 degrees on which scale?",
+      "correctCompletion": "Kelvin",
+      "sourceName": "NASA Science, COBE Science",
+      "sourceUrl": "https://science.nasa.gov/mission/cobe/science/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "cobe",
+        "cosmic-background",
+        "temperature"
+      ]
+    },
+    {
+      "id": "general-s5k-748-002",
+      "text": "What did Henrietta Leavitt notice about the time between pulses of brighter Cepheid variable stars compared with fainter ones in the same cloud?",
+      "correctCompletion": "Brighter ones took longer",
+      "sourceName": "NASA Science, Roman space telescope Cepheid study context",
+      "sourceUrl": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "cepheid",
+        "leavitt",
+        "pulsation"
+      ]
+    },
+    {
+      "id": "general-s5k-769-002",
+      "text": "ALMA spotted the chemical signature of what common kitchen seasoning in the dusty disk around a young star in Orion?",
+      "correctCompletion": "Table salt",
+      "sourceName": "ALMA Observatory",
+      "sourceUrl": "https://www.almaobservatory.org/en/press-releases/liberal-sprinkling-of-salt-discovered-around-a-young-star/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "orion",
+        "salt",
+        "alma",
+        "circumstellar-disks"
+      ]
+    },
+    {
+      "id": "general-s5k-846-002",
+      "text": "The Chandrasekhar limit is about 1.4 times the Sun’s mass. It sets a maximum for what remnant left by stars like the Sun?",
+      "correctCompletion": "A white dwarf",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/universe/glossary-3/a-g/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "chandrasekhar",
+        "limit",
+        "white-dwarf",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "lightyear-distance",
+      "text": "A light-year is a unit of ____ rather than time.",
+      "correctCompletion": "distance",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "units",
+        "stars"
+      ]
+    },
+    {
+      "id": "meteor-atmosphere",
+      "text": "A streak of light produced as a space rock heats the atmosphere is a ____.",
+      "correctCompletion": "meteor",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "meteors",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "meteorite-ground",
+      "text": "A meteoroid fragment that survives passage through the atmosphere and reaches the ground is a ____.",
+      "correctCompletion": "meteorite",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "meteorites",
+        "meteoroids"
+      ]
+    },
+    {
+      "id": "neutron-star-origin",
+      "text": "A neutron star can form from the collapsed core of a massive star after a ____.",
+      "correctCompletion": "supernova",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "neutron-stars",
+        "supernova"
+      ]
+    },
+    {
+      "id": "oort-cloud-comets",
+      "text": "The distant, roughly spherical reservoir proposed as a source of long-period comets is the ____ Cloud.",
+      "correctCompletion": "Oort",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "comets",
+        "oort-cloud"
+      ]
+    },
+    {
+      "id": "parsec-parallax",
+      "text": "The astronomical unit defined using a parallax angle of one arcsecond is the ____.",
+      "correctCompletion": "parsec",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "distance",
+        "parallax"
+      ]
+    },
+    {
+      "id": "pulsar-regular-beams",
+      "text": "A rapidly rotating neutron star whose beams sweep past Earth can be observed as a ____.",
+      "correctCompletion": "pulsar",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "pulsars",
+        "neutron-stars"
+      ]
+    },
+    {
+      "id": "solar-corona-outer",
+      "text": "The Sun's outer atmosphere is called the ____.",
+      "correctCompletion": "corona",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "sun",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "solar-wind-source",
+      "text": "The stream of charged particles flowing outward from the Sun is the solar ____.",
+      "correctCompletion": "wind",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "sun",
+        "space-weather"
+      ]
+    },
+    {
+      "id": "sun-fusion-fuel",
+      "text": "The Sun produces most of its energy by fusing hydrogen into ____.",
+      "correctCompletion": "helium",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "sun",
+        "nuclear-fusion"
+      ]
+    },
+    {
+      "id": "sun-star-type",
+      "text": "The Sun is classified as a ____ main-sequence star.",
+      "correctCompletion": "G-type",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "sun",
+        "stars"
+      ]
+    },
+    {
+      "id": "sunspots-magnetic",
+      "text": "Sunspots are cooler-looking regions associated with intense magnetic ____.",
+      "correctCompletion": "fields",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "sun",
+        "sunspots"
+      ]
+    }
+  ]
+}

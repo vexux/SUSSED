@@ -1,0 +1,223 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-absurd-hypotheticals-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-room-entry-rule",
+      "prompt": "What absurd entry rule does {{player1}} invent for a room that nobody was trying to enter?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-b002-20-life-ruining-entrance-sound",
+      "prompt": "If {{player1}} could trigger one sound effect whenever they entered a room, what sound would ruin their life fastest?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-b002-22-lie-hat-collection",
+      "prompt": "If every lie {{player1}} told turned into a tiny visible hat, what lie would create the worst hat collection?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-b002-23-embarrassed-wizard-quest",
+      "prompt": "What unnecessary quest would a wizard assign {{player1}} because the wizard is too embarrassed to do it himself?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-b002-r01-sock-drawer-committee",
+      "prompt": "A tiny committee in {{player1}}'s sock drawer has reached a deadlock. What issue are they voting on?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-b002-r12-houseplant-union",
+      "prompt": "A houseplant becomes {{player1}}'s union representative. What demand does it make before the next watering?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-b003-11-what-would-player1-do-first-after-discovering",
+      "prompt": "What would {{player1}} do first after discovering they can pause time for exactly nine seconds?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-001-002",
+      "prompt": "Nobody at yoga has noticed {{player1}}’s invisible roller skates. Which instruction from the teacher gives them away?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-003-024",
+      "prompt": "The crossing guard waves {{player1}} through. They aren't on a road or crossing one. What are they being waved across?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-006-012",
+      "prompt": "A glass slips from {{player1}}'s hand. It hasn't hit the floor in three days. What do they tuck underneath it?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-007-019",
+      "prompt": "{{player1}} opens a present and realizes their own handwriting is on the tag. What did their past self write about the timing?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-009-018",
+      "prompt": "{{player1}} pets a very shy dog once. It comes back with something it wants petted instead. Name it.",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-011-016",
+      "prompt": "{{player1}} puts on a pair of gloves and both hands suddenly get better at different things. What can only the left hand do now?",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-014-024",
+      "prompt": "The fish refuses the bait but steals {{player1}}'s sunhat. Give us the one thing they shout as it swims away wearing the hat.",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-019-014",
+      "prompt": "The magician gives {{player1}} back their glasses, but they can only see things the magician is bad at. Name the first thing in focus.",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-dot-024-006",
+      "prompt": "A “durable” bowl breaks the moment {{player1}} says a certain word. Type the word they can't say in the pottery shop anymore.",
+      "requiredPlayers": 1,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-b002-38-duo-shadow-apartment",
+      "prompt": "{{player1}} and {{player2}} discover their shadows have been sharing an apartment. What is the neighbours' complaint?",
+      "requiredPlayers": 2,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "target-pair",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    },
+    {
+      "id": "bruh-b003-r10-ghost-concierge",
+      "prompt": "{{player1}} and {{player2}} become concierges for ghosts who want one quiet night. What service do they offer that makes things worse?",
+      "requiredPlayers": 2,
+      "category": "absurd-hypotheticals",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-absurd-hypotheticals-001"
+    }
+  ]
+}

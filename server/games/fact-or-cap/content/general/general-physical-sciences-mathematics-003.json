@@ -1,0 +1,1318 @@
+{
+  "contentPackId": "general-physical-sciences-mathematics-003",
+  "questions": [
+    {
+      "id": "convex-lens-converge",
+      "text": "A convex lens generally causes parallel incoming rays to ____.",
+      "correctCompletion": "converge",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "optics",
+        "lenses"
+      ]
+    },
+    {
+      "id": "density-mass-volume",
+      "text": "Density is mass divided by ____.",
+      "correctCompletion": "volume",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "matter",
+        "density"
+      ]
+    },
+    {
+      "id": "diffraction-wave-spreading",
+      "text": "The spreading of waves around obstacles or through openings is called ____.",
+      "correctCompletion": "diffraction",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "waves",
+        "physics"
+      ]
+    },
+    {
+      "id": "electric-current-charge-time",
+      "text": "Electric current is the rate of flow of electric ____.",
+      "correctCompletion": "charge",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "electricity",
+        "current"
+      ]
+    },
+    {
+      "id": "electromagnetic-transverse",
+      "text": "Electromagnetic waves are transverse waves in which electric and magnetic fields oscillate perpendicular to the direction of ____.",
+      "correctCompletion": "propagation",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "electromagnetism",
+        "waves"
+      ]
+    },
+    {
+      "id": "friction-opposes-motion",
+      "text": "Friction generally opposes relative motion or attempted motion between contacting ____.",
+      "correctCompletion": "surfaces",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "forces",
+        "friction"
+      ]
+    },
+    {
+      "id": "gecko-adhesion-van-der-waals",
+      "text": "Gecko toe adhesion depends largely on weak intermolecular attractions known as van der ____ forces.",
+      "correctCompletion": "Waals",
+      "sourceName": "Smithsonian National Zoo — Gecko",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/gecko",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "geckos",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-019-005",
+      "text": "A Crookes radiometer has little black-and-white paddles inside a glass bulb. What has to be left in the bulb for light to set them spinning?",
+      "correctCompletion": "A little gas",
+      "sourceName": "Arizona State University Physics Instructional Resource Team",
+      "sourceUrl": "https://pirt.asu.edu/node/5971",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "crookes",
+        "radiometer",
+        "thermal-transpiration"
+      ]
+    },
+    {
+      "id": "general-s5k-031-003",
+      "text": "In Gol Gumbaz’s Whispering Gallery in Vijayapura, a very quiet sound can be heard clearly from about how far away?",
+      "correctCompletion": "37 metres",
+      "sourceName": "Vijayapura District Government",
+      "sourceUrl": "https://vijayapura.nic.in/en/tourist-place/gol-gumbaz/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "gol-gumbaz",
+        "whispering-gallery",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-034-006",
+      "text": "What gives a peacock feather so many different jewel-like colours without a separate pigment for each colour?",
+      "correctCompletion": "Microscopic structures reflect different wavelengths",
+      "sourceName": "Proceedings of the National Academy of Sciences research article",
+      "sourceUrl": "https://oww-files-public.sfo3.cdn.digitaloceanspaces.com/3/30/Zi_PeacockColor_PNAS2003.pdf#page=2",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "peacock",
+        "feather",
+        "structural-colour"
+      ]
+    },
+    {
+      "id": "general-s5k-036-001",
+      "text": "To make a musical saw sustain a clear note, what shape does the player bend its blade into?",
+      "correctCompletion": "An S shape",
+      "sourceName": "PNAS research article, Harvard author copy",
+      "sourceUrl": "https://softmath.seas.harvard.edu/wp-content/uploads/2022/05/2022-07-1.pdf#page=1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "musical-saw",
+        "vibration",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-038-001",
+      "text": "When Otto von Guericke pumped the air out of joined metal hemispheres, even teams of horses struggled to separate them. What held the halves together?",
+      "correctCompletion": "The pressure of the air outside",
+      "sourceName": "Europa-Universität Flensburg teaching history",
+      "sourceUrl": "https://www.uni-flensburg.de/fileadmin/content/projekte/storytelling/hintergruende/hintergrund-eng/hintergrund-guericke-gb.pdf#page=1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "magdeburg",
+        "hemispheres",
+        "vacuum"
+      ]
+    },
+    {
+      "id": "general-s5k-038-002",
+      "text": "In John Tyndall’s ‘blue sky’ demonstration, a white beam looked blue from the side of a smoky tube. What colour did it look through the far end?",
+      "correctCompletion": "Red",
+      "sourceName": "Royal Institution",
+      "sourceUrl": "https://www.rigb.org/explore-science/explore/collection/john-tyndalls-blue-sky-apparatus",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "tyndall",
+        "light-scattering",
+        "blue-sky"
+      ]
+    },
+    {
+      "id": "general-s5k-046-004",
+      "text": "When a coffee spill dries into a ring, why does so much of the coloured residue end up at the edge?",
+      "correctCompletion": "Liquid flows outward as the edge dries",
+      "sourceName": "University of Chicago author copy of Nature research",
+      "sourceUrl": "https://jfi.uchicago.edu/~tten/Science%20topics/Coffee.drops/Nagel.7.4.pdf#page=1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "coffee-ring",
+        "evaporation",
+        "capillary-flow"
+      ]
+    },
+    {
+      "id": "general-s5k-049-001",
+      "text": "The inventor of the cloud chamber wanted to recreate coloured rings he saw around shadows on mist. From the observatory on which British mountain had he seen them?",
+      "correctCompletion": "Ben Nevis",
+      "sourceName": "C. T. R. Wilson’s Nobel Lecture",
+      "sourceUrl": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture.pdf#page=2",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "wilson",
+        "cloud-chamber",
+        "ben-nevis"
+      ]
+    },
+    {
+      "id": "general-s5k-057-002",
+      "text": "In microgravity, an experimental candle flame doesn’t stretch upward into its familiar teardrop. What shape does it take?",
+      "correctCompletion": "A sphere",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/svs/nasa-studies-fire-in-microgravity/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "microgravity",
+        "candle-flame",
+        "convection"
+      ]
+    },
+    {
+      "id": "general-s5k-061-006",
+      "text": "Before Léon Foucault hung his famous pendulum in the Panthéon, where in his own home did he first try the experiment?",
+      "correctCompletion": "In the cellar",
+      "sourceName": "Panthéon, Centre des monuments nationaux",
+      "sourceUrl": "https://www.paris-pantheon.fr/en/discover/foucault-s-pendulum",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "foucault",
+        "pendulum",
+        "paris",
+        "cellar"
+      ]
+    },
+    {
+      "id": "general-s5k-180-001",
+      "text": "In a slow-motion experiment, what pushed against the hot plate and launched a popcorn kernel into the air after its shell cracked?",
+      "correctCompletion": "A little leg of starch",
+      "sourceName": "Virot and Ponomarenko, Journal of the Royal Society Interface",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "popcorn",
+        "kitchen-science",
+        "motion"
+      ]
+    },
+    {
+      "id": "general-s5k-189-002",
+      "text": "When Chris Hadfield washed his hands on the International Space Station, what shape did the squirt of water take before he touched it?",
+      "correctCompletion": "A floating ball",
+      "sourceName": "Canadian Space Agency, Chris Hadfield demonstrates how astronauts wash their hands in zero-g",
+      "sourceUrl": "https://www.asc-csa.gc.ca/eng/multimedia/search/video/17824",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "microgravity",
+        "surface-tension",
+        "water"
+      ]
+    },
+    {
+      "id": "general-s5k-204-003",
+      "text": "What’s unusual about the temperature of a liquid sample of supercooled water?",
+      "correctCompletion": "It’s below the normal freezing point",
+      "sourceName": "National Bureau of Standards, Supercooling and freezing of water",
+      "sourceUrl": "https://nvlpubs.nist.gov/nistpubs/jres/20/jresv20n6p799_A1b.pdf#page=10",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "water",
+        "freezing",
+        "phase-changes"
+      ]
+    },
+    {
+      "id": "general-s5k-213-002",
+      "text": "At absolute zero, heat-driven motion stops. What kind of motion can still remain?",
+      "correctCompletion": "Quantum zero-point motion",
+      "sourceName": "NIST, Kelvin Introduction",
+      "sourceUrl": "https://www.nist.gov/si-redefinition/kelvin-introduction",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "quantum-physics",
+        "temperature",
+        "matter"
+      ]
+    },
+    {
+      "id": "general-s5k-234-002",
+      "text": "A dry metal pipe is warmer than the air around it. What does a breeze change about how it cools?",
+      "correctCompletion": "How quickly it reaches air temperature",
+      "sourceName": "U.S. National Weather Service, Wind Chill Questions",
+      "sourceUrl": "https://www.weather.gov/safety/cold-faqs",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "wind-chill",
+        "heat-transfer",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-260-002",
+      "text": "If you place a clear piece of Iceland spar over a single line of print, what can happen to the line’s image?",
+      "correctCompletion": "It appears doubled",
+      "sourceName": "Smithsonian U.S. National Museum Bulletin 118",
+      "sourceUrl": "https://repository.si.edu/bitstream/handle/10088/10151/USNMB_1181922_unit.pdf#page=27",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "calcite",
+        "optics",
+        "refraction"
+      ]
+    },
+    {
+      "id": "general-s5k-294-004",
+      "text": "What can a rattleback toy do on its own after you spin it in the direction it doesn’t favour?",
+      "correctCompletion": "Start spinning the other way",
+      "sourceName": "Kondo and Nakanishi, Physical Review E",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28709277/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "rattleback",
+        "toy",
+        "rotation",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-301-003",
+      "text": "When a ship moves from seawater into a freshwater port with the same load, what happens to its position in the water?",
+      "correctCompletion": "It sits deeper",
+      "sourceName": "International Maritime Organization",
+      "sourceUrl": "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/Air%20pollution/M3%20from%20management%20to%20operation%20final.pdf#page=45",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "buoyancy",
+        "freshwater",
+        "seawater",
+        "shipping"
+      ]
+    },
+    {
+      "id": "general-s5k-308-001",
+      "text": "What do the areas where sand collects on a vibrating Chladni plate have in common?",
+      "correctCompletion": "They stay still",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://amhistory.si.edu/science/chladni.htm",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "sound",
+        "vibration",
+        "sand",
+        "patterns",
+        "chladni"
+      ]
+    },
+    {
+      "id": "general-s5k-309-002",
+      "text": "A Leyden jar looks like a glass container with a metal knob. What did experimenters use it to store?",
+      "correctCompletion": "Static electric charge",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co1580/leyden-jar-early-19th-century",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "leyden",
+        "jar",
+        "early",
+        "electricity",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-310-001",
+      "text": "Inside Japan’s Super-Kamiokande detector, what fills the huge underground tank that helps scientists spot neutrinos?",
+      "correctCompletion": "Ultrapure water",
+      "sourceName": "Super-Kamiokande Collaboration",
+      "sourceUrl": "https://www-sk.icrr.u-tokyo.ac.jp/en/sk/about/detector/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "neutrinos",
+        "detector",
+        "water",
+        "japan"
+      ]
+    },
+    {
+      "id": "general-s5k-319-001",
+      "text": "After researchers opened the funnel in the University of Queensland’s Pitch Drop experiment, about how long did the first drop take to fall?",
+      "correctCompletion": "Eight years",
+      "sourceName": "University of Queensland",
+      "sourceUrl": "https://smp.uq.edu.au/pitch-drop-experiment",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "pitch",
+        "drop",
+        "viscosity",
+        "experiment",
+        "queensland"
+      ]
+    },
+    {
+      "id": "general-s5k-335-003",
+      "text": "Without a container or a nearby surface, what shape does a free-floating blob of water tend to take in microgravity?",
+      "correctCompletion": "A sphere",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/science-research/astrophysics/what-is-the-fluidic-telescope/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "water",
+        "microgravity",
+        "sphere",
+        "surface",
+        "tension"
+      ]
+    },
+    {
+      "id": "general-s5k-345-003",
+      "text": "Why might ordinary light-sensitive glasses stay fairly clear behind a car windscreen even in bright sunshine?",
+      "correctCompletion": "The windscreen blocks most ultraviolet light",
+      "sourceName": "Transitions Optical",
+      "sourceUrl": "https://www.transitions.com/en-us/why-transitions/the-technology/photochromic-tech/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "photochromic",
+        "glasses",
+        "windshield",
+        "ultraviolet"
+      ]
+    },
+    {
+      "id": "general-s5k-352-003",
+      "text": "In historic bubble-chamber photographs, what left those strings of bubbles in the liquid?",
+      "correctCompletion": "Passing charged particles",
+      "sourceName": "CERN, History of Instrumentation",
+      "sourceUrl": "https://indico.cern.ch/event/1254879/contributions/5271636/attachments/2674080/4636385/L1_history_of_instrumentation_riegler.pdf#page=30",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "particle",
+        "detector",
+        "bubble",
+        "chamber",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-353-002",
+      "text": "Why can an egg take longer to boil in an open pot high in the mountains than at sea level?",
+      "correctCompletion": "The boiling water is cooler",
+      "sourceName": "Colorado State University Extension",
+      "sourceUrl": "https://extension.colostate.edu/wp-content/uploads/2023/07/High-Elevation-Food-Preparation_-P41.pdf#page=2",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "high",
+        "altitude",
+        "cooking",
+        "boiling",
+        "temperature"
+      ]
+    },
+    {
+      "id": "general-s5k-357-001",
+      "text": "Red, green and blue spotlights overlap on a white wall. What colour is the shadow if your hand blocks only the blue light?",
+      "correctCompletion": "Yellow",
+      "sourceName": "Exploratorium",
+      "sourceUrl": "https://www.exploratorium.edu/snacks/colored-shadows",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "coloured",
+        "shadows",
+        "light",
+        "optics",
+        "additive",
+        "mixing"
+      ]
+    },
+    {
+      "id": "general-s5k-359-002",
+      "text": "Henry Cavendish compared the tiny gravitational pull of masses in a room to gravity at Earth’s surface. What property of Earth was he trying to determine?",
+      "correctCompletion": "Its average density",
+      "sourceName": "Royal Society Archives",
+      "sourceUrl": "https://makingscience.royalsociety.org/items/l-and-p_11_68/paper-experiments-to-determine-the-density-of-the-earth-by-henry-cavendish",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "cavendish",
+        "earth",
+        "density",
+        "gravitation",
+        "experiment"
+      ]
+    },
+    {
+      "id": "general-s5k-370-001",
+      "text": "Hold the bowl of a polished spoon far enough from your face. What happens to your reflection in that concave side?",
+      "correctCompletion": "It appears upside down",
+      "sourceName": "Exploratorium",
+      "sourceUrl": "https://www.exploratorium.edu/sites/default/files/pdfs/facets_of_light1980.pdf#page=135",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "spoon",
+        "mirror",
+        "optics",
+        "reflection"
+      ]
+    },
+    {
+      "id": "general-s5k-370-002",
+      "text": "A metal block and a wooden block are at the same room temperature. Why does the metal feel colder?",
+      "correctCompletion": "It pulls heat from skin faster",
+      "sourceName": "Exploratorium",
+      "sourceUrl": "https://annex.exploratorium.edu/xref/exhibits/cold_metal.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "metal",
+        "wood",
+        "temperature",
+        "heat",
+        "conduction"
+      ]
+    },
+    {
+      "id": "general-s5k-380-002",
+      "text": "A double cone can appear to roll uphill on two rails that spread apart. What happens to the cone’s centre of gravity as it moves?",
+      "correctCompletion": "It gets lower",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2019/making-marvels-science-splendor/art-in-motion",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "double",
+        "cone",
+        "centre",
+        "gravity",
+        "apparent",
+        "paradox"
+      ]
+    },
+    {
+      "id": "general-s5k-386-001",
+      "text": "Why do colourful objects look nearly colourless in the Exploratorium’s room lit only by a low-pressure sodium lamp?",
+      "correctCompletion": "Only one colour illuminates them",
+      "sourceName": "Exploratorium",
+      "sourceUrl": "https://www.exploratorium.edu/exhibits/monochromatic-room",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "monochromatic",
+        "room",
+        "sodium",
+        "lighting",
+        "colour"
+      ]
+    },
+    {
+      "id": "general-s5k-391-003",
+      "text": "Which common mineral in a watch crystal can also generate a tiny voltage when squeezed?",
+      "correctCompletion": "Quartz",
+      "sourceName": "Smithsonian National Museum of American History, Walter Cady Papers",
+      "sourceUrl": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0046.pdf#page=4",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "piezoelectric",
+        "quartz",
+        "pressure",
+        "voltage"
+      ]
+    },
+    {
+      "id": "general-s5k-396-002",
+      "text": "As rainbow colours swirl across a soap bubble, what property of its film is changing from place to place?",
+      "correctCompletion": "Its thickness",
+      "sourceName": "Exploratorium",
+      "sourceUrl": "https://annex.exploratorium.edu/science-explorer/bub_dome.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "soap",
+        "bubble",
+        "film",
+        "interference",
+        "colour"
+      ]
+    },
+    {
+      "id": "general-s5k-468-003",
+      "text": "Why did Canon grow fluorite crystals for some camera lenses instead of relying on natural crystals?",
+      "correctCompletion": "To get large, pure crystals",
+      "sourceName": "Canon U.S.A., lens history",
+      "sourceUrl": "https://www.usa.canon.com/pro/rf-lens-world/history",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "lenses",
+        "fluorite",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-562-002",
+      "text": "A Prince Rupert's drop is a glass tadpole that can survive a hammer blow to its bulb. Breaking which part can make the whole thing shatter?",
+      "correctCompletion": "The thin tail",
+      "sourceName": "Kooij et al., Nature Communications: Explosive fragmentation of Prince Rupert’s drops",
+      "sourceUrl": "https://www.nature.com/articles/s41467-021-22595-1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "glass",
+        "materials",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-579-003",
+      "text": "A water droplet can skitter around on a sufficiently hot pan instead of immediately spreading out. What separates it from the metal?",
+      "correctCompletion": "A thin cushion of vapor",
+      "sourceName": "International Journal of Heat and Mass Transfer: The Leidenfrost phenomenon",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/0017931066901128",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "heat",
+        "physics",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "general-s5k-591-001",
+      "text": "In a backlit porcelain lithophane, what makes certain areas of the picture appear brighter?",
+      "correctCompletion": "Thinner porcelain",
+      "sourceName": "Baylor University: Lithophane and 3D Printing Study",
+      "sourceUrl": "https://news.web.baylor.edu/news/story/2022/baylor-study-combines-lithophane-3d-printing-make-scientific-data-accessible",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "optics",
+        "decorative",
+        "art",
+        "porcelain"
+      ]
+    },
+    {
+      "id": "general-s5k-602-001",
+      "text": "Some cathedral windows are thicker at the bottom. What popular explanation did researchers rule out by studying how medieval glass behaves at room temperature?",
+      "correctCompletion": "Glass slowly flowing downward",
+      "sourceName": "Gulbiten et al., Journal of the American Ceramic Society: Viscous flow of medieval cathedral glass",
+      "sourceUrl": "https://ceramics.onlinelibrary.wiley.com/doi/10.1111/jace.15092",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "glass",
+        "physics",
+        "medieval",
+        "windows"
+      ]
+    },
+    {
+      "id": "general-s5k-603-002",
+      "text": "Katharine Burr Blodgett’s 'invisible glass' did not disappear. What familiar effect did her ultra-thin coating suppress so well that the glass looked almost absent?",
+      "correctCompletion": "Surface reflections",
+      "sourceName": "American Physical Society: This Month in Physics History",
+      "sourceUrl": "https://www.aps.org/apsnews/2007/03/this-month-in-physics-history",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "glass",
+        "optics",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-604-003",
+      "text": "Lord Kelvin devised a device that could build up enough static charge to spark using falling droplets. What liquid falls through the apparatus?",
+      "correctCompletion": "Water",
+      "sourceName": "Oberlin College Physics Demonstrations: Kelvin Water Drop Generator",
+      "sourceUrl": "https://www2.oberlin.edu/physics/catalog/demonstrations/em/kelvin.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "kelvin",
+        "static",
+        "electricity",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-616-003",
+      "text": "When a long bead chain runs freely out of a pot, what's the counterintuitive 'chain fountain' effect?",
+      "correctCompletion": "It leaps above the rim",
+      "sourceName": "Biggins and Warner, Proceedings of the Royal Society A: Understanding the chain fountain",
+      "sourceUrl": "https://www.stevin.info/aa-ouna/ouna%2010%20Bijlage_Chain_fountain.pdf#page=1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "physics",
+        "beads",
+        "chain",
+        "motion"
+      ]
+    },
+    {
+      "id": "general-s5k-617-001",
+      "text": "A dry strand of spaghetti often snaps into more than two pieces when bent. What did MIT researchers do before bending it to reliably get two pieces?",
+      "correctCompletion": "Twist it",
+      "sourceName": "Heisser et al., Proceedings of the National Academy of Sciences: Controlling fracture cascades",
+      "sourceUrl": "https://www.pnas.org/content/pnas/115/35/8665.full.pdf#page=2",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "pasta",
+        "fracture",
+        "science"
+      ]
+    },
+    {
+      "id": "general-s5k-650-001",
+      "text": "Pull an ordinary foam strip lengthwise and it usually gets narrower. What does an auxetic foam do sideways when stretched?",
+      "correctCompletion": "It gets wider",
+      "sourceName": "Physica Status Solidi B: Mass transport properties of auxetic foams",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1002/pssb.200572701",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "materials",
+        "foam",
+        "mechanical",
+        "science"
+      ]
+    },
+    {
+      "id": "general-s5k-658-004",
+      "text": "Michael Faraday saved pictures of magnetic field lines in a laboratory notebook. What tiny metal pieces form the lines in the original patterns?",
+      "correctCompletion": "Iron filings",
+      "sourceName": "Royal Institution: Michael Faraday's iron filings",
+      "sourceUrl": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-iron-filings",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "faraday",
+        "magnetism",
+        "lab",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-667-001",
+      "text": "How are pairs of instruments tuned in a Balinese gamelan to create the pulsing sound called ombak?",
+      "correctCompletion": "Slightly apart",
+      "sourceName": "Indonesia's UNESCO gamelan nomination",
+      "sourceUrl": "https://ich.unesco.org/doc/src/47516-EN.pdf#page=4",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "gamelan",
+        "tuning",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-698-003",
+      "text": "When a water drop floats free in microgravity, what pulls its surface into a smooth sphere instead of letting it sag?",
+      "correctCompletion": "Surface tension",
+      "sourceName": "NASA Fluidic Telescope research team",
+      "sourceUrl": "https://www.nasa.gov/centers-and-facilities/ames/nasa-tries-new-ways-fluid-materials-to-build-giant-space-telescopes/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "water",
+        "microgravity",
+        "surface-tension"
+      ]
+    },
+    {
+      "id": "general-s5k-706-001",
+      "text": "In Edison’s experimental bulb, current crossed a gap between the hot filament and a metal plate. What was unusual about the space it crossed?",
+      "correctCompletion": "It was a vacuum",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_712678",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "edison",
+        "effect",
+        "bulb",
+        "current"
+      ]
+    },
+    {
+      "id": "general-s5k-751-001",
+      "text": "How must an egg be prepared for its pointed end to rise when you spin it rapidly on its side?",
+      "correctCompletion": "Hard-boiled",
+      "sourceName": "Moffatt and Shimomura in Nature",
+      "sourceUrl": "https://www.damtp.cam.ac.uk/user/hkm2/PDFs/Moffatt_Shimomura_2002_N_416_385.pdf#page=1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "spinning",
+        "egg",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-768-003",
+      "text": "Sugar can flash faintly when crushed in the dark. What classic mint-candy flavor makes the flash much brighter?",
+      "correctCompletion": "Wintergreen",
+      "sourceName": "University of Houston Physics Outreach",
+      "sourceUrl": "https://www.outreach.phys.uh.edu/Chemexperiments.htm",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "wintergreen",
+        "candy",
+        "sugar",
+        "triboluminescence"
+      ]
+    },
+    {
+      "id": "general-s5k-786-003",
+      "text": "For his 1861 color-photography demonstration, James Clerk Maxwell had Thomas Sutton take three differently filtered photographs of what patterned object?",
+      "correctCompletion": "A tartan ribbon",
+      "sourceName": "Massachusetts Institute of Technology course materials",
+      "sourceUrl": "https://stuff.mit.edu/afs/athena/course/8/8.02t/www/materials/Presentations/SelectPresentation_W13D2.pdf#page=9",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "maxwell",
+        "sutton",
+        "color-photography",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-814-002",
+      "text": "What happens to the pitch of an open organ pipe as the room warms up if the pipe stays the same length?",
+      "correctCompletion": "It rises slightly",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/blogs/taking-measure/everyday-time-and-atomic-time-part-2",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "organ",
+        "pipe",
+        "speed",
+        "of",
+        "sound",
+        "temperature",
+        "pitch"
+      ]
+    },
+    {
+      "id": "general-s5k-818-004",
+      "text": "On a hot, dry road, a mirage can look like a puddle ahead. Where is the light in that fake puddle usually coming from?",
+      "correctCompletion": "The sky",
+      "sourceName": "American Physical Society, Physics",
+      "sourceUrl": "https://physics.aps.org/articles/v2/95",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "inferior",
+        "mirage",
+        "hot",
+        "road",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-820-002",
+      "text": "In a stone-skipping experiment, what angle between the face of the spinning disc and the water worked best for making it bounce?",
+      "correctCompletion": "About 20 degrees",
+      "sourceName": "Nature, Clanet et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/14702075/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "stone-skipping",
+        "water",
+        "rebounds",
+        "angle"
+      ]
+    },
+    {
+      "id": "impulse-momentum-change",
+      "text": "Impulse equals the change in an object's ____.",
+      "correctCompletion": "momentum",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "mechanics",
+        "impulse"
+      ]
+    },
+    {
+      "id": "inductance-henry",
+      "text": "The SI-derived unit of inductance is the ____.",
+      "correctCompletion": "henry",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "electricity",
+        "units"
+      ]
+    },
+    {
+      "id": "interference-wave-superposition",
+      "text": "When waves overlap, their displacements combine by the principle of ____.",
+      "correctCompletion": "superposition",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "waves",
+        "interference"
+      ]
+    },
+    {
+      "id": "kinetic-energy-motion",
+      "text": "Energy associated with an object's motion is ____ energy.",
+      "correctCompletion": "kinetic",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "energy",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "magnetic-levitation-superconductor",
+      "text": "A superconductor can expel magnetic fields through the ____ effect.",
+      "correctCompletion": "Meissner",
+      "sourceName": "NIST — Superconductivity",
+      "sourceUrl": "https://www.nist.gov/pml/superconductivity",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "superconductivity",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "magnetic-poles-repel",
+      "text": "Like magnetic poles ____ and unlike poles attract.",
+      "correctCompletion": "repel",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "magnetism",
+        "forces"
+      ]
+    },
+    {
+      "id": "momentum-mass-velocity",
+      "text": "Linear momentum is the product of mass and ____.",
+      "correctCompletion": "velocity",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "mechanics",
+        "momentum"
+      ]
+    },
+    {
+      "id": "newton-first-law-inertia",
+      "text": "Newton's first law is also called the law of ____.",
+      "correctCompletion": "inertia",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "mechanics",
+        "newton"
+      ]
+    },
+    {
+      "id": "newton-second-law-force-mass",
+      "text": "Newton's second law relates net force to mass multiplied by ____.",
+      "correctCompletion": "acceleration",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "mechanics",
+        "newton"
+      ]
+    },
+    {
+      "id": "newton-third-law-action",
+      "text": "Newton's third law says forces occur in equal-and-opposite ____ pairs.",
+      "correctCompletion": "action-reaction",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "mechanics",
+        "newton"
+      ]
+    },
+    {
+      "id": "non-newtonian-cornstarch",
+      "text": "A cornstarch-and-water mixture that stiffens under sudden force is an example of a non-Newtonian ____.",
+      "correctCompletion": "fluid",
+      "sourceName": "Science Buddies — Non-Newtonian Fluids",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/project-ideas/Phys_p012/physics/non-newtonian-fluids",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "fluids",
+        "materials"
+      ]
+    },
+    {
+      "id": "pascal-pressure-transmission",
+      "text": "Pascal's principle describes pressure applied to an enclosed fluid being transmitted throughout the fluid ____.",
+      "correctCompletion": "undiminished",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "fluids",
+        "pressure"
+      ]
+    },
+    {
+      "id": "polarization-light-filter",
+      "text": "A polarizing filter selects light according to the orientation of its electric-field ____.",
+      "correctCompletion": "oscillation",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "light",
+        "polarization"
+      ]
+    },
+    {
+      "id": "potential-energy-position",
+      "text": "Energy stored due to position or configuration is often called ____ energy.",
+      "correctCompletion": "potential",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "energy",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "power-energy-time",
+      "text": "Power is the rate at which energy is transferred or ____ is done.",
+      "correctCompletion": "work",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "energy",
+        "power"
+      ]
+    },
+    {
+      "id": "pressure-force-area",
+      "text": "Pressure is force divided by ____.",
+      "correctCompletion": "area",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "fluids",
+        "pressure"
+      ]
+    },
+    {
+      "id": "pulley-rope-wheel",
+      "text": "A grooved wheel used with a rope or cable to change force direction is a ____.",
+      "correctCompletion": "pulley",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "machines",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "refraction-wave-bending",
+      "text": "The change in wave direction caused by a change in propagation speed is called ____.",
+      "correctCompletion": "refraction",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "optics",
+        "waves"
+      ]
+    },
+    {
+      "id": "resistance-ohms-law",
+      "text": "Ohm's law relates voltage to current multiplied by electrical ____.",
+      "correctCompletion": "resistance",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "electricity",
+        "circuits"
+      ]
+    },
+    {
+      "id": "resistance-unit-ohm",
+      "text": "The SI-derived unit of electrical resistance is the ____.",
+      "correctCompletion": "ohm",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "electricity",
+        "units"
+      ]
+    },
+    {
+      "id": "semiconductor-silicon",
+      "text": "A widely used semiconductor material in computer chips is ____.",
+      "correctCompletion": "silicon",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "electronics",
+        "materials"
+      ]
+    },
+    {
+      "id": "shape-of-water-meniscus",
+      "text": "Water in a clean narrow glass tube can climb against gravity through capillary ____.",
+      "correctCompletion": "action",
+      "sourceName": "USGS Water Science School — Capillary Action",
+      "sourceUrl": "https://www.usgs.gov/special-topics/water-science-school/science/capillary-action",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "fluids",
+        "surfaces"
+      ]
+    },
+    {
+      "id": "simple-machine-lever",
+      "text": "A rigid bar that pivots around a fulcrum is a ____.",
+      "correctCompletion": "lever",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "machines",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "sound-longitudinal-air",
+      "text": "Sound traveling through air is a ____ wave.",
+      "correctCompletion": "longitudinal",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "sound",
+        "waves"
+      ]
+    },
+    {
+      "id": "sound-needs-medium",
+      "text": "Unlike light, sound cannot travel through a perfect ____.",
+      "correctCompletion": "vacuum",
+      "sourceName": "Discovery of Sound in the Sea — What Is Sound? (University of Rhode Island)",
+      "sourceUrl": "https://dosits.org/science/sound/what-is-sound/",
+      "category": "science",
+      "difficulty": "easy",
+      "tags": [
+        "physics",
+        "sound",
+        "waves"
+      ]
+    },
+    {
+      "id": "superfluid-helium-creep",
+      "text": "Liquid helium cooled below its lambda point becomes a superfluid with essentially zero viscosity and can exhibit unusual ____ behavior.",
+      "correctCompletion": "flow",
+      "sourceName": "NIST — Superfluid Helium",
+      "sourceUrl": "https://www.nist.gov/pml/sensor-science/cryogenic-technology",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "quantum",
+        "fluids"
+      ]
+    },
+    {
+      "id": "total-internal-reflection-critical",
+      "text": "Total internal reflection occurs when light in a denser optical medium strikes a boundary beyond the ____ angle.",
+      "correctCompletion": "critical",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "optics",
+        "reflection"
+      ]
+    },
+    {
+      "id": "transformer-alternating-current",
+      "text": "A conventional transformer changes AC voltage through electromagnetic induction between coils; it does not directly transform steady ____ current.",
+      "correctCompletion": "direct",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "electricity",
+        "transformers"
+      ]
+    },
+    {
+      "id": "vacuum-light-speed",
+      "text": "The speed of light in vacuum is exactly 299,792,458 meters per ____.",
+      "correctCompletion": "second",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "light",
+        "constants"
+      ]
+    },
+    {
+      "id": "voltage-energy-charge",
+      "text": "Voltage is electric potential energy transferred per unit ____.",
+      "correctCompletion": "charge",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "electricity",
+        "voltage"
+      ]
+    },
+    {
+      "id": "wave-amplitude-maximum",
+      "text": "The maximum displacement from equilibrium in a wave is its ____.",
+      "correctCompletion": "amplitude",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "waves",
+        "physics"
+      ]
+    },
+    {
+      "id": "wave-frequency-hertz",
+      "text": "The SI unit of frequency is the ____.",
+      "correctCompletion": "hertz",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "easy",
+      "tags": [
+        "waves",
+        "units"
+      ]
+    }
+  ]
+}

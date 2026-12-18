@@ -42,7 +42,7 @@ test("production batches load automatically beside development fixtures", () => 
     const expected = readInventory().flatMap((batch) =>
         batch.questions.map(({ id }) => `${batch.contentPackId}/${id}`));
     assert.deepEqual(loaded.map(({ contentPackId, id }) => `${contentPackId}/${id}`).sort(), expected.sort());
-    const dotIds = loaded.filter(({ contentPackId }) => contentPackId === "bruh-wtf-dot-001").map(({ id }) => id);
+    const dotIds = loaded.map(({ id }) => id).filter((id) => id.startsWith("bruh-dot-001-"));
     assert.deepEqual(dotIds.sort(), Array.from({ length: 25 }, (_, i) => `bruh-dot-001-${String(i + 1).padStart(3, "0")}`));
 });
 
@@ -53,8 +53,9 @@ test("production inventory matches accepted history and excludes retired prompts
     const retired = new Set(questions.filter(({ status }) => status === "retired").map(({ questionId }) => questionId));
     const production = readInventory().filter(({ packType }) => packType === "production");
     const published = production.flatMap((pack) =>
-        pack.questions.map(({ id }) => `${pack.contentPackId}/${id}`));
-    assert.deepEqual(published.sort(), accepted.map(({ packId, questionId }) => `${packId}/${questionId}`).sort());
+        pack.questions.map(({ id, category }) => `${pack.contentPackId}/${id}/${category}`));
+    const expected = accepted.map(({ packId, questionId, categoryId }) => `${packId}/${questionId}/${categoryId}`);
+    assert.deepEqual(published.sort(), expected.sort());
     for (const { id } of loadQuestionPacks(contentDirectory)) {
         assert.ok(!retired.has(id), `Retired prompt ${id} is still playable`);
     }

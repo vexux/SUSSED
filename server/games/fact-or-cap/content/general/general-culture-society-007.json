@@ -1,0 +1,1412 @@
+{
+  "contentPackId": "general-culture-society-007",
+  "questions": [
+    {
+      "id": "general-s5k-471-003",
+      "text": "When Scott’s Antarctic teams mixed dried meat, fat and water into a stew called hoosh, what hard-baked ration did they add?",
+      "correctCompletion": "Expedition biscuits",
+      "sourceName": "Museum Wales",
+      "sourceUrl": "https://museum.wales/collections/online/object/2b9c25fd-1211-3469-8088-84e4e1d44efc/Biscuit/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "antarctica",
+        "expedition-food",
+        "hoosh"
+      ]
+    },
+    {
+      "id": "general-s5k-472-003",
+      "text": "What two colors form the bull’s-eye rings inside a raw Chioggia beet?",
+      "correctCompletion": "Red and white",
+      "sourceName": "University of Wisconsin–Madison Extension",
+      "sourceUrl": "https://hort.extension.wisc.edu/articles/chioggia-beets/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "beets",
+        "chioggia",
+        "vegetables"
+      ]
+    },
+    {
+      "id": "general-s5k-474-002",
+      "text": "What s’mores ingredient bears the name of a nineteenth-century preacher who promoted vegetarianism and whole-grain bread?",
+      "correctCompletion": "Graham crackers",
+      "sourceName": "Library of Congress historical book collection",
+      "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/celebrationoftwo00suffie/celebrationoftwo00suffie.pdf#page=160",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "graham-crackers",
+        "history",
+        "food"
+      ]
+    },
+    {
+      "id": "general-s5k-475-003",
+      "text": "What gas builds up inside a popcorn kernel’s tough hull until the hull bursts?",
+      "correctCompletion": "Steam",
+      "sourceName": "Purdue University College of Agriculture",
+      "sourceUrl": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "popcorn",
+        "steam",
+        "food-science"
+      ]
+    },
+    {
+      "id": "general-s5k-480-002",
+      "text": "When you split open a fresh cacao pod, what surrounds the beans that will become chocolate?",
+      "correctCompletion": "Sweet white pulp",
+      "sourceName": "Indiana University Biology Greenhouse",
+      "sourceUrl": "https://greenhouse.biology.indiana.edu/features/crops/Theobroma-cacao.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cacao",
+        "chocolate",
+        "fresh-fruit"
+      ]
+    },
+    {
+      "id": "general-s5k-499-001",
+      "text": "When an ice cream maker talks about ‘overrun,’ what has been whipped in to make the finished batch take up more space?",
+      "correctCompletion": "Air",
+      "sourceName": "International Dairy Journal research review hosted by MIT",
+      "sourceUrl": "https://stuff.mit.edu/afs/athena/course/other/kitchen-chem/www/research_papers/colloidal.aspects.ice.cream.pdf",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ice-cream",
+        "overrun",
+        "food-science"
+      ]
+    },
+    {
+      "id": "general-s5k-512-003",
+      "text": "At what stage does the paper slip go into a fortune cookie?",
+      "correctCompletion": "After baking, before folding",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/everyday-mysteries/categories/food-and-nutrition/item/how-do-fortunes-get-inside-fortune-cookies/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "fortune-cookies",
+        "baking",
+        "paper"
+      ]
+    },
+    {
+      "id": "general-s5k-548-001",
+      "text": "Despite its name, traditional Welsh laverbread is primarily made from what ingredient?",
+      "correctCompletion": "Seaweed",
+      "sourceName": "Business Wales: Welsh Laverbread PDO",
+      "sourceUrl": "https://businesswales.gov.wales/foodanddrink/how-we-can-help/new-uk-geographical-indication-gi-schemes-0/welsh-laverbread-pdo",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "wales",
+        "food",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "general-s5k-548-003",
+      "text": "Where did the dry noodle block sit inside the original Cup Noodles container just before you added water?",
+      "correctCompletion": "Wedged partway up the cup",
+      "sourceName": "Nissin Foods Group: Our Founder",
+      "sourceUrl": "https://www.nissin.com/en_jp/about/founder/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "packaging",
+        "japan",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-563-003",
+      "text": "In an early British canning patent, what inexpensive metal was sometimes used only as a coating over the iron container?",
+      "correctCompletion": "Tin",
+      "sourceName": "National Bureau of Standards, national conference proceedings",
+      "sourceUrl": "https://nvlpubs.nist.gov/nistpubs/Legacy/MP/nbsmiscellaneouspub272.pdf#page=157",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "canning",
+        "food",
+        "preservation",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-566-002",
+      "text": "Which cake helped popularize the Bundt pan despite only placing second at the 1966 Pillsbury Bake-Off?",
+      "correctCompletion": "Tunnel of Fudge",
+      "sourceName": "Smithsonian National Museum of American History: Bundt Pan",
+      "sourceUrl": "https://www.si.edu/object/bundt-pan%3Anmah_1321435",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "baking",
+        "contests",
+        "kitchen",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-569-001",
+      "text": "In traditional Alutiiq households, which part of a seal could become a 'poke' for storing food?",
+      "correctCompletion": "Its stomach",
+      "sourceName": "Alutiiq Museum: Seal Stomach",
+      "sourceUrl": "https://alutiiqmuseum.org/collection/index.php/Detail/word/439",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "alutiiq",
+        "alaska",
+        "food",
+        "storage"
+      ]
+    },
+    {
+      "id": "general-s5k-569-002",
+      "text": "Some Japanese katsuobushi blocks get their finish after the fish has already been smoked and dried. What is deliberately grown on the outside?",
+      "correctCompletion": "Mold",
+      "sourceName": "Japan Ministry of Agriculture, Forestry and Fisheries: Katsuobushi and similar products",
+      "sourceUrl": "https://www.maff.go.jp/e/policies/market/dento_syoku/bunrui/husirui.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "preserved",
+        "bonito"
+      ]
+    },
+    {
+      "id": "general-s5k-570-001",
+      "text": "In Laura Scudder's early potato chip business, which household tool did workers use to seal the tops of wax-paper bags?",
+      "correctCompletion": "A warm clothes iron",
+      "sourceName": "Smithsonian Lemelson Center: Potato Chip Inventions",
+      "sourceUrl": "https://invention.si.edu/invention-stories/potato-chip-inventions",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "snacks",
+        "packaging",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-574-003",
+      "text": "An Ojibwe birchbark cone in Minnesota's Science Museum has wooden pegs along the seam. What sweet ingredient is tucked inside?",
+      "correctCompletion": "Maple sugar",
+      "sourceName": "Science Museum of Minnesota: Cup 61-1492A",
+      "sourceUrl": "https://collections.smm.org/object/cup-61-1492a",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ojibwe",
+        "foods",
+        "indigenous",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-575-001",
+      "text": "Before printed labels were common, American farm families stamped designs into blocks of butter. What could a customer recognize by looking at the pattern?",
+      "correctCompletion": "Which creamery made it",
+      "sourceName": "Michigan State University Traditional Arts Program: Kindig Butter Print and Butter Mold Collection",
+      "sourceUrl": "https://traditionalarts.msu.edu/resources/collections/collection/?kid=A2-33F-28",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "branding",
+        "dairy",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-575-002",
+      "text": "A dark Song dynasty tea bowl in the Met was made for tea with a white top. What did the tea server do to create that top?",
+      "correctCompletion": "Whisk the tea",
+      "sourceName": "Metropolitan Museum of Art: Song dynasty tea bowl",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/48117",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "song",
+        "dynasty",
+        "tea",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "general-s5k-581-001",
+      "text": "On some cranberry sorting lines, sound berries pass and damaged ones are rejected based on what the good ones can do when dropped?",
+      "correctCompletion": "They bounce",
+      "sourceName": "Oregon State University Extension: Oregon Cranberries Leader Guide",
+      "sourceUrl": "https://extension.oregonstate.edu/sites/extd8/files/documents/8836/fch1502oregoncranberriesleaderguide.pdf#page=3",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cranberries",
+        "food",
+        "sorting",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "general-s5k-581-003",
+      "text": "At what stage do coffee beans usually have their caffeine removed?",
+      "correctCompletion": "While still green, before roasting",
+      "sourceName": "University of Southern California Viterbi: Where Does My Decaf Come From?",
+      "sourceUrl": "https://illumin.usc.edu/where-does-my-decaf-come-from/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "coffee",
+        "decaffeination",
+        "food",
+        "science"
+      ]
+    },
+    {
+      "id": "general-s5k-584-002",
+      "text": "A stick of true Ceylon cinnamon is a tightly rolled layer from the cinnamon tree. What part of the tree becomes the spice?",
+      "correctCompletion": "The inner bark",
+      "sourceName": "Royal Botanic Gardens, Kew: Cinnamon",
+      "sourceUrl": "https://www.kew.org/plants/cinnamon",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "spices",
+        "botany",
+        "sri",
+        "lanka"
+      ]
+    },
+    {
+      "id": "general-s5k-584-003",
+      "text": "In Japan, if you're served sobayu with your soba, what liquid have you been given?",
+      "correctCompletion": "The noodles’ cooking water",
+      "sourceName": "Japan Ministry of Agriculture, Forestry and Fisheries: Izumo Soba",
+      "sourceUrl": "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/izumo_soba.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "soba",
+        "noodles",
+        "cuisine"
+      ]
+    },
+    {
+      "id": "general-s5k-591-003",
+      "text": "Japanese chemist Kikunae Ikeda traced the savory taste behind his seasoning patent to which ingredient in soup stock?",
+      "correctCompletion": "Kombu seaweed",
+      "sourceName": "Japan Patent Office: Kikunae Ikeda, Sodium Glutamate",
+      "sourceUrl": "https://www.jpo.go.jp/e/introduction/rekishi/10hatsumeika/kikunae_ikeda.html",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "japan",
+        "umami",
+        "seasoning"
+      ]
+    },
+    {
+      "id": "general-s5k-599-001",
+      "text": "Vegemite once changed its name to make a pun about its rival Marmite. What was the short-lived name finishing the line 'If Marmite, then …'?",
+      "correctCompletion": "Parwill",
+      "sourceName": "Vegemite: Heritage story",
+      "sourceUrl": "https://vegemite.com.au/heritage/the-vegemite-story/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "branding",
+        "australia",
+        "wordplay"
+      ]
+    },
+    {
+      "id": "general-s5k-599-003",
+      "text": "In an experiment on Monthong durian, researchers recreated its smell using one fruity compound and just one more. What did the other compound smell like?",
+      "correctCompletion": "Roasted onion",
+      "sourceName": "Journal of Agricultural and Food Chemistry: Durian pulp odour",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28024392/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "durian",
+        "food",
+        "chemistry",
+        "smell"
+      ]
+    },
+    {
+      "id": "general-s5k-606-001",
+      "text": "On a traditional Russian samovar, the concentrated tea sits in the pot on top. What comes out of the lower tap when you want to dilute it?",
+      "correctCompletion": "Hot water",
+      "sourceName": "Metropolitan Museum of Art: Samovar, Russian, Tula",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/210884",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tea",
+        "vessels",
+        "russia"
+      ]
+    },
+    {
+      "id": "general-s5k-607-002",
+      "text": "A traditional Hawaiian tool for pounding poi at the Bishop Museum is carved from which volcanic rock?",
+      "correctCompletion": "Basalt",
+      "sourceName": "Bernice Pauahi Bishop Museum: Specimen C.01497",
+      "sourceUrl": "https://data.bishopmuseum.org/ethnologydb/detailed.php?ARTNO=C.01497",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hawaii",
+        "cooking",
+        "poi",
+        "stone"
+      ]
+    },
+    {
+      "id": "general-s5k-610-001",
+      "text": "In Shizuoka’s terraced wasabi fields, what did farmers do with the water draining from the upper terraces?",
+      "correctCompletion": "They reused it downstream",
+      "sourceName": "FAO: Traditional Wasabi Cultivation in Shizuoka",
+      "sourceUrl": "https://www.fao.org/giahs/giahs-around-the-world/japan-shizuoka-wasabi-system/en",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "wasabi",
+        "japan",
+        "farming",
+        "water"
+      ]
+    },
+    {
+      "id": "general-s5k-613-003",
+      "text": "Why did Edwin Perkins turn his bottled drink concentrate into the powder that became Kool-Aid?",
+      "correctCompletion": "To solve shipping problems",
+      "sourceName": "Nebraska State Historical Society: Kool-Aid",
+      "sourceUrl": "https://history.nebraska.gov/kool-aid/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kool",
+        "aid",
+        "nebraska",
+        "packaging"
+      ]
+    },
+    {
+      "id": "general-s5k-629-002",
+      "text": "How did a decorated paan box at the Met divide its ingredients among the little containers inside?",
+      "correctCompletion": "One ingredient each",
+      "sourceName": "Metropolitan Museum of Art: Box",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/446713",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "paan",
+        "india",
+        "decorative",
+        "arts"
+      ]
+    },
+    {
+      "id": "general-s5k-629-003",
+      "text": "In one traditional vanilla-growing system in Mexico's Totonac region, which living citrus trees double as trellises for the vanilla vines?",
+      "correctCompletion": "Orange trees",
+      "sourceName": "Agroforestry Systems: Evaluation of vanilla crop systems in Papantla",
+      "sourceUrl": "https://link.springer.com/content/pdf/10.1007/s10457-026-01626-0.pdf#page=2",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "mexico",
+        "vanilla",
+        "agroforestry"
+      ]
+    },
+    {
+      "id": "general-s5k-653-004",
+      "text": "In the Philippines, what is the muyung that lies above the paddies in an Ifugao rice terrace landscape?",
+      "correctCompletion": "A woodlot",
+      "sourceName": "FAO: Ifugao Rice Terraces agricultural system",
+      "sourceUrl": "https://www.fao.org/giahs/giahs-around-the-world/philippines-ifugao-rice-terraces-system/en",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ifugao",
+        "rice",
+        "terraces",
+        "agroforestry"
+      ]
+    },
+    {
+      "id": "general-s5k-670-001",
+      "text": "Tests on centuries-old Irish “bog butter” traced most of the sampled fat to what source?",
+      "correctCompletion": "Animal milk",
+      "sourceName": "Smyth and colleagues in Scientific Reports",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6418298/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "irish",
+        "archaeology",
+        "dairy"
+      ]
+    },
+    {
+      "id": "general-s5k-670-003",
+      "text": "In Mexico's chinampa farming system, rows of trees called ahuejotes line the canals around planted plots. What kind of trees are they?",
+      "correctCompletion": "Willows",
+      "sourceName": "FAO Globally Important Agricultural Heritage Systems",
+      "sourceUrl": "https://www.fao.org/giahs/around-the-world/detail/mexico-chinampas/en",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "mexico",
+        "farming",
+        "chinampas"
+      ]
+    },
+    {
+      "id": "general-s5k-676-002",
+      "text": "NASA food scientist Vickie Kloeris singled out which punchy ingredient in an astronaut favorite, shrimp cocktail?",
+      "correctCompletion": "Horseradish",
+      "sourceName": "Smithsonian interview with NASA food scientist",
+      "sourceUrl": "https://americanhistory.si.edu/ko/blog/2011/03/podcast-squishy-gunk-in-tubes.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "space",
+        "food",
+        "astronauts",
+        "taste"
+      ]
+    },
+    {
+      "id": "general-s5k-692-001",
+      "text": "In New Guinea, traditional sago starch is washed out of which part of the sago palm?",
+      "correctCompletion": "The stem",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/read-and-watch/palms-of-new-guinea",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "sago",
+        "papua-new-guinea",
+        "starch"
+      ]
+    },
+    {
+      "id": "general-s5k-692-003",
+      "text": "A ceramic ‘pie bird’ peeks up through the top crust while a pie bakes. What is meant to escape through its open beak?",
+      "correctCompletion": "Steam",
+      "sourceName": "American Ceramic Society",
+      "sourceUrl": "https://ceramics.org/ceramic-tech-today/video-sing-a-song-of-pie-birds-the-history-of-how-ceramic-figurines-helped-vent-pies-in-the-early-20th-century/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pie",
+        "bird",
+        "baking",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "general-s5k-703-003",
+      "text": "The National Park Service describes Native Hawaiians catching water that dripped inside some lava tubes. What kind of bowl was used?",
+      "correctCompletion": "A gourd bowl",
+      "sourceName": "Hawaiʻi Volcanoes National Park",
+      "sourceUrl": "https://www.nps.gov/havo/learn/nature/lava-tubes.htm",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "hawaii",
+        "lava",
+        "tubes",
+        "water"
+      ]
+    },
+    {
+      "id": "general-s5k-721-001",
+      "text": "In traditional Georgian winemaking, where is the egg-shaped clay qvevri placed while the wine ferments?",
+      "correctCompletion": "Beneath ground level",
+      "sourceName": "UNESCO, Ancient Georgian traditional Qvevri wine-making method",
+      "sourceUrl": "https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "georgian",
+        "qvevri",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "general-s5k-723-001",
+      "text": "When making Andean chuño, people traditionally step on the thawed potatoes. What does the pressing help remove so they dry faster?",
+      "correctCompletion": "Water",
+      "sourceName": "FAO Potato Post-Harvest Compendium",
+      "sourceUrl": "https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_Potato.pdf#page=15",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "chuno",
+        "andes",
+        "preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-732-004",
+      "text": "An ancient Greek fish plate has a round dip in the middle. What could diners put there to season the fish?",
+      "correctCompletion": "A sauce",
+      "sourceName": "The Metropolitan Museum of Art, Marble dish",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/255852",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "greek",
+        "fish",
+        "plate",
+        "tableware"
+      ]
+    },
+    {
+      "id": "general-s5k-734-003",
+      "text": "An eighteenth-century French coffeepot has its spout set unusually high. What was that meant to leave behind when the coffee was poured?",
+      "correctCompletion": "The coffee grounds",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/200118",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "french",
+        "coffeepot",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-747-003",
+      "text": "New Zealand's kauri resin was exported for varnish, but what everyday use did Māori make of fresh gum straight from the tree?",
+      "correctCompletion": "They chewed it",
+      "sourceName": "Te Ara Encyclopedia of New Zealand, Kauri gum and gum digging",
+      "sourceUrl": "https://teara.govt.nz/en/kauri-gum-and-gum-digging/page-1",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "kauri",
+        "gum",
+        "māori",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-766-001",
+      "text": "A Māori hīnaki waharua catches eels in a woven basket. How many entrances does it have?",
+      "correctCompletion": "Two",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/185432",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maori",
+        "hinaki",
+        "eel-traps",
+        "weaving"
+      ]
+    },
+    {
+      "id": "general-s5k-778-001",
+      "text": "Researchers making Emmental found that dust from what farm material gave the cheese's holes a place to start forming?",
+      "correctCompletion": "Hay",
+      "sourceName": "International Dairy Journal, Guggisberg et al.",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0958694615000631",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "emmental",
+        "cheese",
+        "hay",
+        "holes",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "general-s5k-782-001",
+      "text": "Italo Marchiony’s 1903 patent was for a mold that made edible ice-cream cups. What ordinary teacup feature did the mold give each cup?",
+      "correctCompletion": "A handle",
+      "sourceName": "U.S. Patent 746,971, Italo Marchiony",
+      "sourceUrl": "https://patents.google.com/patent/US746971",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ice-cream",
+        "marchiony",
+        "cups",
+        "patent"
+      ]
+    },
+    {
+      "id": "general-s5k-786-004",
+      "text": "At Chicago’s 1893 World’s Fair, Heinz promoted its foods by giving out little charms shaped like what snack?",
+      "correctCompletion": "A pickle",
+      "sourceName": "The Henry Ford museum",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/254204?AssetId=THF174351",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "heinz",
+        "chicago-worlds-fair",
+        "pickle",
+        "promotion"
+      ]
+    },
+    {
+      "id": "general-s5k-796-001",
+      "text": "Before Haribo called its gummy bears Goldbears, Hans Riegel made a bigger, slimmer version in 1922. What was this earlier bear called?",
+      "correctCompletion": "The Dancing Bear",
+      "sourceName": "Haribo company history",
+      "sourceUrl": "https://www.haribo.com/en/about-us/history",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "haribo",
+        "gummy-bears",
+        "dancing-bear",
+        "candy"
+      ]
+    },
+    {
+      "id": "general-s5k-811-003",
+      "text": "Inca wooden drinking cups called keros were made in matching sets for ceremonial toasts. How many cups went in a set?",
+      "correctCompletion": "Two",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/316839",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "inca",
+        "kero",
+        "ceremonial",
+        "toasts",
+        "chicha"
+      ]
+    },
+    {
+      "id": "general-s5k-820-001",
+      "text": "To make some Japanese tofu, soy milk is set with nigari, a salt-rich liquid made from seawater. Which metal is in the main salt that does the setting?",
+      "correctCompletion": "Magnesium",
+      "sourceName": "Japan Ministry of Education, Culture, Sports, Science and Technology",
+      "sourceUrl": "https://www.mext.go.jp/component/english/__icsFiles/afieldfile/2017/12/20/1385123_Notes-on-food_r11.pdf#page=37",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "nigari",
+        "tofu",
+        "soy-milk",
+        "food-chemistry"
+      ]
+    },
+    {
+      "id": "general-s5k-839-001",
+      "text": "Alginate can help keep ice cream smooth, even though its original source grows in the ocean. What group of organisms supplies it?",
+      "correctCompletion": "Brown algae",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/research/botany/research/algae/economic-uses-algae",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "alginate",
+        "ice",
+        "cream",
+        "kelp",
+        "food"
+      ]
+    },
+    {
+      "id": "kimjang-kimchi-sharing",
+      "text": "The Korean community tradition of preparing and sharing kimchi is called ____.",
+      "correctCompletion": "Kimjang",
+      "sourceName": "Korea.net — Kimchi Making Officially Becomes National Heritage Item",
+      "sourceUrl": "https://www.korea.net/NewsFocus/Culture/view?articleId=149270",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "Korea",
+        "food",
+        "traditions"
+      ]
+    },
+    {
+      "id": "tudor-pineapple-status",
+      "text": "When pineapples were scarce in eighteenth-century England, the gentry could rent one for display at a dinner instead of ____ one.",
+      "correctCompletion": "buying",
+      "sourceName": "George Washington?s Mount Vernon ? Pineapples",
+      "sourceUrl": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/pineapples",
+      "category": "history",
+      "difficulty": "hard",
+      "tags": [
+        "food",
+        "trade"
+      ]
+    },
+    {
+      "id": "chess-castling-king-rook",
+      "text": "The special chess move that moves the king and a rook in one turn is called ____.",
+      "correctCompletion": "castling",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "games",
+        "chess"
+      ]
+    },
+    {
+      "id": "chess-knight-movement",
+      "text": "In chess, a knight moves in an L-shaped pattern of two squares in one direction and one square ____ to it.",
+      "correctCompletion": "perpendicular",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "games",
+        "chess"
+      ]
+    },
+    {
+      "id": "crossword-american-symmetry",
+      "text": "Many American-style crossword grids use rotational ____ symmetry.",
+      "correctCompletion": "180-degree",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "hard",
+      "tags": [
+        "puzzles",
+        "crosswords"
+      ]
+    },
+    {
+      "id": "fencing-weapons-three",
+      "text": "The three standard Olympic fencing weapons are foil, épée, and ____.",
+      "correctCompletion": "sabre",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "sports",
+        "fencing"
+      ]
+    },
+    {
+      "id": "general-s5k-001-002",
+      "text": "Football referee Ken Aston got the idea for yellow and red cards by looking at something on his drive from Wembley. What was it?",
+      "correctCompletion": "Traffic lights",
+      "sourceName": "International Football Association Board — Red and Yellow Cards",
+      "sourceUrl": "https://www.theifab.com/history/milestones/red-and-yellow-cards/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "football",
+        "officiating",
+        "origins"
+      ]
+    },
+    {
+      "id": "general-s5k-002-007",
+      "text": "Before modern dimpled golf balls, players hit tightly sewn leather balls. What were those balls stuffed with?",
+      "correctCompletion": "Feathers",
+      "sourceName": "The R&A and USGA — Evolution of Hitting Distances and Golf Course Lengths Before 1980",
+      "sourceUrl": "https://assets.randa.org/c42c7bf4-dca7-00ea-4f2e-373223f80f76/0c93e86b-5d03-4dbf-b25d-39d3cff9c89e/R53%20-%20The%20History%20and%20Evolution%20of%20Hitting%20Distances%20and%20Golf%20Course%20Lengths%20Before%201980.pdf#page=6",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "golf",
+        "sport-history",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-003-001",
+      "text": "Under football’s 2025–26 laws, a player hurls a throw-in straight into their own net without anyone touching it. What does the other team get?",
+      "correctCompletion": "A corner kick",
+      "sourceName": "The IFAB — 2025–26 Law 15, The Throw-in",
+      "sourceUrl": "https://www.theifab.com/laws/2025-26/the-throw-in/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "football",
+        "rules",
+        "own-goal"
+      ]
+    },
+    {
+      "id": "general-s5k-003-006",
+      "text": "The steeplechase got its name from horse races in which riders headed for tall landmarks in neighboring villages. What buildings supplied those landmarks?",
+      "correctCompletion": "Churches",
+      "sourceName": "Athletics Federation of India — Getting to Know Steeplechase",
+      "sourceUrl": "https://indianathletics.in/wp-content/uploads/2020/10/AFI_oct_newsletter.pdf#page=6",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "athletics",
+        "horse-racing",
+        "place-names"
+      ]
+    },
+    {
+      "id": "general-s5k-005-003",
+      "text": "A hockey puck can have a logo printed with special paint that changes color during play. What does that tell the officials about the puck?",
+      "correctCompletion": "It has warmed up",
+      "sourceName": "Original Hockey Hall of Fame — The Puck",
+      "sourceUrl": "https://www.originalhockeyhalloffame.com/copy-of-hulton-1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hockey",
+        "sports-equipment",
+        "temperature"
+      ]
+    },
+    {
+      "id": "general-s5k-009-002",
+      "text": "Ernő Rubik says he made a prototype of his cube at his mother’s flat using wood, rubber bands and what office supply?",
+      "correctCompletion": "Paper clips",
+      "sourceName": "The Guardian — How We Made Rubik’s Cube, interview with Ernő Rubik",
+      "sourceUrl": "https://www.theguardian.com/culture/2015/may/26/erno-rubik-how-we-made-rubiks-cube",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "rubiks-cube",
+        "prototypes",
+        "toys"
+      ]
+    },
+    {
+      "id": "general-s5k-010-004",
+      "text": "The crossword Arthur Wynne published in 1913 didn’t use today’s familiar square grid. What was its outline?",
+      "correctCompletion": "A diamond",
+      "sourceName": "Guinness World Records — First Crossword Puzzle",
+      "sourceUrl": "https://www.guinnessworldrecords.com/world-records/first-crossword-puzzle",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "crosswords",
+        "puzzle",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-011-001",
+      "text": "In goalball, players can track the rolling ball without seeing it. What’s inside the ball to give its position away?",
+      "correctCompletion": "Bells",
+      "sourceName": "International Paralympic Committee — Introduction to Goalball",
+      "sourceUrl": "https://www.paralympic.org/news/sport-week-introduction-goalball",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "paralympics",
+        "goalball",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-011-002",
+      "text": "Goalball players can find court markings with their fingertips. What lies under the tape to make the lines feel raised?",
+      "correctCompletion": "String",
+      "sourceName": "International Paralympic Committee — Introduction to Goalball",
+      "sourceUrl": "https://www.paralympic.org/news/sport-week-introduction-goalball",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "paralympics",
+        "goalball",
+        "court-markings"
+      ]
+    },
+    {
+      "id": "general-s5k-011-003",
+      "text": "The Milano Cortina Olympic curling stones used Blue Hone rock on the bottom and Common Green rock on the rest. What kind of rock were both?",
+      "correctCompletion": "Granite",
+      "sourceName": "World Curling — The Curling Stones of Milano Cortina 2026",
+      "sourceUrl": "https://worldcurling.org/2026/02/olympic-curling-stone-feature/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "curling",
+        "winter-olympics",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-011-004",
+      "text": "In 1986, Wimbledon switched from white tennis balls to yellow ones. What did the color change make easier for people at home?",
+      "correctCompletion": "Seeing the ball on TV",
+      "sourceName": "Wimbledon Lawn Tennis Museum — Bouncing Along education pack",
+      "sourceUrl": "https://www.wimbledon.com/pdf/Online_Pack_Bouncing_Along.pdf#page=6",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tennis",
+        "wimbledon",
+        "television"
+      ]
+    },
+    {
+      "id": "general-s5k-011-011",
+      "text": "The invention that helped revive skateboarding in the 1970s replaced hard metal or clay-type wheels with what kind of plastic?",
+      "correctCompletion": "Polyurethane",
+      "sourceName": "Guinness World Records — First Polyurethane Skateboard Wheel",
+      "sourceUrl": "https://www.guinnessworldrecords.com/world-records/107006-first-polyurethane-skateboard-wheel",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "skateboarding",
+        "wheels",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-020-003",
+      "text": "Before modern fibreglass poles, athletes were already vaulting in the 1850s with poles made from what tall grass?",
+      "correctCompletion": "Bamboo",
+      "sourceName": "World Athletics",
+      "sourceUrl": "https://www.worldathletics.org/en/disciplines/jumps/pole-vault",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pole-vault",
+        "bamboo",
+        "athletics"
+      ]
+    },
+    {
+      "id": "general-s5k-020-004",
+      "text": "The 1908 Olympic marathon ended at the stadium’s royal box. What building was its starting line next to?",
+      "correctCompletion": "Windsor Castle",
+      "sourceName": "International Olympic Committee",
+      "sourceUrl": "https://www.olympics.com/ioc/news/london-1908-a-short-notice-replacement-for-rome",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "olympic-marathon",
+        "london-1908",
+        "windsor"
+      ]
+    },
+    {
+      "id": "general-s5k-024-001",
+      "text": "One medieval Lewis chess piece looks so worked up that the figure is biting something. What is he biting?",
+      "correctCompletion": "His shield",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2011/the-game-of-kings-medieval-ivory-chessmen-from-the-isle-of-lewis?exhshow=art&pg=1&rpp=6",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "lewis-chessmen",
+        "rook",
+        "shield"
+      ]
+    },
+    {
+      "id": "general-s5k-025-006",
+      "text": "George Nissen’s early trampoline combined canvas and ropes with what repurposed rubber parts from vehicle tyres?",
+      "correctCompletion": "Inner tubes",
+      "sourceName": "Pi Kappa Alpha archive",
+      "sourceUrl": "https://www.pikearchive.org/wp-content/uploads/2017/11/PKA_SD_1957_DEC.pdf#page=6",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "george-nissen",
+        "trampoline",
+        "prototype"
+      ]
+    },
+    {
+      "id": "general-s5k-032-006",
+      "text": "In a 1771 cricket match, Thomas White’s huge bat caused a fuss. What was its width said to match?",
+      "correctCompletion": "The entire wicket",
+      "sourceName": "Cricket laws training guide",
+      "sourceUrl": "https://www.necua.org/Documents/2022_MCC%20LAWS%20OF%20CRICKET%20MADE%20EASY.pdf#page=6",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "thomas-white",
+        "cricket",
+        "bat-width"
+      ]
+    },
+    {
+      "id": "general-s5k-032-007",
+      "text": "A Cincinnati baseball player’s 1869 letter casts doubt on a story about President Taft starting which ballpark tradition in 1910?",
+      "correctCompletion": "The seventh-inning stretch",
+      "sourceName": "United States Postal Service bulletin",
+      "sourceUrl": "https://about.usps.com/postal-bulletin/2008/html/pb22235/html/kit_004.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "baseball",
+        "seventh-inning-stretch",
+        "harry-wright"
+      ]
+    },
+    {
+      "id": "general-s5k-043-003",
+      "text": "Before Richard James’s spring became the Slinky, what was he trying to keep steady on a rolling ship?",
+      "correctCompletion": "Sensitive instruments",
+      "sourceName": "MIT Lemelson Program",
+      "sourceUrl": "https://lemelson.mit.edu/resources/richard-james",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "slinky",
+        "richard-james",
+        "ship-instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-046-003",
+      "text": "People used to race sail-powered ice yachts on New York’s frozen Hudson River. What slid across the ice instead of a boat hull?",
+      "correctCompletion": "Cast-iron skates",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/000/ice-yachting-on-the-hudson.htm",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hudson-river",
+        "ice-yachting",
+        "runners"
+      ]
+    },
+    {
+      "id": "general-s5k-050-005",
+      "text": "America’s Lincoln Logs got their interlocking design after John Lloyd Wright watched a building take shape where?",
+      "correctCompletion": "Japan",
+      "sourceName": "The Strong National Museum of Play",
+      "sourceUrl": "https://www.museumofplay.org/toys/lincoln-logs/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "lincoln-logs",
+        "john-lloyd-wright",
+        "toy"
+      ]
+    },
+    {
+      "id": "general-s5k-050-006",
+      "text": "Before there was a rigid plastic Mr. Potato Head body, what did the original toy use for the included practice head?",
+      "correctCompletion": "Styrofoam",
+      "sourceName": "The Strong National Museum of Play",
+      "sourceUrl": "https://www.museumofplay.org/toys/mr-potato-head/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "mr-potato-head",
+        "original-toy",
+        "foam"
+      ]
+    },
+    {
+      "id": "general-s5k-050-008",
+      "text": "Before it became a modelling toy, Play-Doh’s soft compound was sold to clean what surface?",
+      "correctCompletion": "Wallpaper",
+      "sourceName": "Hasbro record in U.S. Patent and Trademark Office proceeding",
+      "sourceUrl": "https://ttabvue.uspto.gov/ttabvue/ttabvue-91267954-OPP-1.pdf#page=82",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "play-doh",
+        "wallpaper-cleaner",
+        "toy"
+      ]
+    },
+    {
+      "id": "general-s5k-051-006",
+      "text": "In the suffragettes’ board game Pank-a-Squith, where did players have to get their piece to win?",
+      "correctCompletion": "The Houses of Parliament",
+      "sourceName": "London Museum",
+      "sourceUrl": "https://www.londonmuseum.org.uk/collections/london-stories/purple-white-green-suffragettes-built-brand/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pank-a-squith",
+        "suffragettes",
+        "board-game"
+      ]
+    },
+    {
+      "id": "general-s5k-053-001",
+      "text": "In cesta punta, a form of Basque pelota, what curved implement lets a player catch the ball and hurl it back at the wall?",
+      "correctCompletion": "A wicker basket",
+      "sourceName": "Basque Government rural sports guide",
+      "sourceUrl": "https://www.euskadi.eus/web01-ejeduki/en/contenidos/informacion/herrikirolak/en_1324/deporte00_i.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "basque-pelota",
+        "cesta-punta",
+        "chistera"
+      ]
+    },
+    {
+      "id": "general-s5k-053-002",
+      "text": "According to the account at Lord’s, the original Ashes urn contained the ashes of what little piece of cricket equipment?",
+      "correctCompletion": "A bail",
+      "sourceName": "Marylebone Cricket Club at Lord’s",
+      "sourceUrl": "https://www.lords.org/lords/our-history/father-time-wall/1928-the-ashes-urn-is-presented-to-mcc",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ashes",
+        "cricket",
+        "terracotta-urn"
+      ]
+    },
+    {
+      "id": "general-s5k-053-003",
+      "text": "What was the stolen 1966 World Cup trophy wrapped in when a dog named Pickles found it beneath a hedge?",
+      "correctCompletion": "Newspaper",
+      "sourceName": "National Football Museum",
+      "sourceUrl": "https://nationalfootballmuseum.com/news/thank-you-pickles-50-years-since-a-dog-saved-the-world-cup/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jules-rimet",
+        "pickles",
+        "1966-world-cup"
+      ]
+    },
+    {
+      "id": "general-s5k-063-005",
+      "text": "Long before the Stanley Cup had its tall stack of engraved bands, where were winning team names added?",
+      "correctCompletion": "On a silver ring below the bowl",
+      "sourceName": "National Hockey League historical reference",
+      "sourceUrl": "https://www.nhl.com/nhl/en/v3/ext/pdfs/2012TotalStanleyCup.pdf#page=8",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "stanley-cup",
+        "original-ring",
+        "engraving"
+      ]
+    },
+    {
+      "id": "general-s5k-063-006",
+      "text": "Despite the team’s famous name, the Harlem Globetrotters played their first road game in which U.S. state?",
+      "correctCompletion": "Illinois",
+      "sourceName": "Harlem Globetrotters team archive",
+      "sourceUrl": "https://www.harlemglobetrotters.com/about/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "harlem-globetrotters",
+        "hinckley",
+        "first-road-game"
+      ]
+    },
+    {
+      "id": "general-s5k-065-002",
+      "text": "The rebuilt K90 ski jump at Kanzlersgrund can chill the track on its approach to make ice. What material is the track made from?",
+      "correctCompletion": "Ceramic",
+      "sourceName": "Oberhof official municipal tourism guide",
+      "sourceUrl": "https://www.oberhof.de/en/poi/detail/lotto-thueringen-schanzenanlage-in-kanzlersgrund-e1b08b0544",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "kanzlersgrund",
+        "ski-jump",
+        "ceramic"
+      ]
+    },
+    {
+      "id": "general-s5k-071-001",
+      "text": "Each Paris 2024 Olympic and Paralympic medal contains a hexagon of iron from which landmark?",
+      "correctCompletion": "The Eiffel Tower",
+      "sourceName": "International Olympic Committee",
+      "sourceUrl": "https://www.olympics.com/ioc/news/paris-2024-olympic-paralympic-medals-reveal-eiffel-tower",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "paris-2024",
+        "medals",
+        "eiffel-iron"
+      ]
+    },
+    {
+      "id": "general-s5k-071-002",
+      "text": "Fred Lorz was first across the line in the 1904 Olympic marathon but was disqualified. How had he covered part of the course after dropping out?",
+      "correctCompletion": "He took a ride in a car",
+      "sourceName": "International Olympic Committee",
+      "sourceUrl": "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "fred-lorz",
+        "st-louis",
+        "olympic-marathon"
+      ]
+    },
+    {
+      "id": "general-s5k-071-003",
+      "text": "Adidas chose the Telstar football’s now-familiar black and white panels to make it easier for which audience to follow?",
+      "correctCompletion": "Viewers watching black-and-white television",
+      "sourceName": "Adidas corporate history",
+      "sourceUrl": "https://company.adidas.com/en/magazine/innovation/the-history-of-adidas-a-background-of-collaboration-and-innovation",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "telstar",
+        "soccer-ball",
+        "television"
+      ]
+    },
+    {
+      "id": "general-s5k-071-004",
+      "text": "After the Sydney Olympics, table tennis increased the diameter of its official ball from 38 millimetres to how many?",
+      "correctCompletion": "40 millimetres",
+      "sourceName": "International Table Tennis Federation",
+      "sourceUrl": "https://www.ittf.com/2026/01/19/from-1926-to-2026-the-evolution-of-table-tennis/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "table-tennis",
+        "ball-size",
+        "sydney-2000"
+      ]
+    },
+    {
+      "id": "general-s5k-075-001",
+      "text": "Hungary’s Alfréd Hajós won two Olympic swimming golds in 1896. What did he design to win a silver medal at the 1924 Games?",
+      "correctCompletion": "A stadium",
+      "sourceName": "International Olympic Committee",
+      "sourceUrl": "https://www.olympics.com/ioc/news/art-and-sport-pierre-de-coubertin-s-vision-is-just-as-relevant-today",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "alfred-hajos",
+        "olympic-art",
+        "architecture"
+      ]
+    },
+    {
+      "id": "general-s5k-075-002",
+      "text": "Before Chamonix 1924 was officially recognised as the first Winter Olympics, what kind of event did its original name call it?",
+      "correctCompletion": "A winter sports week",
+      "sourceName": "International Olympic Committee",
+      "sourceUrl": "https://www.olympics.com/ioc/olympic-legacy/100-years-winter-legacy",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "chamonix",
+        "1924",
+        "winter-games"
+      ]
+    },
+    {
+      "id": "general-s5k-081-001",
+      "text": "Under World Archery’s 2026 rules, a second arrow sticks in the nock of one already in the target. How do judges score the second arrow?",
+      "correctCompletion": "It gets the first arrow’s score",
+      "sourceName": "World Archery",
+      "sourceUrl": "https://extranet.worldarchery.sport/documents/index.php/Rules/Rule_Book_versions/2026-01-27/EN-Book_3_-_Differences_-_2026-01-27_Version.pdf#page=39",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "archery",
+        "sports",
+        "rules",
+        "scoring"
+      ]
+    },
+    {
+      "id": "general-s5k-081-002",
+      "text": "Under World Curling’s September 2026 rules, your broom clips your own moving stone halfway down the ice. What must your team do?",
+      "correctCompletion": "Remove the stone immediately",
+      "sourceName": "World Curling",
+      "sourceUrl": "https://worldcurling.org/wp-content/uploads/2026/10/Rules-of-Curling-2026.pdf#page=14",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "curling",
+        "sports",
+        "rules",
+        "ice"
+      ]
+    },
+    {
+      "id": "general-s5k-083-003",
+      "text": "In Elizabeth Magie's early take on the game that inspired Monopoly, how many sets of rules let players try different economic systems?",
+      "correctCompletion": "Two",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/explore/stories/playing-monopoly-and-its-discontents-its-80th-anniversary",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "monopoly",
+        "games",
+        "economics",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-085-003",
+      "text": "Under the Badminton World Federation's published feathered-shuttle specification, how many feathers are fixed into the base?",
+      "correctCompletion": "Sixteen",
+      "sourceName": "Badminton World Federation",
+      "sourceUrl": "https://system.bwfbadminton.com/documents/folder_1_81/Regulations/Laws/Part%20II%20Section%201A%20-%20Laws%20of%20Badminton%20-%20May%202017.pdf#page=2",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "badminton",
+        "equipment",
+        "feathers"
+      ]
+    },
+    {
+      "id": "general-s5k-092-001",
+      "text": "To what height, in millimetres, has Wimbledon cut the grass on its tennis courts since 1995?",
+      "correctCompletion": "8 millimetres",
+      "sourceName": "The All England Lawn Tennis Club",
+      "sourceUrl": "https://www.wimbledon.com/en_GB/about/grass_courts.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tennis",
+        "wimbledon",
+        "turf",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-094-005",
+      "text": "Under World Athletics’ race walking rules, how must a loss of contact with the ground be visible for it to count?",
+      "correctCompletion": "To the unaided human eye",
+      "sourceName": "World Athletics Competition and Technical Rules",
+      "sourceUrl": "https://worldathletics.org/download/download?filename=b9f6e40d-c599-41b1-a242-a8d1678550bf.pdf&urlslug=C1.1+%26+C2.1+-+Competition+Rules+%26+Technical+Rules#page=153",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "athletics",
+        "race",
+        "walking",
+        "rule",
+        "judging"
+      ]
+    }
+  ]
+}

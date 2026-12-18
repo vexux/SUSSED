@@ -1,0 +1,1199 @@
+{
+  "contentPackId": "anime-p-s-003",
+  "questions": [
+    {
+      "id": "anime-s5k-006-004",
+      "text": "In Sgt. Frog, a platoon of aliens facing an invasion deadline tries to win over Earth by opening a ____.",
+      "correctCompletion": "hamburger shop",
+      "sourceName": "TV Tokyo: Sgt. Frog season 2 story guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "category": "sgt-frog",
+      "difficulty": "easy",
+      "tags": [
+        "business",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-014-005",
+      "text": "In Sgt. Frog, an alien turns into whatever each person fears most. Which piece of gym equipment does Fuyuki see?",
+      "correctCompletion": "a vaulting box",
+      "sourceName": "TV Tokyo: Sgt. Frog episode guide, episode 123",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "odd-fear",
+        "shapeshifter"
+      ]
+    },
+    {
+      "id": "anime-s5k-027-003",
+      "text": "In Sgt. Frog, two squadmates shrink down and dive into Keroro’s mouth to treat his toothache. What do they think is causing his cavity?",
+      "correctCompletion": "microscopic aliens",
+      "sourceName": "TV Tokyo: Sgt. Frog episode 10",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_2.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "miniature-rescue",
+        "dental-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-027-006",
+      "text": "In Sgt. Frog, a radio host praises a hobby and toy stores sell out across town. What product convinces Keroro that radio could help him take over Earth?",
+      "correctCompletion": "Gundam model kits",
+      "sourceName": "TV Tokyo: Sgt. Frog episode 19",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_2.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "radio-influence",
+        "anime-crossover"
+      ]
+    },
+    {
+      "id": "anime-s5k-037-006",
+      "text": "After Keroro keeps leaving food on his plate in Sgt. Frog, he has a dream where he lives an entire life starting in a paddy. What is he in the dream?",
+      "correctCompletion": "A single grain of rice",
+      "sourceName": "TV Tokyo: Sgt. Frog episode 135, “It’s Just One Grain, But It’s Still One Grain” segment",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "dream-transformation",
+        "food-waste"
+      ]
+    },
+    {
+      "id": "anime-s5k-052-003",
+      "text": "In Sgt. Frog, a wealthy dad puts his foundation to work trying to make Sunday sunny. What school event does he want to do with his daughter?",
+      "correctCompletion": "A three-legged race",
+      "sourceName": "TV Tokyo: Sgt. Frog, episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "weather",
+        "family",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-052-006",
+      "text": "In Sgt. Frog, Keroro blows the barbecue budget on model kits. What does he get stuck selling to raise money for the meat?",
+      "correctCompletion": "Tickets to a recital",
+      "sourceName": "TV Tokyo: Sgt. Frog, episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "fundraising",
+        "tickets",
+        "barbecue"
+      ]
+    },
+    {
+      "id": "anime-s5k-052-008",
+      "text": "Keroro wants to win over Earth by making a TV anime starring himself. When the production falls apart, where does his squad sneak in to learn how it’s done?",
+      "correctCompletion": "An animation studio",
+      "sourceName": "TV Tokyo: Anime Anniversary, Sgt. Frog production-company episode",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/animersaries/",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "comedy",
+        "infiltration"
+      ]
+    },
+    {
+      "id": "anime-s5k-133-001",
+      "text": "The aliens in Sgt. Frog think they’ve found a piece of human armor in Natsumi’s room. What ordinary school item was it?",
+      "correctCompletion": "A school swimsuit",
+      "sourceName": "TV Tokyo: Sgt. Frog episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_2.html",
+      "category": "sgt-frog",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "misunderstandings",
+        "aliens"
+      ]
+    },
+    {
+      "id": "anime-s5k-133-002",
+      "text": "In Sgt. Frog, Keroro keeps pitching Earth invasion plans to win an old teammate back. Instead of conquering the town, what does Dororo want to fill it with?",
+      "correctCompletion": "Flowers",
+      "sourceName": "TV Tokyo: Sgt. Frog episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_2.html",
+      "category": "sgt-frog",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "aliens",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-145-003",
+      "text": "In Sgt. Frog, Keroro’s model kits are confiscated because he keeps skipping chores. What is the one-sixth-scale figure he uses to demand them back modeled after?",
+      "correctCompletion": "Keroro himself",
+      "sourceName": "TV Tokyo: Sgt. Frog early episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_1.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "model-kits",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-156-005",
+      "text": "A limited advance ticket for the second Sgt. Frog movie came with two pouches of what food named after Kururu?",
+      "correctCompletion": "Curry",
+      "sourceName": "TV Tokyo: Sgt. Frog second movie advance ticket special",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/special_040.html",
+      "category": "sgt-frog",
+      "difficulty": "easy",
+      "tags": [
+        "promotion",
+        "food",
+        "cinema"
+      ]
+    },
+    {
+      "id": "anime-s5k-181-001",
+      "text": "In Sgt. Frog, Fuyuki finally feels comfortable swimming after Keroro floods the inside of his house. What can he do underwater that he can’t at a normal pool?",
+      "correctCompletion": "Breathe",
+      "sourceName": "TV Tokyo: Sgt. Frog season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_1.html",
+      "category": "sgt-frog",
+      "difficulty": "easy",
+      "tags": [
+        "water",
+        "comedy",
+        "inventions"
+      ]
+    },
+    {
+      "id": "anime-s5k-181-002",
+      "text": "Keroro tries to dodge an arranged marriage in Sgt. Frog because newly married men from his planet are forbidden to touch what for 100 years?",
+      "correctCompletion": "Toys",
+      "sourceName": "TV Tokyo: Sgt. Frog season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_1.html",
+      "category": "sgt-frog",
+      "difficulty": "easy",
+      "tags": [
+        "marriage",
+        "customs",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-181-003",
+      "text": "In Sgt. Frog, an object rolls downhill into an alien base and gets mistaken for an attack from Earth. What homemade picnic food was it?",
+      "correctCompletion": "A giant rice ball",
+      "sourceName": "TV Tokyo: Sgt. Frog season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_1.html",
+      "category": "sgt-frog",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "aliens",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-218-002",
+      "text": "In Sgt. Frog, Keroro picks a surprisingly low-stakes way to show how good his troops would be at conquering Earth. What kind of outing are they trying to save a spot for?",
+      "correctCompletion": "A cherry-blossom picnic",
+      "sourceName": "TV Tokyo, Sgt. Frog episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "keroro",
+        "park"
+      ]
+    },
+    {
+      "id": "anime-s5k-218-003",
+      "text": "In Sgt. Frog, headquarters wants a progress report on the invasion of Earth within 24 hours. What does Keroro submit after selectively editing the squad’s old footage?",
+      "correctCompletion": "A DVD",
+      "sourceName": "TV Tokyo, Sgt. Frog episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "keroro",
+        "editing"
+      ]
+    },
+    {
+      "id": "anime-s5k-233-003",
+      "text": "In Sgt. Frog, Keroro buys a limited-edition flying saucer worth at least five million yen. What suspiciously low price does he pay before it breaks down?",
+      "correctCompletion": "5,000 yen",
+      "sourceName": "TV Tokyo, Sgt. Frog story archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_2.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "space-auction",
+        "flying-saucer"
+      ]
+    },
+    {
+      "id": "anime-s5k-256-003",
+      "text": "A model castle grows and wanders off in Sgt. Frog. What kind of factory in its path finally makes Keroro care enough to stop it?",
+      "correctCompletion": "A Gundam model kit factory",
+      "sourceName": "TV Tokyo Sgt. Frog official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_1.html",
+      "category": "sgt-frog",
+      "difficulty": "medium",
+      "tags": [
+        "model-kits",
+        "parody"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-040",
+      "text": "In the Shadows House ending “Nai Nai,” what stays the same across ReoNa’s higher voice, whispers and main vocal?",
+      "correctCompletion": "the melody",
+      "sourceName": "Animate Times: ReoNa on the Shadows House Ending ‘Nai Nai,’ Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1620633532&p=2",
+      "category": "shadows-house",
+      "difficulty": "medium",
+      "tags": [
+        "vocal-layering",
+        "ending-theme"
+      ]
+    },
+    {
+      "id": "anime-s5k-026-005",
+      "text": "The creator of Shaman King turned down an early remake offer because he couldn’t keep the original voice actors or the original ____.",
+      "correctCompletion": "music",
+      "sourceName": "Patch Café: original Hiroyuki Takei statement and English translation",
+      "sourceUrl": "https://www.patch-cafe.net/?p=2758",
+      "category": "shaman-king",
+      "difficulty": "medium",
+      "tags": [
+        "remake-refusal",
+        "production-conditions"
+      ]
+    },
+    {
+      "id": "anime-s5k-238-001",
+      "text": "When Hideyuki Tanaka was cast as the cat spirit Matamune in the 2021 Shaman King, he’d already played him nearly 20 years earlier. Where had fans heard him?",
+      "correctCompletion": "On a drama CD",
+      "sourceName": "Shaman King official cast announcement and comments",
+      "sourceUrl": "https://shamanking-project.com/shamanking/news/1025.html",
+      "category": "shaman-king",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "audio-adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-119-001",
+      "text": "Before Sunraku got his ridiculous bird head in Shangri-La Frontier, his creator considered giving him the head of what other animal?",
+      "correctCompletion": "A horse",
+      "sourceName": "Anime NYC 2024 Shangri-La Frontier panel, reported by Anime Corner",
+      "sourceUrl": "https://animecorner.me/shangri-la-frontier-had-fans-cheering-for-season-2-at-anime-nyc/",
+      "category": "shangri-la-frontier",
+      "difficulty": "easy",
+      "tags": [
+        "character-design",
+        "origin"
+      ]
+    },
+    {
+      "id": "anime-s5k-119-002",
+      "text": "Shangri-La Frontier began as ordinary fantasy. Turning it into a VR game let the creator do something drastic to Sunraku as often as he liked. What?",
+      "correctCompletion": "Kill him off repeatedly",
+      "sourceName": "Anime NYC 2024 Shangri-La Frontier panel, reported by Anime Corner",
+      "sourceUrl": "https://animecorner.me/shangri-la-frontier-had-fans-cheering-for-season-2-at-anime-nyc/",
+      "category": "shangri-la-frontier",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "games"
+      ]
+    },
+    {
+      "id": "anime-s5k-119-003",
+      "text": "For Wethermon’s first Sky Clear in Shangri-La Frontier, what did the sound team time the music and effects to?",
+      "correctCompletion": "the visuals",
+      "sourceName": "Anime NYC 2024 Shangri-La Frontier panel, reported by Anime Corner",
+      "sourceUrl": "https://animecorner.me/shangri-la-frontier-had-fans-cheering-for-season-2-at-anime-nyc/",
+      "category": "shangri-la-frontier",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-b003-shirobako-title-term",
+      "text": "In animation-industry terminology, shirobako is a white box containing a finished animation ____.",
+      "correctCompletion": "video tape",
+      "sourceName": "P.A.WORKS SHIROBAKO Works Page",
+      "sourceUrl": "https://www.pa-works.jp/works_en/shirobako/",
+      "category": "anime-trivia",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "shirobako",
+        "industry",
+        "terminology",
+        "batch-003"
+      ]
+    },
+    {
+      "id": "anime-s5k-019-001",
+      "text": "The real director of Shirobako was busy making another anime. The studio president joked that Shirobako should just show its characters making that anime instead. Which one?",
+      "correctCompletion": "Girls und Panzer",
+      "sourceName": "Famitsu: P.A. Works president Kenji Horikawa on Shirobako: The Movie",
+      "sourceUrl": "https://www.famitsu.com/news/202002/29193448.html",
+      "category": "shirobako",
+      "difficulty": "medium",
+      "tags": [
+        "meta-joke",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "anime-s5k-039-001",
+      "text": "Shirobako follows an anime studio running out of time. Which unfinished bonus feature delayed one of the show’s real home-video releases?",
+      "correctCompletion": "an episode of the anime within the show",
+      "sourceName": "WebNewtype: Shirobako creators’ talk on production scares",
+      "sourceUrl": "https://webnewtype.com/report/staff/70424.html",
+      "category": "shirobako",
+      "difficulty": "medium",
+      "tags": [
+        "production-delay",
+        "fiction-mirrors-reality"
+      ]
+    },
+    {
+      "id": "anime-s5k-039-004",
+      "text": "Before Shirobako aired, its five main actors copied one of their characters’ outings in Kichijoji. What kind of shop did they meet up at?",
+      "correctCompletion": "A donut shop",
+      "sourceName": "Animate Times: Shirobako voice actor Juri Kimura interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1417669712",
+      "category": "shirobako",
+      "difficulty": "medium",
+      "tags": [
+        "cast-outing",
+        "reenactment"
+      ]
+    },
+    {
+      "id": "anime-s5k-110-003",
+      "text": "Shirobako’s producer says many incidents came from real life. What did he insist anime crews don’t do to a director who’s late with a storyboard?",
+      "correctCompletion": "lock the director in a jail cell",
+      "sourceName": "Famitsu: Shirobako producer Kenji Horikawa",
+      "sourceUrl": "https://www.famitsu.com/news/202002/29193448.html",
+      "category": "shirobako",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "comedy",
+        "industry"
+      ]
+    },
+    {
+      "id": "anime-s5k-015-007",
+      "text": "In SHOSHIMIN: How to Become Ordinary, a boy receives a text from a friend he’s just learned was kidnapped. What does she ask him to buy?",
+      "correctCompletion": "desserts",
+      "sourceName": "SHOSHIMIN official site: Episode 8 story",
+      "sourceUrl": "https://www.shoshimin-anime.com/story/08.html",
+      "category": "shoshimin",
+      "difficulty": "medium",
+      "tags": [
+        "mystery",
+        "misdirection"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-023",
+      "text": "What dialect did the creator of Showa Genroku Rakugo Shinju teach herself to give the characters’ conversations the rhythm of a live story?",
+      "correctCompletion": "Edo dialect",
+      "sourceName": "Wave Motion Cannon: Haruko Kumota interview",
+      "sourceUrl": "https://wavemotioncannon.com/2017/03/28/interview-showa-genroku-rakugo-shinju-with-creator-haruko-kumota/",
+      "category": "showa-genroku-rakugo-shinju",
+      "difficulty": "hard",
+      "tags": [
+        "dialogue",
+        "language"
+      ]
+    },
+    {
+      "id": "anime-s5k-146-003",
+      "text": "What does Hachiken end up making for his classmates after discovering an old brick oven in Silver Spoon?",
+      "correctCompletion": "Pizza",
+      "sourceName": "Apple TV: Silver Spoon",
+      "sourceUrl": "https://tv.apple.com/jp/show/silver-spoon/umc.cmc.6h9byz6ncglcpn2k5gm00z3n9?l=en",
+      "category": "silver-spoon",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "cooking",
+        "discovery"
+      ]
+    },
+    {
+      "id": "anime-s5k-240-003",
+      "text": "Sing a Bit of Harmony is about an AI robot joining a high-school class. What genre label did its advertising avoid for fear of putting people off?",
+      "correctCompletion": "Science fiction",
+      "sourceName": "Full Frontal interview with director Yasuhiro Yoshiura",
+      "sourceUrl": "https://fullfrontal.moe/interview-yasuhiro-yoshiura/",
+      "category": "sing-a-bit-of-harmony",
+      "difficulty": "medium",
+      "tags": [
+        "marketing",
+        "genre"
+      ]
+    },
+    {
+      "id": "anime-b006-yesterday-early-2000s-tech",
+      "text": "The art team for Sing “Yesterday” for Me wanted details such as traffic lights and LEDs to look like they did in which year?",
+      "correctCompletion": "2001",
+      "sourceName": "Crunchyroll interview with background-art staff",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2020/6/16/dissecting-the-art-of-sing-yesterday-for-me-part-one",
+      "category": "sing-“yesterday”-for-me",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "sing-“yesterday”-for-me"
+      ]
+    },
+    {
+      "id": "anime-b006-yesterday-local-interviews",
+      "text": "To accurately portray locations in Sing “Yesterday” for Me, the staff did more than photograph them: they also did what?",
+      "correctCompletion": "interviewed people familiar with the places",
+      "sourceName": "Crunchyroll interview with background-art staff",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2020/6/16/dissecting-the-art-of-sing-yesterday-for-me-part-one",
+      "category": "sing-“yesterday”-for-me",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "sing-“yesterday”-for-me"
+      ]
+    },
+    {
+      "id": "anime-s5k-227-001",
+      "text": "In SK8 the Infinity, Reki goes to Miyakojima to recuperate and ends up racing Langa and the others. What’s the finish line?",
+      "correctCompletion": "A hidden hot spring",
+      "sourceName": "Aniplex, SK8 the Infinity official story guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/sk8/story/",
+      "category": "sk8-the-infinity",
+      "difficulty": "medium",
+      "tags": [
+        "reki",
+        "miyakojima"
+      ]
+    },
+    {
+      "id": "anime-s5k-234-003",
+      "text": "While visiting Cherry Blossom in the hospital in SK8 the Infinity, MIYA and Shadow turn on his AI assistant. What do they want to review for the tournament?",
+      "correctCompletion": "Recorded footage",
+      "sourceName": "Aniplex, SK8 the Infinity official story guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/sk8/story/",
+      "category": "sk8-the-infinity",
+      "difficulty": "medium",
+      "tags": [
+        "carla",
+        "tournament"
+      ]
+    },
+    {
+      "id": "anime-s5k-255-003",
+      "text": "Reki, Langa and Miya bring their competitive energy indoors in SK8 the Infinity EXTRA PART. Which traditional Japanese card game do they play?",
+      "correctCompletion": "Karuta",
+      "sourceName": "Crunchyroll official SK8 the Infinity EXTRA PART release announcement",
+      "sourceUrl": "https://www.crunchyroll.com/news/announcements/2025/4/30/sk8-the-infinity-extra-part-english-dub-streaming-on-crunchyroll",
+      "category": "sk8-the-infinity",
+      "difficulty": "medium",
+      "tags": [
+        "traditional-games",
+        "original-video-animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-073-002",
+      "text": "A potion turns Bossun invisible in SKET Dance. What ordinary soft drink was it made to look like?",
+      "correctCompletion": "Cola",
+      "sourceName": "Apple TV: SKET Dance, ‘Stop! Invisible Man-kun’",
+      "sourceUrl": "https://tv.apple.com/ie/episode/stop-invisible-man-kun/umc.cmc.7ic2l1ykf6c8k0iqi3815arek?showId=umc.cmc.2eys6d030td7bhmhtarbjtuvn",
+      "category": "sket-dance",
+      "difficulty": "medium",
+      "tags": [
+        "visual-gag",
+        "drinks",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-143-001",
+      "text": "In SKET Dance, Himeko tries to spruce Bossun up for a newspaper interview. What goes so wrong that they need a potion to fix it?",
+      "correctCompletion": "She botches his haircut",
+      "sourceName": "TV Tokyo: SKET Dance episode archive 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/sp/episodes/episodes2/",
+      "category": "sket-dance",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "school",
+        "mishaps"
+      ]
+    },
+    {
+      "id": "anime-s5k-143-002",
+      "text": "The principal in SKET Dance wants the club to entertain his grandson. What do they use to tell the story in their paper theater show?",
+      "correctCompletion": "A series of illustrated cards",
+      "sourceName": "TV Tokyo: SKET Dance episode archive 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/sp/episodes/episodes2/",
+      "category": "sket-dance",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "school",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-143-003",
+      "text": "For the very first school broadcast in SKET Dance, the guest brings in two assistants. What does he plan to do on the air that would work better with a camera?",
+      "correctCompletion": "Cook a dish",
+      "sourceName": "TV Tokyo: SKET Dance episode archive 3",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/sp/episodes/episodes3/",
+      "category": "sket-dance",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "school",
+        "broadcasting"
+      ]
+    },
+    {
+      "id": "anime-s5k-194-002",
+      "text": "In SKET Dance, the classes have to compete for better rooms on the school trip. What deceptively simple playground game decides who gets them?",
+      "correctCompletion": "Group jump rope",
+      "sourceName": "TV Tokyo: SKET Dance episodes 52–64",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/episodes/episodes5/",
+      "category": "sket-dance",
+      "difficulty": "medium",
+      "tags": [
+        "school-trip",
+        "competition"
+      ]
+    },
+    {
+      "id": "anime-s5k-194-003",
+      "text": "A voice actress in SKET Dance wants to get into the right mindset to play a child. What does the club have her do for practice?",
+      "correctCompletion": "Play in a park",
+      "sourceName": "TV Tokyo: SKET Dance episodes 14–26",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/episodes/episodes2/",
+      "category": "sket-dance",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "playground"
+      ]
+    },
+    {
+      "id": "anime-s5k-125-001",
+      "text": "The First Slam Dunk director liked hearing the ball hit the net. What kind of basket did he specifically ask to keep unusually quiet?",
+      "correctCompletion": "A clean swish",
+      "sourceName": "The First Slam Dunk English press kit: Takehiko Inoue interview",
+      "sourceUrl": "https://bigrednerd.com/wp-content/uploads/2023/06/slam_press-kit_2023-06-26_v2.pdf#page=7",
+      "category": "slam-dunk",
+      "difficulty": "easy",
+      "tags": [
+        "basketball",
+        "sound"
+      ]
+    },
+    {
+      "id": "anime-s5k-125-002",
+      "text": "The First Slam Dunk’s director wanted someone with different instincts to try cutting sequences. He brought in an editor experienced in which kind of film?",
+      "correctCompletion": "Live-action films",
+      "sourceName": "Movie Walker Press interview with The First Slam Dunk’s Naoki Miyahara, part 2",
+      "sourceUrl": "https://press.moviewalker.jp/news/article/1133272/p2",
+      "category": "slam-dunk",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-028",
+      "text": "In Sleepy Princess in the Demon Castle, the princess orders something from a human shopping channel. What won’t they deliver to the castle?",
+      "correctCompletion": "a waterbed",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle Episode Guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "medium",
+      "tags": [
+        "shopping-gag",
+        "fictional-technology"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-031",
+      "text": "In Sleepy Princess in the Demon Castle, what invitation is the princess preparing for when she asks the Demon King to escort her?",
+      "correctCompletion": "a pajama party",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle Episode Guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "easy",
+      "tags": [
+        "social-misunderstanding",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-034",
+      "text": "In Sleepy Princess in the Demon Castle, the monsters sneak a look at the princess’s card to Santa. What does she want to do?",
+      "correctCompletion": "go home",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle Episode Guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "medium",
+      "tags": [
+        "holiday-misunderstanding",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-031-005",
+      "text": "In Sleepy Princess in the Demon Castle, the princess borrows shoes that let her walk up walls. What does she climb a tower to hang?",
+      "correctCompletion": "a mosquito net",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle ‘The Princess and Furious Fluff’ recap",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index_2.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "medium",
+      "tags": [
+        "castle-infiltration",
+        "mundane-problem"
+      ]
+    },
+    {
+      "id": "anime-s5k-048-005",
+      "text": "A rival kidnaps the demon king’s hostage in Sleepy Princess in the Demon Castle. What’s so bad about the new cell that she walks right out to find a replacement?",
+      "correctCompletion": "The pillow",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle, The Sleepless Princess of an Even More Sleepless Castle",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "medium",
+      "tags": [
+        "kidnapping",
+        "bedding",
+        "priorities"
+      ]
+    },
+    {
+      "id": "anime-s5k-063-002",
+      "text": "In Sleepy Princess in the Demon Castle, the captive princess sources stuffing for a pillow from her own guards, who look like ____.",
+      "correctCompletion": "teddy bears",
+      "sourceName": "Apple TV: Sleepy Princess in the Demon Castle, Season 1",
+      "sourceUrl": "https://tv.apple.com/us/season/season-1/umc.cmc.5zpmlucn9cyt8c6anlqa3pmnu?showId=umc.cmc.5i1qhl31qwfk870plnpgirspg",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "easy",
+      "tags": [
+        "visual-gag",
+        "fantasy",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-107-005",
+      "text": "In Sleepy Princess in the Demon Castle, the Demon King realizes he’s been spoiling his prisoner. What does he ask everyone in the castle to do for ‘Hostage Reinforcement Week’?",
+      "correctCompletion": "Ignore the princess",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "comedy",
+        "hostage"
+      ]
+    },
+    {
+      "id": "anime-s5k-107-006",
+      "text": "In Sleepy Princess in the Demon Castle, the princess heads for the demons’ communal bath to fulfill a longtime dream. What does she want to do in the tub?",
+      "correctCompletion": "Fall asleep",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "bath"
+      ]
+    },
+    {
+      "id": "anime-s5k-185-002",
+      "text": "In Sleepy Princess in the Demon Castle, a spellbook spirit offers the princess any spell she wants. What happens when she tries the strongest sleep spell on herself?",
+      "correctCompletion": "It doesn’t work on her",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle episodes (2)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index_2.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "easy",
+      "tags": [
+        "magic",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-185-003",
+      "text": "In Sleepy Princess in the Demon Castle, the demons think their hostage is escaping for good. What does she really want in the human world?",
+      "correctCompletion": "To buy better sleep gear",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "easy",
+      "tags": [
+        "comedy",
+        "errands"
+      ]
+    },
+    {
+      "id": "anime-s5k-092-003",
+      "text": "After an oni doctor treats the little girl in Somali and the Forest Spirit, her golem guardian asks for a lesson before they move on. What does he want to learn to do on the road?",
+      "correctCompletion": "How to make medicine himself",
+      "sourceName": "Apple TV: Somali and the Forest Spirit episode guide",
+      "sourceUrl": "https://tv.apple.com/us/show/somali-and-the-forest-spirit/umc.cmc.1wp11iln7umwunq1zpp3nef2d",
+      "category": "somali-and-the-forest-spirit",
+      "difficulty": "easy",
+      "tags": [
+        "fantasy",
+        "character",
+        "travel"
+      ]
+    },
+    {
+      "id": "anime-s5k-184-002",
+      "text": "The director of Sonny Boy needed extra room in each episode for the story. What familiar part of a TV anime did he cut to get it?",
+      "correctCompletion": "The opening credits",
+      "sourceName": "Full Frontal: Shingo Natsume at Annecy",
+      "sourceUrl": "https://fullfrontal.moe/2000-lightyears-into-sonny-boy-interview-with-shingo-natsume/",
+      "category": "sonny-boy",
+      "difficulty": "easy",
+      "tags": [
+        "editing",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-259-004",
+      "text": "Shinichirō Watanabe suggested artists for Sonny Boy but left the final picks to director Shingo Natsume. How did Watanabe describe his role in the music team?",
+      "correctCompletion": "An advisor",
+      "sourceName": "Full Frontal interview with music advisor Shin’ichirō Watanabe",
+      "sourceUrl": "https://fullfrontal.moe/shinichiro-watanabe-niaff2023/",
+      "category": "sonny-boy",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "director-interview"
+      ]
+    },
+    {
+      "id": "anime-b004-soul-eater-03",
+      "text": "A weapon becomes a Death Scythe after collecting 99 evil human souls and one ____ soul.",
+      "correctCompletion": "witch",
+      "sourceName": "Yen Press official Soul Eater Volume 1 synopsis",
+      "sourceUrl": "https://yenpress.com/titles/9780759530010-soul-eater-vol-1",
+      "category": "story-rule",
+      "difficulty": "hard",
+      "tags": [
+        "soul-eater",
+        "batch-004"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-044",
+      "text": "The score for Liz and the Blue Bird hides sounds recorded at a real school. What pieces of lab equipment did the composer’s team rub together?",
+      "correctCompletion": "beakers",
+      "sourceName": "Anime Trending: Liz and the Blue Bird Composer Kensuke Ushio",
+      "sourceUrl": "https://anitrendz.net/news/2018/10/25/interview-liz-and-the-blue-bird-composer-kensuke-ushio/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "found-sound",
+        "music-production"
+      ]
+    },
+    {
+      "id": "anime-s5k-010-008",
+      "text": "The composer of Liz and the Blue Bird let a messy visual pattern decide where some of the notes went. What did he use?",
+      "correctCompletion": "inkblots",
+      "sourceName": "Animeushi: Liz and the Blue Bird composer and producer press conference",
+      "sourceUrl": "https://animeushi.com/2018/07/liz-press-conference/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "composition",
+        "physical-process"
+      ]
+    },
+    {
+      "id": "anime-s5k-089-002",
+      "text": "The first Sound! Euphonium anime added a mascot character named after a different brass instrument. What instrument was it?",
+      "correctCompletion": "A tuba",
+      "sourceName": "Kyoto College: Sound! Euphonium – Ensemble Contest interview with Tatsuya Ishihara (English translation)",
+      "sourceUrl": "https://ultimatemegax.wordpress.com/2023/08/23/sound-euphonium-ensemble-contest-interview-director-tatsuya-ishihara-kyoto-college/",
+      "category": "sound-euphonium",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "music",
+        "mascot"
+      ]
+    },
+    {
+      "id": "anime-s5k-113-003",
+      "text": "Kyoto Animation bought a real euphonium for Sound! Euphonium. The team started with a surprisingly basic question about it. What was it?",
+      "correctCompletion": "How do you hold it?",
+      "sourceName": "Animestyle interview with Tatsuya Ishihara and Naoko Yamada, part two (translated)",
+      "sourceUrl": "https://ultimatemegax.wordpress.com/2016/01/26/animestyle-007-sound-euphonium-interview-director-tatsuya-ishihara-series-director-naoko-yamada-part-2/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "instruments",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-113-004",
+      "text": "In the Sound! Euphonium opening, an animator with concert band experience added a tiny movement to match particular notes. What does Yuuko press on her trumpet?",
+      "correctCompletion": "the third valve",
+      "sourceName": "Animestyle interview with Tatsuya Ishihara and Naoko Yamada, part two (translated)",
+      "sourceUrl": "https://ultimatemegax.wordpress.com/2016/01/26/animestyle-007-sound-euphonium-interview-director-tatsuya-ishihara-series-director-naoko-yamada-part-2/",
+      "category": "sound-euphonium",
+      "difficulty": "hard",
+      "tags": [
+        "animation",
+        "instruments"
+      ]
+    },
+    {
+      "id": "anime-s5k-146-005",
+      "text": "In Sound! Euphonium, students cut from the band’s contest lineup make good-luck charms shaped like what Japanese wafer sweet?",
+      "correctCompletion": "Monaka",
+      "sourceName": "Sound! Euphonium official website: Team Monaka",
+      "sourceUrl": "https://tv.anime-eupho.com/sp/story/ex/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "music",
+        "good-luck"
+      ]
+    },
+    {
+      "id": "anime-s5k-224-003",
+      "text": "Where did the composer of Liz and the Blue Bird put items like erasers and nails to give the piano its ethereal sound?",
+      "correctCompletion": "Between the strings",
+      "sourceName": "Anime Trending interview with composer Kensuke Ushio",
+      "sourceUrl": "https://anitrendz.net/news/2018/10/25/interview-liz-and-the-blue-bird-composer-kensuke-ushio/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "prepared-piano",
+        "kensuke-ushio"
+      ]
+    },
+    {
+      "id": "anime-s5k-010-004",
+      "text": "A Space Battleship Yamato sound director salvaged the show’s old effects on hundreds of tapes. What did he have to do to the deteriorating tapes before he could copy them?",
+      "correctCompletion": "Dry and clean them",
+      "sourceName": "MANTANWEB: Space Battleship Yamato 2202 sound director interview",
+      "sourceUrl": "https://mantan-web.jp/article/20180126dog00m200007000c.html",
+      "category": "space-battleship-yamato",
+      "difficulty": "medium",
+      "tags": [
+        "sound-archive",
+        "restoration"
+      ]
+    },
+    {
+      "id": "anime-s5k-051-007",
+      "text": "Space Battleship Yamato 2202’s director thought a perfectly motionless freeze-frame looked too digital. What imperfection did he put back in?",
+      "correctCompletion": "A slight image wobble",
+      "sourceName": "CosmoDNA: Director Conversation, Megalobox and Yamato 2202",
+      "sourceUrl": "https://www.ourstarblazers.com/vault/313a/",
+      "category": "space-battleship-yamato",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "nostalgia",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-014",
+      "text": "At a Space Brothers event, Mutta’s voice actor spoke live with a real astronaut. Where was the astronaut calling from?",
+      "correctCompletion": "the International Space Station",
+      "sourceName": "Animate Times: Space Brothers Cast Links Up Live With JAXA Astronaut",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1525743780",
+      "category": "space-brothers",
+      "difficulty": "easy",
+      "tags": [
+        "spaceflight",
+        "live-event"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-017",
+      "text": "For a Space Brothers project with a new script by the manga’s creator, the audience didn’t sit in a regular theater. What kind of venue hosted the screening?",
+      "correctCompletion": "a planetarium",
+      "sourceName": "Animate Times: Space Brothers Cast Links Up Live With JAXA Astronaut",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1525743780",
+      "category": "space-brothers",
+      "difficulty": "medium",
+      "tags": [
+        "screening-format",
+        "creator-project"
+      ]
+    },
+    {
+      "id": "anime-s5k-091-003",
+      "text": "Two Space Brothers candidates take a step toward astronaut training in Houston by winning what familiar hand game?",
+      "correctCompletion": "Rock, paper, scissors",
+      "sourceName": "Prime Video: Space Brothers episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0N2G22R59AWAPGY3GDEBXZTJ7W?tr=in",
+      "category": "space-brothers",
+      "difficulty": "easy",
+      "tags": [
+        "space",
+        "competitions",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-205-001",
+      "text": "During astronaut selection in Space Brothers, Mutta has to put together a jigsaw puzzle. What makes it harder than an ordinary one?",
+      "correctCompletion": "It’s completely white",
+      "sourceName": "Yomiuri TV: Space Brothers episode 16",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20120715.html",
+      "category": "space-brothers",
+      "difficulty": "easy",
+      "tags": [
+        "astronauts",
+        "puzzles"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-011",
+      "text": "Space Dandy’s director asked soundtrack artists not to use instruments invented after what year?",
+      "correctCompletion": "1984",
+      "sourceName": "Ani-Gamers: Shinichiro Watanabe at Otakon 2013",
+      "sourceUrl": "https://anigamers.com/posts/shinichiro-watanabe-space-dandy-otakon-2013-press-conference/",
+      "category": "space-dandy",
+      "difficulty": "hard",
+      "tags": [
+        "soundtrack",
+        "production-rule"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-014",
+      "text": "Which earlier anime was spaceship designer Thomas Romain a fan of, according to the director who recruited him for Space Dandy?",
+      "correctCompletion": "Cowboy Bebop",
+      "sourceName": "Ani-Gamers: Shinichiro Watanabe at Otakon 2013",
+      "sourceUrl": "https://anigamers.com/posts/shinichiro-watanabe-space-dandy-otakon-2013-press-conference/",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "spaceships",
+        "studio-crossover"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-017",
+      "text": "Bahi JD drew every frame himself for his Space Dandy sequence. Instead of ordinary in-betweens, what did he treat each drawing as?",
+      "correctCompletion": "A key frame",
+      "sourceName": "Anime News Network: The Space Dandy Interview, Bahi JD",
+      "sourceUrl": "https://my.worldacg.com/interview/2014-04-16/the-space-dandy/part-ii-bahi-jd",
+      "category": "space-dandy",
+      "difficulty": "hard",
+      "tags": [
+        "key-animation",
+        "drawing"
+      ]
+    },
+    {
+      "id": "anime-s5k-019-006",
+      "text": "Space Dandy’s main ship looked like a different vehicle on paper until the director pointed out that the crew had to live in it. What shape was the ship originally going to be?",
+      "correctCompletion": "An American car",
+      "sourceName": "Anime News Network: Space Dandy interview with mechanical designer Thomas Romain",
+      "sourceUrl": "https://my.worldacg.com/interview/2014-04-14/the-space-dandy/part-i-thomas-romain",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "discarded-concept",
+        "vehicle-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-051-001",
+      "text": "Writer Dai Sato pointed out a household appliance that turns up in both Cowboy Bebop and Space Dandy. What made the jump between shows?",
+      "correctCompletion": "A refrigerator",
+      "sourceName": "Otaku USA: Shinichiro Watanabe and Dai Sato on Genre, Storytelling, and Sigur Rós",
+      "sourceUrl": "https://otakuusamagazine.com/cowboy-bebops-shinichiro-watanabe-and-dai-sato-talk-genre-storytelling-and-sigur-ros/",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "crossover",
+        "appliances",
+        "easter-eggs"
+      ]
+    },
+    {
+      "id": "anime-s5k-064-002",
+      "text": "Space Dandy strands its crew on a planet where the locals are locked in an endless fight over whether to wear ____.",
+      "correctCompletion": "underwear",
+      "sourceName": "Prime Video: Space Dandy (Original Japanese Version), Season 1",
+      "sourceUrl": "https://www.primevideo.com/detail/0T60AQM9DSPMNZOPCMUBXVYN6L",
+      "category": "space-dandy",
+      "difficulty": "easy",
+      "tags": [
+        "science-fiction",
+        "comedy",
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-s5k-064-003",
+      "text": "In a Space Dandy bonus story, two waitresses try to get rich as alien hunters after hearing they don’t even need a ____.",
+      "correctCompletion": "license",
+      "sourceName": "Space Dandy official site: Blu-ray and DVD products",
+      "sourceUrl": "https://www.space-dandy.com/products/",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "bonus-episode",
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-s5k-106-002",
+      "text": "In Space Dandy, QT falls in love and gets swept into a revolt by abandoned appliances. What does the object of QT’s affection make?",
+      "correctCompletion": "Coffee",
+      "sourceName": "Prime Video: Space Dandy season 1 episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0M587IRIP2HZUNUOWEZB0COURX?tr=us",
+      "category": "space-dandy",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "romance",
+        "robots"
+      ]
+    },
+    {
+      "id": "anime-s5k-106-003",
+      "text": "The English cast of Space Dandy wondered how there could even be a second episode. What happened to the crew at the end of the first one?",
+      "correctCompletion": "They all die",
+      "sourceName": "Zombies in My Blog: Micah Solusod on Space Dandy",
+      "sourceUrl": "https://zombiesinmyblog.com/space-dandy-interview-with-micah-solusod/",
+      "category": "space-dandy",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-135-003",
+      "text": "A girl on a road trip traps Dandy’s consciousness inside a stuffed animal in Space Dandy. What kind of stuffed animal is it?",
+      "correctCompletion": "A penguin",
+      "sourceName": "Google Play: licensed Space Dandy episode guide",
+      "sourceUrl": "https://play.google.com/store/tv/show?cdid=tvseason-Bf10VkUNvrlzYynoJ1WUHg&gdid=tvepisode-cpF6f4dNZTA&id=BY38d_bH3yc",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "aliens",
+        "body-swap"
+      ]
+    },
+    {
+      "id": "anime-s5k-135-004",
+      "text": "In Space Dandy, an alien promises Dandy free food and booze to lure him to a planet that serves as one enormous public facility. What is it?",
+      "correctCompletion": "A library",
+      "sourceName": "Google Play: licensed Space Dandy episode guide",
+      "sourceUrl": "https://play.google.com/store/tv/show?cdid=tvseason-Bf10VkUNvrlzYynoJ1WUHg&gdid=tvepisode-cpF6f4dNZTA&id=BY38d_bH3yc",
+      "category": "space-dandy",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "aliens",
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-s5k-135-005",
+      "text": "QT goes fishing in Space Dandy and hooks something that could leave the crew looking at two Dandys. What can the catch do?",
+      "correctCompletion": "Impersonate any living thing",
+      "sourceName": "Google Play: licensed Space Dandy episode guide",
+      "sourceUrl": "https://play.google.com/store/tv/show?cdid=tvseason-Bf10VkUNvrlzYynoJ1WUHg&gdid=tvepisode-cpF6f4dNZTA&id=BY38d_bH3yc",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "fishing",
+        "aliens"
+      ]
+    },
+    {
+      "id": "anime-s5k-184-003",
+      "text": "While drawing one of Dandy’s stranger poses for Space Dandy, animator Satoshi Nakano had a real performer in mind. What kind of performer?",
+      "correctCompletion": "A comedian",
+      "sourceName": "Full Frontal: Satoshi Nakano interview",
+      "sourceUrl": "https://fullfrontal.moe/nakano/",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "poses"
+      ]
+    },
+    {
+      "id": "anime-s5k-217-003",
+      "text": "Uki Satake stumbled over “three percent” while auditioning for the robot QT in Space Dandy. What did the director decide after hearing her mistake?",
+      "correctCompletion": "To give her the role",
+      "sourceName": "Full Frontal, Hiroshi Nagahama and Uki Satake’s Japan Expo Orléans panels",
+      "sourceUrl": "https://fullfrontal.moe/hiroshi-nagahama-uki-satake-japan-expo-orleans-2023/",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "qt"
+      ]
+    },
+    {
+      "id": "anime-s5k-259-001",
+      "text": "Space Dandy director Shinichirō Watanabe gives Yutaka Nakamura room to invent action beyond the storyboard. Which Hong Kong action star did he compare the animator to?",
+      "correctCompletion": "Jackie Chan",
+      "sourceName": "Full Frontal interview with director Shinichirō Watanabe",
+      "sourceUrl": "https://fullfrontal.moe/shinichiro-watanabe/",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "action-cinema"
+      ]
+    }
+  ]
+}

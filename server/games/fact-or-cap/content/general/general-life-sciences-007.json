@@ -1,0 +1,1319 @@
+{
+  "contentPackId": "general-life-sciences-007",
+  "questions": [
+    {
+      "id": "naked-mole-rat-pain-acid",
+      "text": "Naked mole-rats show unusual tolerance to some forms of acid-induced ____.",
+      "correctCompletion": "pain",
+      "sourceName": "Smithsonian National Zoo — Naked Mole-Rat",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/naked-mole-rat",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "mole-rats",
+        "physiology"
+      ]
+    },
+    {
+      "id": "panda-cub-eyes",
+      "text": "Giant panda cubs usually do not open their eyes until they are about six to eight ____ old.",
+      "correctCompletion": "weeks",
+      "sourceName": "Smithsonian National Zoo — Giant Panda",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/giant-panda",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "pandas",
+        "development"
+      ]
+    },
+    {
+      "id": "panda-cub-mother-years",
+      "text": "A giant panda cub may stay with its mother for up to ____ years before leaving.",
+      "correctCompletion": "three",
+      "sourceName": "Smithsonian National Zoo — Giant Panda",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/giant-panda",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "pandas",
+        "parenting"
+      ]
+    },
+    {
+      "id": "panda-newborn-size",
+      "text": "A newborn giant panda is pink, nearly hairless, and about the size of a stick of ____.",
+      "correctCompletion": "butter",
+      "sourceName": "Smithsonian National Zoo — Giant Panda",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/giant-panda",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "pandas",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "panda-pseudothumb",
+      "text": "Giant pandas use an enlarged wrist bone, often called a ____ thumb, to grasp bamboo.",
+      "correctCompletion": "pseudo",
+      "sourceName": "Smithsonian National Zoo — Giant Panda",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/giant-panda",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "pandas",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "platypus-egg-laying",
+      "text": "Along with echidnas, platypuses belong to the small group of mammals that ____.",
+      "correctCompletion": "lay eggs",
+      "sourceName": "National Geographic — Platypus Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/platypus",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "platypus",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "platypus-egg-laying-mammal",
+      "text": "The platypus is an egg-laying mammal in the group known as ____.",
+      "correctCompletion": "monotremes",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "mammals",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "polar-bear-skin",
+      "text": "A polar bear's skin is dark, while its visible fur is largely ____.",
+      "correctCompletion": "translucent",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "mammals",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "polar-bear-skin-color",
+      "text": "Beneath its fur, a polar bear has ____ skin.",
+      "correctCompletion": "black",
+      "sourceName": "National Geographic — Polar Bear Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/polar-bear",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "polar-bear",
+        "Arctic"
+      ]
+    },
+    {
+      "id": "porcupette-quills-harden",
+      "text": "A newborn prehensile-tailed porcupine’s initially soft quills harden within a few ____.",
+      "correctCompletion": "minutes",
+      "sourceName": "Smithsonian National Zoo — Curious About Quills",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/curious-about-quills-celebrating-arrival-baby-porcupine",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "porcupines",
+        "babies"
+      ]
+    },
+    {
+      "id": "porcupine-quill-count",
+      "text": "A North American porcupine is covered with roughly ____ quills.",
+      "correctCompletion": "30,000",
+      "sourceName": "Smithsonian National Zoo — 11 Fascinating Facts About North American Porcupines",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/11-fascinating-facts-about-north-american-porcupines",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "porcupines",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "porcupine-quills-not-projectiles",
+      "text": "Despite a common myth, North American porcupines cannot ____ their quills at attackers.",
+      "correctCompletion": "shoot",
+      "sourceName": "Smithsonian National Zoo — 11 Fascinating Facts About North American Porcupines",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/11-fascinating-facts-about-north-american-porcupines",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "porcupines",
+        "defense"
+      ]
+    },
+    {
+      "id": "porcupine-salt-cravings",
+      "text": "Because their plant-heavy diet can be low in sodium, porcupines sometimes gnaw on objects for their ____ content.",
+      "correctCompletion": "salt",
+      "sourceName": "Smithsonian National Zoo â€” 11 Fascinating Facts About North American Porcupines",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/11-fascinating-facts-about-north-american-porcupines",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "porcupines",
+        "diet"
+      ]
+    },
+    {
+      "id": "porcupine-swimming",
+      "text": "Despite their spines, North American porcupines are capable of climbing trees and ____.",
+      "correctCompletion": "swimming",
+      "sourceName": "Smithsonian National Zoo — North American Porcupine",
+      "sourceUrl": "https://www.nationalzoo.si.edu/animals/north-american-porcupine",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "porcupines",
+        "behavior"
+      ]
+    },
+    {
+      "id": "prehensile-porcupine-tail",
+      "text": "The underside of a prehensile-tailed porcupineâ€™s tail lacks quills so it can grip ____.",
+      "correctCompletion": "branches",
+      "sourceName": "Smithsonian National Zoo â€” Curious About Quills",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/curious-about-quills-celebrating-arrival-baby-porcupine",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "porcupines",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "reindeer-ultraviolet-vision",
+      "text": "Reindeer can perceive ultraviolet light, which can make some objects stand out against snowy ____.",
+      "correctCompletion": "backgrounds",
+      "sourceName": "University College London — Reindeer See in UV",
+      "sourceUrl": "https://www.ucl.ac.uk/news/2011/may/reindeer-see-ultraviolet-light",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "reindeer",
+        "vision"
+      ]
+    },
+    {
+      "id": "snow-leopard-tail-balance",
+      "text": "A snow leopard's long, thick tail helps with balance and provides warmth around the ____.",
+      "correctCompletion": "face",
+      "sourceName": "Los Angeles Zoo and Botanical Gardens",
+      "sourceUrl": "https://lazoo.org/explore-your-zoo/our-animals/mammals/snow-leopard/",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "spider-silk-spigots",
+      "text": "Spiders extrude silk through specialized structures called ____.",
+      "correctCompletion": "spinnerets",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "arachnids",
+        "silk"
+      ]
+    },
+    {
+      "id": "wombat-cubes",
+      "text": "A wombat's droppings are famously shaped like...",
+      "correctCompletion": "small cubes",
+      "sourceName": "Nature",
+      "sourceUrl": "https://www.nature.com/articles/s41586-018-0751-9",
+      "category": "wildlife",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "biology"
+      ]
+    },
+    {
+      "id": "anglerfish-lure-bacteria",
+      "text": "In some deep-sea anglerfish, the glowing lure is powered by symbiotic light-producing ____.",
+      "correctCompletion": "bacteria",
+      "sourceName": "NOAA Ocean Exploration — Bioluminescence",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/facts/bioluminescence.html",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "deep-sea",
+        "bioluminescence"
+      ]
+    },
+    {
+      "id": "archerfish-water-jet",
+      "text": "Archerfish knock insects off vegetation by shooting a precise jet of ____.",
+      "correctCompletion": "water",
+      "sourceName": "Smithsonian Ocean — Archerfish",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/fish/archerfish",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "fish",
+        "hunting"
+      ]
+    },
+    {
+      "id": "barreleye-transparent-head",
+      "text": "MBARI says barreleye fish can see through their own ____.",
+      "correctCompletion": "foreheads",
+      "sourceName": "Monterey Bay Aquarium Research Institute - Barreleye Fish",
+      "sourceUrl": "https://www.mbari.org/animal/barreleye-fish/",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "vision"
+      ]
+    },
+    {
+      "id": "blue-whale-krill-diet",
+      "text": "Blue whales feed nearly exclusively on tiny shrimp-like animals called ____.",
+      "correctCompletion": "krill",
+      "sourceName": "National Geographic — Blue Whale Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/blue-whale",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "mammals",
+        "whales",
+        "diet"
+      ]
+    },
+    {
+      "id": "blue-whale-largest-animal",
+      "text": "The largest animals known to have lived on Earth are ____ whales.",
+      "correctCompletion": "blue",
+      "sourceName": "National Geographic — Blue Whale Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/blue-whale",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "mammals",
+        "whales",
+        "size"
+      ]
+    },
+    {
+      "id": "cephalopod-ink",
+      "text": "Many squid and octopuses can release a cloud of ____ as a defense.",
+      "correctCompletion": "ink",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "cephalopods",
+        "defense"
+      ]
+    },
+    {
+      "id": "cetacean-flipper-bones",
+      "text": "The flippers of whales contain modified forelimb bones homologous to those in other ____.",
+      "correctCompletion": "mammals",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "whales",
+        "evolution"
+      ]
+    },
+    {
+      "id": "coral-night-feeding",
+      "text": "Many corals extend their tentacles to feed more actively at ____.",
+      "correctCompletion": "night",
+      "sourceName": "NOAA Ocean Service — What Are Corals?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/coral.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "corals",
+        "feeding"
+      ]
+    },
+    {
+      "id": "coral-reef-animal-colony",
+      "text": "A coral colony is made up of many tiny animals called coral ____.",
+      "correctCompletion": "polyps",
+      "sourceName": "NOAA Ocean Service — What Are Corals?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/coral.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "corals",
+        "biology"
+      ]
+    },
+    {
+      "id": "crustaceans-gills",
+      "text": "Many aquatic crustaceans breathe using ____.",
+      "correctCompletion": "gills",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "crustaceans",
+        "respiration"
+      ]
+    },
+    {
+      "id": "cuttlefish-color-changing",
+      "text": "Cuttlefish change skin patterns using specialized pigment cells called ____.",
+      "correctCompletion": "chromatophores",
+      "sourceName": "Smithsonian Ocean — Cuttlefish",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/cuttlefish",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "cuttlefish",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "cuttlefish-w-shaped-pupil",
+      "text": "Many cuttlefish have distinctive W-shaped ____.",
+      "correctCompletion": "pupils",
+      "sourceName": "Smithsonian Ocean — Cuttlefish",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/cuttlefish",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "cuttlefish",
+        "vision"
+      ]
+    },
+    {
+      "id": "dolphin-echolocation",
+      "text": "Dolphins can locate objects underwater by interpreting returning sound echoes, a process called ____.",
+      "correctCompletion": "echolocation",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "dolphins",
+        "senses"
+      ]
+    },
+    {
+      "id": "dolphin-whistle",
+      "text": "A dolphin's individual signature whistle works a little like...",
+      "correctCompletion": "a name that identifies it to other dolphins",
+      "sourceName": "NOAA Fisheries",
+      "sourceUrl": "https://www.fisheries.noaa.gov/feature-story/dolphin-communication",
+      "category": "wildlife",
+      "difficulty": "medium",
+      "tags": [
+        "marine-life",
+        "communication"
+      ]
+    },
+    {
+      "id": "echinoderm-water-vascular",
+      "text": "Sea stars and sea urchins move and feed using a water ____ system.",
+      "correctCompletion": "vascular",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "echinoderms",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "electric-eel-electric-organs",
+      "text": "Electric eels generate powerful shocks using specialized electric ____.",
+      "correctCompletion": "organs",
+      "sourceName": "Smithsonian National Zoo — Electric Eel",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/electric-eel",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "fish",
+        "electricity"
+      ]
+    },
+    {
+      "id": "general-s5k-004-006",
+      "text": "A diving sea otter can stash a snack and keep its paws free for more hunting. Where are its built-in pockets?",
+      "correctCompletion": "Under its forearms",
+      "sourceName": "Monterey Bay Aquarium — Sea Otter",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sea-otter",
+        "anatomy",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-007-005",
+      "text": "The two little dots that look like eyes on the front of a barreleye fish’s face are actually organs for which sense?",
+      "correctCompletion": "Smell",
+      "sourceName": "Monterey Bay Aquarium Research Institute — Researchers Solve Mystery of Deep-Sea Fish With Tubular Eyes and Transparent Head",
+      "sourceUrl": "https://www.mbari.org/news/researchers-solve-mystery-of-deep-sea-fish-with-tubular-eyes-and-transparent-head/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "fish",
+        "senses"
+      ]
+    },
+    {
+      "id": "general-s5k-013-001",
+      "text": "A vampire squid casts out a long filament to feed. What is it mostly trying to catch?",
+      "correctCompletion": "Sinking scraps of organic matter",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/news/mbari-researchers-discover-what-vampire-squids-eat-its-not-what-you-think/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "vampire-squid",
+        "marine-snow",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-013-002",
+      "text": "How does a decorator crab keep bits of seaweed attached to its shell as camouflage?",
+      "correctCompletion": "Hooked bristles",
+      "sourceName": "Monterey Bay Aquarium",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/decorator-crab",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "decorator-crab",
+        "camouflage",
+        "seaweed"
+      ]
+    },
+    {
+      "id": "general-s5k-013-003",
+      "text": "A bone-eating Osedax worm has no mouth or gut. What part of its body burrows into the bone to draw out nutrients?",
+      "correctCompletion": "Rootlike structures",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/project/osedax-studies/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "osedax",
+        "bone-worm",
+        "whale-fall"
+      ]
+    },
+    {
+      "id": "general-s5k-013-004",
+      "text": "An upside-down jellyfish rests with its bell on the seabed. What does it gain by facing its tentacles upward?",
+      "correctCompletion": "More sunlight for the algae inside it",
+      "sourceName": "Monterey Bay Aquarium",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/upside-down-jelly",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "upside-down-jelly",
+        "photosynthesis",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "general-s5k-029-005",
+      "text": "A pearlfish can wait for its sea cucumber host to take a breath before sneaking inside. What opening does it swim through?",
+      "correctCompletion": "The sea cucumber’s anus",
+      "sourceName": "Smithsonian Ocean",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/fish/pearlfish-sea-cucumber",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "pearlfish",
+        "sea-cucumber",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "general-s5k-033-004",
+      "text": "Why do some octopuses carry two coconut shell halves along the seabed and put them together later?",
+      "correctCompletion": "To make a portable hiding place",
+      "sourceName": "Current Biology research article, Max Planck repository",
+      "sourceUrl": "https://pure.mpg.de/rest/items/item_108038_16/component/file_147928/content#page=2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "octopus",
+        "coconut-shell",
+        "tool-use"
+      ]
+    },
+    {
+      "id": "general-s5k-056-004",
+      "text": "Some sea stars can digest food before pulling it inside. What do they push out of their mouth to do it?",
+      "correctCompletion": "Part of their stomach",
+      "sourceName": "Smithsonian Ocean",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sea-stars-urchins-and-relatives",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sea-star",
+        "external-digestion",
+        "stomach"
+      ]
+    },
+    {
+      "id": "general-s5k-056-005",
+      "text": "A male fiddler crab can grow a new large claw after losing the old one. In the species studied, how did a replacement of equal length compare in weight?",
+      "correctCompletion": "It was lighter",
+      "sourceName": "Proceedings of the Royal Society B, Smithsonian author copy",
+      "sourceUrl": "https://stri-sites.si.edu/docs/publications/pdfs/Christy_2000_Dishonest_claws.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fiddler-crab",
+        "regenerated-claw",
+        "mass"
+      ]
+    },
+    {
+      "id": "general-s5k-062-006",
+      "text": "When a hagfish gets coated in its own slime, what unusual shape does it make to scrape itself clean?",
+      "correctCompletion": "It ties itself in a knot",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hagfish",
+        "slime",
+        "knot"
+      ]
+    },
+    {
+      "id": "general-s5k-064-007",
+      "text": "A West African lungfish can wait out dry conditions inside a cocoon underground. What does it leave open so it can keep breathing?",
+      "correctCompletion": "A short tunnel to the surface",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/west-african-lungfish",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "west-african-lungfish",
+        "estivation"
+      ]
+    },
+    {
+      "id": "general-s5k-068-002",
+      "text": "Antarctic icefish in the family Channichthyidae have pale blood rather than the usual red. What oxygen-carrying protein is missing?",
+      "correctCompletion": "Haemoglobin",
+      "sourceName": "Gene research review via PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12354652/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "antarctic-icefish",
+        "haemoglobin",
+        "blood"
+      ]
+    },
+    {
+      "id": "general-s5k-068-003",
+      "text": "An ocean sunfish powers itself with two large fins that move in sync. Where on its body are they?",
+      "correctCompletion": "On the top and underside",
+      "sourceName": "PLOS ONE field research article via PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18941510/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "ocean-sunfish",
+        "dorsal-anal",
+        "fins"
+      ]
+    },
+    {
+      "id": "general-s5k-069-006",
+      "text": "A deep-sea ‘sea pig’ is a sea cucumber with unusually long tube feet. Why are they shaped like stilts?",
+      "correctCompletion": "They keep it above the soft mud",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/animal/sea-pig/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sea-pig",
+        "tube-feet",
+        "mud"
+      ]
+    },
+    {
+      "id": "general-s5k-072-002",
+      "text": "To estimate how old Greenland sharks can get, scientists radiocarbon-dated the centres of which body parts?",
+      "correctCompletion": "The lenses of their eyes",
+      "sourceName": "Science research article via PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27516602/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "greenland-shark",
+        "eye-lens",
+        "radiocarbon"
+      ]
+    },
+    {
+      "id": "general-s5k-077-005",
+      "text": "A Portuguese man o’ war looks like one floating animal. What is it actually made of?",
+      "correctCompletion": "A colony of specialised clones",
+      "sourceName": "NOAA National Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html?os=..",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "portuguese-man-o-war",
+        "siphonophore",
+        "colony"
+      ]
+    },
+    {
+      "id": "general-s5k-079-002",
+      "text": "In an experiment with eastern oyster larvae, which recording got more of them to settle?",
+      "correctCompletion": "The oyster reef",
+      "sourceName": "Lillis, Eggleston and Bohnenstiehl, PLOS ONE",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0079337",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "oysters",
+        "ocean",
+        "sound",
+        "science"
+      ]
+    },
+    {
+      "id": "general-s5k-084-003",
+      "text": "Researchers repeatedly returned to a deep-sea octopus guarding the same clutch of eggs in Monterey Canyon. About how long did she brood them?",
+      "correctCompletion": "Four and a half years",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/news/deep-sea-octopus-broods-eggs-for-over-four-years-longer-than-any-known-animal/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "octopus",
+        "parenting",
+        "monterey",
+        "deep-sea"
+      ]
+    },
+    {
+      "id": "general-s5k-084-004",
+      "text": "What is the balloon-like filtering house that a giant larvacean builds around itself made of?",
+      "correctCompletion": "Mucus",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/news/lasers-shed-light-on-the-inner-workings-of-the-giant-larvacean/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "ocean",
+        "mucus",
+        "filter",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-087-003",
+      "text": "The strawberry squid has mismatched eyes. What does it use the larger one to look for above it?",
+      "correctCompletion": "Silhouettes against the light",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/animal/strawberry-squid/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "squid",
+        "vision",
+        "ocean",
+        "senses"
+      ]
+    },
+    {
+      "id": "general-s5k-101-002",
+      "text": "What did a blackspot tuskfish use as an underwater anvil to crack open a cockle in a Great Barrier Reef study?",
+      "correctCompletion": "A rock",
+      "sourceName": "Jones, Brown and Gardner, Coral Reefs",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s00338-011-0790-y",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fish",
+        "tools",
+        "feeding",
+        "reef"
+      ]
+    },
+    {
+      "id": "general-s5k-102-003",
+      "text": "When researchers filmed a snapping shrimp in slow motion, what underwater event turned out to produce the pop rather than the claw itself?",
+      "correctCompletion": "A bubble collapsing",
+      "sourceName": "Versluis et al., Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11000111/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "shrimp",
+        "ocean",
+        "sounds",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-104-004",
+      "text": "What acts like a set of tiny floats to keep giant kelp fronds standing up toward sunlight?",
+      "correctCompletion": "Gas-filled bladders",
+      "sourceName": "Monterey Bay Aquarium",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-kelp",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "kelp",
+        "marine",
+        "biology",
+        "ocean"
+      ]
+    },
+    {
+      "id": "general-s5k-109-003",
+      "text": "What does the chambered nautilus use like a trapdoor to close off the entrance to its shell?",
+      "correctCompletion": "A fleshy hood",
+      "sourceName": "Monterey Bay Aquarium",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/chambered-nautilus",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "nautilus",
+        "defense",
+        "shell",
+        "ocean"
+      ]
+    },
+    {
+      "id": "general-s5k-111-002",
+      "text": "When researchers examined female Osedax bone worms from a whale carcass, what much smaller worms did they find living with them?",
+      "correctCompletion": "Microscopic males of their species",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/news/whale-carcass-yields-bone-devouring-worms/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "whale",
+        "fall",
+        "deep-sea",
+        "worms",
+        "biology"
+      ]
+    },
+    {
+      "id": "general-s5k-113-003",
+      "text": "How did Red Sea groupers signal to giant moray eels to come out and join a hunt in a field study?",
+      "correctCompletion": "They shook their heads",
+      "sourceName": "Bshary et al., PLOS Biology",
+      "sourceUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0040431",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "groupers",
+        "eels",
+        "cooperation",
+        "sea"
+      ]
+    },
+    {
+      "id": "general-s5k-113-004",
+      "text": "In a study on whether bottlenose dolphins recognize acquaintances by taste, what did they sample for longer when it came from a familiar dolphin?",
+      "correctCompletion": "Urine",
+      "sourceName": "Bruck et al., Science Advances",
+      "sourceUrl": "https://www.science.org/doi/pdf/10.1126/sciadv.abm7684?download=true#page=3",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dolphins",
+        "taste",
+        "behavior",
+        "identification"
+      ]
+    },
+    {
+      "id": "general-s5k-118-003",
+      "text": "What reflective structure inside each of a scallop's eyes focuses light?",
+      "correctCompletion": "A curved mirror",
+      "sourceName": "Palmer et al., Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29191905/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "scallop",
+        "vision",
+        "optics",
+        "mollusks"
+      ]
+    },
+    {
+      "id": "general-s5k-126-003",
+      "text": "A giant Pacific octopus grows into one of the largest octopuses, but it hatches from an egg about the size of what pantry staple?",
+      "correctCompletion": "A grain of rice",
+      "sourceName": "Monterey Bay Aquarium",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "octopus",
+        "eggs",
+        "sea",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-130-002",
+      "text": "The remora can hitch a ride on a shark with an adhesive disk on its head. Which fin did that disk evolve from?",
+      "correctCompletion": "The dorsal fin",
+      "sourceName": "Friedman et al., Proceedings of the Royal Society B",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23864599/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "remora",
+        "shark",
+        "fish",
+        "anatomy",
+        "evolution"
+      ]
+    },
+    {
+      "id": "general-s5k-136-004",
+      "text": "Which limbs hold a hermit crab's borrowed shell in place from the inside while it walks?",
+      "correctCompletion": "Its back legs",
+      "sourceName": "Monterey Bay Aquarium",
+      "sourceUrl": "https://www.montereybayaquarium.org/globalassets/mba/pdf/education/activities/critter-cards/aquarium-crittercards-rocky-shore.pdf#page=2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hermit",
+        "crab",
+        "shells",
+        "animals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-139-004",
+      "text": "What part of the deep-sea jelly Deepstaria closes around prey like a big flexible bag?",
+      "correctCompletion": "Its bell",
+      "sourceName": "Monterey Bay Aquarium Research Institute",
+      "sourceUrl": "https://www.mbari.org/news/gulf-of-california-2015-leg-2-midwater-ecology-log-6/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "jellyfish",
+        "deep-sea",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-141-004",
+      "text": "How does a leafy sea dragon swallow tiny shrimp through its long, narrow snout?",
+      "correctCompletion": "Sucks them in like a straw",
+      "sourceName": "Monterey Bay Aquarium",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/leafy-sea-dragon",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "seadragon",
+        "fish",
+        "feeding",
+        "ocean"
+      ]
+    },
+    {
+      "id": "general-s5k-149-001",
+      "text": "Unlike many squid, the vampire squid can’t squirt ink, so what does it release to distract a predator?",
+      "correctCompletion": "Glowing fluid",
+      "sourceName": "Monterey Bay Aquarium Research Institute, Vampire squid",
+      "sourceUrl": "https://www.mbari.org/animal/vampire-squid/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cephalopods",
+        "defenses",
+        "bioluminescence"
+      ]
+    },
+    {
+      "id": "general-s5k-156-001",
+      "text": "The New Zealand abalone called pāua has a row of holes in its shell; what passes out through them after flowing over its gills?",
+      "correctCompletion": "Water",
+      "sourceName": "Te Papa, Pāua (Haliotis iris)",
+      "sourceUrl": "https://collections.tepapa.govt.nz/topic/988",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "shellfish",
+        "respiration",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "general-s5k-156-003",
+      "text": "In many snailfish, which body parts form a gripping disc that can hold them to rocks, seaweed or even a crab?",
+      "correctCompletion": "Fins on the belly",
+      "sourceName": "Monterey Bay Aquarium Research Institute, Snailfish",
+      "sourceUrl": "https://www.mbari.org/animal/snailfish/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "fish",
+        "anatomy",
+        "deep-sea"
+      ]
+    },
+    {
+      "id": "general-s5k-161-001",
+      "text": "What does the small amount of material released by a hagfish mix with to swell into a much larger cloud of slime?",
+      "correctCompletion": "Surrounding seawater",
+      "sourceName": "Natural History Museum, Hagfishes: how much slime can a slime eel make?",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hagfish",
+        "marine-defenses",
+        "slime"
+      ]
+    },
+    {
+      "id": "general-s5k-167-001",
+      "text": "Which animals can move into a Venus’s flower basket sponge as youngsters, then grow too large to get back out?",
+      "correctCompletion": "Shrimp",
+      "sourceName": "NOAA Ocean Exploration, Are glass sponges made of glass?",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/ocean-fact/glass-sponges/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sponges",
+        "marine-life",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "general-s5k-170-002",
+      "text": "What does the bloody-belly comb jelly’s dark red stomach help hide after it eats?",
+      "correctCompletion": "The glow of its prey",
+      "sourceName": "Monterey Bay Aquarium Research Institute, Bloody-belly comb jelly",
+      "sourceUrl": "https://www.mbari.org/animal/bloody-belly-comb-jelly/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "jellies",
+        "bioluminescence",
+        "deep-sea"
+      ]
+    },
+    {
+      "id": "general-s5k-175-002",
+      "text": "What familiar shape has been used to describe the transparent young eels drifting out of the Sargasso Sea?",
+      "correctCompletion": "A willow leaf",
+      "sourceName": "NOAA Marine Fisheries Review, eel life-history account",
+      "sourceUrl": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/MFR/mfr404/mfr4041.pdf#page=4",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "eels",
+        "life-cycle",
+        "sargasso-sea"
+      ]
+    },
+    {
+      "id": "general-s5k-179-002",
+      "text": "What can an octopus detect with the suckers on its arms besides how an object feels?",
+      "correctCompletion": "How it tastes",
+      "sourceName": "Harvard University, Octopus suction cups hold its taste and touch sensors",
+      "sourceUrl": "https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "octopus",
+        "senses",
+        "marine-life"
+      ]
+    },
+    {
+      "id": "general-s5k-182-002",
+      "text": "Why does a chambered nautilus move liquid out of chambers in its shell as it grows?",
+      "correctCompletion": "To regulate its buoyancy",
+      "sourceName": "FAO Species Catalogue for Fishery Purposes, Chambered Nautiluses",
+      "sourceUrl": "https://repository.si.edu/server/api/core/bitstreams/3cebb988-d5c7-4c8c-b6af-209a625d81ef/content#page=64",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "nautilus",
+        "shell",
+        "buoyancy"
+      ]
+    },
+    {
+      "id": "general-s5k-185-001",
+      "text": "How can water around an upside-down jellyfish sting even if you never brush against the animal’s tentacles?",
+      "correctCompletion": "Stinging cells in released mucus",
+      "sourceName": "Ames et al., Cassiosomes are stinging-cell structures in the mucus of the upside-down jellyfish",
+      "sourceUrl": "https://repository.library.noaa.gov/view/noaa/50098",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "jellyfish",
+        "stings",
+        "marine-defenses"
+      ]
+    },
+    {
+      "id": "general-s5k-205-003",
+      "text": "In an experiment, how did archerfish learn to hit fast-moving targets without taking practice shots of their own?",
+      "correctCompletion": "By watching another fish shoot",
+      "sourceName": "Schuster et al., Current Biology, Animal cognition: how archer fish learn to down rapidly moving targets",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16488871/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fish",
+        "animal-learning",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-207-002",
+      "text": "According to New Zealand’s Te Papa museum, roughly how wide can a living colossal squid’s eye be, in centimetres?",
+      "correctCompletion": "About 27 centimetres",
+      "sourceName": "Te Papa, The eyes of the colossal squid",
+      "sourceUrl": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/colossal-squid/anatomy-colossal-squid/eyes-colossal-squid",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cephalopods",
+        "deep-sea",
+        "eyes"
+      ]
+    },
+    {
+      "id": "general-s5k-214-004",
+      "text": "What signal can a hammerhead shark detect from a stingray hiding completely under sand?",
+      "correctCompletion": "A weak electrical field",
+      "sourceName": "NOAA Fisheries, Sharpen Your Shark Facts",
+      "sourceUrl": "https://www.fisheries.noaa.gov/feature-story/sharpen-your-shark-facts",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sharks",
+        "stingrays",
+        "senses"
+      ]
+    },
+    {
+      "id": "general-s5k-218-002",
+      "text": "Which part of a bat ray forms hard plates that can crush a clam shell?",
+      "correctCompletion": "Its teeth",
+      "sourceName": "Monterey Bay Aquarium, Bat ray",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/bat-ray",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "rays",
+        "feeding",
+        "marine-life"
+      ]
+    },
+    {
+      "id": "general-s5k-227-002",
+      "text": "Baleen was once called whalebone, but it’s made mostly of what protein also found in your fingernails?",
+      "correctCompletion": "Keratin",
+      "sourceName": "Te Papa, Whale Lab: Feeding",
+      "sourceUrl": "https://www.tepapa.govt.nz/about/touring-exhibitions/whales-tohora/whale-lab/feeding",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "whales",
+        "keratin",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-235-001",
+      "text": "What structures on a living sand dollar help move tiny food particles across its body to the mouth underneath?",
+      "correctCompletion": "Tiny spines",
+      "sourceName": "Monterey Bay Aquarium, Sand dollar",
+      "sourceUrl": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sand-dollar",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sand-dollars",
+        "marine-life",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-241-002",
+      "text": "Atlantic salmon bury their eggs in a riverbed nest called a redd. What material normally covers the eggs?",
+      "correctCompletion": "Gravel",
+      "sourceName": "U.S. Geological Survey archive, New England’s Rivers and Atlantic Salmon",
+      "sourceUrl": "https://www.cerc.usgs.gov/pubs/center/pdfdocs/90676.pdf#page=4",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "salmon",
+        "rivers",
+        "spawning"
+      ]
+    },
+    {
+      "id": "general-s5k-241-003",
+      "text": "In a mirror experiment with cleaner wrasse, researchers chose a mark that looked like what would actually bother the fish on its skin?",
+      "correctCompletion": "A parasite",
+      "sourceName": "Scientific Reports, Rapid self-recognition ability in the cleaner fish",
+      "sourceUrl": "https://www.nature.com/articles/s41598-025-25837-0",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cleaner-wrasse",
+        "fish",
+        "cognition"
+      ]
+    },
+    {
+      "id": "general-s5k-263-001",
+      "text": "Why are the giant clam’s iridescent cells useful to the tiny algae living inside its tissues?",
+      "correctCompletion": "They channel light to the algae",
+      "sourceName": "Holt et al., Journal of the Royal Society Interface, Photosymbiotic giant clams are transformers of solar flux",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4223897/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "giant-clams",
+        "photosynthesis",
+        "marine-symbiosis"
+      ]
+    },
+    {
+      "id": "general-s5k-283-003",
+      "text": "Some humpback whales trap fish in a circular net made of what?",
+      "correctCompletion": "Bubbles",
+      "sourceName": "NOAA Fisheries",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/humpback-whale",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "whales",
+        "ocean",
+        "hunting",
+        "teamwork"
+      ]
+    },
+    {
+      "id": "general-s5k-286-005",
+      "text": "When hermit crabs queue for a new shell, how do they arrange themselves?",
+      "correctCompletion": "By size",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/seven-sneaky-survival-strategies-reef-animals.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hermit",
+        "crab",
+        "shells",
+        "queue",
+        "animal",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-292-002",
+      "text": "Some feather stars can leave the seabed and swim. What do they move to do it?",
+      "correctCompletion": "Their arms",
+      "sourceName": "Smithsonian Ocean",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sea-stars-urchins-and-relatives",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "feather",
+        "star",
+        "swimming",
+        "echinoderm",
+        "marine"
+      ]
+    },
+    {
+      "id": "general-s5k-302-002",
+      "text": "On the final leg home, what sense helps Pacific salmon find the stream they grew up in?",
+      "correctCompletion": "Smell",
+      "sourceName": "NOAA Fisheries",
+      "sourceUrl": "https://www.fisheries.noaa.gov/west-coast/science-data/fish-olfaction-and-homing-research",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "salmon",
+        "navigation",
+        "sense",
+        "rivers"
+      ]
+    },
+    {
+      "id": "general-s5k-310-002",
+      "text": "What fabric catches plankton inside torpedo-shaped scientific recorders towed by ships?",
+      "correctCompletion": "Silk",
+      "sourceName": "Marine Biological Association",
+      "sourceUrl": "https://www.mba.ac.uk/hopeful-future-for-endangered-whales-thanks-to-funding-boost/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "plankton",
+        "ocean",
+        "survey",
+        "silk",
+        "mesh"
+      ]
+    },
+    {
+      "id": "general-s5k-314-001",
+      "text": "Why does a common limpet return to the same little dent in the rock when the tide goes out?",
+      "correctCompletion": "To keep from drying out",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/how-to-go-rockpooling.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "limpets",
+        "rock",
+        "pools",
+        "tides",
+        "behavior"
+      ]
+    }
+  ]
+}

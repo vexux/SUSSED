@@ -1,0 +1,766 @@
+{
+  "contentPackId": "anime-l-o-004",
+  "questions": [
+    {
+      "id": "anime-s5k-001-027",
+      "text": "Before ODD TAXI put its walrus cabbie on the streets of Japan, which country was the story supposed to take place in?",
+      "correctCompletion": "the United States",
+      "sourceName": "Anime Trending: Interview With ODD TAXI Director Baku Kinoshita",
+      "sourceUrl": "https://anitrendz.net/news/2022/08/31/interview-odd-taxi-director-baku-kinoshita/",
+      "category": "odd-taxi",
+      "difficulty": "medium",
+      "tags": [
+        "discarded-idea",
+        "setting-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-022-002",
+      "text": "In ODD TAXI, the actors sometimes skipped sounds another anime might add when a character moves or realizes something. What kinds of sounds did they leave out?",
+      "correctCompletion": "Little grunts and gasps",
+      "sourceName": "Otaku News: ODDTAXI interview with Riho Iida and Ryohei Kimura",
+      "sourceUrl": "https://www.otakunews.com/us/Article/9823/oddtaxi-voice-actor-interview",
+      "category": "odd-taxi",
+      "difficulty": "medium",
+      "tags": [
+        "naturalistic-performance",
+        "audio-subtraction"
+      ]
+    },
+    {
+      "id": "anime-s5k-026-007",
+      "text": "ODD TAXI is a tightly plotted mystery, but while storyboarding the first half, what crucial piece of information did the director himself not have?",
+      "correctCompletion": "How the story ended",
+      "sourceName": "XD: Baku Kinoshita interview on Odd Taxi’s production",
+      "sourceUrl": "https://exp-d.com/interview/18467/",
+      "category": "odd-taxi",
+      "difficulty": "medium",
+      "tags": [
+        "mystery-production",
+        "episode-by-episode"
+      ]
+    },
+    {
+      "id": "anime-s5k-098-003",
+      "text": "Asked to imagine Robert De Niro’s Taxi Driver character in the world of Odd Taxi, what animal did Baku Kinoshita cast him as on the spot?",
+      "correctCompletion": "A buffalo",
+      "sourceName": "Animation World Network: Baku Kinoshita on Odd Taxi and The Last Blossom",
+      "sourceUrl": "https://www.awn.com/animationworld/walrus-taxi-driver-and-talking-plant-baku-kinoshita-interview",
+      "category": "odd-taxi",
+      "difficulty": "medium",
+      "tags": [
+        "interview",
+        "character-design",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-158-001",
+      "text": "The first ODD TAXI pitch was a slice-of-life story with Odokawa as a side character. What kind of students were the original three leads?",
+      "correctCompletion": "University students",
+      "sourceName": "TOKION: ODD TAXI staff roundtable",
+      "sourceUrl": "https://tokion.jp/2022/04/08/oddtaxi-kazuya-konomoto-x-baku-kinoshita-x-daisuke-hiraga/",
+      "category": "odd-taxi",
+      "difficulty": "medium",
+      "tags": [
+        "development",
+        "casting",
+        "mystery"
+      ]
+    },
+    {
+      "id": "anime-s5k-158-002",
+      "text": "Which anime’s films influenced how ODD TAXI’s director draws animals with unusual features?",
+      "correctCompletion": "One Piece",
+      "sourceName": "ComicBook: Interview with Baku Kinoshita",
+      "sourceUrl": "https://comicbook.com/anime/news/odd-taxi-anime-interview/",
+      "category": "odd-taxi",
+      "difficulty": "easy",
+      "tags": [
+        "character-design",
+        "influence",
+        "anime"
+      ]
+    },
+    {
+      "id": "anime-s5k-154-001",
+      "text": "Looking for Magical Doremi used computer animation for some magic, but which part of its beach scenes was drawn by hand to keep the old show’s feel?",
+      "correctCompletion": "The waves",
+      "sourceName": "CGWORLD: Interview with Junichi Sato and Yū Kamatani",
+      "sourceUrl": "https://cgworld.jp/feature/202011-doremi1.html",
+      "category": "ojamajo-doremi",
+      "difficulty": "medium",
+      "tags": [
+        "hand-drawn",
+        "coast",
+        "nostalgia"
+      ]
+    },
+    {
+      "id": "anime-s5k-154-002",
+      "text": "In Looking for Magical Doremi, travelers sometimes keep the same bottoms from one day to the next. Which item of clothing did the animators make sure to change?",
+      "correctCompletion": "Their shirts",
+      "sourceName": "CGWORLD: Interview with Junichi Sato and Yū Kamatani",
+      "sourceUrl": "https://cgworld.jp/feature/202011-doremi1.html",
+      "category": "ojamajo-doremi",
+      "difficulty": "medium",
+      "tags": [
+        "costumes",
+        "continuity",
+        "travel"
+      ]
+    },
+    {
+      "id": "anime-s5k-039-005",
+      "text": "In an RPG parody in On Air Dekinai!, the heroes are attacked by food. What do they have to do to the dishes to level up?",
+      "correctCompletion": "film them so they look delicious",
+      "sourceName": "TV Tokyo: On Air Dekinai! official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/oadekinai/episodes/index.html",
+      "category": "on-air-dekinai",
+      "difficulty": "medium",
+      "tags": [
+        "game-parody",
+        "food-photography"
+      ]
+    },
+    {
+      "id": "anime-s5k-047-001",
+      "text": "To get footage he could draw over for the climax of On-Gaku: Our Sound, the director organized a real ____.",
+      "correctCompletion": "live concert",
+      "sourceName": "Japan Media Arts Festival: Expanded Animation, Kenji Iwaisawa",
+      "sourceUrl": "https://www.bunka.go.jp/j-mediaarts/animation2021/creators_file_2021/iwaisawa/index.html",
+      "category": "on-gaku",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "reference",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-090-003",
+      "text": "Before adapting On-Gaku: Our Sound, its director got to know the original manga artist somewhere neither of them was making the movie. Where did they meet?",
+      "correctCompletion": "At a part-time job",
+      "sourceName": "Otaku USA: Interview with On-Gaku: Our Sound director Kenji Iwaisawa",
+      "sourceUrl": "https://otakuusamagazine.com/interview-on-gaku-our-sound-director-kenji-iwaisawa/",
+      "category": "on-gaku",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "creator",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-095-001",
+      "text": "The director of On-Gaku: Our Sound used reference tracks to explain what he wanted to musicians. What limitation did he share with the film’s teenage band?",
+      "correctCompletion": "he couldn’t play an instrument",
+      "sourceName": "Cartoon Brew: Kenji Iwaisawa interview on On-Gaku: Our Sound",
+      "sourceUrl": "https://www.cartoonbrew.com/interviews/no-budget-no-animation-pros-no-problem-for-kenji-iwaisawa-director-of-the-madcap-anime-feature-our-sound-193188.html",
+      "category": "on-gaku",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "production",
+        "parallels"
+      ]
+    },
+    {
+      "id": "anime-s5k-095-002",
+      "text": "On-Gaku: Our Sound had too little money to hire a conventional animation crew. Where did the director find many of the people who helped make the film?",
+      "correctCompletion": "On social media",
+      "sourceName": "GKIDS: Rotoscoping Behind the Scenes in On-Gaku: Our Sound",
+      "sourceUrl": "https://gkids.com/2021/04/14/rotoscoping-behind-the-scenes-in-on-gaku-our-sound/",
+      "category": "on-gaku",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "production",
+        "hiring"
+      ]
+    },
+    {
+      "id": "anime-s5k-095-003",
+      "text": "In On-Gaku: Our Sound, three school misfits start a rock band called Kobujutsu. What does their name refer to instead of music?",
+      "correctCompletion": "Traditional martial arts",
+      "sourceName": "BIFAN official program: On-Gaku: Our Sound",
+      "sourceUrl": "https://www.bifan.kr/eng/bifan/history_program_view.asp?pk_seq=5598&sc_category1=&sc_year=2020",
+      "category": "on-gaku",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "story",
+        "naming"
+      ]
+    },
+    {
+      "id": "anime-s5k-147-004",
+      "text": "For the re-release of On-Gaku: Our Sound, the director polished the drawings but made a rule about how many new shots he could add. What was his limit?",
+      "correctCompletion": "Zero",
+      "sourceName": "Cartoon Brew: Interview with Kenji Iwaisawa",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/kenji-iwaisawa-100-meters-on-gaku-255354.html",
+      "category": "on-gaku",
+      "difficulty": "medium",
+      "tags": [
+        "rerelease",
+        "editing",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-013",
+      "text": "While testing how to film the sprinters for 100 Meters, the crew was almost instantly overtaken. What was the camera operator riding?",
+      "correctCompletion": "a bicycle",
+      "sourceName": "Movie Walker Press: Interview with the director and creator of 100 Meters",
+      "sourceUrl": "https://press.moviewalker.jp/news/article/1294076/",
+      "category": "one-hundred-meters",
+      "difficulty": "medium",
+      "tags": [
+        "camera-mishap",
+        "rotoscoping"
+      ]
+    },
+    {
+      "id": "anime-s5k-032-001",
+      "text": "To capture the sound of sprinting for 100 Meters, the crew fitted real track athletes with microphones. Where on the runners did they put them?",
+      "correctCompletion": "around their ankles",
+      "sourceName": "TBS Innovation Land: 100 Meters production interview",
+      "sourceUrl": "https://innovation.tbs.co.jp/neo_report/1027/",
+      "category": "one-hundred-meters",
+      "difficulty": "medium",
+      "tags": [
+        "field-recording",
+        "running-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-049-004",
+      "text": "The director of 100 Meters didn’t draw any of the runners in the film. What did he personally draw for the long rain sequence?",
+      "correctCompletion": "All the trees",
+      "sourceName": "Anime News Network: 100 Meters Director Kenji Iwaisawa on Artistic Originality",
+      "sourceUrl": "https://my.worldacg.com/interview/2025-10-15/100-meters-anime-film-director-kenji-iwaisawa-attention-to-detail-puts-artistic-originality-first/.229739",
+      "category": "one-hundred-meters",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "scenery",
+        "weather"
+      ]
+    },
+    {
+      "id": "anime-s5k-147-002",
+      "text": "For just three seconds of 100 Meters when the runners are still kids, the art director said the team drew how many separate backgrounds?",
+      "correctCompletion": "29",
+      "sourceName": "GIGAZINE: Interview with Kenji Iwaisawa",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20250924-hyakuemu-kenji-iwaisawa-interview/",
+      "category": "one-hundred-meters",
+      "difficulty": "hard",
+      "tags": [
+        "background-art",
+        "hand-drawn",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-266-001",
+      "text": "During one race in 100 Meters, the director lets the sound tell you what the runner is doing. What does the film show instead of Komiya running?",
+      "correctCompletion": "The sky",
+      "sourceName": "Animation World Network: Kenji Iwaisawa interview on 100 Meters",
+      "sourceUrl": "https://www.awn.com/animationworld/kenji-iwaisawa-talks-rotoscoping-and-mental-breakdowns-100-meters",
+      "category": "one-hundred-meters",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "sports",
+        "framing"
+      ]
+    },
+    {
+      "id": "anime-b002-op-franky-underwear",
+      "text": "In ONE PIECE, Franky takes pride in his signature outfit, especially his?",
+      "correctCompletion": "bikini briefs",
+      "sourceName": "ONE PIECE Official Character Profile: Franky",
+      "sourceUrl": "https://one-piece.com/character/franky/",
+      "category": "anime",
+      "difficulty": "hard",
+      "tags": [
+        "op",
+        "bizarre-trivia"
+      ]
+    },
+    {
+      "id": "anime-b009-onepiece-vicke",
+      "text": "Which childhood anime about a boy who wanted to become a Viking helped inspire Eiichiro Oda’s love of pirates?",
+      "correctCompletion": "Vicke the Little Viking",
+      "sourceName": "VIZ - Interview with Eiichiro Oda",
+      "sourceUrl": "https://www.viz.com/blog/posts/interview-eiichiro-oda-466",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-001",
+      "text": "When the creators of One Piece Fan Letter were figuring out how all the little stories should fit together, where did they paste and rearrange their ideas as a group?",
+      "correctCompletion": "an online whiteboard",
+      "sourceName": "Newtype / Anime News Network: Creators Behind One Piece Fan Letter, Part 2",
+      "sourceUrl": "https://my.worldacg.com/newtype/2025-02-11/exclusive-interview-with-creators-behind-one-piece-fan-letter-part-2/.220541",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "story-structure",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-004",
+      "text": "For One Piece Fan Letter, the animation director tried using the sharp Enies Lobby art style. Why did he switch to the rounder look of earlier One Piece art?",
+      "correctCompletion": "the animation looked too stiff",
+      "sourceName": "Newtype / Anime News Network: Creators Behind One Piece Fan Letter, Part 2",
+      "sourceUrl": "https://my.worldacg.com/newtype/2025-02-11/exclusive-interview-with-creators-behind-one-piece-fan-letter-part-2/.220541",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "character-drawing",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-007",
+      "text": "What ability did the One Piece Fan Letter director say helped her screenwriter shape the rhythm of lines so they would sound right aloud?",
+      "correctCompletion": "perfect pitch",
+      "sourceName": "Newtype / Anime News Network: Creators Behind One Piece Fan Letter, Part 2",
+      "sourceUrl": "https://my.worldacg.com/newtype/2025-02-11/exclusive-interview-with-creators-behind-one-piece-fan-letter-part-2/.220541",
+      "category": "one-piece",
+      "difficulty": "hard",
+      "tags": [
+        "writing-process",
+        "dialogue-rhythm"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-026",
+      "text": "The director of One Piece Film: Red paid attention to faint conversations behind the main dialogue. Which long-running Japanese film series made him notice that trick?",
+      "correctCompletion": "It’s Tough Being a Man",
+      "sourceName": "Animate Times: Goro Taniguchi’s New Challenge in One Piece Film: Red",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1659075179",
+      "category": "one-piece",
+      "difficulty": "hard",
+      "tags": [
+        "background-dialogue",
+        "film-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-013",
+      "text": "An early One Piece Film Red design had Uta carrying what instrument on her back?",
+      "correctCompletion": "A guitar",
+      "sourceName": "One Piece Film Red official interviews: director and screenwriter",
+      "sourceUrl": "https://www.onepiece-film.jp/red/interview/",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "early-concept"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-016",
+      "text": "In One Piece Film Red, when Uta spots Luffy from the stage, what part of her design springs up like it’s surprised too?",
+      "correctCompletion": "The back of her hair",
+      "sourceName": "One Piece Film Red official interviews: director and screenwriter",
+      "sourceUrl": "https://www.onepiece-film.jp/red/interview/",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "character-animation",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-010-009",
+      "text": "Eiichiro Oda didn’t want Chopper to look like a cute mascot in One Piece. What feature did he draw longer before an animator rounded out the design?",
+      "correctCompletion": "His nose",
+      "sourceName": "One Piece Strong World official companion: Eiichiro Oda interview",
+      "sourceUrl": "https://mugiwaranonakama.blogspot.com/2009/12/interview-with-odacchi-strong-world.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "early-design",
+        "mascot"
+      ]
+    },
+    {
+      "id": "anime-s5k-012-006",
+      "text": "A One Piece sound effects artist wanted part of the crew’s ship removed because footsteps on it sounded wrong in tense scenes. What part?",
+      "correctCompletion": "the lawn",
+      "sourceName": "The One Piece Podcast: Interview with sound effects artist Hidenori Arai and producer Tadashi Jinbo",
+      "sourceUrl": "https://www.onepiecepodcast.com/one-piece-news/2014/05/15/interview-with-hidenori-arai-and-tadashi-jinbo",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "foley",
+        "ship-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-012-010",
+      "text": "The One Piece team had to put together a recap just four episodes in. What scheduled event had been rained out?",
+      "correctCompletion": "a baseball game",
+      "sourceName": "The One Piece Podcast: Interview with sound effects artist Hidenori Arai and producer Tadashi Jinbo",
+      "sourceUrl": "https://www.onepiecepodcast.com/one-piece-news/2014/05/15/interview-with-hidenori-arai-and-tadashi-jinbo",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "broadcast-surprise",
+        "recap"
+      ]
+    },
+    {
+      "id": "anime-s5k-017-005",
+      "text": "The One Piece crew made Bartolomeo a wanted poster before the manga had shown one. Where in the TV anime did viewers get to see it?",
+      "correctCompletion": "In the commercial-break bumpers",
+      "sourceName": "The One Piece Podcast: Interview with Bartolomeo actor Showtaro Morikubo",
+      "sourceUrl": "https://onepiecepodcast.squarespace.com/one-piece-news/2016/10/18/interview-voice-bartolomeo-showtaro-morikubo",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "anime-original",
+        "wanted-poster"
+      ]
+    },
+    {
+      "id": "anime-s5k-021-002",
+      "text": "Before the cast of One Piece Fan Letter was drawn in the series’ signature style, the director mocked up the characters using ____.",
+      "correctCompletion": "Nintendo Mii avatars",
+      "sourceName": "Real Sound: One Piece Fan Letter production guide and Keisuke Mori’s design work",
+      "sourceUrl": "https://realsound.jp/book/2025/06/post-2056488_2.html/amp",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "character-prototype",
+        "video-game-tool"
+      ]
+    },
+    {
+      "id": "anime-s5k-021-006",
+      "text": "For a shot of a bookseller crouching in One Piece Fan Letter, the animators drew a part of the character the camera never shows. What did they draw anyway?",
+      "correctCompletion": "The lower half of the body",
+      "sourceName": "Real Sound: One Piece Fan Letter production guide and Keisuke Mori’s design work",
+      "sourceUrl": "https://realsound.jp/book/2025/06/post-2056488_2.html/amp",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "out-of-frame",
+        "animation-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-049-007",
+      "text": "For the woodblock-print look in the One Piece anime, what kind of tiny real-world plant did animation director Kenji Yokoyama compare the show’s trees to?",
+      "correctCompletion": "Bonsai trees",
+      "sourceName": "Anime News Network: Bringing One Piece to the Screen with Yasunori Koyama, Kenji Yokoyama, and Tetsushi Akahori",
+      "sourceUrl": "https://my.worldacg.com/interview/2023-09-06/bringing-one-piece-to-the-screen-with-yasunori-koyama-kenji-yokoyama-and-tetsushi-akahori/.199768",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "art",
+        "nature",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-211-002",
+      "text": "Starting with One Piece’s Wano arc, the team processed the outlines during compositing so they looked like they’d been drawn with what?",
+      "correctCompletion": "An ink brush",
+      "sourceName": "Full Frontal interview with chief animation director Keiichi Ichikawa",
+      "sourceUrl": "https://fullfrontal.moe/keiichi-ichikawa/",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "wano",
+        "compositing"
+      ]
+    },
+    {
+      "id": "anime-s5k-212-003",
+      "text": "In One Piece, Luffy wanders into a Marine cafeteria deep in enemy territory. What is he happily eating when Nami catches up with him?",
+      "correctCompletion": "Curry",
+      "sourceName": "ONE PIECE.com anime episode guide",
+      "sourceUrl": "https://one-piece.com/anime/o3081/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "marines",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-254-001",
+      "text": "In One Piece, the Rumbar Pirates record “Binks’ Sake” for an old friend. What kind of animal is their intended listener?",
+      "correctCompletion": "A whale",
+      "sourceName": "One Piece official TV episode guide",
+      "sourceUrl": "https://one-piece.com/anime/380/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-264-001",
+      "text": "Chopper’s place in the crew is on the line in One Piece’s Davy Back Fight. What very unpiratelike sport does Luffy have to learn on the spot?",
+      "correctCompletion": "Roller skating",
+      "sourceName": "Crunchyroll: One Piece, Round 3! the Round-and-Round Roller Race!",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G6MG85P46/round-3-the-round-and-round-roller-race",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-264-002",
+      "text": "In One Piece’s roller race, coach Sanji lures the speedy Chiqicheetah off the course. What does he tempt him with?",
+      "correctCompletion": "Catnip",
+      "sourceName": "ONE PIECE.com: One Piece Episode 214",
+      "sourceUrl": "https://one-piece.com/anime/214/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "sports"
+      ]
+    },
+    {
+      "id": "bizarre-one-piece-chopper-poster",
+      "text": "According to Chopper's official profile, the photo used on his wanted poster was taken after he was lured by ____.",
+      "correctCompletion": "cotton candy",
+      "sourceName": "ONE PIECE.com — Tony Tony Chopper Official Character Profile",
+      "sourceUrl": "https://one-piece.com/character/chopper/index.html",
+      "category": "anime-canon",
+      "difficulty": "hard",
+      "tags": [
+        "one-piece",
+        "chopper",
+        "bounty-poster",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-one-piece-franky-centaur",
+      "text": "Franky's ridiculous modification in which his lower body splits and extends forward is called Franky ____.",
+      "correctCompletion": "Centaur",
+      "sourceName": "ONE PIECE.com — Franky Birthday Feature: Modified Body Gimmicks",
+      "sourceUrl": "https://one-piece.com/news/o20210309_12223/index.html",
+      "category": "anime-canon",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "one-piece",
+        "franky",
+        "cyborg",
+        "gag-technique",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-one-piece-sunny-fuel",
+      "text": "The Thousand Sunny, the Straw Hats' ship, uses ____ as its energy source.",
+      "correctCompletion": "cola",
+      "sourceName": "ONE PIECE.com — Thousand Sunny Official Character Profile",
+      "sourceUrl": "https://one-piece.com/character/Thousand_Sunny/index.html",
+      "category": "anime-canon",
+      "difficulty": "medium",
+      "tags": [
+        "one-piece",
+        "thousand-sunny",
+        "engineering",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "anime-s5k-018-002",
+      "text": "Saitama’s costume in One-Punch Man parodies a famous kids’ superhero. What baked good does the original hero have for a head?",
+      "correctCompletion": "A red bean bun",
+      "sourceName": "Sakura-Con 2017: Chikashi Kubota firsthand panel Q&A",
+      "sourceUrl": "https://marinasauce.wordpress.com/2017/04/17/sakura-con-2017-chikashi-kubota-qa/",
+      "category": "one-punch-man",
+      "difficulty": "medium",
+      "tags": [
+        "costume-parody",
+        "character-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-104-001",
+      "text": "For One-Punch Man’s first episode, the director wanted even the smallest movements to have detail. When Saitama flexes his hands, he made sure you could see wrinkles in his ____.",
+      "correctCompletion": "gloves",
+      "sourceName": "Yatta-Tachi: Shingo Natsume and Chikashi Kubota on One-Punch Man",
+      "sourceUrl": "https://yattatachi.com/one-punch-man-interview",
+      "category": "one-punch-man",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "production",
+        "costume"
+      ]
+    },
+    {
+      "id": "anime-s5k-104-002",
+      "text": "One-Punch Man reunited many animators who had already teamed up on what comedy about an alien hunter?",
+      "correctCompletion": "Space Dandy",
+      "sourceName": "Yatta-Tachi: Shingo Natsume and Chikashi Kubota on One-Punch Man",
+      "sourceUrl": "https://yattatachi.com/one-punch-man-interview",
+      "category": "one-punch-man",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "staff",
+        "science-fiction"
+      ]
+    },
+    {
+      "id": "anime-s5k-139-001",
+      "text": "Saitama smashes records on the Hero Association’s fitness tests in One-Punch Man, yet he barely qualifies. What part of the exam sinks his score?",
+      "correctCompletion": "The written test",
+      "sourceName": "TV Tokyo: One-Punch Man season-one episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/onepunchman/sp/episodes/index.html",
+      "category": "one-punch-man",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "superheroes",
+        "exams"
+      ]
+    },
+    {
+      "id": "anime-s5k-139-002",
+      "text": "In One-Punch Man, Saitama has to find an incident before he’s fired as a new Class C hero. What bit of paperwork do heroes of his rank owe every week?",
+      "correctCompletion": "An activity report",
+      "sourceName": "TV Tokyo: One-Punch Man season-one episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/onepunchman/sp/episodes/index.html",
+      "category": "one-punch-man",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "superheroes",
+        "work"
+      ]
+    },
+    {
+      "id": "anime-s5k-159-003",
+      "text": "Saitama enters a One-Punch Man martial arts tournament under another fighter’s name. What does he wear to pass for him?",
+      "correctCompletion": "A wig",
+      "sourceName": "TV Tokyo: One-Punch Man season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/onepunchman2/episodes/",
+      "category": "one-punch-man",
+      "difficulty": "easy",
+      "tags": [
+        "tournament",
+        "disguise",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-191-003",
+      "text": "People in One-Punch Man call King the strongest man on Earth. What does he actually spend his free time doing with Saitama?",
+      "correctCompletion": "Playing video games",
+      "sourceName": "One-Punch Man official anime character visual guide",
+      "sourceUrl": "https://onepunchman-anime.net/news/archives/6279",
+      "category": "one-punch-man",
+      "difficulty": "easy",
+      "tags": [
+        "heroes",
+        "gaming"
+      ]
+    },
+    {
+      "id": "anime-s5k-069-001",
+      "text": "On some shots in Oni: Thunder God’s Tale, the director left characters’ faces dark and let the light fall on their ____ instead.",
+      "correctCompletion": "bellies",
+      "sourceName": "Slashfilm: Dice Tsutsumi on Oni: Thunder God’s Tale",
+      "sourceUrl": "https://www.slashfilm.com/1065886/oni-thunder-gods-tale-director-on-craig-robinsons-charm-and-making-cg-look-like-stop-motion-exclusive-interview/",
+      "category": "oni-thunder-gods-tale",
+      "difficulty": "medium",
+      "tags": [
+        "lighting",
+        "production",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-092-002",
+      "text": "In Ōoku: The Inner Chambers, the shogun tells the men of the court to entertain her while dressed as ____.",
+      "correctCompletion": "women",
+      "sourceName": "Netflix: Ōoku: The Inner Chambers episode guide",
+      "sourceUrl": "https://www.netflix.com/in/title/81464005",
+      "category": "ooku-the-inner-chambers",
+      "difficulty": "medium",
+      "tags": [
+        "court",
+        "fashion",
+        "alternate-history"
+      ]
+    },
+    {
+      "id": "anime-b006-oshi-no-ko-90-minute",
+      "text": "Oshi no Ko's first anime episode was unusual because its premiere was approximately how long?",
+      "correctCompletion": "90 minutes",
+      "sourceName": "Anime Corner staff interview",
+      "sourceUrl": "https://animecorner.me/interview-oshi-no-ko-staff-on-the-animes-creation-and-popularity/",
+      "category": "oshi-no-ko",
+      "difficulty": "easy",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "oshi-no-ko"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-044",
+      "text": "At Oshi no Ko’s orchestra concert the musicians played all at once. How did composer Takuro Iga say the TV soundtrack sessions differed?",
+      "correctCompletion": "instrument sections recorded separately",
+      "sourceName": "Animate Times: Composer Takuro Iga on the Oshi no Ko Score and Orchestra Concert",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1763350509",
+      "category": "oshi-no-ko",
+      "difficulty": "medium",
+      "tags": [
+        "recording-process",
+        "orchestra"
+      ]
+    },
+    {
+      "id": "anime-s5k-245-002",
+      "text": "Otogi Zoshi jumps from the year 972 to modern Tokyo. What property has the teenage Hikaru inherited in the modern story?",
+      "correctCompletion": "An apartment building",
+      "sourceName": "Production I.G Otogi Zoshi official series overview",
+      "sourceUrl": "https://productionig.com/contents/works_sp/06_/index.html",
+      "category": "otogi-zoshi",
+      "difficulty": "medium",
+      "tags": [
+        "time-shift",
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-b004-ouran-high-school-host-club-01",
+      "text": "Haruhi breaks a vase belonging to the Host Club, leaving a debt of ____ dollars in the VIZ synopsis.",
+      "correctCompletion": "80,000",
+      "sourceName": "VIZ official Ouran page",
+      "sourceUrl": "https://www.viz.com/ouran-high-school-host-club",
+      "category": "plot",
+      "difficulty": "hard",
+      "tags": [
+        "ouran-high-school-host-club",
+        "batch-004"
+      ]
+    }
+  ]
+}

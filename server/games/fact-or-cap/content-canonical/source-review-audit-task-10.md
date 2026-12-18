@@ -5,6 +5,10 @@ inspection. This file is an audit note, not a canonical record, review decision,
 factual verification, rights assessment, or approval for use. It does not change
 the legacy question packs. Page inspection date: 2026-10-11.
 
+The paths below describe the files inspected on that date. The
+[current review plan](review-shadow-batch.md) maps those question IDs to
+their present packs and the archived Anime examples.
+
 ## Scope and method
 
 The three identities below were resolved using the offline review packet

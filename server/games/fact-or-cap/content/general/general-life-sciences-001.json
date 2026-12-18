@@ -1,0 +1,1358 @@
+{
+  "contentPackId": "general-life-sciences-001",
+  "questions": [
+    {
+      "id": "birds-feathers",
+      "text": "The only living animal group with true feathers is the ____.",
+      "correctCompletion": "birds",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "traits"
+      ]
+    },
+    {
+      "id": "bowerbird-art-display",
+      "text": "Male Western bowerbirds build and decorate display structures called ____, separate from their nests.",
+      "correctCompletion": "bowers",
+      "sourceName": "Australian Museum - Western Bowerbird",
+      "sourceUrl": "https://australian.museum/learn/animals/birds/western-bowerbird/",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "birds",
+        "mating"
+      ]
+    },
+    {
+      "id": "cuckoo-egg-mimicry",
+      "text": "Some brood-parasitic cuckoos lay eggs that mimic the appearance of their host’s ____.",
+      "correctCompletion": "eggs",
+      "sourceName": "Cornell Lab of Ornithology — Brood Parasitism",
+      "sourceUrl": "https://www.allaboutbirds.org/news/why-do-cuckoos-lay-their-eggs-in-other-birds-nests/",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "birds",
+        "parasitism"
+      ]
+    },
+    {
+      "id": "emperor-largest-penguin",
+      "text": "The largest penguin species is the ____ penguin.",
+      "correctCompletion": "emperor",
+      "sourceName": "National Geographic — Emperor Penguin Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/birds/facts/emperor-penguin",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "penguins",
+        "Antarctica"
+      ]
+    },
+    {
+      "id": "emperor-penguin-egg-care",
+      "text": "During incubation, a male emperor penguin keeps its egg warm on its ____.",
+      "correctCompletion": "feet",
+      "sourceName": "National Geographic — Emperor Penguin Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/birds/facts/emperor-penguin",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "birds",
+        "penguins",
+        "parenting"
+      ]
+    },
+    {
+      "id": "flamingo-color",
+      "text": "Flamingos get their pink color from...",
+      "correctCompletion": "pigments in the algae and crustaceans they eat",
+      "sourceName": "Smithsonian's National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/flamingo",
+      "category": "wildlife",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "biology"
+      ]
+    },
+    {
+      "id": "flamingo-one-leg-standing",
+      "text": "Flamingos can stand on one leg for long periods, and research suggests the posture can reduce muscular effort and help conserve ____.",
+      "correctCompletion": "energy",
+      "sourceName": "Emory University — Why Flamingos Stand on One Leg",
+      "sourceUrl": "https://news.emory.edu/stories/2017/05/esc_flamingo/index.html",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "flamingos",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-005-006",
+      "text": "A kiwi sniffs for prey by putting the end of its bill close to the soil. What does it have at the tip that most birds have much farther back?",
+      "correctCompletion": "Nostrils",
+      "sourceName": "National Kiwi Hatchery — Kiwi Facts",
+      "sourceUrl": "https://nationalkiwihatchery.org.nz/about-us/kiwi-facts/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "kiwi",
+        "birds",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "general-s5k-010-007",
+      "text": "A male palm cockatoo can drum on a hollow tree with a stick it made. What does it grip the stick with while drumming?",
+      "correctCompletion": "One of its feet",
+      "sourceName": "Australian National University — Palm Cockatoos Beat Drum Like Ringo Starr",
+      "sourceUrl": "https://science.anu.edu.au/news-events/news/palm-cockatoos-beat-drum-ringo-starr",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cockatoo",
+        "tool-use",
+        "birds"
+      ]
+    },
+    {
+      "id": "general-s5k-019-006",
+      "text": "What does a common tailorbird sew together to make the cup that holds its nest?",
+      "correctCompletion": "Leaves",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/the-bird-that-stitches-its-home.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "tailorbird",
+        "nest",
+        "sewing"
+      ]
+    },
+    {
+      "id": "general-s5k-028-001",
+      "text": "Oxford’s preserved dodo still has tiny bits of soft tissue. Besides scales from a foot, which part of the bird still has skin?",
+      "correctCompletion": "The head",
+      "sourceName": "Oxford University Museum of Natural History",
+      "sourceUrl": "https://www.oumnh.ox.ac.uk/flight-dodo",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dodo",
+        "oxford",
+        "soft-tissue"
+      ]
+    },
+    {
+      "id": "general-s5k-029-006",
+      "text": "When a flamingo bends what looks like a backwards knee halfway down its leg, which joint are you actually seeing?",
+      "correctCompletion": "Its ankle",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "flamingo",
+        "ankle",
+        "leg-anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-033-005",
+      "text": "What tool has the Egyptian vulture been observed using to crack an ostrich egg?",
+      "correctCompletion": "A stone",
+      "sourceName": "U.S. Geological Survey research publication",
+      "sourceUrl": "https://www.usgs.gov/publications/tool-use-red-tailed-hawk-buteo-jamaicensis",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "egyptian-vulture",
+        "ostrich-egg",
+        "tools"
+      ]
+    },
+    {
+      "id": "general-s5k-034-007",
+      "text": "A woodpecker hammering a metal gutter probably isn’t looking for insects inside it. What might it be using the gutter to do?",
+      "correctCompletion": "Broadcast a loud territorial signal",
+      "sourceName": "Cornell Cooperative Extension",
+      "sourceUrl": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/66414/Woodpecker_and_Sapsucker_Damage_CCE_2023.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "woodpecker",
+        "drumming",
+        "metal-gutter"
+      ]
+    },
+    {
+      "id": "general-s5k-040-004",
+      "text": "In Ōamaru, New Zealand, a 25-metre tunnel beneath a road was built for animals that walk from the sea to their nests. Which animals use it?",
+      "correctCompletion": "Little blue penguins",
+      "sourceName": "New Zealand Education Gazette",
+      "sourceUrl": "https://gazette.education.govt.nz/stories/learning-from-the-little-blue-penguin-1HAuVu",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "oamaru",
+        "penguins",
+        "wildlife-underpass"
+      ]
+    },
+    {
+      "id": "general-s5k-043-005",
+      "text": "Nuthatches eavesdrop on chickadee alarm calls. What size predators prompted the strongest response in one study?",
+      "correctCompletion": "Smaller predators",
+      "sourceName": "PNAS research article, author copy",
+      "sourceUrl": "https://christempleton.github.io/ewExternalFiles/Templeton%26GreenePNAS2007.pdf#page=3",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "nuthatch",
+        "chickadee",
+        "alarm-call"
+      ]
+    },
+    {
+      "id": "general-s5k-045-005",
+      "text": "A northern royal albatross nicknamed Grandma raised a chick at Taiaroa Head for the last time at what age?",
+      "correctCompletion": "62 years old",
+      "sourceName": "New Zealand Department of Conservation",
+      "sourceUrl": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/albatrosses/royal-albatross-toroa",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "toroa",
+        "royal-albatross",
+        "grandma"
+      ]
+    },
+    {
+      "id": "general-s5k-045-006",
+      "text": "A black skimmer’s lower bill is longer than its upper bill. What does it do with the lower part when looking for fish?",
+      "correctCompletion": "Drags it through the water while flying",
+      "sourceName": "National Audubon Society",
+      "sourceUrl": "https://www.audubon.org/field-guide/bird/black-skimmer",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "black-skimmer",
+        "bill",
+        "fishing"
+      ]
+    },
+    {
+      "id": "general-s5k-049-004",
+      "text": "A chimney swift builds a nest that clings to a vertical wall. What does it make its glue out of?",
+      "correctCompletion": "Its saliva",
+      "sourceName": "U.S. Fish and Wildlife Service",
+      "sourceUrl": "https://www.fws.gov/story/chimney-swifts",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "chimney-swift",
+        "nest",
+        "adhesive"
+      ]
+    },
+    {
+      "id": "general-s5k-049-005",
+      "text": "Flamingos can live in intensely salty lakes, but chicks can get stuck when what builds up around their legs?",
+      "correctCompletion": "Rings of salt",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "flamingo",
+        "chicks",
+        "salt-rings"
+      ]
+    },
+    {
+      "id": "general-s5k-052-005",
+      "text": "Burrowing owls sometimes leave mammal dung at the entrance to the burrow. What snack does that attract?",
+      "correctCompletion": "Dung beetles",
+      "sourceName": "Nature research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15343324/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "burrowing-owl",
+        "dung-bait"
+      ]
+    },
+    {
+      "id": "general-s5k-052-007",
+      "text": "What brown marks on Antarctic sea ice helped researchers use satellite photos to locate emperor penguin colonies?",
+      "correctCompletion": "Stains from penguin droppings",
+      "sourceName": "British Antarctic Survey",
+      "sourceUrl": "https://www.bas.ac.uk/data/our-data/publication/penguins-from-space-faecal-stains-reveal-the-location-of-emperor-penguin-colonies/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "emperor-penguins",
+        "guano",
+        "satellite"
+      ]
+    },
+    {
+      "id": "general-s5k-053-006",
+      "text": "What does a peacock vibrate to make the rattling sound in its courtship display?",
+      "correctCompletion": "Its tail and train feathers",
+      "sourceName": "PLOS ONE research article via PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27119380/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "peacock",
+        "courtship",
+        "train-rattling"
+      ]
+    },
+    {
+      "id": "general-s5k-059-005",
+      "text": "A hummingbird has a bill longer than its head and body combined, excluding the tail. Which hummingbird is it?",
+      "correctCompletion": "The sword-billed hummingbird",
+      "sourceName": "Cleveland Zoological Society historical guide",
+      "sourceUrl": "https://resourcelibrary.clemetzoo.com/Download/PDF?fileName=1962_-_Zoo_Guidebook.pdf#page=132",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sword-billed-hummingbird",
+        "bill-length"
+      ]
+    },
+    {
+      "id": "general-s5k-071-005",
+      "text": "The American dipper searches for food underwater. What transparent part of its eyes helps it keep seeing while submerged?",
+      "correctCompletion": "A third eyelid",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/000/klmn_american-dipper.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "american-dipper",
+        "transparent-eyelid"
+      ]
+    },
+    {
+      "id": "general-s5k-076-005",
+      "text": "A brown pelican can come up from a dive with its pouch full. What does it do before swallowing the fish?",
+      "correctCompletion": "Lets the water drain from its pouch",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/brown-pelican",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "brown-pelican",
+        "pouch",
+        "draining"
+      ]
+    },
+    {
+      "id": "general-s5k-091-003",
+      "text": "What homemade 'paint' does a male satin bowerbird use on the walls of its courtship structure?",
+      "correctCompletion": "Chewed plants mixed with saliva",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://australian.museum/learn/animals/birds/satin-bowerbird/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "australia",
+        "birds",
+        "courtship",
+        "art"
+      ]
+    },
+    {
+      "id": "general-s5k-095-005",
+      "text": "What smelly substance can the hoopoe release from a gland beneath its tail to help defend its nest?",
+      "correctCompletion": "An oily secretion",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/explore/ology/biodiversity/whats-this-staying-safe",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "defense",
+        "hoopoe",
+        "nests"
+      ]
+    },
+    {
+      "id": "general-s5k-101-001",
+      "text": "New Caledonian crows make hooks from twigs. What other plant part have wild crows been seen cutting into barbed tools?",
+      "correctCompletion": "Pandanus leaves",
+      "sourceName": "Gavin R. Hunt, Nature",
+      "sourceUrl": "https://www.nature.com/articles/379249a0",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "crows",
+        "tools",
+        "plants",
+        "new-caledonia"
+      ]
+    },
+    {
+      "id": "general-s5k-103-006",
+      "text": "What shape does a male kākāpō dig into the ground before booming his mating call from it?",
+      "correctCompletion": "A shallow bowl",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://collections.tepapa.govt.nz/topic/1010",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "kakapo",
+        "parrots",
+        "new-zealand",
+        "calls"
+      ]
+    },
+    {
+      "id": "general-s5k-109-004",
+      "text": "A red crossbill slips its partly open beak between pinecone scales. What happens to the gap when the bird closes its beak?",
+      "correctCompletion": "It gets wider",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/red_crossbill/lifehistory",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "crossbill",
+        "birds",
+        "feeding",
+        "pinecones"
+      ]
+    },
+    {
+      "id": "general-s5k-113-002",
+      "text": "What do honey hunters in Mozambique do to get a wild greater honeyguide's attention and improve their chances of being led to a bees' nest?",
+      "correctCompletion": "Make a special call",
+      "sourceName": "Spottiswoode, Begg and Begg, Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27463674/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "honeyguides",
+        "human",
+        "cooperation",
+        "mozambique"
+      ]
+    },
+    {
+      "id": "general-s5k-124-005",
+      "text": "Besides its claws, what part of a woodpecker works like a prop against the trunk while it pecks?",
+      "correctCompletion": "Its stiff tail feathers",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://academy.allaboutbirds.org/built-to-peck-how-woodpeckers-avoid-brain-injury/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "woodpecker",
+        "birds",
+        "tail",
+        "locomotion"
+      ]
+    },
+    {
+      "id": "general-s5k-127-003",
+      "text": "A cave swiftlet can't see well inside its dark roost. What does it listen for after making a pair of clicks?",
+      "correctCompletion": "The returning echoes",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/explore/ology/zoology/whats-this-sensing",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "swiftlets",
+        "echolocation",
+        "cave"
+      ]
+    },
+    {
+      "id": "general-s5k-128-003",
+      "text": "What will acorn woodpeckers do when the nuts they wedged into tree holes dry out and grow loose?",
+      "correctCompletion": "Move them into smaller holes",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/acorn_woodpecker/lifehistory",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "woodpeckers",
+        "acorns",
+        "storage",
+        "animal",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-131-004",
+      "text": "To bring tiny prey to the surface, what motion does a feeding Wilson's phalarope use to make its own little whirlpool?",
+      "correctCompletion": "It spins in circles",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Wilsons_Phalarope/lifehistory",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "wetlands",
+        "phalarope",
+        "foraging"
+      ]
+    },
+    {
+      "id": "general-s5k-131-005",
+      "text": "When a flamingo filters shrimp and algae with its bill, which way is its head turned?",
+      "correctCompletion": "Upside down",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://academy.allaboutbirds.org/foraging-by-the-water/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "flamingo",
+        "filter",
+        "feeding",
+        "birds"
+      ]
+    },
+    {
+      "id": "general-s5k-133-004",
+      "text": "What feature of the male superb lyrebird reminded people of a musical instrument and gave the bird its name?",
+      "correctCompletion": "The shape of its tail feathers",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://australian.museum/learn/animals/birds/superb-lyrebird/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lyrebird",
+        "australia",
+        "birds",
+        "feathers"
+      ]
+    },
+    {
+      "id": "general-s5k-134-003",
+      "text": "What are the two bright yellow bulges a male Gunnison sage-grouse inflates on his chest during courtship?",
+      "correctCompletion": "Air sacs",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Gunnison_Sage-Grouse/id",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "grouse",
+        "birds",
+        "courtship",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-135-005",
+      "text": "How does Africa’s secretary bird usually travel while searching for prey?",
+      "correctCompletion": "On foot through the grass",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/secretary-bird",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "secretary",
+        "bird",
+        "africa",
+        "hunting",
+        "birds"
+      ]
+    },
+    {
+      "id": "general-s5k-137-004",
+      "text": "Which organs were unusually small in bar-tailed godwits sampled just as they began a trans-Pacific migration?",
+      "correctCompletion": "Their digestive organs",
+      "sourceName": "Piersma and Gill, The Auk",
+      "sourceUrl": "https://pure.rug.nl/ws/portalfiles/portal/3198919/1998AukPiersma.pdf#page=3",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "godwits",
+        "migration",
+        "birds",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "general-s5k-147-003",
+      "text": "A greater roadrunner can warm itself after a cold night by pointing its back at the sun and lifting its feathers. What does it expose?",
+      "correctCompletion": "A patch of dark skin",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Greater_Roadrunner/lifehistory",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "roadrunners",
+        "heat",
+        "desert",
+        "birds"
+      ]
+    },
+    {
+      "id": "general-s5k-147-004",
+      "text": "Why did brown-headed cowbirds historically follow bison herds across the Great Plains?",
+      "correctCompletion": "The bison flushed out insects",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/brown-headed_cowbird/lifehistory",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cowbirds",
+        "bison",
+        "prairie",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-147-005",
+      "text": "When a common cuckoo sneaks an egg into another bird's nest, what does she often do to one of the eggs that was already there?",
+      "correctCompletion": "Removes or bites it",
+      "sourceName": "Ecology and Evolution, primary field study",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716810/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cuckoos",
+        "brood",
+        "parasite",
+        "nest",
+        "eggs"
+      ]
+    },
+    {
+      "id": "general-s5k-149-002",
+      "text": "What injury does a killdeer sometimes fake to lure a predator away from its nest?",
+      "correctCompletion": "A broken wing",
+      "sourceName": "Cornell Lab of Ornithology, Killdeer Life History",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Killdeer/lifehistory",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "defenses",
+        "nests"
+      ]
+    },
+    {
+      "id": "general-s5k-150-003",
+      "text": "The European green woodpecker spends much of its time feeding on the ground because it uses its long tongue to lick up what?",
+      "correctCompletion": "Ants",
+      "sourceName": "Natural History Museum, British garden birds: Spring and summer highlights",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/british-garden-birds-spring-and-summer.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "birds",
+        "ecology",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-183-003",
+      "text": "In a study of captive penguins, the birds could distinguish scent samples from close relatives using oil collected from where?",
+      "correctCompletion": "A gland near the tail",
+      "sourceName": "University of Chicago, Smells may help birds identify their relatives",
+      "sourceUrl": "https://news.uchicago.edu/story/smells-may-help-birds-identify-their-relatives",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "penguins",
+        "scent",
+        "animal-behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-205-001",
+      "text": "In a study of an emperor penguin huddle, researchers estimated a movement of about how much could set off a ripple of readjustments?",
+      "correctCompletion": "About two centimetres",
+      "sourceName": "Gerum et al., New Journal of Physics, The origin of traveling waves in an emperor penguin huddle",
+      "sourceUrl": "https://iopscience.iop.org/article/10.1088/1367-2630/15/12/125022",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "penguins",
+        "collective-motion",
+        "antarctica"
+      ]
+    },
+    {
+      "id": "general-s5k-209-003",
+      "text": "Unlike ostriches and emus, New Zealand’s extinct moa had no trace of which appendages?",
+      "correctCompletion": "Wings",
+      "sourceName": "Te Ara, Moa: Appearance and breeding",
+      "sourceUrl": "https://teara.govt.nz/en/moa/page-3",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "moa",
+        "birds",
+        "evolution"
+      ]
+    },
+    {
+      "id": "general-s5k-216-003",
+      "text": "In most kiwi species, the egg can weigh roughly what fraction of the mother?",
+      "correctCompletion": "About one-fifth",
+      "sourceName": "Te Ara, Kiwi",
+      "sourceUrl": "https://teara.govt.nz/mi/kiwi/print",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "kiwi",
+        "eggs",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "general-s5k-228-002",
+      "text": "A male great frigatebird inflates a big red pouch in its throat. What is it doing at the time?",
+      "correctCompletion": "Courting",
+      "sourceName": "Cornell Lab of Ornithology, Great Frigatebird Identification",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Great_Frigatebird/id",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "frigatebirds",
+        "courtship",
+        "marine-birds"
+      ]
+    },
+    {
+      "id": "general-s5k-238-003",
+      "text": "When a hummingbird dips its tongue into nectar, what happens to the flattened grooves that helps draw the liquid in?",
+      "correctCompletion": "They spring open",
+      "sourceName": "Rico-Guevara, Fan and Rubega, Proceedings B, Hummingbird tongues are elastic micropumps",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26290074/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "hummingbirds",
+        "biomechanics",
+        "nectar"
+      ]
+    },
+    {
+      "id": "general-s5k-259-002",
+      "text": "When a male satin bowerbird picks up clothes pegs or bottle tops to decorate his bower, what color does he especially favor?",
+      "correctCompletion": "Blue",
+      "sourceName": "Australian Museum, Satin Bowerbird",
+      "sourceUrl": "https://australian.museum/learn/animals/birds/satin-bowerbird/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bowerbirds",
+        "behavior",
+        "australia"
+      ]
+    },
+    {
+      "id": "general-s5k-265-001",
+      "text": "When researchers played recordings of kea play calls to wild kea, what did the listening parrots do more of?",
+      "correctCompletion": "Playing",
+      "sourceName": "Schwing et al., Current Biology, Positive emotional contagion in a New Zealand parrot",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28324733/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "kea",
+        "parrots",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-271-001",
+      "text": "A kiwi’s shaggy coat looks like hair. What actually forms it?",
+      "correctCompletion": "Feathers",
+      "sourceName": "Te Ara, Kiwi: A Remarkable Bird",
+      "sourceUrl": "https://teara.govt.nz/en/kiwi/page-1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "kiwi",
+        "bird-plumage",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "general-s5k-287-001",
+      "text": "During its louder courtship song, which way does a male white bellbird swivel when a female shares the perch?",
+      "correctCompletion": "To face the female",
+      "sourceName": "Podos and Cohn-Haft, Current Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31639347/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "birds",
+        "courtship",
+        "amazon",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-292-003",
+      "text": "Each September, eastern bar-tailed godwits fly nonstop to New Zealand from where?",
+      "correctCompletion": "Alaska",
+      "sourceName": "New Zealand Department of Conservation",
+      "sourceUrl": "https://www.doc.govt.nz/eastern-bar-tailed-godwit",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "shorebirds",
+        "migration",
+        "alaska",
+        "newzealand"
+      ]
+    },
+    {
+      "id": "general-s5k-300-002",
+      "text": "When mallards at the edge of a group slept with one eye open in a study, where did they tend to look?",
+      "correctCompletion": "Away from the other ducks",
+      "sourceName": "Rattenborg, Lima and Amlaner, Nature",
+      "sourceUrl": "https://www.nature.com/articles/17037",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mallard",
+        "sleeping",
+        "birds",
+        "animal",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-305-001",
+      "text": "Hoatzin chicks can scramble through branches with the help of claws. Where are the extra claws?",
+      "correctCompletion": "On their wings",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://repository.si.edu/server/api/core/bitstreams/e4fd240d-c582-4d3e-92c2-682a4a072c77/content#page=11",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hoatzin",
+        "tropical",
+        "birds",
+        "climbing",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-323-002",
+      "text": "A barn owl can find a mouse in near-total darkness. Which body parts are set unevenly on its head to help it pinpoint sound?",
+      "correctCompletion": "Its ears",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/news/bird-cams-faq-barn-owl-nest/?pid=2693",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "barn",
+        "owl",
+        "hearing",
+        "asymmetry",
+        "predators"
+      ]
+    },
+    {
+      "id": "general-s5k-337-001",
+      "text": "Why do fork-tailed drongos sometimes copy another animal’s alarm call when there’s no danger?",
+      "correctCompletion": "To steal its food",
+      "sourceName": "Flower, Gribble and Ridley, Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24786078/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "drongos",
+        "birds",
+        "mimicry",
+        "alarm",
+        "calls"
+      ]
+    },
+    {
+      "id": "general-s5k-338-001",
+      "text": "The South American rufous hornero makes a nest that looks like a little oven. What does it build it out of?",
+      "correctCompletion": "Mud",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://www.si.edu/stories/bird-nests-101",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hornero",
+        "birds",
+        "nest",
+        "clay",
+        "southamerica"
+      ]
+    },
+    {
+      "id": "general-s5k-351-001",
+      "text": "A male great bowerbird lines its court with objects of different sizes. Where does it put the smaller ones relative to the doorway where the female watches?",
+      "correctCompletion": "Closer to the doorway",
+      "sourceName": "Endler et al., Current Biology",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0960982210010365",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "bowerbirds",
+        "courtship",
+        "perspective",
+        "objects"
+      ]
+    },
+    {
+      "id": "general-s5k-377-002",
+      "text": "In one 3D study of starling murmurations, roughly how many neighbouring birds influenced each bird’s movement?",
+      "correctCompletion": "Six or seven",
+      "sourceName": "Ballerini et al., PNAS",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18227508/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "starlings",
+        "flocking",
+        "murmuration",
+        "collective",
+        "behaviour"
+      ]
+    },
+    {
+      "id": "general-s5k-385-001",
+      "text": "What do bar-headed geese do after each climb as they cross the Himalayas, even though it means climbing again?",
+      "correctCompletion": "Descend to follow the terrain",
+      "sourceName": "Bishop et al., Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25593180/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "bar-headed",
+        "geese",
+        "himalaya",
+        "altitude",
+        "migration"
+      ]
+    },
+    {
+      "id": "general-s5k-387-001",
+      "text": "A male malleefowl checks the temperature inside its egg mound by pushing what part of its body into the soil?",
+      "correctCompletion": "Its beak",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://media.australian.museum/media/dd/Uploads/Documents/38353/ams370_vXXI_04_lowres.a71c6d7.pdf#page=33",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "malleefowl",
+        "mound",
+        "eggs",
+        "temperature"
+      ]
+    },
+    {
+      "id": "general-s5k-392-003",
+      "text": "Experiments suggest the pear shape of a common murre’s egg helps it sit stably on what sort of nesting surface?",
+      "correctCompletion": "A slope",
+      "sourceName": "Birkhead, Thompson and Montgomerie, The Auk",
+      "sourceUrl": "https://academic.oup.com/auk/article-pdf/135/4/1020/27714583/auk1020.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "murre",
+        "guillemot",
+        "eggs",
+        "slope",
+        "shape"
+      ]
+    },
+    {
+      "id": "general-s5k-393-001",
+      "text": "In a study of Andean hummingbirds resting overnight in deep torpor, what happened to one bird’s body temperature?",
+      "correctCompletion": "It fell to about 3°C",
+      "sourceName": "Wolf et al., Biology Letters",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32898456/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "hummingbird",
+        "torpor",
+        "andes",
+        "body",
+        "temperature"
+      ]
+    },
+    {
+      "id": "general-s5k-400-002",
+      "text": "When peregrine falcons nest on the ledges of city buildings, what natural feature are they using those ledges in place of?",
+      "correctCompletion": "Cliff ledges",
+      "sourceName": "New York State Department of Environmental Conservation",
+      "sourceUrl": "https://extapps.dec.ny.gov/fs/programs/dfw/SWAP2025/Birds/Peregrine%20falcon.pdf",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "falcons",
+        "cities",
+        "nesting"
+      ]
+    },
+    {
+      "id": "general-s5k-411-001",
+      "text": "What new trick did Sydney’s sulphur-crested cockatoos spread from bird to bird while scavenging in the suburbs?",
+      "correctCompletion": "Opening garbage bin lids",
+      "sourceName": "Max Planck Institute of Animal Behavior",
+      "sourceUrl": "https://www.ab.mpg.de/361715/news_publication_17217291_transferred?c=3339",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cockatoos",
+        "sydney",
+        "social-learning"
+      ]
+    },
+    {
+      "id": "general-s5k-417-001",
+      "text": "Where in a sociable weaver colony’s enormous shared nest are chambers best insulated against outside temperature swings?",
+      "correctCompletion": "Deep toward the center",
+      "sourceName": "Journal of Avian Biology, Sociable Weaver Project",
+      "sourceUrl": "https://sociableweaverproject.com/wp-content/uploads/2020/09/2013-van-dijk-et-al-jab-thermoregulatory-benefits-sw-nest.pdf",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "weaverbirds",
+        "nests",
+        "insulation"
+      ]
+    },
+    {
+      "id": "general-s5k-424-002",
+      "text": "What red liquid in a flamingo chick’s mouth can look like blood even though its parent is just feeding it?",
+      "correctCompletion": "Crop milk",
+      "sourceName": "Smithsonian National Zoo and Conservation Biology Institute",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/practical-tips-anyone-currently-raising-nine-flamingo-chicks-same-time",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "flamingos",
+        "chicks",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-425-002",
+      "text": "How does a male Namaqua sandgrouse normally carry water to chicks far from the watering hole?",
+      "correctCompletion": "In its soaked belly feathers",
+      "sourceName": "Massachusetts Institute of Technology",
+      "sourceUrl": "https://news.mit.edu/2023/scientists-uncover-sandgrouse-hold-water-feathers-0411",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "sandgrouse",
+        "feathers",
+        "desert"
+      ]
+    },
+    {
+      "id": "general-s5k-426-002",
+      "text": "A male ruffed grouse often stands on a log to drum. What is he actually moving to make the sound, rather than striking the log?",
+      "correctCompletion": "His wings",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/ruffed_grouse/sounds",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "grouse",
+        "drumming",
+        "courtship"
+      ]
+    },
+    {
+      "id": "general-s5k-430-003",
+      "text": "In lab tests, a peacock’s rattling display caused which small crown-like part of peafowl to vibrate at a matching frequency?",
+      "correctCompletion": "The feather crest",
+      "sourceName": "Smithsonian research profiles",
+      "sourceUrl": "https://profiles.si.edu/display/sro_153694",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "peafowl",
+        "crests",
+        "resonance"
+      ]
+    },
+    {
+      "id": "general-s5k-439-001",
+      "text": "What is the New Caledonian crow’s equivalent of being right- or left-handed when it probes for larvae with a stick?",
+      "correctCompletion": "Favoring one side of its beak",
+      "sourceName": "Pembroke College, University of Oxford",
+      "sourceUrl": "https://www.pmb.ox.ac.uk/news/right-beaked-or-left-beaked-eye-strength-determines-new-caledonian-crow",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "crows",
+        "handedness",
+        "tool-use"
+      ]
+    },
+    {
+      "id": "general-s5k-440-001",
+      "text": "What can a Galápagos woodpecker finch use like a toothpick to pry a grub out of a hole in a branch?",
+      "correctCompletion": "A cactus spine",
+      "sourceName": "Tufts University, comparative cognition resources",
+      "sourceUrl": "https://pigeon.psy.tufts.edu/psych26/birds.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "darwins-finches",
+        "galapagos",
+        "tool-use"
+      ]
+    },
+    {
+      "id": "general-s5k-443-003",
+      "text": "When a wandering albatross uses dynamic soaring over the ocean, what change in the wind does it exploit as it climbs and descends?",
+      "correctCompletion": "Wind speed changes with height",
+      "sourceName": "Movement Ecology research article hosted by Woods Hole Oceanographic Institution",
+      "sourceUrl": "https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-et-al-2018-movement-ecology.pdf",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "albatross",
+        "dynamic-soaring",
+        "ocean-wind"
+      ]
+    },
+    {
+      "id": "general-s5k-446-002",
+      "text": "How can a bearded vulture break a bone that is too big to swallow?",
+      "correctCompletion": "Drop it onto rocks",
+      "sourceName": "Journal of Raptor Research observations, hosted by University of New Mexico",
+      "sourceUrl": "https://sora.unm.edu/sites/default/files/journals/jrr/v031n03/p00286-p00287.pdf#page=2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bearded-vultures",
+        "bones",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-462-001",
+      "text": "What kind of nest does an Atlantic puffin dig into a grassy island slope instead of building it in a tree?",
+      "correctCompletion": "A burrow",
+      "sourceName": "Smithsonian Ocean",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/seabirds/atlantic-puffin",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "puffins",
+        "nesting",
+        "seabirds"
+      ]
+    },
+    {
+      "id": "general-s5k-467-001",
+      "text": "A male club-winged manakin can make a sustained courtship note without using his voice. What does he make vibrate against each other?",
+      "correctCompletion": "Specialized wing feathers",
+      "sourceName": "Science research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16051789/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "manakins",
+        "birds",
+        "courtship"
+      ]
+    },
+    {
+      "id": "general-s5k-468-002",
+      "text": "When strong upward-pointing searchlights made migrating birds circle in New York City, what quick change let the birds disperse?",
+      "correctCompletion": "Switching off the lights",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.birds.cornell.edu/home/the-9-11-tribute-in-light-is-helping-us-learn-about-bird-migration-2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bird-migration",
+        "artificial-light",
+        "study"
+      ]
+    },
+    {
+      "id": "general-s5k-477-003",
+      "text": "When researchers tracked experienced homing pigeons around Rome, what human-built routes did many follow even though they could have flown straight over them?",
+      "correctCompletion": "Highways and a railway line",
+      "sourceName": "Current Biology research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15268853/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pigeons",
+        "navigation",
+        "rome"
+      ]
+    },
+    {
+      "id": "general-s5k-496-002",
+      "text": "What does a ptarmigan grow on its toes in winter that gives it a kind of natural snowshoe?",
+      "correctCompletion": "Extra feathers",
+      "sourceName": "The Condor research article hosted by University of New Mexico",
+      "sourceUrl": "https://sora.unm.edu/sites/default/files/journals/condor/v079n03/p0380-p0382.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "ptarmigan",
+        "feet",
+        "snow"
+      ]
+    },
+    {
+      "id": "general-s5k-506-001",
+      "text": "What did recordings of male palm cockatoos reveal about their individual drumming rhythms?",
+      "correctCompletion": "Individuals had their own styles",
+      "sourceName": "Australian National University",
+      "sourceUrl": "https://science.anu.edu.au/news-events/news/palm-cockatoos-beat-drum-ringo-starr",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "palm-cockatoos",
+        "percussion",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "general-s5k-507-001",
+      "text": "Why do some Arctic terns trace a broad S-shaped route north across the Atlantic instead of following a straight line?",
+      "correctCompletion": "To take advantage of prevailing winds",
+      "sourceName": "PNAS research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20080662/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "arctic-tern",
+        "migration",
+        "atlantic"
+      ]
+    },
+    {
+      "id": "general-s5k-513-001",
+      "text": "What must a newly hatched megapode chick do before it gets its first look at the outside world?",
+      "correctCompletion": "Dig its way out of the mound",
+      "sourceName": "Stanford University Birds of Stanford essays",
+      "sourceUrl": "https://web.stanford.edu/group/stanfordbirds/text/essays/Precocial_and_Altricial.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "megapodes",
+        "chicks",
+        "nesting"
+      ]
+    },
+    {
+      "id": "general-s5k-526-001",
+      "text": "What can a brown-headed nuthatch pick up and use as a little crowbar to pry insects from under bark?",
+      "correctCompletion": "A loose piece of bark",
+      "sourceName": "Cornell Lab of Ornithology",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Brown-headed_nuthatch/overview",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "nuthatch",
+        "tool-use",
+        "bark"
+      ]
+    },
+    {
+      "id": "general-s5k-529-003",
+      "text": "In lab tests meant to mimic an approaching snowstorm, what did white-crowned sparrows do more of when researchers lowered the air pressure?",
+      "correctCompletion": "They ate more",
+      "sourceName": "University of Montana research repository",
+      "sourceUrl": "https://scholarworks.umt.edu/biosci_pubs/386/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sparrows",
+        "pressure",
+        "foraging"
+      ]
+    },
+    {
+      "id": "general-s5k-536-001",
+      "text": "When researchers monitored great frigatebirds during ocean flights, what did the birds sometimes do without landing?",
+      "correctCompletion": "Sleep",
+      "sourceName": "Nature Communications research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27485308/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "frigatebird",
+        "sleep",
+        "flight"
+      ]
+    },
+    {
+      "id": "general-s5k-574-004",
+      "text": "When researchers put pigeons on a treadmill with nothing sliding past in view, what familiar walking motion did the birds stop doing?",
+      "correctCompletion": "Bobbing their heads",
+      "sourceName": "Frost, Journal of Experimental Biology: Optokinetic basis of head-bobbing",
+      "sourceUrl": "https://doi.org/10.1242/jeb.74.1.187",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "pigeons",
+        "perception",
+        "behavior"
+      ]
+    },
+    {
+      "id": "general-s5k-579-001",
+      "text": "The Smithsonian saved the last passenger pigeon, Martha, for its collections. What was she shipped inside to keep her cold on the train from Cincinnati?",
+      "correctCompletion": "A large block of ice",
+      "sourceName": "Smithsonian National Museum of Natural History: Martha, the Last Passenger Pigeon",
+      "sourceUrl": "https://naturalhistory.si.edu/research/vertebrate-zoology/birds/collections-overview/martha-last-passenger-pigeon",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "extinction",
+        "birds",
+        "museum",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-586-002",
+      "text": "A nesting female hornbill can seal herself inside a hollow tree, leaving a narrow slit. How does food reach her while she is shut inside?",
+      "correctCompletion": "The male passes it through",
+      "sourceName": "India Directorate of Forest Education: Prakriti",
+      "sourceUrl": "https://dfe.gov.in/uploads/documents/41703doc_prakriti-vol2-issue1-20-2023.pdf#page=4",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hornbill",
+        "nesting",
+        "india",
+        "forest"
+      ]
+    },
+    {
+      "id": "general-s5k-586-003",
+      "text": "In a lab version of Aesop's thirsty crow fable, what did New Caledonian crows drop into a tube to raise floating food within reach?",
+      "correctCompletion": "Stones",
+      "sourceName": "Jelbert et al., PLOS ONE: Aesop’s fable paradigm",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24671252/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "crows",
+        "puzzles",
+        "experiment"
+      ]
+    }
+  ]
+}

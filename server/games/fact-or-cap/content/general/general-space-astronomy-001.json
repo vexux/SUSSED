@@ -1,0 +1,1095 @@
+{
+  "contentPackId": "general-space-astronomy-001",
+  "questions": [
+    {
+      "id": "charon-discovery-accident",
+      "text": "Astronomer James Christy noticed Pluto’s image looked elongated while he was refining Pluto’s ____ around the Sun.",
+      "correctCompletion": "orbit",
+      "sourceName": "NASA Science — Calling All Pluto Lovers",
+      "sourceUrl": "https://science.nasa.gov/solar-system/dwarf-planets/pluto/10-things-calling-all-pluto-lovers/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "astronomy-history",
+        "charon"
+      ]
+    },
+    {
+      "id": "charon-name-wife",
+      "text": "The name Charon was partly chosen because its first four letters matched the name of discoverer James Christy’s wife, ____.",
+      "correctCompletion": "Charlene",
+      "sourceName": "NASA Science — Calling All Pluto Lovers",
+      "sourceUrl": "https://science.nasa.gov/solar-system/dwarf-planets/pluto/10-things-calling-all-pluto-lovers/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "astronomy-history",
+        "naming"
+      ]
+    },
+    {
+      "id": "exoplanet-51pegasi-first",
+      "text": "The first exoplanet discovered orbiting a Sun-like star was 51 Pegasi ____.",
+      "correctCompletion": "b",
+      "sourceName": "NASA Science — Exoplanets 101",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-exoplanets-101/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "exoplanets",
+        "discovery"
+      ]
+    },
+    {
+      "id": "general-s5k-003-011",
+      "text": "The Samrat Yantra at Jaipur’s Jantar Mantar has a giant sloping ramp flanked by curved stone scales. What everyday timekeeping device is it, on a huge scale?",
+      "correctCompletion": "A sundial",
+      "sourceName": "INCOIS educational archive — Jantar Mantar Observatory, Jaipur",
+      "sourceUrl": "https://incois.gov.in/Tutor/science%2Bsociety/lectures/illustrations/lecture21/jaipur.html",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "india",
+        "astronomy",
+        "architecture"
+      ]
+    },
+    {
+      "id": "general-s5k-005-004",
+      "text": "The gold coating over all the big mirrors on the James Webb Space Telescope weighs roughly as much as what small piece of sports equipment?",
+      "correctCompletion": "A golf ball",
+      "sourceName": "NASA Science — Webb FAQs",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/faqs-full/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "webb",
+        "telescope",
+        "gold",
+        "mass"
+      ]
+    },
+    {
+      "id": "general-s5k-005-005",
+      "text": "Why did engineers make the James Webb Space Telescope’s primary mirror fold up, even though it would never need to fold again once it was working?",
+      "correctCompletion": "To fit inside the rocket",
+      "sourceName": "NASA Science — Webb FAQs",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/faqs-full/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "webb",
+        "telescope",
+        "launch",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-006-003",
+      "text": "A small dial on the ancient Antikythera Mechanism tracked a four-year cycle of athletic festivals. Which famous games were among them?",
+      "correctCompletion": "The ancient Olympics",
+      "sourceName": "Freeth et al., Nature — Calendars with Olympiad Display and Eclipse Prediction on the Antikythera Mechanism",
+      "sourceUrl": "https://www.nature.com/articles/nature07130?error=cookies_not_supported",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "antikythera",
+        "archaeology",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-040-003",
+      "text": "In 1612, Galileo looked at Saturn and its puzzling ‘companions’ seemed to have vanished. What had happened to the rings?",
+      "correctCompletion": "They were nearly edge-on from Earth",
+      "sourceName": "NASA Hubble mission",
+      "sourceUrl": "https://science.nasa.gov/missions/hubble/hubble-views-saturn-ring-plane-crossing/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "saturn",
+        "rings",
+        "galileo"
+      ]
+    },
+    {
+      "id": "general-s5k-049-002",
+      "text": "What does an ‘orrery’, the brass model named for an Irish earl, demonstrate when its mechanism is turned?",
+      "correctCompletion": "The motions of planets and moons",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co56970/orrery-made-by-john-rowley-for-the-earl-of-orrery",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "orrery",
+        "planetary-model",
+        "clockwork"
+      ]
+    },
+    {
+      "id": "general-s5k-055-001",
+      "text": "Why does one of the Very Large Telescope’s instruments shine lasers into the sky to make an artificial star?",
+      "correctCompletion": "To correct for atmospheric distortion",
+      "sourceName": "European Southern Observatory",
+      "sourceUrl": "https://www.eso.org/public/images/potw2037a/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "eso",
+        "very-large-telescope",
+        "adaptive-optics"
+      ]
+    },
+    {
+      "id": "general-s5k-055-002",
+      "text": "The huge 19th-century telescope at Ireland’s Birr Castle showed a pattern in objects that had looked like fuzzy clouds. What shape did it reveal in the Whirlpool Galaxy?",
+      "correctCompletion": "A spiral",
+      "sourceName": "Birr Castle historic telescope archive",
+      "sourceUrl": "https://birrcastle.com/the-great-telescope/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "birr-castle",
+        "leviathan",
+        "whirlpool-galaxy"
+      ]
+    },
+    {
+      "id": "general-s5k-055-003",
+      "text": "A strong everyday appliance can drown out faint radio astronomy signals at Green Bank Observatory. Which kitchen device is restricted in one of its on-site zones?",
+      "correctCompletion": "A microwave oven",
+      "sourceName": "Green Bank Observatory",
+      "sourceUrl": "https://greenbankobservatory.org/spectrum/on-site-policy/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "green-bank",
+        "radio-quiet-zone",
+        "microwave"
+      ]
+    },
+    {
+      "id": "general-s5k-061-001",
+      "text": "The giant mirror in William Herschel’s forty-foot telescope was polished metal rather than coated glass. Which two metals made up the reflective alloy?",
+      "correctCompletion": "Copper and tin",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co56770/original-mirror-for-william-herschels-forty-foot-telescope-1785",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "herschel",
+        "forty-foot-telescope",
+        "speculum"
+      ]
+    },
+    {
+      "id": "general-s5k-109-001",
+      "text": "NASA likened the edge error on Hubble's original mirror to what fraction of a sheet of paper's thickness?",
+      "correctCompletion": "About one-fiftieth",
+      "sourceName": "NASA Hubble Servicing Mission 2 Media Guide",
+      "sourceUrl": "https://science.nasa.gov/wp-content/uploads/2022/05/sm2-mediaguide-1.pdf?emrc=6b671b#page=112",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "hubble",
+        "telescopes",
+        "nasa",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-141-001",
+      "text": "Where was the lower part of Ulugh Beg's enormous instrument for measuring the sky placed in fifteenth-century Samarkand?",
+      "correctCompletion": "In a trench cut into rock",
+      "sourceName": "ICOMOS and IAU thematic study, UNESCO",
+      "sourceUrl": "https://whc.unesco.org/uploads/activities/documents/activity-631-1.pdf#page=177",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "uzbekistan",
+        "astronomy",
+        "observatory",
+        "instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-173-003",
+      "text": "A clockwork heliostat helped early astronomers keep sunlight aimed into a stationary instrument by slowly moving what?",
+      "correctCompletion": "A mirror",
+      "sourceName": "Science Museum Group, Heliostat by Jules Duboscq",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co56131/heliostat-by-jules-duboscq-1850-1880",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "astronomy",
+        "optics",
+        "telescopes"
+      ]
+    },
+    {
+      "id": "general-s5k-176-001",
+      "text": "Uranus’s rings were found after astronomers saw what brief change in a distant star’s light as the rings passed in front of it?",
+      "correctCompletion": "It dimmed repeatedly",
+      "sourceName": "NASA, William Herschel Identifies Uranus as the Seventh Planet",
+      "sourceUrl": "https://science.nasa.gov/missions/hubble/240-years-ago-astronomer-william-herschel-identifies-uranus-as-the-seventh-planet/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "uranus",
+        "rings",
+        "discoveries"
+      ]
+    },
+    {
+      "id": "general-s5k-201-001",
+      "text": "Most named features on Venus honor women. What British physicist is the exception commemorated by the name Maxwell Montes?",
+      "correctCompletion": "James Clerk Maxwell",
+      "sourceName": "USGS Gazetteer of Planetary Nomenclature, Maxwell Montes",
+      "sourceUrl": "https://planetarynames.wr.usgs.gov/Feature/Maxwell%20Montes",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "venus",
+        "astronomy",
+        "place-names"
+      ]
+    },
+    {
+      "id": "general-s5k-210-001",
+      "text": "To infer planets around a pulsar in 1992, what did astronomers find was varying?",
+      "correctCompletion": "Arrival times of its radio pulses",
+      "sourceName": "Wolszczan and Frail, Nature, A planetary system around the millisecond pulsar PSR1257 + 12",
+      "sourceUrl": "https://www.nature.com/articles/355145a0",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "exoplanets",
+        "pulsars",
+        "discovery"
+      ]
+    },
+    {
+      "id": "general-s5k-222-001",
+      "text": "Before identifying the cosmic microwave background, which animals did Penzias and Wilson have to evict from their radio antenna?",
+      "correctCompletion": "Pigeons",
+      "sourceName": "Robert W. Wilson, Nobel Lecture",
+      "sourceUrl": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture-1.pdf#page=13",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "cosmology",
+        "radio-astronomy",
+        "discoveries"
+      ]
+    },
+    {
+      "id": "general-s5k-223-002",
+      "text": "Before astronomers settled on the name Uranus, William Herschel tried to name it after which British monarch?",
+      "correctCompletion": "King George III",
+      "sourceName": "NASA Science, Uranus Facts",
+      "sourceUrl": "https://science.nasa.gov/Uranus/facts/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "uranus",
+        "astronomy",
+        "discoveries"
+      ]
+    },
+    {
+      "id": "general-s5k-232-001",
+      "text": "Before anyone found helium on Earth, where did astronomers first spot evidence of it?",
+      "correctCompletion": "In sunlight",
+      "sourceName": "NASA, Spots, Waves and Wind: A Solar Science Timeline",
+      "sourceUrl": "https://www.nasa.gov/history/spots-waves-and-wind-a-solar-science-timeline-full-text/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "helium",
+        "spectroscopy",
+        "solar-history"
+      ]
+    },
+    {
+      "id": "general-s5k-237-002",
+      "text": "To use opposite points of Earth’s orbit like a pair of eyes for stellar parallax, about how far apart in time are the two views?",
+      "correctCompletion": "Six months",
+      "sourceName": "European Space Agency, Parallax",
+      "sourceUrl": "https://www.esa.int/ga/articles/about-us/directorates/science/gaia/parallax",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "parallax",
+        "astronomy",
+        "earth-orbit"
+      ]
+    },
+    {
+      "id": "general-s5k-240-002",
+      "text": "The enormous Lovell radio telescope at Jodrell Bank swivels on bearings salvaged from what kind of vessels?",
+      "correctCompletion": "Battleships",
+      "sourceName": "UNESCO World Heritage Centre, The Lovell Telescope",
+      "sourceUrl": "https://whc.unesco.org/document/168618#page=11",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "radio-astronomy",
+        "telescope",
+        "recycling"
+      ]
+    },
+    {
+      "id": "general-s5k-340-001",
+      "text": "How did Chicago’s 1913 Atwood Sphere make bright stars appear to people sitting inside its metal shell?",
+      "correctCompletion": "Light passed through drilled holes",
+      "sourceName": "Adler Planetarium",
+      "sourceUrl": "https://www.adlerplanetarium.org/experiences/exhibits-spaces/atwood-sphere/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "planetarium",
+        "atwood",
+        "sphere",
+        "stars",
+        "chicago"
+      ]
+    },
+    {
+      "id": "general-s5k-343-001",
+      "text": "On his famous photo of Andromeda, Edwin Hubble crossed out the ‘N’ and wrote ‘VAR!’ beside a star. What had he first guessed it was?",
+      "correctCompletion": "A nova",
+      "sourceName": "Carnegie Science Archives",
+      "sourceUrl": "https://carnegiescience.edu/about/history/archives/plate-archives/m31var?field_divisions_departments_target_id_1=269",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "hubble",
+        "andromeda",
+        "cepheid",
+        "astronomy",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-357-003",
+      "text": "With a cardboard Hammett planisphere, what moves to show the stars visible at different times?",
+      "correctCompletion": "A top wheel with a window",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1803659",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "planisphere",
+        "star",
+        "chart",
+        "cardboard",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-366-003",
+      "text": "The big slanted ring of a traditional armillary sphere sometimes carries which familiar set of signs?",
+      "correctCompletion": "The signs of the zodiac",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Liberal_Arts_Studiolo_from_the_Ducal_Palace_at_Gubbio_The_Metropolitan_Museum_Journal_v_53_no_4_Spring_1996.pdf#page=25",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "armillary",
+        "sphere",
+        "ecliptic",
+        "zodiac",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-372-003",
+      "text": "The original Hubble Deep Field looked at a patch of sky about the size of what tiny object held at arm’s length?",
+      "correctCompletion": "A pinhead",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "hubble",
+        "deep",
+        "field",
+        "scale",
+        "sky"
+      ]
+    },
+    {
+      "id": "general-s5k-452-001",
+      "text": "What tiny part inside a historical transit telescope was illuminated by a lamp so an astronomer could time exactly when a star crossed it?",
+      "correctCompletion": "The eyepiece crosshairs",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co56396",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "telescopes",
+        "stars",
+        "timekeeping"
+      ]
+    },
+    {
+      "id": "general-s5k-545-002",
+      "text": "In the 1770s, Dutch wool manufacturer Eise Eisinga put a working model of the solar system in his home. Where do the planets circle overhead?",
+      "correctCompletion": "Across the living-room ceiling",
+      "sourceName": "UNESCO World Heritage Committee: Eisinga Planetarium inscription",
+      "sourceUrl": "https://whc.unesco.org/en/decisions/8425/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "planetarium",
+        "netherlands",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-602-002",
+      "text": "Galileo presented a telescope to the government of Venice with its metal tube wrapped in rascia. What was that fabric also used to cover in the city?",
+      "correctCompletion": "Gondolas",
+      "sourceName": "Museo Galileo: Galileo's telescope",
+      "sourceUrl": "https://brunelleschi.imss.fi.it/esplora/cannocchiale/dswmedia/storia/estoria4_st.html",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "galileo",
+        "venice",
+        "telescopes"
+      ]
+    },
+    {
+      "id": "general-s5k-610-003",
+      "text": "India’s International Liquid Mirror Telescope doesn't use solid glass for its main reflector. Which metal spins as a liquid to make the mirror?",
+      "correctCompletion": "Mercury",
+      "sourceName": "Aryabhatta Research Institute of Observational Sciences: ILMT",
+      "sourceUrl": "https://aries.res.in/index.php/facilities/astronomical-telescopes/ilmt",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "astronomy",
+        "india",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-635-004",
+      "text": "At Delhi's Jantar Mantar, the Ram Yantra has degree marks on its walls and floor. What other fixed part stands at the center to complete the instrument?",
+      "correctCompletion": "A pillar",
+      "sourceName": "Indira Gandhi National Centre for the Arts: Jantar Mantar",
+      "sourceUrl": "https://ignca.gov.in/Asi_data/87960.pdf#page=49",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "delhi",
+        "astronomy",
+        "architecture"
+      ]
+    },
+    {
+      "id": "general-s5k-691-001",
+      "text": "How do incoming X-rays strike the mirrors inside the Chandra X-ray telescope?",
+      "correctCompletion": "They skim the surfaces",
+      "sourceName": "NASA, Chandra Spacecraft and Instruments",
+      "sourceUrl": "https://www.nasa.gov/chandra-spacecraft-and-instruments/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "chandra",
+        "x-ray",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-710-001",
+      "text": "During an eighteenth-century Venus transit, astronomers saw a ‘black drop’ that seemed to join Venus's silhouette to what?",
+      "correctCompletion": "The edge of the Sun",
+      "sourceName": "Royal Society Picture Library, William Bayly's 1769 observation",
+      "sourceUrl": "https://pictures.royalsociety.org/image-rs-9607",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "venus",
+        "transit",
+        "black-drop"
+      ]
+    },
+    {
+      "id": "general-s5k-737-002",
+      "text": "The TESS planet-hunting satellite's viewing sectors overlap most around what two points in the sky, defined by Earth's orbit rather than by Earth's spin?",
+      "correctCompletion": "The ecliptic poles",
+      "sourceName": "NASA Scientific Visualization Studio, Southern Sky Panorama",
+      "sourceUrl": "https://science.nasa.gov/svs/tesss-southern-sky-panorama/",
+      "category": "space-astronomy",
+      "difficulty": "hard",
+      "tags": [
+        "tess",
+        "exoplanets",
+        "sky",
+        "map"
+      ]
+    },
+    {
+      "id": "general-s5k-759-001",
+      "text": "Ole Rømer noticed that eclipses of Jupiter’s moon Io seemed farther apart at certain times. Which way was Earth moving relative to Jupiter then?",
+      "correctCompletion": "Away from Jupiter",
+      "sourceName": "NASA Goddard, Rømer and the Speed of Light",
+      "sourceUrl": "https://pwg.gsfc.nasa.gov/stargaze/Sun4Adop1.htm",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "romer",
+        "io",
+        "speed",
+        "of",
+        "light"
+      ]
+    },
+    {
+      "id": "meteorite-injury-record",
+      "text": "The first known case of a person in the United States being injured by an extraterrestrial object involved a meteorite striking Ann Hodges in ____.",
+      "correctCompletion": "1954",
+      "sourceName": "NASA Science — What’s That Space Rock?",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-whats-that-space-rock/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "meteorites",
+        "history"
+      ]
+    },
+    {
+      "id": "neptune-discovery-year",
+      "text": "Neptune was discovered in ____.",
+      "correctCompletion": "1846",
+      "sourceName": "NASA — Neptune Facts",
+      "sourceUrl": "https://science.nasa.gov/neptune/neptune-facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Neptune",
+        "astronomy",
+        "history"
+      ]
+    },
+    {
+      "id": "uranus-telescope-discovery",
+      "text": "The first planet discovered with the aid of a telescope was ____.",
+      "correctCompletion": "Uranus",
+      "sourceName": "NASA — Uranus Facts",
+      "sourceUrl": "https://science.nasa.gov/uranus/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Uranus",
+        "astronomy",
+        "history"
+      ]
+    },
+    {
+      "id": "charon-pluto-double-world",
+      "text": "Pluto and Charon are sometimes called a double dwarf ____ system.",
+      "correctCompletion": "planet",
+      "sourceName": "NASA Science â€” Calling All Pluto Lovers",
+      "sourceUrl": "https://science.nasa.gov/solar-system/dwarf-planets/pluto/10-things-calling-all-pluto-lovers/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "dwarf-planets",
+        "moons"
+      ]
+    },
+    {
+      "id": "earth-one-natural-moon",
+      "text": "Earth has ____ natural moon.",
+      "correctCompletion": "one",
+      "sourceName": "NASA — Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "Earth",
+        "moons",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "europa-ice-reflectivity",
+      "text": "Europa’s icy surface reflects about 5.5 times as much sunlight as Earth’s ____.",
+      "correctCompletion": "Moon",
+      "sourceName": "NASA Science — Europa Facts",
+      "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moons",
+        "ice"
+      ]
+    },
+    {
+      "id": "ganymede-magnetic-field",
+      "text": "The only moon known to have its own magnetic field is Jupiter’s moon ____.",
+      "correctCompletion": "Ganymede",
+      "sourceName": "NASA Science — Ganymede Facts",
+      "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moons",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "general-s5k-073-005",
+      "text": "At a lunar eclipse, why can the Moon look red even though Earth is blocking direct sunshine?",
+      "correctCompletion": "Earth’s atmosphere scatters more blue light",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/solar-system/moon/an-almost-total-lunar-eclipse/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "lunar-eclipse",
+        "red",
+        "moon",
+        "scattering"
+      ]
+    },
+    {
+      "id": "general-s5k-159-003",
+      "text": "To measure the Moon’s distance by bouncing laser light off reflectors, what do astronomers time?",
+      "correctCompletion": "The light’s round trip",
+      "sourceName": "NASA Open Data Portal, CDDIS LLR data",
+      "sourceUrl": "https://data.nasa.gov/dataset/cddis-llr-data",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "moon",
+        "lasers",
+        "distance"
+      ]
+    },
+    {
+      "id": "general-s5k-176-002",
+      "text": "Which icy moon supplies material for Saturn’s diffuse E ring?",
+      "correctCompletion": "Enceladus",
+      "sourceName": "European Space Agency, Enceladus orbiting within Saturn’s E ring",
+      "sourceUrl": "https://www.esa.int/ESA_Multimedia/Images/2025/10/Enceladus_orbiting_within_Saturn_s_E_ring",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "saturn",
+        "moons",
+        "planetary-rings"
+      ]
+    },
+    {
+      "id": "general-s5k-186-001",
+      "text": "What steady temperature did NASA researchers estimate for permanently shaded spots in a pit on the Moon, in degrees Celsius?",
+      "correctCompletion": "About 17°C",
+      "sourceName": "NASA, LRO Finds Lunar Pits Harbor Comfortable Temperatures",
+      "sourceUrl": "https://www.nasa.gov/missions/lro/nasas-lro-finds-lunar-pits-harbor-comfortable-temperatures/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "moon",
+        "temperature",
+        "planetary-geology"
+      ]
+    },
+    {
+      "id": "general-s5k-252-003",
+      "text": "Why do many Moon craters look especially sharply defined along the boundary between lunar day and night?",
+      "correctCompletion": "Low sunlight casts long shadows",
+      "sourceName": "NASA Science, Artemis II Preliminary Lunar Science Report",
+      "sourceUrl": "https://science.nasa.gov/feature/artemis-ii-preliminary-lunar-science-report/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "moon",
+        "craters",
+        "lighting"
+      ]
+    },
+    {
+      "id": "general-s5k-534-002",
+      "text": "Researchers tested microwaves on fake lunar soil containing ice to see if it could provide future Moon crews with what resource?",
+      "correctCompletion": "Water",
+      "sourceName": "NASA Technical Reports Server",
+      "sourceUrl": "https://ntrs.nasa.gov/citations/20110009919",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "lunar",
+        "soil",
+        "microwaves"
+      ]
+    },
+    {
+      "id": "general-s5k-698-001",
+      "text": "About how long would a rock take to fall from the highest cliff on Uranus’s moon Miranda, according to NASA?",
+      "correctCompletion": "Ten minutes",
+      "sourceName": "NASA Science, Miranda",
+      "sourceUrl": "https://science.nasa.gov/uranus/moons/miranda/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "miranda",
+        "cliffs",
+        "gravity"
+      ]
+    },
+    {
+      "id": "general-s5k-701-002",
+      "text": "One Cassini image has a bright glint in Titan's Kraken Mare. What source of light was reflecting off the sea?",
+      "correctCompletion": "The Sun",
+      "sourceName": "NASA Science Cassini 2014 highlights",
+      "sourceUrl": "https://science.nasa.gov/missions/cassini/cassini-top-10-science-highlights-2014/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "titan",
+        "kraken-mare",
+        "sunglint"
+      ]
+    },
+    {
+      "id": "general-s5k-729-002",
+      "text": "Hubble observations showed Ganymede's auroras rocked less than expected. What hidden feature did researchers infer was damping that motion?",
+      "correctCompletion": "A salty ocean",
+      "sourceName": "NASA Science, Ganymede facts",
+      "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "ganymede",
+        "auroras",
+        "ocean"
+      ]
+    },
+    {
+      "id": "general-s5k-730-002",
+      "text": "Which of Jupiter's moons supplies much of the material for the planet's doughnut-shaped cloud of charged particles?",
+      "correctCompletion": "Io",
+      "sourceName": "NASA Science, Io facts",
+      "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "jupiter",
+        "io",
+        "plasma",
+        "torus"
+      ]
+    },
+    {
+      "id": "general-s5k-750-003",
+      "text": "How did scientists think the long dunes Cassini spotted on Titan were oriented relative to the prevailing wind?",
+      "correctCompletion": "Aligned with the wind",
+      "sourceName": "NASA Science, Titan Features and Interactions",
+      "sourceUrl": "https://science.nasa.gov/resource/titan-features-and-interactions/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "titan",
+        "dunes",
+        "cassini"
+      ]
+    },
+    {
+      "id": "general-s5k-780-003",
+      "text": "What temperature did NASA’s Diviner record in a permanently shadowed spot on the floor of the Moon’s Hermite Crater, to the nearest ten degrees Celsius?",
+      "correctCompletion": "Minus 250°C",
+      "sourceName": "NASA, Lunar Reconnaissance Orbiter",
+      "sourceUrl": "https://science.nasa.gov/wp-content/uploads/2024/01/lrolitho7temperaturevariation27may2014.pdf#page=2",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "moon",
+        "hermite",
+        "crater",
+        "cold-trap",
+        "diviner"
+      ]
+    },
+    {
+      "id": "general-s5k-811-001",
+      "text": "Just before a total solar eclipse hides the Sun, tiny beads of sunlight can appear around the Moon’s edge. What shapes in the Moon’s surface let those last rays through?",
+      "correctCompletion": "Valleys",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/wp-content/uploads/2024/02/welcomeandpart1-eclipse-essentials.pdf#page=19",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "solar-eclipse",
+        "baily-beads",
+        "lunar-valleys"
+      ]
+    },
+    {
+      "id": "general-s5k-812-001",
+      "text": "Which large, dark features are much scarcer on the Moon’s far side than on the side we see from Earth?",
+      "correctCompletion": "Plains called maria",
+      "sourceName": "NASA Science Visualization Studio",
+      "sourceUrl": "https://science.nasa.gov/resource/the-moon-from-the-other-side/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "moon",
+        "far-side",
+        "maria",
+        "topography"
+      ]
+    },
+    {
+      "id": "mars-two-moons",
+      "text": "Mars has two moons, Phobos and ____.",
+      "correctCompletion": "Deimos",
+      "sourceName": "NASA — Mars Facts",
+      "sourceUrl": "https://science.nasa.gov/mars/facts/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "Mars",
+        "moons",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "moon-lunar-eclipse-shadow",
+      "text": "During a lunar eclipse, Earth casts its shadow on the ____.",
+      "correctCompletion": "Moon",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "eclipses",
+        "moon"
+      ]
+    },
+    {
+      "id": "moon-receding-rate",
+      "text": "The Moon moves away from Earth by about ____ each year.",
+      "correctCompletion": "one inch",
+      "sourceName": "NASA — Moon Facts",
+      "sourceUrl": "https://science.nasa.gov/moon/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Moon",
+        "Earth",
+        "distance"
+      ]
+    },
+    {
+      "id": "moon-synchronous-rotation",
+      "text": "Because the Moon rotates at the same rate it orbits Earth, the same lunar hemisphere always faces ____.",
+      "correctCompletion": "Earth",
+      "sourceName": "NASA — Moon Facts",
+      "sourceUrl": "https://science.nasa.gov/moon/facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "Moon",
+        "rotation",
+        "orbit"
+      ]
+    },
+    {
+      "id": "moon-tidal-lock",
+      "text": "The Moon always showing nearly the same face to Earth is an effect of ____ locking.",
+      "correctCompletion": "tidal",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "moon",
+        "orbit"
+      ]
+    },
+    {
+      "id": "solar-eclipse-alignment",
+      "text": "A solar eclipse occurs when the Moon passes between Earth and the ____.",
+      "correctCompletion": "Sun",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "eclipses",
+        "moon"
+      ]
+    },
+    {
+      "id": "triton-nitrogen-geysers",
+      "text": "Geyser-like eruptions on Neptuneâ€™s moon Triton involve frozen ____ that turns directly into gas.",
+      "correctCompletion": "nitrogen",
+      "sourceName": "NASA Science â€” Our Solar Systemâ€™s Most Marvelous Moons",
+      "sourceUrl": "https://science.nasa.gov/solar-system/moons/10-things-about-our-solar-systems-most-marvelous-moons/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "moons",
+        "cryovolcanism"
+      ]
+    },
+    {
+      "id": "general-s5k-791-001",
+      "text": "Hot gas around the Perseus galaxy cluster’s central black hole carries a pressure wave. Roughly how far below an ordinary piano note is that wave’s pitch?",
+      "correctCompletion": "57 octaves",
+      "sourceName": "Chandra X-ray Center",
+      "sourceUrl": "https://chandra.harvard.edu/chronicle/0303/perseus/index.html",
+      "category": "space-astronomy",
+      "difficulty": "hard",
+      "tags": [
+        "perseus",
+        "cluster",
+        "chandra",
+        "sound",
+        "black-hole"
+      ]
+    },
+    {
+      "id": "milky-way-galaxy-type",
+      "text": "The Milky Way is thought to be a barred ____ galaxy.",
+      "correctCompletion": "spiral",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-galaxies/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "milky-way",
+        "galaxies"
+      ]
+    },
+    {
+      "id": "dimorphos-orbits-didymos",
+      "text": "Dimorphos, the asteroid struck by NASA's DART spacecraft, orbits the larger asteroid ____.",
+      "correctCompletion": "Didymos",
+      "sourceName": "NASA — NASA Study: Asteroid's Orbit, Shape Changed After DART Impact",
+      "sourceUrl": "https://www.nasa.gov/missions/dart/nasa-study-asteroids-orbit-shape-changed-after-dart-impact/",
+      "category": "space",
+      "difficulty": "hard",
+      "tags": [
+        "asteroids",
+        "dart",
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "earth-orbit-days",
+      "text": "Earth takes about ____ days to complete one orbit around the Sun.",
+      "correctCompletion": "365.25",
+      "sourceName": "NASA — Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "Earth",
+        "orbit",
+        "calendar"
+      ]
+    },
+    {
+      "id": "general-s5k-576-002",
+      "text": "During Lāhainā Noon in Hawai‘i, what briefly happens to the shadow a straight vertical flagpole casts on level ground?",
+      "correctCompletion": "It disappears",
+      "sourceName": "Bishop Museum Planetarium: Lāhainā Noon",
+      "sourceUrl": "https://www.bishopmuseum.org/planetarium/astronomy-resources/lahaina-noon/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "hawaii",
+        "sunlight",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-714-003",
+      "text": "Cassini photos nicknamed Saturn's moon Prometheus a ‘shepherd.’ What was it shepherding?",
+      "correctCompletion": "Saturn's F ring",
+      "sourceName": "NASA Science, Moon and its Flock",
+      "sourceUrl": "https://science.nasa.gov/resource/moon-and-its-flock/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "saturn",
+        "prometheus",
+        "ring"
+      ]
+    },
+    {
+      "id": "general-s5k-725-002",
+      "text": "Phobos orbits Mars faster than the planet rotates. In which direction would you see it rise from the Martian surface?",
+      "correctCompletion": "In the west",
+      "sourceName": "NASA CRISM Views Phobos and Deimos",
+      "sourceUrl": "https://science.nasa.gov/resource/crism-views-phobos-and-deimos/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "phobos",
+        "mars",
+        "orbit"
+      ]
+    },
+    {
+      "id": "general-s5k-746-001",
+      "text": "How did flybys of Venus change the Parker Solar Probe’s orbital energy to bring it closer to the Sun?",
+      "correctCompletion": "They reduced it",
+      "sourceName": "NASA Science, How to Be an Orbital Mechanic",
+      "sourceUrl": "https://science.nasa.gov/blogs/the-sun-spot/2018/11/07/how-to-be-an-orbital-mechanic-reading-orbit-plots-with-parker-solar-probe/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "parker",
+        "solar",
+        "probe",
+        "venus"
+      ]
+    },
+    {
+      "id": "general-s5k-785-003",
+      "text": "Even without daylight saving or time-zone offsets, a sundial can disagree with a steady clock. About how far apart can their readings get?",
+      "correctCompletion": "About 16 minutes",
+      "sourceName": "U.S. Naval Observatory",
+      "sourceUrl": "https://aa.usno.navy.mil/faq/eqtime",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "sundial",
+        "equation-of-time",
+        "solar-time"
+      ]
+    },
+    {
+      "id": "jupiter-day",
+      "text": "One day on Jupiter lasts for about...",
+      "correctCompletion": "ten hours",
+      "sourceName": "NASA Solar System Exploration",
+      "sourceUrl": "https://science.nasa.gov/jupiter/facts/",
+      "category": "space",
+      "difficulty": "easy",
+      "tags": [
+        "planets",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "jupiter-shortest-day",
+      "text": "The planet with the shortest day in the solar system is ____.",
+      "correctCompletion": "Jupiter",
+      "sourceName": "NASA — Jupiter Facts",
+      "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "category": "space",
+      "difficulty": "medium",
+      "tags": [
+        "solar-system",
+        "rotation",
+        "Jupiter"
+      ]
+    }
+  ]
+}

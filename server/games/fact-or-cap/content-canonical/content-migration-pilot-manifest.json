@@ -3,25 +3,25 @@
   "entries": [
     {
       "gameId": "fact-or-cap",
-      "contentPackId": "general-facts-batch-2026-10",
+      "contentPackId": "general-space-astronomy-002",
       "questionId": "mercury-nearest-sun",
       "transformationId": "transform:legacy-mercury-nearest-sun"
     },
     {
       "gameId": "fact-or-cap",
-      "contentPackId": "general-facts-batch-2026-10",
+      "contentPackId": "general-space-astronomy-002",
       "questionId": "mercury-shortest-year",
       "transformationId": "transform:legacy-mercury-shortest-year"
     },
     {
       "gameId": "fact-or-cap",
-      "contentPackId": "general-facts-batch-2026-10",
+      "contentPackId": "general-earth-environment-004",
       "questionId": "ocean-earth-surface",
       "transformationId": "transform:legacy-ocean-earth-surface"
     },
     {
       "gameId": "fact-or-cap",
-      "contentPackId": "general-facts-batch-2026-10",
+      "contentPackId": "general-life-sciences-009",
       "questionId": "octopus-ink-defense",
       "transformationId": "transform:legacy-octopus-ink-defense"
     },

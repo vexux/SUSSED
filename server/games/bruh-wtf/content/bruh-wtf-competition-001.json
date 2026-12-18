@@ -1,0 +1,1063 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-competition-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-001-017",
+      "prompt": "{{player1}} wins a round of hide-and-seek without hiding. Where were they the whole time?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-003-014",
+      "prompt": "{{player1}} gets halfway through a blindfolded obstacle course before taking the blindfold off. They aren't on the course. Where are they?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-004-001",
+      "prompt": "{{player1}} loses a staring contest by laughing. What did the other person silently mouth?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-004-024",
+      "prompt": "{{player1}} picks up their trophy from the engraver and sees a future win listed beside the actual one. What are they tempted to train for?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-005-006",
+      "prompt": "{{player1}} is halfway through a victory speech when the real winner stands up. What's their very next sentence?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-005-007",
+      "prompt": "{{player1}} sets a new high score without touching the arcade controls. What did they do in the ten seconds before it beeped?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-005-013",
+      "prompt": "{{player1}} hooks a fish on a prize medal and lets the fish keep it. What's it the champion of now?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-005-025",
+      "prompt": "{{player1}} puts a bet on a snail crossing the sidewalk. What snack do they use to try to fix the race?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-006-004",
+      "prompt": "{{player1}} shows up to collect a prize wearing a sash from an unrelated contest. What does the announcer read aloud from it?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-006-023",
+      "prompt": "{{player1}} keeps winning a costume contest in their normal clothes. What do the judges think they're dressed as?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-008-008",
+      "prompt": "{{player1}} is trying to guess a prize pumpkin’s weight. What do they ask the judges to let them do first?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-009-013",
+      "prompt": "{{player1}} demands a replay after losing rock paper scissors. Describe the move on the replay that makes the referee quit.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-010-016",
+      "prompt": "{{player1}} arrives at a race with a photographer but no running shoes. What are they competing to prove?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-011-012",
+      "prompt": "{{player1}} forgets their glasses and shakes hands with the winner's cardboard cutout. What do they ask it while still holding on?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-012-005",
+      "prompt": "{{player1}} points out rain on the parade route. Instead of cancelling, the organizer turns it into a competition. Name the winning move.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-012-015",
+      "prompt": "{{player1}} bets they can finish a puzzle by dinner. One piece is clearly from a different picture. What's pictured on it?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-013-003",
+      "prompt": "“I'm never playing this again,” says {{player1}}, setting up another round. Finish their sentence: “Unless you let me…”",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-013-013",
+      "prompt": "{{player1}} fills in for a mascot whose team just lost 13–0. Write the first line of the victory chorus they're still expected to sing.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-014-004",
+      "prompt": "Write the second line of {{player1}}'s speech accepting a trophy for a race they walked. The first line was “I'd like to thank the shortcut.”",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-014-021",
+      "prompt": "{{player1}} submits a “Before” photo to a contest and nothing else. Write the note that convinces the judge the “After” isn't necessary.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-015-008",
+      "prompt": "“That's my warm-up,” says {{player1}} after setting off the applause meter by mistake. Name the act they're pretending to be there to do.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-016-015",
+      "prompt": "At the talent audition, {{player1}} has two seconds to hide the only prop they brought. Give us the name of the completely different act they announce.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-017-014",
+      "prompt": "{{player1}} gets asked to name their next of kin for a cake-eating contest. Give us their answer that isn't a person's name.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-018-024",
+      "prompt": "Finish the ski instructor's advice to {{player1}} after seeing them move sideways for the whole lesson: “Whatever you're doing, save it for…”",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-019-013",
+      "prompt": "Write the line {{player1}} whispers to a horse before a race that's clearly meant to be a pep talk but sounds like a threat to quit.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-019-025",
+      "prompt": "At the dog show, {{player1}} keeps finishing the obstacle course ahead of their dog. Give us the ruling the judge finally reads aloud.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-020-011",
+      "prompt": "The bowling alley bans {{player1}}'s lucky ball for having an unfair feature. Describe the feature without making the ball heavier or lighter.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-020-020",
+      "prompt": "First one to honk loses. Where does {{player1}} lead the other driver to guarantee a chorus of honking?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-021-021",
+      "prompt": "Carrying a box labeled “NOT A CAKE,” {{player1}} enters a cake contest anyway. Write the judge's verdict without revealing the contents.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-022-011",
+      "prompt": "The group is picking sides for a tug-of-war. {{player1}} ties a ribbon in the middle. Give the explanation that gets both teams to let go.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-023-006",
+      "prompt": "Before the race, someone switches {{player1}}'s water bottle for one labeled “Only use after winning.” Give the first note on the back.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-023-015",
+      "prompt": "{{player1}} enters a pie contest with an empty crust. What single word piped on top gets the judges to take a bite?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-023-017",
+      "prompt": "At a raffle, the consolation prize comes with better instructions than the grand prize. Read {{player1}} the strangest instruction.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-023-025",
+      "prompt": "At the ice rink, {{player1}} keeps both skates still and somehow gets lapped by a scarf. Write their commentary call as it crosses the line.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-025-008",
+      "prompt": "Just before the race, {{player1}} is handed a medal that says “Sorry in advance.” Type the words on the other side.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-025-012",
+      "prompt": "The quiz host says {{player1}}'s answer was correct, but their drawing of it cost them the point. Give us the host's critique of the drawing.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-026-014",
+      "prompt": "At the darts match, {{player1}} throws nothing and says “bullseye.” Write the proof their friend presents without pointing to the board.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-026-021",
+      "prompt": "After the fun run, {{player1}} is awarded a medal for coming in last without technically finishing. Give the exact wording of the award.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-026-024",
+      "prompt": "Only {{player1}} can hear the starting gun, but they've agreed to start last. Give the thing they shout to make the other runners move without saying “go.”",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-027-024",
+      "prompt": "The referee gives {{player1}} a yellow card in a debate. Give the sentence they say to appeal without using the word “fair.”",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-028-012",
+      "prompt": "At practice, the coach asks {{player1}} for a signature play. They literally sign something on the field. Name it.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-028-019",
+      "prompt": "After a marathon, {{player1}} says “I carried the team” and points at the only item in their backpack. Name the smallest possible proof.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-029-007",
+      "prompt": "In a race to fold paper airplanes, {{player1}} flies theirs before it's finished. Describe the one fold the judge allows them to make midair.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-029-021",
+      "prompt": "The ref tells {{player1}}, “That’s no way to use the sideline!” What’s the whole team now doing along it?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-030-003",
+      "prompt": "“Due to an administrative error, you're captain now.” Give {{player1}} the first order they shout before finding out the sport.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-030-009",
+      "prompt": "In a betting pool about the first snowfall, {{player1}} submits a date that has already passed. Write the one-sentence defense that gets it accepted.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-031-011",
+      "prompt": "An athlete asks {{player1}} to paint a lucky symbol on their helmet, then takes one look and decides to retire. Describe the symbol.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-031-019",
+      "prompt": "A ring toss booth charges {{player1}} double for missing on purpose. Give the defense they offer the booth operator.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-032-002",
+      "prompt": "The shoe shop has a tiny running track. {{player1}} completes a lap and hears the store commentator announce their biggest weakness. Type it.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-032-016",
+      "prompt": "A goose wins the park raffle and picks {{player1}} to accept the prize. Give the line of gratitude they read on its behalf.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-032-020",
+      "prompt": "A cooking contest forbids appliances. {{player1}} gets their soup hot anyway. Give the judge's dry one-line response to their method.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-034-008",
+      "prompt": "The host puts {{player1}}'s emergency contact on the quiz screen by mistake. Give the question the host reads to play it off.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-034-015",
+      "prompt": "A talent judge lets {{player1}} carry one item onstage as proof of how badly rehearsals went. Name the item without explaining the performance.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-034-025",
+      "prompt": "{{player1}} ends a chess game with just a king and a pawn. The coach hands over a paper crown. What’s this tiny kingdom called?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-035-024",
+      "prompt": "At the county fair, an apple is entered in a beauty contest under {{player1}}'s name. Give their answer to the judge's first interview question.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-036-002",
+      "prompt": "The mayor gave up waiting to shake {{player1}}’s hand at the finish line. What’s on the note taped to the finish post?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-037-013",
+      "prompt": "The competition judge tells {{player1}} that their jump doesn't count because they said one word midair. Type the word that broke the rules.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-037-018",
+      "prompt": "“Not a team player.” Write the performance note after {{player1}} pulls out of a one-person race.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-038-009",
+      "prompt": "The team captain offers to buy {{player1}} a victory meal even though they lost. Give the special diet the captain claims this is allowed under.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-038-014",
+      "prompt": "At recess, {{player1}} sees a chalk hopscotch square labeled “apologize.” Give the one-sentence apology that earns another jump.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-039-004",
+      "prompt": "The archer misses the target and hits {{player1}}'s “Do not disturb” sign. Give the note they leave on the arrow before sending it back by hand.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-039-015",
+      "prompt": "A marathon sponsor insists {{player1}} sign an autograph on the only piece of clothing that's still dry. Name the item.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-040-025",
+      "prompt": "The coach calls {{player1}} “most improved” without saying what improved. Give the old record that explains why no one asks for details.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-002-019",
+      "prompt": "{{player1}} bets {{player2}} can’t stay quiet through a whole movie. What line finally breaks the silence one second before the credits?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-003-023",
+      "prompt": "{{player1}} picks the team chant for {{player2}}, who's running alone. Give us the chant that makes everyone else join in.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-004-009",
+      "prompt": "{{player1}} finds a shortcut on a miniature golf course. {{player2}} takes it literally. Where does the ball come out?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-006-011",
+      "prompt": "{{player1}} declares a dance-floor ceasefire with {{player2}}. What move breaks it without either of them touching?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-009-021",
+      "prompt": "{{player1}} has to introduce {{player2}} to the crowd without naming the sport they're about to compete in. Give us the opening line.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-011-020",
+      "prompt": "{{player1}} moves a chess piece while {{player2}} is away. What’s the referee caught doing that makes the opponent demand a new ref?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-014-011",
+      "prompt": "Write a two-line chant for {{player1}}'s team of kids who just lost to {{player2}} at a game the kids invented. Don't mention the score.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-014-023",
+      "prompt": "{{player1}} tells {{player2}} the borrowed board game is missing a piece. Write the “equivalent” they claim they put in the box instead.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-017-012",
+      "prompt": "{{player1}} bets {{player2}} they can carry a tray without spilling. They leave the glasses behind. Write the objection that makes the ref reconsider.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-018-014",
+      "prompt": "{{player1}} challenges {{player2}} to a paper boat contest. Loser drives the winner home. What feature wins it?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-020-018",
+      "prompt": "At a three-legged race, {{player1}} asks {{player2}} to whisper the plan. Give the loud thing they yell instead that makes the other teams copy them.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-021-013",
+      "prompt": "While {{player1}} judges the parade, {{player2}} drives a float in reverse. Give us the judging note that awards them points for it.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-029-015",
+      "prompt": "{{player1}} drops the pancake and {{player2}} sprints on with an empty frying pan. How does the race commentator explain this strategy?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-030-022",
+      "prompt": "{{player1}} wants to cheer on {{player2}} with a sign that works whether they finish first or last. What does it say?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-030-023",
+      "prompt": "“That wasn't a practice round.” The quizmaster tells {{player1}} and {{player2}} their whispering counted. Write their joint protest without saying “points.”",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-031-008",
+      "prompt": "At a race, one hurdle is replaced by a polite conversation with {{player1}}. Type the line {{player2}} uses to keep running without being rude.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-031-024",
+      "prompt": "Write the only thing {{player1}} is allowed to say as referee while {{player2}} plays air guitar in a competition for real guitars.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-033-019",
+      "prompt": "During a rain delay, {{player1}} congratulates a completely dry {{player2}} for winning something. Type the new event name.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-035-006",
+      "prompt": "At a pub quiz, the last round is silent. {{player1}} slips {{player2}} a note that says “Trust me.” Give the unlikely answer underneath.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-035-013",
+      "prompt": "At a tennis match, {{player1}} can't remember the score and {{player2}} refuses to say a number. Give the accurate way they describe who's winning.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-036-013",
+      "prompt": "On the winner's podium, {{player1}} asks for a retake because {{player2}} accidentally smiled like the winner. Give their polite direction to fix it.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-040-022",
+      "prompt": "“Give me something I can return,” {{player1}} calls across the tennis court. What does {{player2}} toss over the net instead of a ball?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-b002-r10-imaginary-pet-talent-show",
+      "prompt": "{{player1}}, {{player2}}, and {{player3}} judge a talent show for pets with imaginary skills. Which act gets a standing ovation?",
+      "requiredPlayers": 3,
+      "category": "competition",
+      "tags": [
+        "target-group",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-dot-005-021",
+      "prompt": "{{player1}} starts the stopwatch. {{player2}} sprints downstairs. Nine seconds later, {{player3}} demands a recount. What were they counting?",
+      "requiredPlayers": 3,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    },
+    {
+      "id": "bruh-b002-50-quartet-unwanted-tasks-tournament",
+      "prompt": "{{player1}}, {{player2}}, {{player3}}, and {{player4}} enter a tournament of tasks nobody wants to do. What task becomes the final event?",
+      "requiredPlayers": 4,
+      "category": "competition",
+      "tags": [
+        "target-group",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-competition-001"
+    }
+  ]
+}

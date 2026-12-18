@@ -1,0 +1,1226 @@
+{
+  "contentPackId": "general-technology-engineering-001",
+  "questions": [
+    {
+      "id": "general-s5k-001-003",
+      "text": "In his 1897 ice-cream scoop patent, Alfred Cralle designed the handle to serve up a scoop while keeping what free?",
+      "correctCompletion": "The server’s other hand",
+      "sourceName": "U.S. patent US576395A — Ice-cream Mold and Disher",
+      "sourceUrl": "https://patents.google.com/patent/US576395A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "food-tools",
+        "inventions",
+        "patents"
+      ]
+    },
+    {
+      "id": "general-s5k-004-002",
+      "text": "Clarence Birdseye saw Labrador fishers freeze their catch almost immediately by throwing it onto what?",
+      "correctCompletion": "The ice",
+      "sourceName": "National Inventors Hall of Fame — Clarence Birdseye",
+      "sourceUrl": "https://www.invent.org/inductees/clarence-birdseye",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "frozen-food",
+        "food-history",
+        "labrador"
+      ]
+    },
+    {
+      "id": "general-s5k-004-003",
+      "text": "When frozen foods were new to grocery stores, what piece of equipment did Clarence Birdseye lease to stores to help them sell it?",
+      "correctCompletion": "Freezer display cases",
+      "sourceName": "National Inventors Hall of Fame — Clarence Birdseye",
+      "sourceUrl": "https://www.invent.org/inductees/clarence-birdseye",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "frozen-food",
+        "grocery",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-010-005",
+      "text": "Mary Beatrice Kenner patented an attachment that addressed one annoying thing about a toilet-paper roll. What did it make easier to grab?",
+      "correctCompletion": "The loose end",
+      "sourceName": "U.S. Patent US4354643A — Bathroom Tissue Holder",
+      "sourceUrl": "https://patents.google.com/patent/US4354643A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "accessibility",
+        "inventions",
+        "household"
+      ]
+    },
+    {
+      "id": "general-s5k-014-001",
+      "text": "An 1860s steam-powered bicycle built by Sylvester Roper carried a little firebox. What did the rider burn in it?",
+      "correctCompletion": "Charcoal",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://repository.si.edu/bitstream/handle/10088/2423/SSHT-0024_Hi_res.pdf?isAllowed=y&sequence=1#page=43",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "roper",
+        "steam",
+        "velocipede"
+      ]
+    },
+    {
+      "id": "general-s5k-017-001",
+      "text": "A 1955 Zenith TV could mistake something already in the room for a command from its wireless remote. What could fool it?",
+      "correctCompletion": "Ordinary room light",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8676884/zenith-flash-matic-remote-control",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "zenith",
+        "flash-matic",
+        "television"
+      ]
+    },
+    {
+      "id": "general-s5k-022-006",
+      "text": "In Nancy Johnson’s 1843 ice cream freezer, turning the crank one way stirred the mixture. What did turning it the other way do?",
+      "correctCompletion": "Scraped frozen mixture from the wall",
+      "sourceName": "Nancy Johnson, U.S. Patent No. 3,254",
+      "sourceUrl": "https://patentimages.storage.googleapis.com/a6/12/5b/e46eb008cb0fc1/US3254.pdf#page=2",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "nancy-johnson",
+        "ice-cream",
+        "freezer"
+      ]
+    },
+    {
+      "id": "general-s5k-026-006",
+      "text": "Josephine Cochran’s 1886 dishwasher kept plates in fitted racks. What cleaned them as the loaded crate turned?",
+      "correctCompletion": "A stream of hot water",
+      "sourceName": "Josephine Cochran, U.S. Patent No. 355,139",
+      "sourceUrl": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1559026/download-documents?artifactId=u8jio54Z_356Q_RCkBI558Uh06d3qSVT1gsZx_54N_qxmkozrB4mTZc#page=9",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "josephine-cochran",
+        "dishwasher",
+        "patent"
+      ]
+    },
+    {
+      "id": "general-s5k-026-007",
+      "text": "Hubert Cecil Booth’s earliest mobile vacuum cleaners were too big to wheel into a room. How did the cleaning crew reach into the house?",
+      "correctCompletion": "They fed hoses through the windows",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co48604/original-vacuum-cleaner-from-to-royal-naval-college",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "booth",
+        "vacuum",
+        "hose",
+        "mobile-cleaning"
+      ]
+    },
+    {
+      "id": "general-s5k-027-002",
+      "text": "A 1939 Atmos II clock winds itself without someone touching it. What everyday changes power its sealed bellows?",
+      "correctCompletion": "Changes in room temperature and air pressure",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co645/atmos-ii-self-winding-clock-with-fitted-case",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "atmos-clock",
+        "self-winding",
+        "bellows"
+      ]
+    },
+    {
+      "id": "general-s5k-047-002",
+      "text": "Besides keeping apples cold, what do controlled-atmosphere warehouses typically do to the oxygen level around them?",
+      "correctCompletion": "Lower it",
+      "sourceName": "HortScience article by Cornell researchers",
+      "sourceUrl": "https://journals.ashs.org/downloadpdf/view/journals/hortsci/1/1/article-p13.pdf#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "apples",
+        "controlled-atmosphere",
+        "storage"
+      ]
+    },
+    {
+      "id": "general-s5k-057-004",
+      "text": "Some of Singapore’s artificial Supertrees are miniature power stations. What on the structures generates electricity?",
+      "correctCompletion": "Solar panels",
+      "sourceName": "Singapore Government SG101",
+      "sourceUrl": "https://www.sg101.gov.sg/resources/archives/til-supertrees-in-singapore/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "singapore",
+        "supertrees",
+        "photovoltaic"
+      ]
+    },
+    {
+      "id": "general-s5k-063-003",
+      "text": "What did James Dewar leave between the inner and outer glass walls of his flask to slow heat transfer?",
+      "correctCompletion": "A partial vacuum",
+      "sourceName": "Royal Institution",
+      "sourceUrl": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "dewar",
+        "vacuum-flask",
+        "insulation"
+      ]
+    },
+    {
+      "id": "general-s5k-070-002",
+      "text": "Korea’s traditional ondol heats a room without an open fireplace inside it. Which surface radiates the warmth?",
+      "correctCompletion": "The floor",
+      "sourceName": "National Institute of Korean History",
+      "sourceUrl": "https://contents.history.go.kr/front/tz/view.do?levelId=tz_b40",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ondol",
+        "korean",
+        "underfloor-heating"
+      ]
+    },
+    {
+      "id": "general-s5k-076-001",
+      "text": "A Chinese incense clock in the Science Museum has metal stencils shaped like mazes. How do the mazes determine how much time the clock measures?",
+      "correctCompletion": "They set how far the incense burns",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co729",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "chinese",
+        "incense-clock",
+        "maze-stencil"
+      ]
+    },
+    {
+      "id": "general-s5k-091-002",
+      "text": "According to Bialetti, what kind of household chore inspired Alfonso Bialetti's stovetop Moka coffee pot?",
+      "correctCompletion": "Doing the laundry",
+      "sourceName": "Bialetti",
+      "sourceUrl": "https://www.bialetti.com/it_en/inspiration/post/An-idea-with-a-mustache-do-you-know-who-invented-the-moka",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "coffee",
+        "moka",
+        "italy",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-099-004",
+      "text": "Raytheon’s first commercial Radarange microwave was about the size of what full-height kitchen appliance?",
+      "correctCompletion": "A refrigerator",
+      "sourceName": "Smithsonian Lemelson Center / National Inventors Hall of Fame",
+      "sourceUrl": "https://www.invention.si.edu/invention-stories/devil-details-researching-inventors-biography",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "microwaves",
+        "raytheon",
+        "appliances",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-120-004",
+      "text": "How did a household load credit for gas into the 1953 Parkinson & Cowan prepayment meter in the Science Museum's collection?",
+      "correctCompletion": "It inserted a shilling coin",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co418565/dry-prepayment-gas-meter-made-by-parkinson-cowan-gas-meters-ltd-in-1953-gas-meter-dry-prepayment",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "gas",
+        "utility",
+        "meters",
+        "household",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-120-005",
+      "text": "What musical-sounding component helped keep time inside a 1970s electric Copal alarm clock sold by British Home Stores?",
+      "correctCompletion": "A tuning fork",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co1025",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "clocks",
+        "timekeeping",
+        "japan",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-137-002",
+      "text": "According to Corning's account of Pyrex's beginnings, Bessie Littleton baked a sponge cake in a cut-down glass jar originally made for what?",
+      "correctCompletion": "A battery",
+      "sourceName": "Corning",
+      "sourceUrl": "https://catalog.corning.com/worldwide/en/innovation/materials-science/glass/vaccine-timeline.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "pyrex",
+        "baking",
+        "glass",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-143-002",
+      "text": "What kind of building inspired the tall chrome shape and fluted sides of the 1930s Toastmaster toaster in the Smithsonian?",
+      "correctCompletion": "An Art Deco skyscraper",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_324284",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "toaster",
+        "industrial",
+        "design",
+        "art-deco"
+      ]
+    },
+    {
+      "id": "general-s5k-148-002",
+      "text": "What working part of a 1934 Monitor Top refrigerator sat in a conspicuous round unit on its roof?",
+      "correctCompletion": "The compressor",
+      "sourceName": "Science Museum Group, Monitor Top refrigerator",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co48951/monitor-top-electric-compression-domestic-refrigerator-usa-1934",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "appliances",
+        "refrigerators",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-151-001",
+      "text": "Why could a penny-farthing with a bigger front wheel go farther with each full turn of its pedals?",
+      "correctCompletion": "Pedals directly turned the front wheel",
+      "sourceName": "Science Museum Group, Penny Farthing Bicycle",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8421051/penny-farthing-bicycle-bicycle",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "bicycles",
+        "gears",
+        "transport"
+      ]
+    },
+    {
+      "id": "general-s5k-151-002",
+      "text": "Before modern electric lighting, what animal-derived fuel became so costly that the U.S. Lighthouse Board sought a replacement for it?",
+      "correctCompletion": "Whale oil",
+      "sourceName": "National Park Service, Cape Lookout Lighthouse History Timeline",
+      "sourceUrl": "https://www.nps.gov/calo/learn/historyculture/lhouse_timeline.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "lighthouses",
+        "illumination",
+        "fuel",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-162-002",
+      "text": "What household-appliance company built Sir Clive Sinclair’s 1985 battery-powered three-wheeler?",
+      "correctCompletion": "Hoover",
+      "sourceName": "Science Museum Group, Sinclair C5 Electric Vehicle",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8413609/sinclair-c5-electric-vehicle",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "vehicles",
+        "manufacturing",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-169-001",
+      "text": "When electric locomotives replaced coal-fired ones on the Manchester–Sheffield line, what did designers add so drivers could still boil a kettle?",
+      "correctCompletion": "An electric hot plate",
+      "sourceName": "Science Museum Group, Kettle from Cab of EM1 or EM2 Electric Locomotive",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8654149/kettle-from-cab-of-em1-or-em2-electric-locomotive",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "railways",
+        "everyday-design",
+        "appliances"
+      ]
+    },
+    {
+      "id": "general-s5k-208-001",
+      "text": "An ice-cream scoop patented by Sherman Kelly carried heat to its bowl through liquid in the handle. Where did that heat come from?",
+      "correctCompletion": "The user’s hand",
+      "sourceName": "Sherman L. Kelly, U.S. Patent 2,160,023, Tool for handling congealed materials",
+      "sourceUrl": "https://patents.google.com/patent/US2160023A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ice-cream",
+        "heat-transfer",
+        "patents"
+      ]
+    },
+    {
+      "id": "general-s5k-243-003",
+      "text": "Which plant material did Edison use to make improved carbon filaments after finding paper ones unsatisfactory?",
+      "correctCompletion": "Bamboo",
+      "sourceName": "Science Museum Group, Edison carbon filament light-bulb",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co42966/light-bulb-filament-carbon-e-s-cap",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "lighting",
+        "edison",
+        "material-science"
+      ]
+    },
+    {
+      "id": "general-s5k-277-003",
+      "text": "Before an iron could plug into the wall, what did the lift-up door on a box iron let you put inside to heat it?",
+      "correctCompletion": "A heated metal block",
+      "sourceName": "Smithsonian National Museum of American History, Flatiron",
+      "sourceUrl": "https://americanhistory.si.edu/pt/collections/object/nmah_304008",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ironing",
+        "household",
+        "technology"
+      ]
+    },
+    {
+      "id": "general-s5k-279-002",
+      "text": "Before electric refrigerators, what collected in the drip pan of a household icebox and had to be emptied out?",
+      "correctCompletion": "Water from the melting ice",
+      "sourceName": "Smithsonian National Museum of American History, Before the refrigerator got its hum",
+      "sourceUrl": "https://www.americanhistory.si.edu/explore/exhibitions/object-project/online/refrigerators/ice-tongs",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "icebox",
+        "refrigeration",
+        "household-history"
+      ]
+    },
+    {
+      "id": "general-s5k-288-004",
+      "text": "Before electric fridges, some households put a card in the window for the ice delivery worker. What did it tell them?",
+      "correctCompletion": "What size block to deliver",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/explore/stories/keeping-your-food-cool-ice-harvesting-electric-refrigeration",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ice",
+        "delivery",
+        "refrigerator",
+        "household",
+        "technology"
+      ]
+    },
+    {
+      "id": "general-s5k-309-003",
+      "text": "In Volta’s early battery, what liquid soaked the cardboard discs between copper and zinc?",
+      "correctCompletion": "Salt water",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co7214/voltaic-pile-given-to-faraday-1813-1827-replica-simple-batteries-voltaic-piles",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "volta",
+        "early",
+        "batteries",
+        "zinc",
+        "copper"
+      ]
+    },
+    {
+      "id": "general-s5k-330-003",
+      "text": "Before the textile mills of Lowell used electricity, what rushed through wide ‘penstock’ pipes to power the machinery?",
+      "correctCompletion": "Canal water",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/lowe/planyourvisit/redevelopment-rove-part-2.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "lowell",
+        "textile",
+        "mills",
+        "water",
+        "industrial"
+      ]
+    },
+    {
+      "id": "general-s5k-336-004",
+      "text": "What tiny piece keeps moving back and forth between the two bells of Oxford’s Clarendon Dry Pile, set up in 1840?",
+      "correctCompletion": "A metal clapper",
+      "sourceName": "University of Oxford Physics, Clarendon Laboratory Archive",
+      "sourceUrl": "https://archwww.physics.ox.ac.uk/history/Exhibit1.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "oxford",
+        "dry",
+        "pile",
+        "battery",
+        "bells"
+      ]
+    },
+    {
+      "id": "general-s5k-373-001",
+      "text": "In Mohammed Bah Abba’s pot-in-pot cooler, what happens to the water in the damp sand that keeps the inner pot cool?",
+      "correctCompletion": "It evaporates",
+      "sourceName": "Rolex Awards, Mohammed Bah Abba project",
+      "sourceUrl": "https://www.rolex.org/rolex-awards/applied-technology/mohammed-bah-abba",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "pot",
+        "in",
+        "pot",
+        "cooling",
+        "evaporation",
+        "nigeria"
+      ]
+    },
+    {
+      "id": "general-s5k-379-002",
+      "text": "What does the phosphor coating inside a fluorescent tube turn into visible light?",
+      "correctCompletion": "Ultraviolet light",
+      "sourceName": "U.S. Department of Energy",
+      "sourceUrl": "https://www.energy.gov/sites/prod/files/2014/05/f16/lighting_factsheet.pdf#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "fluorescent",
+        "lamp",
+        "phosphor",
+        "ultraviolet",
+        "lighting"
+      ]
+    },
+    {
+      "id": "general-s5k-395-002",
+      "text": "In an electric washer illustrated in a 1912 magazine, what wooden parts moved the clothes around underwater?",
+      "correctCompletion": "Paddles",
+      "sourceName": "Smithsonian Libraries and Archives",
+      "sourceUrl": "https://www.si.edu/object/silgoi_68427",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "washing",
+        "machine",
+        "wooden",
+        "paddles",
+        "electricity"
+      ]
+    },
+    {
+      "id": "general-s5k-397-001",
+      "text": "A hydraulic ram can raise some water uphill with no motor. What provides the energy to power the pump?",
+      "correctCompletion": "Water flowing downhill",
+      "sourceName": "USDA Natural Resources Conservation Service",
+      "sourceUrl": "https://www.nrcs.usda.gov/sites/default/files/2023-06/Watering_Systems_for_Serious_Graziers.pdf#page=15",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "hydraulic",
+        "ram",
+        "pump",
+        "water",
+        "gravity"
+      ]
+    },
+    {
+      "id": "general-s5k-418-003",
+      "text": "Before it heated leftovers, the technology behind the microwave oven was being developed for what kind of equipment?",
+      "correctCompletion": "Radar",
+      "sourceName": "NASA Ames Research Center",
+      "sourceUrl": "https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2020/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "microwaves",
+        "radar",
+        "cooking"
+      ]
+    },
+    {
+      "id": "general-s5k-441-003",
+      "text": "How did someone using a Reeves Suction Sweeper around 1910 create suction without an electric motor?",
+      "correctCompletion": "Pumped a handle up and down",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/nmah_323023",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "vacuum-cleaners",
+        "household",
+        "technology"
+      ]
+    },
+    {
+      "id": "general-s5k-444-002",
+      "text": "Early electric utilities in some U.S. cities offered to replace a building’s own heating plant by piping in what from elsewhere?",
+      "correctCompletion": "Steam",
+      "sourceName": "U.S. Energy Information Administration",
+      "sourceUrl": "https://www.eia.gov/analysis/studies/buildings/districtservices/pdf/districtservices.pdf#page=22",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "district-heating",
+        "steam",
+        "utilities"
+      ]
+    },
+    {
+      "id": "general-s5k-551-005",
+      "text": "How did the pivoting handle in a 1936 metal ice-cube tray patent free the frozen cubes?",
+      "correctCompletion": "It flexed the tray",
+      "sourceName": "U.S. Patent 2031515: Guy L. Tinkham",
+      "sourceUrl": "https://patentimages.storage.googleapis.com/47/b4/69/d6079d3d3b356a/US2031515.pdf#page=2",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "patents",
+        "kitchen",
+        "refrigeration"
+      ]
+    },
+    {
+      "id": "general-s5k-559-001",
+      "text": "What kitchen appliance did Bette Nesmith Graham use to mix early batches of the typewriter correction fluid that became Liquid Paper?",
+      "correctCompletion": "A blender",
+      "sourceName": "MIT Lemelson: Bette Graham",
+      "sourceUrl": "https://lemelson.mit.edu/resources/bette-graham",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "typewriters",
+        "inventions",
+        "office"
+      ]
+    },
+    {
+      "id": "general-s5k-560-001",
+      "text": "Singapore’s biggest customers for ultrapure recycled wastewater aren’t farms or water parks. What do they make?",
+      "correctCompletion": "Computer-chip wafers",
+      "sourceName": "PUB Singapore: NEWater",
+      "sourceUrl": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory/NEWater",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "singapore",
+        "water",
+        "recycling",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "general-s5k-564-002",
+      "text": "What household chore called for a wooden handle with a perforated copper plunger, known in Britain as a posser or dolly?",
+      "correctCompletion": "Laundry",
+      "sourceName": "University of Reading, Museum of English Rural Life: Washing dolly",
+      "sourceUrl": "https://www.reading.ac.uk/adlib/Details/collect/21204",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "household",
+        "museum",
+        "washing"
+      ]
+    },
+    {
+      "id": "general-s5k-568-004",
+      "text": "On a 1920s Inventum electric toaster, opening a hinged side cover also did what to the toast?",
+      "correctCompletion": "Flipped it over",
+      "sourceName": "NEMO Science Museum: Inventum toaster",
+      "sourceUrl": "https://artsandculture.google.com/asset/toaster-inventum/uwHmqS5jJ-SAgg?hl=en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "toaster",
+        "design",
+        "netherlands"
+      ]
+    },
+    {
+      "id": "general-s5k-586-004",
+      "text": "What raw material did the 1910 Onga River Pump Room in Japan deliver to the Yawata steelworks?",
+      "correctCompletion": "River water",
+      "sourceName": "Industrial Heritage of Japan Database: Onga River Pump Room",
+      "sourceUrl": "https://hosp.jp/japan-industrial-heritage/en/s/131.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "steel",
+        "industrial",
+        "heritage"
+      ]
+    },
+    {
+      "id": "general-s5k-589-004",
+      "text": "When Hubert Cecil Booth saw a railway carriage being cleaned, what was the machine doing that he wanted his vacuum cleaner to reverse?",
+      "correctCompletion": "Blowing the dust away",
+      "sourceName": "Science Museum Group: Original vacuum cleaner from Royal Naval College",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co48604/original-vacuum-cleaner-from-to-royal-naval-college-vacuum-cleaner",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "vacuum",
+        "cleaners",
+        "railway",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-603-001",
+      "text": "MIT's Dover Sun House stored daytime solar heat for later. Instead of water, what did engineer Maria Telkes use as the main ingredient in the heat storage bins?",
+      "correctCompletion": "A salt called Glauber’s salt",
+      "sourceName": "MIT Solar Decathlon: Solar6 History",
+      "sourceUrl": "https://web.mit.edu/solardecathlon/solar6.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "solar",
+        "energy",
+        "architecture",
+        "weather"
+      ]
+    },
+    {
+      "id": "general-s5k-621-001",
+      "text": "An Australian Coolgardie safe kept food cool by evaporating water from its sides. What absorbent fabric was draped over the safe to supply that water?",
+      "correctCompletion": "Hessian",
+      "sourceName": "Queensland Museum: Evolution of the Esky",
+      "sourceUrl": "https://www.museum.qld.gov.au/-/media/project/qm/qm-website/learn-and-discover/learning-resources-platform/pdfs/e/qm283-evolution-of-the-esky-20220916.pdf?rev=183d5ce3e0b648eb838b2ff14f499f04#page=15",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "australia",
+        "refrigeration",
+        "evaporative",
+        "cooling"
+      ]
+    },
+    {
+      "id": "general-s5k-646-001",
+      "text": "The inventor of Australia's Victa rotary mower repurposed a piece of food packaging as the prototype’s petrol tank. What had it contained?",
+      "correctCompletion": "Peaches",
+      "sourceName": "Powerhouse: Victa peach-tin prototype",
+      "sourceUrl": "https://collection.powerhouse.com.au/object/158738",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "australian",
+        "inventions",
+        "mower"
+      ]
+    },
+    {
+      "id": "general-s5k-669-001",
+      "text": "If the Svalbard Global Seed Vault lost artificial cooling, what natural feature would keep its seed samples frozen for a long time?",
+      "correctCompletion": "Permafrost",
+      "sourceName": "Svalbard Global Seed Vault",
+      "sourceUrl": "https://www.seedvault.no/about/the-facility/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "seed",
+        "vault",
+        "cold",
+        "storage"
+      ]
+    },
+    {
+      "id": "general-s5k-673-003",
+      "text": "Vienna's Wien Museum traces an early snow globe to Erwin Perzy trying to improve what?",
+      "correctCompletion": "A lamp",
+      "sourceName": "Wien Museum",
+      "sourceUrl": "https://shop.wienmuseum.at/de/gift-shop/aus-der-ausstellung/schneekugel-karlskirche",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "vienna",
+        "snow-globe",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-684-002",
+      "text": "Willis Carrier installed an early air-conditioning system to control humidity in a Brooklyn workplace. What was that workplace producing?",
+      "correctCompletion": "Printed material",
+      "sourceName": "Carrier corporate history and installation records",
+      "sourceUrl": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "carrier",
+        "humidity",
+        "printing"
+      ]
+    },
+    {
+      "id": "general-s5k-688-002",
+      "text": "In some twentieth-century shoe shops, customers could see the bones of their feet inside a new shoe. What technology made that possible?",
+      "correctCompletion": "X-rays",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1067979",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "shoe",
+        "fitting",
+        "fluoroscope",
+        "shops"
+      ]
+    },
+    {
+      "id": "general-s5k-695-003",
+      "text": "An Argand-style oil lamp used a tubular wick instead of a flat one. What shape did that give its flame?",
+      "correctCompletion": "A ring",
+      "sourceName": "Smithsonian Bureau of American Ethnology research",
+      "sourceUrl": "https://repository.si.edu/bitstream/handle/10088/22118/bae_bulletin_176_1960_19_159-238.pdf#page=73",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "argand",
+        "oil",
+        "lamp",
+        "flame"
+      ]
+    },
+    {
+      "id": "general-s5k-707-001",
+      "text": "On a 1930s electric Telechron clock, the little window beneath the 12 was a warning about what, not a date display?",
+      "correctCompletion": "An interruption in power",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_856837",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "telechron",
+        "electric",
+        "clock"
+      ]
+    },
+    {
+      "id": "general-s5k-782-003",
+      "text": "Austin once lit whole streets from huge ‘moonlight towers’ instead of ordinary lampposts. About how tall was each tower?",
+      "correctCompletion": "165 feet",
+      "sourceName": "City of Austin Parks and Recreation",
+      "sourceUrl": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "moonlight-towers",
+        "austin",
+        "street-lighting"
+      ]
+    },
+    {
+      "id": "general-s5k-805-002",
+      "text": "The wires in GE’s early D-12 toaster were wound around sheets of what heat-resistant mineral?",
+      "correctCompletion": "Mica",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_713405",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "toaster",
+        "heating-element",
+        "mica",
+        "electrical"
+      ]
+    },
+    {
+      "id": "induction-cooktop-magnetic-field",
+      "text": "An induction cooktop heats compatible cookware using an ____ field.",
+      "correctCompletion": "electromagnetic",
+      "sourceName": "U.S. Department of Energy — Making the Switch to Induction Stoves or Cooktops",
+      "sourceUrl": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "appliances",
+        "engineering",
+        "electromagnetism"
+      ]
+    },
+    {
+      "id": "microwave-oven-electromagnetic-waves",
+      "text": "A microwave oven heats food using electromagnetic waves called ____.",
+      "correctCompletion": "microwaves",
+      "sourceName": "U.S. Food and Drug Administration — Microwave Ovens",
+      "sourceUrl": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "technology",
+        "appliances",
+        "electromagnetism"
+      ]
+    },
+    {
+      "id": "barcode-optical-reading",
+      "text": "A barcode encodes information in a pattern that can be read optically by a ____.",
+      "correctCompletion": "scanner",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "barcodes",
+        "data"
+      ]
+    },
+    {
+      "id": "bluetooth-harald-placeholder-name",
+      "text": "The wireless technology name Bluetooth was first suggested as a temporary code name in honor of which king?",
+      "correctCompletion": "Harald Bluetooth",
+      "sourceName": "Bluetooth SIG — Origin of the Name",
+      "sourceUrl": "https://www.bluetooth.com/about-us/bluetooth-origin/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "bluetooth",
+        "wireless",
+        "technology-history"
+      ]
+    },
+    {
+      "id": "bluetooth-short-range-radio",
+      "text": "Bluetooth is a wireless technology designed primarily for short-range radio ____.",
+      "correctCompletion": "communication",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "wireless",
+        "standards"
+      ]
+    },
+    {
+      "id": "ethernet-local-network",
+      "text": "A widely used family of wired local-area networking technologies is ____.",
+      "correctCompletion": "Ethernet",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "standards"
+      ]
+    },
+    {
+      "id": "fiber-optic-light-signals",
+      "text": "Fiber-optic cables carry information using pulses of ____.",
+      "correctCompletion": "light",
+      "sourceName": "IEEE Technology Navigator — Fiber Optics",
+      "sourceUrl": "https://technav.ieee.org/topic/fiber-optics/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "communications",
+        "engineering",
+        "optics"
+      ]
+    },
+    {
+      "id": "first-postage-stamp-penny-black",
+      "text": "The world’s first adhesive postage stamp, issued in Britain in 1840, was the Penny ____.",
+      "correctCompletion": "Black",
+      "sourceName": "The British Postal Museum & Archive — Penny Black",
+      "sourceUrl": "https://www.postalmuseum.org/collections/highlights/penny-black/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "postal-history",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-001-004",
+      "text": "The prototype for Australia’s airplane black box stored both cockpit voices and instrument readings. Instead of tape, what metal did it record onto?",
+      "correctCompletion": "Steel wire",
+      "sourceName": "National Museum of Australia — Black Box Flight Recorder Invented",
+      "sourceUrl": "https://www.nma.gov.au/defining-moments/resources/black-box-invented",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "aviation",
+        "archives",
+        "audio"
+      ]
+    },
+    {
+      "id": "general-s5k-002-010",
+      "text": "In 1956, the U.S. government tested a rival to QWERTY made by someone who shared a surname with a famous Czech composer. What was the keyboard called?",
+      "correctCompletion": "Dvorak",
+      "sourceName": "Library of Congress — There’ll Always Be a Q-W-E-R-T-Y",
+      "sourceUrl": "https://blogs.loc.gov/inside_adams/2023/04/qwerty/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "typing",
+        "keyboard",
+        "inventions"
+      ]
+    },
+    {
+      "id": "general-s5k-004-010",
+      "text": "A historic brass mariner’s astrolabe at Greenwich had a heavy wedge at the bottom. What was this weight meant to keep it doing on a ship?",
+      "correctCompletion": "Hanging straight down",
+      "sourceName": "Royal Museums Greenwich — Mariner’s Astrolabe",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-42242",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "navigation",
+        "astrolabe",
+        "maritime"
+      ]
+    },
+    {
+      "id": "general-s5k-013-006",
+      "text": "What could you do by pressing the first Sony Walkman’s orange ‘hotline’ button?",
+      "correctCompletion": "Talk without taking off your headphones",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://music.si.edu/story/smithsonian-collections-object-sony-tps-l2-%E2%80%9Cwalkman%E2%80%9D-cassette-player-national-museum-american",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "sony",
+        "walkman",
+        "hotline"
+      ]
+    },
+    {
+      "id": "general-s5k-013-007",
+      "text": "Which nursery rhyme did Thomas Edison recall reciting to test his early phonograph?",
+      "correctCompletion": "Mary Had a Little Lamb",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edisons-path-to-the-phonograph.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "edison",
+        "phonograph",
+        "nursery-rhyme"
+      ]
+    },
+    {
+      "id": "general-s5k-013-009",
+      "text": "Augustin Fresnel made lighter lighthouse lenses by arranging rings of what glass shapes?",
+      "correctCompletion": "Prisms",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/fresnellens.htm",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "fresnel-lens",
+        "lighthouse",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-017-002",
+      "text": "In John Logie Baird’s early TV experiments, the lights were too hot for a human subject. What was his test subject ‘Stookie Bill’?",
+      "correctCompletion": "A ventriloquist’s dummy",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8067247/john-logie-bairds-test-subject-stookie-bill",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "baird",
+        "mechanical-television",
+        "test-subject"
+      ]
+    },
+    {
+      "id": "general-s5k-020-001",
+      "text": "Before electrical telegraphs, how did an operator on Claude Chappe’s tower see the positions of mechanical arms on the next tower?",
+      "correctCompletion": "Through a telescope",
+      "sourceName": "Smithsonian Libraries",
+      "sourceUrl": "https://www.sil.edu/exhibitions/underwater-web/uw-optic-02.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "chappe",
+        "optical-telegraph",
+        "semaphore"
+      ]
+    },
+    {
+      "id": "general-s5k-020-002",
+      "text": "At Signal Hill in Newfoundland in 1901, what did Marconi’s team use to lift a receiving aerial into the air?",
+      "correctCompletion": "A kite",
+      "sourceName": "History of Science Museum, Oxford",
+      "sourceUrl": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "marconi",
+        "signal-hill",
+        "antenna"
+      ]
+    },
+    {
+      "id": "general-s5k-026-003",
+      "text": "The Pony Express was over after about 18 months. What coast-to-coast communications system had just been completed?",
+      "correctCompletion": "The transcontinental telegraph",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/000/commemoration-of-the-pony-express.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "pony-express",
+        "telegraph",
+        "mail"
+      ]
+    },
+    {
+      "id": "general-s5k-030-001",
+      "text": "The Eiffel Tower originally had a 20-year permit. What new job helped save it from being dismantled?",
+      "correctCompletion": "Serving as a giant radio antenna",
+      "sourceName": "Eiffel Tower official history",
+      "sourceUrl": "https://www.toureiffel.paris/en/news/130-years/why-was-eiffel-tower-kept",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "eiffel-tower",
+        "radio",
+        "antenna"
+      ]
+    },
+    {
+      "id": "general-s5k-033-001",
+      "text": "Marshallese navigators used stick-and-shell charts to learn the sea. Where were the charts while a navigator was steering a canoe on a voyage?",
+      "correctCompletion": "Back on land",
+      "sourceName": "Library of Congress exhibition",
+      "sourceUrl": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/navigating-the-pacific-ocean/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "marshall-islands",
+        "stick-chart",
+        "wayfinding"
+      ]
+    },
+    {
+      "id": "general-s5k-035-003",
+      "text": "At the U.S. post office serving Supai inside the Grand Canyon, what kind of pack animal has long delivered mail down the trail?",
+      "correctCompletion": "Mules",
+      "sourceName": "United States Postal Service",
+      "sourceUrl": "https://facts.usps.com/8-mile-mule-train-delivery/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "supai",
+        "mail",
+        "mules"
+      ]
+    },
+    {
+      "id": "general-s5k-042-006",
+      "text": "The Clearview font was designed to help drivers read highway signs at night. What did its designers make bigger relative to the capital letters?",
+      "correctCompletion": "The lowercase letters",
+      "sourceName": "Cooper Hewitt, Smithsonian Design Museum",
+      "sourceUrl": "https://www.cooperhewitt.org/2013/11/29/more-legible-highway-signage/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "clearview",
+        "road-sign",
+        "typography"
+      ]
+    },
+    {
+      "id": "general-s5k-043-001",
+      "text": "To find out where one of his delivery birds really flew, Julius Neubronner strapped a tiny timed camera to the bird’s chest. What kind of bird was it?",
+      "correctCompletion": "A pigeon",
+      "sourceName": "Swiss Camera Museum",
+      "sourceUrl": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-century-of-the-film/photographer-pigeons/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "neubronner",
+        "pigeon-camera",
+        "aerial-photography"
+      ]
+    },
+    {
+      "id": "general-s5k-045-002",
+      "text": "Britain went from Penny Black stamps to Penny Red stamps in 1841. What kind of postmark was clearer on the new colour and harder to remove?",
+      "correctCompletion": "A black ink postmark",
+      "sourceName": "The Postal Museum",
+      "sourceUrl": "https://www.postalmuseum.org/wp-content/uploads/2017/02/Pop-It-In-The-Post-resource.pdf#page=16",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "penny-black",
+        "penny-red",
+        "cancellation"
+      ]
+    },
+    {
+      "id": "general-s5k-056-003",
+      "text": "At the U.S. transcontinental railroad celebration, an iron spike and hammer were wired into what system so the country could follow the hammer blows?",
+      "correctCompletion": "The telegraph",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/gosp/learn/historyculture/four-special-spikes.htm",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "golden-spike",
+        "telegraph",
+        "railroad"
+      ]
+    },
+    {
+      "id": "general-s5k-058-006",
+      "text": "A zoetrope shows spinning pictures through narrow slits. What did Émile Reynaud’s praxinoscope use instead to let viewers see the animation?",
+      "correctCompletion": "Mirrors",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co18319/praxinoscope-theatre",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "praxinoscope",
+        "emile-reynaud",
+        "animation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1295 @@
+{
+  "contentPackId": "general-physical-sciences-mathematics-002",
+  "questions": [
+    {
+      "id": "eulers-identity-constant",
+      "text": "Euler's identity relates e, i, π, 1, and the number ____.",
+      "correctCompletion": "0",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "mathematics",
+        "complex-numbers"
+      ]
+    },
+    {
+      "id": "factorial-zero",
+      "text": "By convention, zero factorial, written 0!, equals ____.",
+      "correctCompletion": "1",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "combinatorics",
+        "factorials"
+      ]
+    },
+    {
+      "id": "fibonacci-sequence-sum",
+      "text": "In the usual Fibonacci sequence, each term after the first two is the sum of the previous ____ terms.",
+      "correctCompletion": "two",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "number-patterns",
+        "fibonacci"
+      ]
+    },
+    {
+      "id": "general-s5k-039-006",
+      "text": "The Tower of Hanoi puzzle wasn’t first sold by a monk in Hanoi. In which country did its inventor Édouard Lucas teach maths?",
+      "correctCompletion": "France",
+      "sourceName": "Jeff Erickson, Algorithms",
+      "sourceUrl": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE-2up.pdf#page=22",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "tower-of-hanoi",
+        "lucas",
+        "puzzle"
+      ]
+    },
+    {
+      "id": "general-s5k-039-007",
+      "text": "The drawing known as Shepard’s Tables makes two tabletops look dramatically different. What would you find if you traced one and rotated the tracing over the other?",
+      "correctCompletion": "The outlines match exactly",
+      "sourceName": "i-Perception research article",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485780/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "shepard",
+        "tabletop",
+        "optical-illusion"
+      ]
+    },
+    {
+      "id": "general-s5k-058-005",
+      "text": "Oxford’s courtyard designed by Roger Penrose has a complicated paving pattern with curved metal bands. How many different tile designs does it actually use?",
+      "correctCompletion": "Two",
+      "sourceName": "Oxford Mathematical Institute, Roger Penrose account",
+      "sourceUrl": "https://www.maths.ox.ac.uk/outreach/oxford-mathematics-alphabet/aperiodic-tiles",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "penrose",
+        "aperiodic-paving",
+        "oxford"
+      ]
+    },
+    {
+      "id": "general-s5k-067-004",
+      "text": "When two soap bubbles share a wall, the films meet in an orderly three-way junction. What angle separates each pair of films?",
+      "correctCompletion": "120 degrees",
+      "sourceName": "International Centre for Theoretical Sciences lecture",
+      "sourceUrl": "https://www.icts.res.in/sites/default/files/CDFLC-2017-10-28-Francois-Nedelec.pdf#page=5",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "soap-bubble",
+        "plateau",
+        "angle"
+      ]
+    },
+    {
+      "id": "general-s5k-086-001",
+      "text": "At New York's Museum of Mathematics, what lets a tricycle with rigid square wheels roll without bumping the rider up and down?",
+      "correctCompletion": "A track with matching curves",
+      "sourceName": "National Museum of Mathematics",
+      "sourceUrl": "https://momath.org/sqwt/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "tricycle",
+        "museum",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-186-003",
+      "text": "In the Chinese mathematician Qin Jiushao’s system of counting rods, what color indicated a negative number?",
+      "correctCompletion": "Black",
+      "sourceName": "University of St Andrews MacTutor, Dictionary of Scientific Biography, Qin Jiushao",
+      "sourceUrl": "https://mathshistory.st-andrews.ac.uk/DSB/Qin_Jiushao.pdf#page=5",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "china",
+        "math-history",
+        "negative-numbers"
+      ]
+    },
+    {
+      "id": "general-s5k-196-001",
+      "text": "Putting a half twist in a drive belt makes a Möbius loop. What does that do to wear on the rubber’s two original faces?",
+      "correctCompletion": "Spreads it across both faces",
+      "sourceName": "U.S. Patent 3,995,506, Power transmission belt",
+      "sourceUrl": "https://patents.google.com/patent/US3995506A/en",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "topology",
+        "drive-belts",
+        "mathematics"
+      ]
+    },
+    {
+      "id": "general-s5k-287-002",
+      "text": "What is the last digit of a modern book ISBN for?",
+      "correctCompletion": "Checking that the number is valid",
+      "sourceName": "International ISBN Agency",
+      "sourceUrl": "https://www.isbn-international.org/index.php/node/10",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "books",
+        "identifiers",
+        "maths",
+        "checksum"
+      ]
+    },
+    {
+      "id": "general-s5k-300-001",
+      "text": "Why was 2000 a leap year even though 1900 wasn’t?",
+      "correctCompletion": "2000 is divisible by 400",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "gregorian",
+        "calendar",
+        "numbers",
+        "leap",
+        "year"
+      ]
+    },
+    {
+      "id": "general-s5k-334-004",
+      "text": "A Babylonian scribe could use a place-value system with a base other than ten. What number was it based on?",
+      "correctCompletion": "60",
+      "sourceName": "University of Chicago Institute for the Study of Ancient Cultures",
+      "sourceUrl": "https://isac.uchicago.edu/sites/default/files/uploads/shared/N_and_N/nn255.pdf#page=8",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "babylonian",
+        "mathematics",
+        "base60",
+        "counting"
+      ]
+    },
+    {
+      "id": "general-s5k-498-003",
+      "text": "What three-sided outline formed from bulging arcs was used as the basis for a drill bit that can cut an almost-square hole?",
+      "correctCompletion": "A Reuleaux triangle",
+      "sourceName": "Michigan State University Libraries mathematics archive",
+      "sourceUrl": "https://archive.lib.msu.edu/crcmath/math/math/r/r250.htm",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "hard",
+      "tags": [
+        "geometry",
+        "drilling",
+        "reuleaux"
+      ]
+    },
+    {
+      "id": "general-s5k-627-002",
+      "text": "The honeycomb theorem says which repeating cell shape uses the least boundary length to divide a flat surface into equal areas?",
+      "correctCompletion": "Regular hexagons",
+      "sourceName": "Thomas Hales: The Honeycomb Conjecture",
+      "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/42423/454-25-1-1_10071.pdf#page=1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "bees",
+        "tessellation"
+      ]
+    },
+    {
+      "id": "general-s5k-709-001",
+      "text": "On one historical Japanese soroban in the Smithsonian, each rod has one bead on top. How many beads hang below the crossbar?",
+      "correctCompletion": "Five",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_690537",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "soroban",
+        "abacus",
+        "counting"
+      ]
+    },
+    {
+      "id": "general-s5k-776-002",
+      "text": "If the folds are clever enough, a flat sheet of paper can give you a five-pointed star with how many straight cuts through the folded stack?",
+      "correctCompletion": "One",
+      "sourceName": "Erik Demaine, MIT",
+      "sourceUrl": "https://erikdemaine.org/foldcut/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "fold-and-cut",
+        "origami",
+        "topology",
+        "geometry"
+      ]
+    },
+    {
+      "id": "hexadecimal-decimal-fifteen",
+      "text": "The hexadecimal digit F represents decimal ____.",
+      "correctCompletion": "15",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "number-systems",
+        "hexadecimal"
+      ]
+    },
+    {
+      "id": "hexagon-sides",
+      "text": "A regular hexagon has ____ sides.",
+      "correctCompletion": "six",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "polygons"
+      ]
+    },
+    {
+      "id": "independent-events-product",
+      "text": "For independent events, the probability that both occur is the product of their individual ____.",
+      "correctCompletion": "probabilities",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "events"
+      ]
+    },
+    {
+      "id": "integral-accumulation",
+      "text": "A definite integral can represent accumulated quantity or signed area under a curve over an ____.",
+      "correctCompletion": "interval",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "calculus",
+        "integrals"
+      ]
+    },
+    {
+      "id": "logarithm-exponent",
+      "text": "A logarithm answers the question: to what ____ must a base be raised to obtain a number?",
+      "correctCompletion": "exponent",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "algebra",
+        "logarithms"
+      ]
+    },
+    {
+      "id": "matrix-rows-columns",
+      "text": "A matrix is a rectangular arrangement of numbers in rows and ____.",
+      "correctCompletion": "columns",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "linear-algebra",
+        "matrices"
+      ]
+    },
+    {
+      "id": "mean-arithmetic-average",
+      "text": "The arithmetic mean is calculated by adding the values and dividing by the number of ____.",
+      "correctCompletion": "values",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "statistics",
+        "descriptive"
+      ]
+    },
+    {
+      "id": "median-ordered-data",
+      "text": "For an ordered dataset, the middle value is the ____.",
+      "correctCompletion": "median",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "statistics",
+        "descriptive"
+      ]
+    },
+    {
+      "id": "mode-most-frequent",
+      "text": "The value that occurs most frequently in a dataset is the ____.",
+      "correctCompletion": "mode",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "statistics",
+        "descriptive"
+      ]
+    },
+    {
+      "id": "natural-log-base",
+      "text": "The natural logarithm uses the mathematical constant ____ as its base.",
+      "correctCompletion": "e",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "algebra",
+        "logarithms"
+      ]
+    },
+    {
+      "id": "octagon-sides",
+      "text": "An octagon has ____ sides.",
+      "correctCompletion": "eight",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "polygons"
+      ]
+    },
+    {
+      "id": "origin-coordinate-zero",
+      "text": "The origin in a Cartesian coordinate plane has coordinates (0, ____).",
+      "correctCompletion": "0",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "coordinates"
+      ]
+    },
+    {
+      "id": "parallel-lines-never-intersect",
+      "text": "In Euclidean geometry, distinct parallel lines in the same plane never ____.",
+      "correctCompletion": "intersect",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "lines"
+      ]
+    },
+    {
+      "id": "pentagon-sides",
+      "text": "A pentagon has ____ sides.",
+      "correctCompletion": "five",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "polygons"
+      ]
+    },
+    {
+      "id": "perpendicular-lines-right-angle",
+      "text": "Perpendicular lines meet at a ____-degree angle.",
+      "correctCompletion": "90",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "lines"
+      ]
+    },
+    {
+      "id": "pi-circle-ratio",
+      "text": "The constant π is the ratio of a circle's circumference to its ____.",
+      "correctCompletion": "diameter",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "circles"
+      ]
+    },
+    {
+      "id": "prime-number-one-not-prime",
+      "text": "The number 1 is neither prime nor ____.",
+      "correctCompletion": "composite",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "number-theory",
+        "primes"
+      ]
+    },
+    {
+      "id": "prime-number-two",
+      "text": "The only even prime number is ____.",
+      "correctCompletion": "2",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "number-theory",
+        "primes"
+      ]
+    },
+    {
+      "id": "probability-certain-event",
+      "text": "The probability of a certain event is ____.",
+      "correctCompletion": "1",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "basics"
+      ]
+    },
+    {
+      "id": "probability-impossible-event",
+      "text": "The probability of an impossible event is ____.",
+      "correctCompletion": "0",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "basics"
+      ]
+    },
+    {
+      "id": "pythagorean-theorem-right-triangle",
+      "text": "For a right triangle, the Pythagorean theorem relates the squares of the legs to the square of the ____.",
+      "correctCompletion": "hypotenuse",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "triangles"
+      ]
+    },
+    {
+      "id": "quadrilateral-angle-sum",
+      "text": "The interior angles of a simple Euclidean quadrilateral sum to ____ degrees.",
+      "correctCompletion": "360",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "polygons"
+      ]
+    },
+    {
+      "id": "radius-diameter-half",
+      "text": "A circle's radius is half its ____.",
+      "correctCompletion": "diameter",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "circles"
+      ]
+    },
+    {
+      "id": "range-statistics-max-min",
+      "text": "The range of a dataset is its maximum value minus its ____ value.",
+      "correctCompletion": "minimum",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "statistics",
+        "descriptive"
+      ]
+    },
+    {
+      "id": "slope-rise-run",
+      "text": "The slope of a straight line is the change in y divided by the change in ____.",
+      "correctCompletion": "x",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "algebra",
+        "graphs"
+      ]
+    },
+    {
+      "id": "sphere-surface-area",
+      "text": "The surface area of a sphere of radius r is 4πr^____.",
+      "correctCompletion": "2",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "spheres"
+      ]
+    },
+    {
+      "id": "sphere-volume-cubed",
+      "text": "The volume of a sphere of radius r is (4/3)πr cubed, so the exponent on r is ____.",
+      "correctCompletion": "3",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "spheres"
+      ]
+    },
+    {
+      "id": "standard-deviation-spread",
+      "text": "A common measure of how spread out data are around their mean is the standard ____.",
+      "correctCompletion": "deviation",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "statistics",
+        "descriptive"
+      ]
+    },
+    {
+      "id": "triangle-angle-sum-euclidean",
+      "text": "The interior angles of a Euclidean triangle sum to ____ degrees.",
+      "correctCompletion": "180",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "triangles"
+      ]
+    },
+    {
+      "id": "federal-reserve-note-weight",
+      "text": "A Federal Reserve note weighs about ____ gram, regardless of denomination.",
+      "correctCompletion": "one",
+      "sourceName": "U.S. Currency Education Program — Currency Facts",
+      "sourceUrl": "https://www.uscurrency.gov/about-us/currency-facts",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "currency",
+        "measurement",
+        "united-states"
+      ]
+    },
+    {
+      "id": "general-s5k-003-010",
+      "text": "Atomic clocks are steady, but nature doesn’t always keep the same time. The leap second was introduced to keep clocks aligned with what motion?",
+      "correctCompletion": "Earth’s rotation",
+      "sourceName": "NIST — Leap Seconds FAQs",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "timekeeping",
+        "clocks",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-011-008",
+      "text": "NIST sells a certified sample for checking nutrition measurements that comes as three jars of an everyday sandwich spread. What spread?",
+      "correctCompletion": "Creamy peanut butter",
+      "sourceName": "NIST — Certificate of Analysis, SRM 2387 Peanut Butter",
+      "sourceUrl": "https://tsapps.nist.gov/srmext/certificates/2387.pdf#page=1",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "nist",
+        "standards",
+        "food-chemistry"
+      ]
+    },
+    {
+      "id": "general-s5k-011-009",
+      "text": "To help pin down the number of atoms in a mole, scientists made almost perfect one-kilogram spheres. What element did they make them from?",
+      "correctCompletion": "Silicon",
+      "sourceName": "NIST — Silicon Spheres and the International Avogadro Project",
+      "sourceUrl": "https://www.nist.gov/si-redefinition/kilogram/kilogram-silicon-spheres-and-international-avogadro-project",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "hard",
+      "tags": [
+        "avogadro",
+        "measurement",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-018-001",
+      "text": "Britain’s 1797 ‘cartwheel’ penny was famously hefty. How much was a single penny supposed to weigh?",
+      "correctCompletion": "One ounce",
+      "sourceName": "Royal Mint Museum",
+      "sourceUrl": "https://www.royalmintmuseum.org.uk/journal/curators-corner/penny/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "cartwheel-penny",
+        "copper",
+        "royal-mint"
+      ]
+    },
+    {
+      "id": "general-s5k-019-001",
+      "text": "A McLeod gauge measured pressures so low it had to squeeze a tiny gas sample first. What liquid did the gauge use to do the squeezing?",
+      "correctCompletion": "Mercury",
+      "sourceName": "University of Queensland Physics Museum",
+      "sourceUrl": "https://physicsmuseum.uq.edu.au/mcleod-gauge",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "mcleod-gauge",
+        "vacuum",
+        "mercury"
+      ]
+    },
+    {
+      "id": "general-s5k-019-002",
+      "text": "France’s original metre was meant to be one ten-millionth of the distance along a meridian between which two points?",
+      "correctCompletion": "The equator and the North Pole",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/system/files/documents/nvl/MP275_15_APPENDICES.pdf#page=15",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "metre",
+        "meridian",
+        "metric-system"
+      ]
+    },
+    {
+      "id": "general-s5k-019-003",
+      "text": "Before speedometers, sailors used a sandglass and let out line behind the ship. What did they count to measure their speed?",
+      "correctCompletion": "Knots in the line",
+      "sourceName": "NOAA Maritime Heritage Program",
+      "sourceUrl": "https://repository.library.noaa.gov/view/noaa/49554/noaa_49554_DS1.pdf#page=52",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "chip-log",
+        "nautical-knot",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-026-004",
+      "text": "The metal cylinder that once defined the kilogram is kept under nested glass bell jars. How many jars surround it?",
+      "correctCompletion": "Three",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/image/ipkjpg",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "kilogram",
+        "prototype",
+        "bell-jars"
+      ]
+    },
+    {
+      "id": "general-s5k-035-004",
+      "text": "A laboratory’s ‘triple point of water’ cell holds liquid water and water vapour in equilibrium with which third form?",
+      "correctCompletion": "Ice",
+      "sourceName": "International Bureau of Weights and Measures",
+      "sourceUrl": "https://www.bipm.org/documents/20126/41773843/Guide_ITS-90_2_2_TPW-2018.pdf/b4feee2a-3e84-cc30-eba7-94592b247bd2?download=true&t=1593070111670&version=1.4#page=4",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "triple-point",
+        "water",
+        "thermometer"
+      ]
+    },
+    {
+      "id": "general-s5k-058-001",
+      "text": "When Britain introduced the Imperial gallon in 1824, it defined it by the volume of how many pounds of water at a specified temperature?",
+      "correctCompletion": "Ten pounds",
+      "sourceName": "National Institute of Standards and Technology handbook",
+      "sourceUrl": "https://www.nist.gov/document/appb-11-hb44-finalpdf#page=8",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "imperial-gallon",
+        "water",
+        "historical-measure"
+      ]
+    },
+    {
+      "id": "general-s5k-058-002",
+      "text": "An MIT fraternity marked a Boston bridge in ‘smoots’ in 1958. What did one smoot represent?",
+      "correctCompletion": "One student’s height",
+      "sourceName": "MIT Alumni Association",
+      "sourceUrl": "https://alumcommunity.mit.edu/news/11519668",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "smoot",
+        "harvard-bridge",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-063-004",
+      "text": "A wooden ‘shepherd’s dial’ doesn’t use the direction of its shadow to tell time. What does it measure instead?",
+      "correctCompletion": "The length of the shadow",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1121380",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "shepherds-dial",
+        "cylinder",
+        "sunlight"
+      ]
+    },
+    {
+      "id": "general-s5k-099-002",
+      "text": "As air in the bulb of a Galilean thermoscope warms and expands, what happens to the water level in the tube?",
+      "correctCompletion": "It falls",
+      "sourceName": "Museo Galileo",
+      "sourceUrl": "https://catalogue.museogalileo.it/multimedia/ThermoscopeBis.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "temperature",
+        "instruments",
+        "galileo",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-102-004",
+      "text": "On a wooden folding pocket sundial made by Stockert, what simple piece casts the time-telling shadow in place of a rigid pointer?",
+      "correctCompletion": "A string",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/ne/collections/object/nmah_690195",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "sundial",
+        "timekeeping",
+        "instruments",
+        "wood"
+      ]
+    },
+    {
+      "id": "general-s5k-105-001",
+      "text": "What gets tossed up and falls back down in the vertical tube of a cesium 'fountain' clock?",
+      "correctCompletion": "A cloud of cesium atoms",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/background-how-nist-f2-works",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "clocks",
+        "atoms",
+        "physics",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-111-004",
+      "text": "Which familiar unit once had two slightly different U.S. definitions, one of them reserved for surveying until it was retired in 2023?",
+      "correctCompletion": "The foot",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/pml/us-surveyfoot",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "surveying",
+        "units",
+        "measurement",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-114-004",
+      "text": "In what year did the bright red time ball at Greenwich Observatory first start giving ships a visual time signal?",
+      "correctCompletion": "1833",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/royal-observatory/attractions/greenwich-time-ball?show=nav.3613",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "greenwich",
+        "navigation",
+        "timekeeping",
+        "ships"
+      ]
+    },
+    {
+      "id": "general-s5k-134-001",
+      "text": "John Harrison's successful H4 sea timekeeper looked like an oversized version of what portable timepiece?",
+      "correctCompletion": "A pocket watch",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "harrison",
+        "longitude",
+        "navigation",
+        "watches"
+      ]
+    },
+    {
+      "id": "general-s5k-145-001",
+      "text": "On the tea clipper Cutty Sark, how many strikes of the ship's bell marked the end of a regular four-hour watch?",
+      "correctCompletion": "Eight",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/cutty-sark/attractions/cutty-sark-ships-bell",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "cutty-sark",
+        "ships",
+        "maritime",
+        "time"
+      ]
+    },
+    {
+      "id": "general-s5k-190-003",
+      "text": "In 2019 the kilogram stopped being defined by a metal cylinder; what constant from physics replaced it as the reference?",
+      "correctCompletion": "The Planck constant",
+      "sourceName": "National Institute of Standards and Technology, Tabletop Kibble Balance",
+      "sourceUrl": "https://www.nist.gov/noac/technology/mass-force-and-acceleration/tabletop-kibble-balance-gram-level-mass-realization",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "measurement",
+        "kilogram",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-203-002",
+      "text": "How many links made up a standard 66-foot Gunter surveying chain?",
+      "correctCompletion": "100 links",
+      "sourceName": "Science Museum Group, Gunter type measuring chain",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co52806/gunter-type-measuring-chain-surveying-chain",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "surveying",
+        "historical-units",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-251-002",
+      "text": "On Munsell’s three-part color scale, which coordinate tells you how light or dark a color is?",
+      "correctCompletion": "Value",
+      "sourceName": "Smithsonian National Postal Museum, Revealing the Rainbow",
+      "sourceUrl": "https://postalmuseum.si.edu/revealing-the-rainbow-an-introduction-to-the-science-of-color",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "munsell",
+        "color",
+        "visual-science"
+      ]
+    },
+    {
+      "id": "general-s5k-253-002",
+      "text": "How many times per second does the crystal in a typical quartz wristwatch vibrate?",
+      "correctCompletion": "32,768 times per second",
+      "sourceName": "NIST, Timekeeping and clocks FAQs",
+      "sourceUrl": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "timekeeping",
+        "quartz",
+        "frequencies"
+      ]
+    },
+    {
+      "id": "general-s5k-283-001",
+      "text": "On Anders Celsius’s original scale, what number marked the boiling point of water?",
+      "correctCompletion": "Zero",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/si-redefinition/kelvin/kelvin-history",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "temperature",
+        "celsius",
+        "measurement",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-320-002",
+      "text": "An early hygrometer used a strand that changed length with humidity. What was surprisingly used as that strand?",
+      "correctCompletion": "Human hair",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/hygrometer%3Anmah_1865188",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "humidity",
+        "hygrometer",
+        "human",
+        "hair",
+        "instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-329-003",
+      "text": "While one eye looks at a distant survey rod through the Fischer dumpy level, what can the other eye see reflected in a side tube?",
+      "correctCompletion": "The spirit-level bubble",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/pt/collections/object/nmah_748623",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "dumpy-level",
+        "surveying",
+        "mirror",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-334-001",
+      "text": "Trace the outline of an oddly shaped field on a map with a planimeter. What does the instrument read out?",
+      "correctCompletion": "The area inside the outline",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://www.si.edu/spotlight/planimeters/introduction",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "planimeter",
+        "maps",
+        "area",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-371-002",
+      "text": "Which element’s atomic transition defines the SI second?",
+      "correctCompletion": "Cesium",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/si-units-time",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "si",
+        "units",
+        "seconds",
+        "atomic",
+        "clock"
+      ]
+    },
+    {
+      "id": "general-s5k-410-003",
+      "text": "What did Lord Rayleigh use an apparatus with ten light filters to measure outdoors at night?",
+      "correctCompletion": "The brightness of the sky",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co57043",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "night-sky",
+        "light",
+        "measurement"
+      ]
+    },
+    {
+      "id": "general-s5k-420-003",
+      "text": "A 1950s actinograph compared how much two white metal strips and a black one heated up. What was it designed to track?",
+      "correctCompletion": "The intensity of solar radiation",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co55098/bimetallic-actinograph-m-o-mark-iii-by-casella-1955",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "solar-radiation",
+        "instruments",
+        "weather"
+      ]
+    },
+    {
+      "id": "general-s5k-435-001",
+      "text": "What did a Campbell–Stokes recorder measure by using a glass ball to scorch a line across a paper card?",
+      "correctCompletion": "How many hours the sun shone",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co54782/campbell-stokes-type-burning-glass-sunshine-recorder-1899",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "sunshine",
+        "recorder",
+        "weather"
+      ]
+    },
+    {
+      "id": "general-s5k-523-001",
+      "text": "What everyday liquid was suspended in tiny electrically charged droplets in the experiment that measured the charge of an electron?",
+      "correctCompletion": "Oil",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://physics.nist.gov/cuu/Constants/historical1.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "millikan",
+        "electron",
+        "oil-drop"
+      ]
+    },
+    {
+      "id": "general-s5k-538-001",
+      "text": "Before the meter was defined using light, the international standard was the distance between two engraved lines on what kind of object?",
+      "correctCompletion": "A metal bar",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/system/files/documents/pml/div683/museum-length.pdf#page=2",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "meter",
+        "metric",
+        "standards"
+      ]
+    },
+    {
+      "id": "general-s5k-592-002",
+      "text": "An eighteenth-century ring dial was a pocket-sized timekeeper with no moving hands. What did the user line up with the dial to read the local time?",
+      "correctCompletion": "A spot of sunlight",
+      "sourceName": "Whipple Museum of the History of Science: Universal equinoctial ring dial",
+      "sourceUrl": "https://collections.whipplemuseum.cam.ac.uk/objects/12068/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "sundial",
+        "instruments",
+        "time"
+      ]
+    },
+    {
+      "id": "general-s5k-622-001",
+      "text": "Viewed end-on, the 1889 international prototype metre bar and its official copies weren't simple rectangles. What letter did their cross-section look like?",
+      "correctCompletion": "X",
+      "sourceName": "National Bureau of Standards Circular 332: Testing of line standards of length",
+      "sourceUrl": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular332.pdf#page=6",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "metric",
+        "system",
+        "length",
+        "standards"
+      ]
+    },
+    {
+      "id": "general-s5k-680-002",
+      "text": "A seventeenth-century Florentine thermometer has black enamel dots for single degrees. Which color marks the tens?",
+      "correctCompletion": "White",
+      "sourceName": "Museo Galileo",
+      "sourceUrl": "https://catalogue.museogalileo.it/object/FiftydegreeThermometer.html",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "florence",
+        "thermometer",
+        "enamel"
+      ]
+    },
+    {
+      "id": "general-s5k-712-001",
+      "text": "A British post office letter scale at the Smithsonian used an everyday one-ounce object as the counterweight. What was it?",
+      "correctCompletion": "A coin",
+      "sourceName": "Smithsonian National Postal Museum",
+      "sourceUrl": "https://www.si.edu/object/british-post-office-letter-weight-scale%3Anpm_1996.2010.61",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "easy",
+      "tags": [
+        "postal",
+        "scale",
+        "bismar",
+        "coin"
+      ]
+    },
+    {
+      "id": "general-s5k-731-001",
+      "text": "How did metrologists clean a prototype kilogram weight before recalibrating it?",
+      "correctCompletion": "Wash and steam-clean it",
+      "sourceName": "NIST, Kilogram: The Present",
+      "sourceUrl": "https://www.nist.gov/si-redefinition/kilogram/kilogram-present",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "kilogram",
+        "calibration",
+        "standards"
+      ]
+    },
+    {
+      "id": "general-s5k-830-002",
+      "text": "Fahrenheit could make his laboratory zero-point mixture colder than plain ice water. What did he add to the ice and water?",
+      "correctCompletion": "Salt",
+      "sourceName": "U.S. National Bureau of Standards, now NIST",
+      "sourceUrl": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir85-3133.pdf#page=41",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "fahrenheit",
+        "thermometry",
+        "zero",
+        "salt",
+        "ice"
+      ]
+    },
+    {
+      "id": "general-s5k-831-003",
+      "text": "Cranking Lord Kelvin’s first mechanical tide predictor combined how many separate tidal influences into one forecast?",
+      "correctCompletion": "Ten",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://blog.sciencemuseum.org.uk/does-maths-work-for-you/",
+      "category": "physical-sciences-mathematics",
+      "difficulty": "medium",
+      "tags": [
+        "kelvin",
+        "tide-predicting",
+        "machine",
+        "harmonic-analysis"
+      ]
+    },
+    {
+      "id": "si-kilo-factor",
+      "text": "In the metric system, the prefix “kilo-” means a factor of ____.",
+      "correctCompletion": "1,000",
+      "sourceName": "NIST — Metric (SI) Prefixes",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+      "category": "science",
+      "difficulty": "easy",
+      "tags": [
+        "measurement",
+        "metric-system",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "archimedes-displaced-fluid",
+      "text": "Archimedes' principle relates buoyant force to the weight of displaced ____.",
+      "correctCompletion": "fluid",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "fluids",
+        "buoyancy"
+      ]
+    },
+    {
+      "id": "bernoulli-fluid-speed",
+      "text": "For steady ideal flow, Bernoulli's principle relates pressure to fluid speed and ____.",
+      "correctCompletion": "height",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "hard",
+      "tags": [
+        "fluids",
+        "flow"
+      ]
+    },
+    {
+      "id": "buoyancy-upward-force",
+      "text": "The upward force a fluid exerts on an immersed object is called ____.",
+      "correctCompletion": "buoyancy",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "fluids",
+        "buoyancy"
+      ]
+    },
+    {
+      "id": "capacitance-farad",
+      "text": "The SI-derived unit of capacitance is the ____.",
+      "correctCompletion": "farad",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "electricity",
+        "units"
+      ]
+    },
+    {
+      "id": "concave-lens-diverge",
+      "text": "A concave lens generally causes parallel incoming rays to ____.",
+      "correctCompletion": "diverge",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
+      "category": "physics",
+      "difficulty": "medium",
+      "tags": [
+        "optics",
+        "lenses"
+      ]
+    }
+  ]
+}

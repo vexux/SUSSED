@@ -1,0 +1,1423 @@
+{
+  "contentPackId": "general-culture-society-006",
+  "questions": [
+    {
+      "id": "kintsugi-lacquer-gold",
+      "text": "In kintsugi, broken pottery is repaired with lacquer dusted with gold or other metal ____.",
+      "correctCompletion": "powder",
+      "sourceName": "Victoria and Albert Museum ? Visible Repair and Kintsugi",
+      "sourceUrl": "https://www.vam.ac.uk/blog/museum-life/va-youth-collective-objects-and-opinion-sustainable-histories",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "crafts",
+        "japan"
+      ]
+    },
+    {
+      "id": "lego-name-play-well",
+      "text": "The LEGO name comes from Danish words meaning “play ____.”",
+      "correctCompletion": "well",
+      "sourceName": "LEGO Group — The LEGO Group History",
+      "sourceUrl": "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "toys",
+        "language",
+        "brands"
+      ]
+    },
+    {
+      "id": "limerick-five-lines",
+      "text": "A limerick typically has ____ lines.",
+      "correctCompletion": "five",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "poetry",
+        "forms"
+      ]
+    },
+    {
+      "id": "lithography-flat-surface",
+      "text": "Lithography is a printing process based on the principle that oil and water do not readily ____.",
+      "correctCompletion": "mix",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "arts",
+        "printing"
+      ]
+    },
+    {
+      "id": "lords-woolsack-wool-stuffing",
+      "text": "The House of Lords' Woolsack is traditionally stuffed with what material?",
+      "correctCompletion": "wool",
+      "sourceName": "House of Lords Library — Who Sits Where in the House of Lords?",
+      "sourceUrl": "https://lordslibrary.parliament.uk/who-sits-where-in-the-house-of-lords/",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "united-kingdom",
+        "parliament",
+        "traditions"
+      ]
+    },
+    {
+      "id": "medieval-bestiarum-animal-morals",
+      "text": "Medieval bestiaries often described animals as moral or religious ____, not merely as biological specimens.",
+      "correctCompletion": "symbols",
+      "sourceName": "The British Library — Medieval Bestiaries",
+      "sourceUrl": "https://www.bl.uk/medieval-english-french-manuscripts/articles/medieval-bestiaries",
+      "category": "culture",
+      "difficulty": "hard",
+      "tags": [
+        "books",
+        "medieval"
+      ]
+    },
+    {
+      "id": "mona-lisa-poplar-panel",
+      "text": "The Mona Lisa was painted on a panel made from ____ wood, not canvas.",
+      "correctCompletion": "poplar",
+      "sourceName": "Musée du Louvre — From the Mona Lisa to The Wedding Feast at Cana",
+      "sourceUrl": "https://musee.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "art",
+        "painting",
+        "materials"
+      ]
+    },
+    {
+      "id": "monopoly-landlords-game",
+      "text": "Monopoly began as a game called The ____'s Game.",
+      "correctCompletion": "Landlord",
+      "sourceName": "Smithsonian National Museum of Natural History — Check Out the Monopoly Board You Wish You Had as a Kid",
+      "sourceUrl": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2019/11/18/check-out-monopoly-board-you-wish-you-had-kid/",
+      "category": "history/culture",
+      "difficulty": "medium",
+      "tags": [
+        "board-games",
+        "inventions",
+        "culture"
+      ]
+    },
+    {
+      "id": "mosaic-small-pieces",
+      "text": "An image made by arranging small pieces of colored stone, glass, or tile is a ____.",
+      "correctCompletion": "mosaic",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "arts",
+        "visual-art"
+      ]
+    },
+    {
+      "id": "noh-theatre-masks",
+      "text": "Noh is a classical Japanese theatrical form that often uses stylized masks and slow, highly formalized ____.",
+      "correctCompletion": "movement",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "performing-arts",
+        "japan"
+      ]
+    },
+    {
+      "id": "origami-paper-folding",
+      "text": "The Japanese art of paper folding is called ____.",
+      "correctCompletion": "origami",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "arts",
+        "japan"
+      ]
+    },
+    {
+      "id": "pentatonic-five-notes",
+      "text": "A pentatonic scale contains ____ distinct pitches per octave in its common form.",
+      "correctCompletion": "five",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "scales"
+      ]
+    },
+    {
+      "id": "sonnet-fourteen-lines",
+      "text": "A conventional sonnet has ____ lines.",
+      "correctCompletion": "fourteen",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "poetry",
+        "forms"
+      ]
+    },
+    {
+      "id": "symphony-orchestra",
+      "text": "A symphony is a large-scale musical composition commonly written for an ____.",
+      "correctCompletion": "orchestra",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "classical"
+      ]
+    },
+    {
+      "id": "tempo-music-speed",
+      "text": "The speed of a piece of music is its ____.",
+      "correctCompletion": "tempo",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "terms"
+      ]
+    },
+    {
+      "id": "timbre-sound-quality",
+      "text": "The quality that distinguishes two instruments playing the same pitch and loudness is called ____.",
+      "correctCompletion": "timbre",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "trompe-loeil-eye-trick",
+      "text": "An art technique that aims to deceive the eye is called trompe l?____.",
+      "correctCompletion": "oeil",
+      "sourceName": "The Metropolitan Museum of Art ? Cubism and the Trompe l?Oeil Tradition",
+      "sourceUrl": "https://www.metmuseum.org/met-publications/cubism-and-the-trompe-loeil-tradition",
+      "category": "culture",
+      "difficulty": "hard",
+      "tags": [
+        "painting",
+        "art-terms"
+      ]
+    },
+    {
+      "id": "unesco-world-heritage-cultural-natural",
+      "text": "UNESCO World Heritage sites may be recognized for cultural, natural, or mixed ____.",
+      "correctCompletion": "significance",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "unesco",
+        "heritage"
+      ]
+    },
+    {
+      "id": "victorian-mourning-jewelry-hair",
+      "text": "Some Victorian mourning jewelry incorporated strands of human ____.",
+      "correctCompletion": "hair",
+      "sourceName": "Victoria and Albert Museum — Hair Jewellery",
+      "sourceUrl": "https://www.vam.ac.uk/articles/hair-jewellery",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "fashion",
+        "history"
+      ]
+    },
+    {
+      "id": "woodblock-print-relief",
+      "text": "A woodblock print is made using a form of ____ printing.",
+      "correctCompletion": "relief",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "arts",
+        "printing"
+      ]
+    },
+    {
+      "id": "general-s5k-004-001",
+      "text": "On the lunch tins carried by Mumbai’s dabbawalas, the markings tell you the destination and one other thing. What is it?",
+      "correctCompletion": "Where the tin came from",
+      "sourceName": "Science Museum Group — Dabba, or Tiffin Lunchbox Tin",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8607048/dabba-or-tiffin-lunchbox-tin",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "mumbai",
+        "lunch",
+        "logistics"
+      ]
+    },
+    {
+      "id": "general-s5k-006-008",
+      "text": "At Laugarvatn in Iceland, people don’t put this rye bread in a conventional oven. Where does it spend the day baking?",
+      "correctCompletion": "Buried in hot sand",
+      "sourceName": "Visit Iceland — Laugarvatn Fontana",
+      "sourceUrl": "https://www.visiticeland.com/things-to-do/laugarvatn-fontana/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "iceland",
+        "bread",
+        "geothermal"
+      ]
+    },
+    {
+      "id": "general-s5k-008-001",
+      "text": "In Belgium’s horseback shrimp fishery, the horse drags a chain across the seafloor. What does that make the shrimp do?",
+      "correctCompletion": "Jump up into the net",
+      "sourceName": "NAVIGO Fisheries Museum — How Does It Work?",
+      "sourceUrl": "https://www.navigomuseum.be/en/how-does-it-work",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "belgium",
+        "fisheries",
+        "traditions"
+      ]
+    },
+    {
+      "id": "general-s5k-008-004",
+      "text": "In traditional nixtamalization, dried maize is steeped before grinding. What calcium compound often makes the bath alkaline?",
+      "correctCompletion": "Slaked lime",
+      "sourceName": "CIMMYT — What Is Nixtamalization?",
+      "sourceUrl": "https://www.cimmyt.org/news/what-is-nixtamalization/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maize",
+        "mexico",
+        "traditional-processing"
+      ]
+    },
+    {
+      "id": "general-s5k-009-006",
+      "text": "At a traditional Ethiopian coffee ceremony, guests can be offered a snack while the beans roast. What might be served that you’d also recognize from a cinema concession stand?",
+      "correctCompletion": "Popcorn",
+      "sourceName": "Embassy of Ethiopia — Culture",
+      "sourceUrl": "https://ethiopianembassy.org/culture/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ethiopia",
+        "coffee",
+        "snacks"
+      ]
+    },
+    {
+      "id": "general-s5k-010-001",
+      "text": "Momofuku Ando saw U.S. supermarket managers break ramen into a cup, add hot water and eat it with what utensil?",
+      "correctCompletion": "A fork",
+      "sourceName": "Cupnoodles Museum Osaka Ikeda — The Birthplace of Instant Noodles",
+      "sourceUrl": "https://www.cupnoodles-museum.jp/en/osaka_ikeda/about/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "instant-noodles",
+        "food-origin"
+      ]
+    },
+    {
+      "id": "general-s5k-015-006",
+      "text": "To make a long-keeping Andean food called chuño, producers traditionally leave what crop out to freeze at night?",
+      "correctCompletion": "Potatoes",
+      "sourceName": "Food and Agriculture Organization",
+      "sourceUrl": "https://www.fao.org/4/i1466e/i1466e.pdf#page=214",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "chuno",
+        "andes",
+        "food-preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-015-007",
+      "text": "A dried persimmon can develop a white, powdery coating even when nobody dusts it with anything. What is the powder made of?",
+      "correctCompletion": "Crystallized sugars from the fruit",
+      "sourceName": "Food Science and Biotechnology research article",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492338/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "dried-persimmon",
+        "sugar",
+        "crystallization"
+      ]
+    },
+    {
+      "id": "general-s5k-018-005",
+      "text": "What food did Ernest Hansen’s electric block-ice shaver help turn into a New Orleans summertime staple?",
+      "correctCompletion": "The sno-ball",
+      "sourceName": "Historic New Orleans Collection",
+      "sourceUrl": "https://hnoc.org/publishing/first-draft/the-big-freezy",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "new-orleans",
+        "sno-bliz",
+        "shaved-ice"
+      ]
+    },
+    {
+      "id": "general-s5k-018-006",
+      "text": "What reportedly inspired the red and white design of Campbell’s soup cans?",
+      "correctCompletion": "Cornell’s football uniforms",
+      "sourceName": "The Campbell’s Company",
+      "sourceUrl": "https://www.thecampbellscompany.com/about-us/our-story/campbell-history/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "campbells",
+        "soup-can",
+        "cornell"
+      ]
+    },
+    {
+      "id": "general-s5k-018-007",
+      "text": "Today Campbell’s is known for red and white soup labels. What two colours came before them on its condensed tomato soup?",
+      "correctCompletion": "Orange and blue",
+      "sourceName": "Campbell’s Soup UK",
+      "sourceUrl": "https://www.campbellsoup.co.uk/blog/campbells-soup-history-condensed-version/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "campbells",
+        "tomato-soup",
+        "early-packaging"
+      ]
+    },
+    {
+      "id": "general-s5k-021-008",
+      "text": "At a Roman food stall in Pompeii, what sat inside the big round holes in the masonry counter?",
+      "correctCompletion": "Food and drink jars",
+      "sourceName": "Archaeological Park of Pompeii",
+      "sourceUrl": "https://pompeiisites.org/en/press-releases/from-the-12th-august-the-thermopolium-of-regio-v-is-opening-to-the-public/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pompeii",
+        "thermopolium",
+        "dolia"
+      ]
+    },
+    {
+      "id": "general-s5k-025-004",
+      "text": "In some historic kitchens a small animal ran on a treadmill to turn the roasting spit. Which animal did the job?",
+      "correctCompletion": "A dog",
+      "sourceName": "Sorbonne Université Georgian Cities",
+      "sourceUrl": "https://18thc-cities.sorbonne-universite.fr/Number-1-Royal-Crescent-in-Bath.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "turnspit",
+        "kitchen-history",
+        "dog-wheel"
+      ]
+    },
+    {
+      "id": "general-s5k-026-005",
+      "text": "Which woodworking tool inspired Thor Bjørklund’s Norwegian cheese slicer, patented in 1925?",
+      "correctCompletion": "A hand plane",
+      "sourceName": "Library of Congress Law Library",
+      "sourceUrl": "https://blogs.loc.gov/law/2025/05/the-1925-patent-of-the-norwegian-ostehovel-cheese-slicer/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "bjo.rklund",
+        "cheese-slicer",
+        "woodworking"
+      ]
+    },
+    {
+      "id": "general-s5k-026-008",
+      "text": "Melitta Bentz’s first paper coffee filter used a perforated brass pot and a sheet taken from where?",
+      "correctCompletion": "Her son’s exercise book",
+      "sourceName": "Melitta Group company archive",
+      "sourceUrl": "https://www.melitta-group.com/en/unternehmen/unsere-geschichte/1908",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "melitta-bentz",
+        "coffee-filter",
+        "blotting-paper"
+      ]
+    },
+    {
+      "id": "general-s5k-028-007",
+      "text": "The designers of Coca-Cola’s contour bottle were looking for a shape linked to the drink. What unrelated pod gave them its distinctive ribs?",
+      "correctCompletion": "A cacao pod",
+      "sourceName": "National Archives Foundation",
+      "sourceUrl": "https://archivesfoundation.org/documents/coca-cola-bottle-celebrating-100-years-american-icon/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "coca-cola",
+        "contour-bottle",
+        "cacao"
+      ]
+    },
+    {
+      "id": "general-s5k-031-007",
+      "text": "When a host serves Saudi coffee from a dallah, how can a guest politely signal they don’t want another pour?",
+      "correctCompletion": "Shake the cup as they return it",
+      "sourceName": "Riyadh official tourism guide",
+      "sourceUrl": "https://www.riyadh.travel/guides/saudi-coffee-and-dates",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "saudi-coffee",
+        "dallah",
+        "hospitality"
+      ]
+    },
+    {
+      "id": "general-s5k-033-006",
+      "text": "In Louisiana cooking, what kind of tree supplies the filé powder used to thicken gumbo?",
+      "correctCompletion": "Sassafras",
+      "sourceName": "Louisiana State Museum",
+      "sourceUrl": "https://crt.la.gov/Assets/Museum/publications/A_Medley_Of_Cultures.pdf#page=17",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "gumbo",
+        "file",
+        "sassafras"
+      ]
+    },
+    {
+      "id": "general-s5k-033-007",
+      "text": "Australia’s chocolate-and-coconut lamington cake takes its name from people who held what role in Queensland?",
+      "correctCompletion": "The governor and his household",
+      "sourceName": "Old Government House, Queensland University of Technology",
+      "sourceUrl": "https://www.ogh.qut.edu.au/history/house-bites/house-bites2/battle-of-the-lamington",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "lamington",
+        "queensland",
+        "government-house"
+      ]
+    },
+    {
+      "id": "general-s5k-052-002",
+      "text": "When Arthur Guinness leased the St James’s Gate brewery in 1759, how long was the lease supposed to last?",
+      "correctCompletion": "9,000 years",
+      "sourceName": "Guinness Archive via Irish Archives Resource",
+      "sourceUrl": "https://iar.ie/archive/english-trade-department/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "guinness",
+        "st-jamess-gate",
+        "lease"
+      ]
+    },
+    {
+      "id": "general-s5k-060-007",
+      "text": "Before settling on Popsicle, Frank Epperson gave his ice pop a name that combined his surname with ‘icicle.’ What was it?",
+      "correctCompletion": "Epsicle",
+      "sourceName": "Popsicle brand archive",
+      "sourceUrl": "https://www.popsicle.com/us/en/our-story.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "frank-epperson",
+        "epsicle",
+        "ice-pop"
+      ]
+    },
+    {
+      "id": "general-s5k-060-008",
+      "text": "The candy name PEZ takes three letters from a longer German word. What flavour does that word mean?",
+      "correctCompletion": "Peppermint",
+      "sourceName": "PEZ company FAQ",
+      "sourceUrl": "https://www.pez-candy.com/en-int/pages/faq-pez",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pez",
+        "pfefferminz",
+        "candy-name"
+      ]
+    },
+    {
+      "id": "general-s5k-072-004",
+      "text": "Growers separate tiny red strands from saffron crocus flowers before drying them into spice. What part of the flower are those strands?",
+      "correctCompletion": "The stigmas",
+      "sourceName": "NITI Aayog saffron report",
+      "sourceUrl": "https://www.niti.gov.in/node/2239",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "saffron",
+        "crocus",
+        "stigma"
+      ]
+    },
+    {
+      "id": "general-s5k-074-001",
+      "text": "In the Marquesas, families once kept reserves of a fermented fruit pulp called mā in leaf-lined pits. What fruit supplied the pulp?",
+      "correctCompletion": "Breadfruit",
+      "sourceName": "Bishop Museum ethnographic bulletin",
+      "sourceUrl": "https://hbs.bishopmuseum.org/pubs-online/pdf/bull23.pdf#page=104",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "marquesas",
+        "breadfruit",
+        "preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-082-001",
+      "text": "The white salt pools of Maras are high in Peru's Andes. Where does the salty water that fills them come from?",
+      "correctCompletion": "A natural spring",
+      "sourceName": "Peru Ministry of Foreign Trade and Tourism",
+      "sourceUrl": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=1813",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "salt",
+        "peru",
+        "food",
+        "andes"
+      ]
+    },
+    {
+      "id": "general-s5k-092-002",
+      "text": "A tea cup sold as a souvenir of Philadelphia's 1876 world fair has a built-in guard. What part of the drinker was it meant to keep dry?",
+      "correctCompletion": "Their moustache",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1065116",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tea",
+        "victorian",
+        "design",
+        "facial-hair"
+      ]
+    },
+    {
+      "id": "general-s5k-098-003",
+      "text": "Which tiny grain is traditionally prized for making the porous, sour Ethiopian flatbread called injera?",
+      "correctCompletion": "Teff",
+      "sourceName": "Food and Agriculture Organization of the United Nations",
+      "sourceUrl": "https://www.fao.org/4/x5523e/x5523e04.htm",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ethiopia",
+        "grain",
+        "flatbread"
+      ]
+    },
+    {
+      "id": "general-s5k-102-002",
+      "text": "An egg-shaped eighteenth-century pocket container in the Met has a little metal grater. What did it hold for seasoning food and drinks?",
+      "correctCompletion": "Whole nutmeg",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/893676",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "seasoning",
+        "utensils",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-108-001",
+      "text": "Where is traditional Armenian lavash dough slapped to bake?",
+      "correctCompletion": "Against the oven wall",
+      "sourceName": "UNESCO Intangible Cultural Heritage",
+      "sourceUrl": "https://ich.unesco.org/en/RL/lavash-the-preparation-meaning-and-appearance-of-traditional-bread-as-an-expression-of-culture-in-armenia-00985",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "armenia",
+        "flatbread",
+        "baking",
+        "traditions"
+      ]
+    },
+    {
+      "id": "general-s5k-108-002",
+      "text": "What coarse wheat product is rolled by hand into the little grains in traditional North African couscous, according to UNESCO?",
+      "correctCompletion": "Semolina",
+      "sourceName": "UNESCO Intangible Cultural Heritage",
+      "sourceUrl": "https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602?lang=en",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "north",
+        "africa",
+        "food",
+        "grains",
+        "couscous"
+      ]
+    },
+    {
+      "id": "general-s5k-112-001",
+      "text": "In one traditional Māori cooking method, what was put straight into a wooden bowl of liquid to bring it to a boil?",
+      "correctCompletion": "A red-hot stone",
+      "sourceName": "Te Ara, Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/maori-foods-kai-maori/page-2",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "maori",
+        "food",
+        "cooking",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-112-002",
+      "text": "To read fortunes in the grounds after Turkish coffee, how is the finished cup traditionally set on its saucer to cool?",
+      "correctCompletion": "Upside down",
+      "sourceName": "Türkiye periodic report to UNESCO Intangible Cultural Heritage",
+      "sourceUrl": "https://ich.unesco.org/doc/src/Signed%20periodic%20report%20-%20Periodic%20report-53872.pdf#page=204",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "coffee",
+        "fortune",
+        "turkey",
+        "traditions"
+      ]
+    },
+    {
+      "id": "general-s5k-115-001",
+      "text": "On a 1914 Cretors popcorn wagon, what figure looked like it was turning the crank on the peanut roaster?",
+      "correctCompletion": "A mechanical clown",
+      "sourceName": "The Henry Ford",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/340636",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "popcorn",
+        "peanuts",
+        "vending",
+        "food",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-132-003",
+      "text": "What did researchers add back to early frozen orange juice concentrate to make it taste more like fresh juice?",
+      "correctCompletion": "A little fresh orange juice",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/minute-maid-concentrated-orange-juice-can%3Anmah_1417782",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "orange",
+        "juice",
+        "frozen",
+        "food",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "general-s5k-132-004",
+      "text": "Pavlova, the meringue dessert claimed by both Australia and New Zealand, was named after someone famous for what art?",
+      "correctCompletion": "Ballet",
+      "sourceName": "Te Ara, Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/artwork/33143/anzac-biscuits-and-pavlova",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pavlova",
+        "dessert",
+        "dance",
+        "food-history"
+      ]
+    },
+    {
+      "id": "general-s5k-133-003",
+      "text": "Osechi-ryōri is a Japanese assortment of dishes often presented in tiered boxes. What holiday is it served for?",
+      "correctCompletion": "New Year's",
+      "sourceName": "Japan Ministry of Agriculture, Forestry and Fisheries",
+      "sourceUrl": "https://www.maff.go.jp/e/data/publish/attach/pdf/index-20.pdf#page=12",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "holidays",
+        "cuisine",
+        "traditions"
+      ]
+    },
+    {
+      "id": "general-s5k-135-003",
+      "text": "What dessert did Pearle B. Wait name after turning plain powdered gelatin into a flavored product in 1897?",
+      "correctCompletion": "Jell-O",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_1361974",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "dessert",
+        "food",
+        "inventions",
+        "gelatin"
+      ]
+    },
+    {
+      "id": "general-s5k-142-003",
+      "text": "Before ready-made chocolate chips were sold, what did Ruth Wakefield chop up for the pieces in her Toll House cookies?",
+      "correctCompletion": "A semisweet chocolate bar",
+      "sourceName": "The Henry Ford",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/articles/inventing-america-s-favorite-cookie",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cookies",
+        "toll",
+        "house",
+        "chocolate",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-143-001",
+      "text": "According to a medieval account cited by the Met, the Byzantine wife of a Venetian doge insisted on eating with what then-unusual two-pronged utensil?",
+      "correctCompletion": "A fork",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/469726?searchField=All",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "venice",
+        "byzantine",
+        "food",
+        "tableware"
+      ]
+    },
+    {
+      "id": "general-s5k-146-003",
+      "text": "A lacquer picnic set for Edo-period blossom-viewing has stacked food boxes and small bottles and cups. What drink were those bottles meant to carry?",
+      "correctCompletion": "Sake",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/42624",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "picnic",
+        "lacquer",
+        "cherry",
+        "blossoms"
+      ]
+    },
+    {
+      "id": "general-s5k-158-001",
+      "text": "In Mbalmayo, Cameroon, the dish domba steams spiced catfish in a sealed parcel made from what?",
+      "correctCompletion": "Banana or marantaceae leaves",
+      "sourceName": "UNESCO, Safeguarding the domba in Mbalmayo",
+      "sourceUrl": "https://ich.unesco.org/en/experiences/safeguarding-domba",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cameroon",
+        "cooking",
+        "leaves"
+      ]
+    },
+    {
+      "id": "general-s5k-177-003",
+      "text": "In Estonia’s Võromaa smoke-sauna tradition, what food can be prepared in the same building people use for bathing?",
+      "correctCompletion": "Smoked meat",
+      "sourceName": "UNESCO, Smoke sauna tradition in Võromaa",
+      "sourceUrl": "https://ich.unesco.org/en/decisions/9.COM/10.16",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "estonia",
+        "saunas",
+        "food-traditions"
+      ]
+    },
+    {
+      "id": "general-s5k-190-001",
+      "text": "Why do Roquefort makers prick the cheese before it ripens?",
+      "correctCompletion": "To let air reach the mold",
+      "sourceName": "European Union Official Journal, Roquefort PDO amendment specification",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32019D0410%2801%29#page=12",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cheese",
+        "fermentation",
+        "cooking-science"
+      ]
+    },
+    {
+      "id": "general-s5k-202-001",
+      "text": "Korean meju are bricks of fermented soybeans hung up during sauce-making. What plant material is traditionally used to hang them?",
+      "correctCompletion": "Rice straw",
+      "sourceName": "UNESCO, Photos: Knowledge, beliefs and practices related to jang making",
+      "sourceUrl": "https://ich.unesco.org/en/01370?call=slideshow&id=01975&include=slideshow_inc.php&mode=scroll&width=620",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "korea",
+        "soybeans",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "general-s5k-202-002",
+      "text": "What drink do Kazakh horse breeders in Terisakkan ceremonially share for the first time each spring?",
+      "correctCompletion": "Koumiss, or fermented mare’s milk",
+      "sourceName": "UNESCO, Traditional spring festive rites of the Kazakh horse breeders",
+      "sourceUrl": "https://ich.unesco.org/en/RL/traditional-spring-festive-rites-of-the-kazakh-horse-breeders-01402?RL=01402",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kazakhstan",
+        "horse-breeding",
+        "dairy"
+      ]
+    },
+    {
+      "id": "general-s5k-214-001",
+      "text": "When in the firing cycle of a traditional Maltese wood-fired bakery is ftira baked?",
+      "correctCompletion": "First, when the oven is hottest",
+      "sourceName": "UNESCO, Maltese ftira nomination",
+      "sourceUrl": "https://ich.unesco.org/doc/src/43372-EN.pdf?v=1554295299#page=6",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "malta",
+        "bread",
+        "baking"
+      ]
+    },
+    {
+      "id": "general-s5k-214-002",
+      "text": "What seaweed can be made into a traditional airtight pōhā bag used by South Island Māori to preserve food?",
+      "correctCompletion": "Bull kelp",
+      "sourceName": "Te Papa, Traditional Māori food gathering",
+      "sourceUrl": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/maori/traditional-maori-food-gathering",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "maori",
+        "food-preservation",
+        "seaweed"
+      ]
+    },
+    {
+      "id": "general-s5k-241-004",
+      "text": "During the shaking-and-cooling step for Tieguanyin tea leaves, what simple kitchen implement does a documented artisan use?",
+      "correctCompletion": "A bamboo basket",
+      "sourceName": "UNESCO, Photos: Traditional tea processing techniques in China",
+      "sourceUrl": "https://ich.unesco.org/en/7b-representative-list-01281?call=slideshow&id=01884&include=slideshow_inc.php&mode=scroll",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "china",
+        "tea-processing",
+        "oolong"
+      ]
+    },
+    {
+      "id": "general-s5k-260-003",
+      "text": "According to NASA’s account, the retail treat called ‘astronaut ice cream’ was commissioned by what part of Ames Research Center?",
+      "correctCompletion": "Its gift shop",
+      "sourceName": "NASA Spinoff, Freeze-Dried Foods Nourish Adventurers and the Imagination",
+      "sourceUrl": "https://spinoff.nasa.gov/Spinoff2020/cg_2.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "nasa",
+        "food",
+        "gifts"
+      ]
+    },
+    {
+      "id": "general-s5k-280-001",
+      "text": "In a Māori hāngī, what does the earth covering trap above the heated stones to help cook the food?",
+      "correctCompletion": "Steam",
+      "sourceName": "Te Ara, Inside a hāngī",
+      "sourceUrl": "https://teara.govt.nz/en/artwork/40267/inside-a-hangi",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "maori",
+        "cooking",
+        "earth-oven"
+      ]
+    },
+    {
+      "id": "general-s5k-284-002",
+      "text": "What ingredient did cooks once use plier-like kitchen nippers to break into lumps?",
+      "correctCompletion": "Sugar",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_323746",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kitchen",
+        "sugar",
+        "tools",
+        "food",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-285-002",
+      "text": "What light do growers of Yorkshire forced rhubarb traditionally use to harvest it in dark sheds?",
+      "correctCompletion": "Candlelight",
+      "sourceName": "UK protected food name specification",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/5fd36354e90e07662b09d931/pfn-indoor-yorks-rhubarb-pdo.pdf",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "rhubarb",
+        "england",
+        "farming",
+        "food",
+        "traditions"
+      ]
+    },
+    {
+      "id": "general-s5k-288-002",
+      "text": "Why did H. J. Heinz choose clear bottles when competitors used coloured glass?",
+      "correctCompletion": "To show the contents’ quality",
+      "sourceName": "The Henry Ford",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/25779",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "heinz",
+        "glass",
+        "bottling",
+        "food",
+        "marketing"
+      ]
+    },
+    {
+      "id": "general-s5k-296-002",
+      "text": "Why did making every Pringles chip the same shape help with packaging?",
+      "correctCompletion": "They could stack neatly",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/explore/exhibitions/food/online/new-and-improved/snack-nation/snack-engineering",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pringles",
+        "potato",
+        "chips",
+        "food",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-306-003",
+      "text": "The soils of Georgia’s Vidalia region are low in what element, helping its namesake onions taste milder?",
+      "correctCompletion": "Sulfur",
+      "sourceName": "USDA Rural Development",
+      "sourceUrl": "https://www.rd.usda.gov/files/RDRuralCoopMag_NovDec15_FinalWeb_USDA.pdf#page=21",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "vidalia",
+        "onions",
+        "georgia",
+        "agriculture",
+        "soil"
+      ]
+    },
+    {
+      "id": "general-s5k-308-002",
+      "text": "In the original fish-preserving version of narezushi, which ingredient was thrown away rather than served?",
+      "correctCompletion": "The rice",
+      "sourceName": "Japan Ministry of Agriculture, Forestry and Fisheries",
+      "sourceUrl": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/4707/index.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "sushi",
+        "rice",
+        "fermentation",
+        "preservation",
+        "japan"
+      ]
+    },
+    {
+      "id": "general-s5k-311-001",
+      "text": "The yeast extract in Marmite starts as a by-product of making what drink?",
+      "correctCompletion": "Beer",
+      "sourceName": "Marmite",
+      "sourceUrl": "https://www.marmite.co.uk/faq.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "marmite",
+        "brewing",
+        "food",
+        "byproducts"
+      ]
+    },
+    {
+      "id": "general-s5k-316-002",
+      "text": "Traditional Māori rēwena bread can rise with a starter called a ‘bug’. What common vegetable goes into it?",
+      "correctCompletion": "Potato",
+      "sourceName": "Te Ara Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/interactive/40265/making-rewena-bread",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "māori",
+        "bread",
+        "rēwena",
+        "potato",
+        "starter"
+      ]
+    },
+    {
+      "id": "general-s5k-317-001",
+      "text": "What poked through the small hole in the lid of a traditional European chocolate pot?",
+      "correctCompletion": "The handle of a stirrer",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/es/press-releases/chocolate-coffee-tea-2003-exhibitions",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "hot",
+        "chocolate",
+        "chocolate",
+        "pot",
+        "molinet"
+      ]
+    },
+    {
+      "id": "general-s5k-317-002",
+      "text": "In a traditional Three Sisters garden, what living plant can pole beans climb instead of a wooden trellis?",
+      "correctCompletion": "Corn stalks",
+      "sourceName": "Cornell Cooperative Extension",
+      "sourceUrl": "https://dlc.cce.cornell.edu/pluginfile.php/401822/mod_resource/content/2/Excerpt%20Chapters%20from%20Seed%20to%20Supper.pdf#page=10",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "indigenous",
+        "farming",
+        "corn",
+        "pole",
+        "beans"
+      ]
+    },
+    {
+      "id": "general-s5k-326-001",
+      "text": "What part of a pot of slowly heated soy milk becomes the Japanese food yuba?",
+      "correctCompletion": "The skin that forms on top",
+      "sourceName": "Japan Ministry of Agriculture, Forestry and Fisheries",
+      "sourceUrl": "https://www.maff.go.jp/e/policies/market/dento_syoku/bunrui/mamerui-kakou.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "yuba",
+        "soybean",
+        "japan",
+        "cooking"
+      ]
+    },
+    {
+      "id": "general-s5k-326-003",
+      "text": "Aquafaba can be whipped into foam like an egg white. Which legume’s cooking water is commonly used for it?",
+      "correctCompletion": "Chickpeas",
+      "sourceName": "Sala et al., LWT",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0023643825015051",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "aquafaba",
+        "chickpeas",
+        "egg",
+        "replacer",
+        "food"
+      ]
+    },
+    {
+      "id": "general-s5k-329-001",
+      "text": "After cooking the outsides of oyaki dumplings in an iron pot, where did some Japanese cooks traditionally finish them?",
+      "correctCompletion": "In the ashes of the hearth",
+      "sourceName": "Japan Ministry of Agriculture, Forestry and Fisheries",
+      "sourceUrl": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6480/index.html",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "oyaki",
+        "dumplings",
+        "irori",
+        "japanese",
+        "food"
+      ]
+    },
+    {
+      "id": "general-s5k-342-002",
+      "text": "Dragon Boat Festival rice dumplings can be wrapped in lotus leaves. What tall, hollow-stemmed plant also supplies traditional wrappers?",
+      "correctCompletion": "Bamboo",
+      "sourceName": "Hong Kong Centre for Food Safety",
+      "sourceUrl": "https://www.cfs.gov.hk/english/whatsnew/whatsnew_sfst/whatsnew_sfst_Rice_Dumplings_and_Food_Safety.html",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "dragon",
+        "boat",
+        "festival",
+        "zongzi",
+        "bamboo",
+        "leaves"
+      ]
+    },
+    {
+      "id": "general-s5k-354-001",
+      "text": "In a traditional Ojibwe wild-rice harvest, where do the ripe grains fall when they are tapped from the stalks?",
+      "correctCompletion": "Into a canoe",
+      "sourceName": "Great Lakes Indian Fish and Wildlife Commission",
+      "sourceUrl": "https://glifwc.org/sites/default/files/uploads/documents/2024-08/2001%20Dagwaagin%20%28Fall%29%20Supplement%20Mazina%27igan.pdf#page=15",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "manoomin",
+        "wild",
+        "rice",
+        "ojibwe",
+        "harvest"
+      ]
+    },
+    {
+      "id": "general-s5k-354-003",
+      "text": "An early ad for puffed rice showed the grains flying out of what unlikely objects?",
+      "correctCompletion": "Cannons",
+      "sourceName": "Smithsonian Lemelson Center",
+      "sourceUrl": "https://invention.si.edu/invention-stories/alexander-anderson-and-cereal-shot-guns",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "puffed",
+        "rice",
+        "cereal",
+        "invention",
+        "advertising"
+      ]
+    },
+    {
+      "id": "general-s5k-358-003",
+      "text": "What is the metal tube through the middle of a Bundt pan meant to help with?",
+      "correctCompletion": "Baking the cake more evenly",
+      "sourceName": "Nordic Ware",
+      "sourceUrl": "https://www.nordicware.com/about-us/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "bundt",
+        "baking",
+        "cookware",
+        "heat",
+        "distribution"
+      ]
+    },
+    {
+      "id": "general-s5k-360-002",
+      "text": "An early patent for a one-cup tea bag described an open-mesh pocket made from what thread?",
+      "correctCompletion": "Cotton",
+      "sourceName": "Lawson and McLaren, U.S. Patent 723,287",
+      "sourceUrl": "https://patents.google.com/patent/US723287A/en",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tea",
+        "bag",
+        "patent",
+        "cotton",
+        "fabric"
+      ]
+    },
+    {
+      "id": "general-s5k-371-001",
+      "text": "A cashew doesn’t hide in the centre of the fleshy ‘cashew apple’. Where is the shell holding the nut?",
+      "correctCompletion": "Hanging outside, below the apple",
+      "sourceName": "University of Florida IFAS Extension",
+      "sourceUrl": "https://edis.ifas.ufl.edu/publication/HS377/pdf#page=2",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cashew",
+        "apple",
+        "nut",
+        "plant",
+        "fruit"
+      ]
+    },
+    {
+      "id": "general-s5k-377-001",
+      "text": "What were the little holes in a ship’s hard biscuit meant to help with before the crew ever ate it?",
+      "correctCompletion": "Baking it",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-6059",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hardtack",
+        "ship",
+        "biscuits",
+        "baking",
+        "holes"
+      ]
+    },
+    {
+      "id": "general-s5k-378-001",
+      "text": "A Jerusalem artichoke is an underground tuber. What kind of flower does the plant produce above ground?",
+      "correctCompletion": "A sunflower",
+      "sourceName": "U.S. Forest Service",
+      "sourceUrl": "https://www.srs.fs.usda.gov/pubs/gtr/gtr_srs232/gtr_srs232.pdf#page=226",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jerusalem",
+        "artichoke",
+        "tuber",
+        "sunflower",
+        "foods"
+      ]
+    },
+    {
+      "id": "general-s5k-378-002",
+      "text": "The name ‘eggplant’ comes from the look of a young variety of aubergine. What colour is that egg-shaped variety?",
+      "correctCompletion": "White",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/plants/aubergine",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "eggplant",
+        "aubergine",
+        "food",
+        "names",
+        "colour"
+      ]
+    },
+    {
+      "id": "general-s5k-399-003",
+      "text": "What solution gives Scandinavian lutefisk its unusual transformation from dried fish into a jelly-like dish?",
+      "correctCompletion": "Lye solution",
+      "sourceName": "University of Minnesota Duluth",
+      "sourceUrl": "https://www.d.umn.edu/~hmooers/MooersLutefisk.pdf",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "lutefisk",
+        "scandinavia",
+        "food"
+      ]
+    },
+    {
+      "id": "general-s5k-401-003",
+      "text": "What frozen dessert could be served in the shape of George Washington’s face using a mold now in the Smithsonian?",
+      "correctCompletion": "Ice cream",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://www.si.edu/object/george-washington-ice-cream-mold%3Anmah_1356650",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "desserts",
+        "george-washington",
+        "molds"
+      ]
+    },
+    {
+      "id": "general-s5k-412-002",
+      "text": "What seed supplies the orange dye traditionally added to some cheddar cheeses?",
+      "correctCompletion": "Annatto seed",
+      "sourceName": "Cornell University",
+      "sourceUrl": "https://news.cornell.edu/stories/2018/06/food-scientists-turn-cheddar-orange-green-whey",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "cheddar",
+        "cheese",
+        "food-color"
+      ]
+    },
+    {
+      "id": "general-s5k-434-001",
+      "text": "Why does traditional Boston brown bread often come out shaped like a cylinder rather than a loaf?",
+      "correctCompletion": "It is steamed in a can",
+      "sourceName": "Smithsonian Food History",
+      "sourceUrl": "https://americanhistory.si.edu/sites/default/files/file-uploader/CUH%20July%2013%202018%20Boston%20Brown%20Bread.pdf#page=1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "boston",
+        "food-traditions",
+        "bread"
+      ]
+    },
+    {
+      "id": "general-s5k-436-003",
+      "text": "What job do the twisted white cords, called chalazae, do inside an uncracked chicken egg?",
+      "correctCompletion": "Hold the yolk near the center",
+      "sourceName": "Mississippi State University Extension",
+      "sourceUrl": "https://www.extension.msstate.edu/agriculture/livestock/poultry/hatchery-management-guide-for-game-bird-and-small-poultry-flock-owners",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "eggs",
+        "yolk",
+        "food-science"
+      ]
+    },
+    {
+      "id": "general-s5k-442-002",
+      "text": "What gives a Japanese square watermelon its corners?",
+      "correctCompletion": "It grows inside a square mold",
+      "sourceName": "University of Michigan CLIMBERS",
+      "sourceUrl": "https://climbers.lsa.umich.edu/citrullus-lanatus/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "watermelon",
+        "farming",
+        "food-design"
+      ]
+    }
+  ]
+}
