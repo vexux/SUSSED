@@ -1,0 +1,667 @@
+{
+  "contentPackId": "anime-s5k-126-267-09",
+  "questions": [
+    {
+      "category": "witch-watch",
+      "correctCompletion": "Scraps from other documents are mixed in",
+      "difficulty": "medium",
+      "id": "anime-s5k-126-001",
+      "sourceName": "Witch Watch official episode 9 synopsis",
+      "sourceUrl": "https://witchwatch-anime.com/story/ep09/",
+      "tags": [
+        "magic",
+        "rules",
+        "letters"
+      ],
+      "text": "In Witch Watch, Nico can magically put a shredded letter back together. What about the pile of scraps stops her spell from working?"
+    },
+    {
+      "category": "the-night-is-short-walk-on-girl",
+      "correctCompletion": "He hummed it",
+      "difficulty": "medium",
+      "id": "anime-s5k-126-004",
+      "sourceName": "Anime Limited interview with Masaaki Yuasa",
+      "sourceUrl": "https://blog.alltheanime.com/interview-masaaki-yuasa/",
+      "tags": [
+        "music",
+        "comedy",
+        "production"
+      ],
+      "text": "When the director of The Night Is Short, Walk on Girl wrote one of the movie’s silly impromptu songs, how did he get the tune across to the composer?"
+    },
+    {
+      "category": "natsume-yuujinchou",
+      "correctCompletion": "A rabbit made of snow",
+      "difficulty": "easy",
+      "id": "anime-s5k-127-002",
+      "sourceName": "Natsume’s Book of Friends official second-season story guide",
+      "sourceUrl": "https://www.natsume-anime.jp/introduction/series2",
+      "tags": [
+        "spirits",
+        "winter",
+        "mishap"
+      ],
+      "text": "In Natsume’s Book of Friends, a spirit trying to borrow a body accidentally possesses something Natsume made outdoors. What does it end up in?"
+    },
+    {
+      "category": "dragon-ball",
+      "correctCompletion": "Pudding",
+      "difficulty": "easy",
+      "id": "anime-s5k-130-002",
+      "sourceName": "Dragon Ball Official: Nozawa and Yamadera long interview",
+      "sourceUrl": "https://en.dragon-ball-official.com/news/01_4561.html",
+      "tags": [
+        "anime",
+        "character",
+        "food"
+      ],
+      "text": "In Dragon Ball Super, Beerus is a god who can destroy planets. What dessert is he petty enough to lose his temper over?"
+    },
+    {
+      "category": "scarlet",
+      "correctCompletion": "Computer-generated animation",
+      "difficulty": "easy",
+      "id": "anime-s5k-134-001",
+      "sourceName": "Cartoon Brew: Mamoru Hosoda on Scarlet",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/mamoru-hosoda-scarlet-interview-258032.html",
+      "tags": [
+        "anime",
+        "technique",
+        "otherworld"
+      ],
+      "text": "In Mamoru Hosoda’s Scarlet, sixteenth-century Denmark is drawn by hand. When the princess crosses into the Otherworld, what does the animation switch to?"
+    },
+    {
+      "category": "duel-masters",
+      "correctCompletion": "Their school",
+      "difficulty": "medium",
+      "id": "anime-s5k-136-002",
+      "sourceName": "TV Tokyo: Duel Masters!! episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/dm3/episodes/",
+      "tags": [
+        "anime",
+        "duel",
+        "games"
+      ],
+      "text": "A rich kid in Duel Masters!! turns an entire building into a card-dueling arena just to beat Joe. What was the building before?"
+    },
+    {
+      "category": "scott-pilgrim",
+      "correctCompletion": "Evil ninjas",
+      "difficulty": "easy",
+      "id": "anime-s5k-141-003",
+      "sourceName": "VFX Voice: Scott Pilgrim Takes Off production interviews",
+      "sourceUrl": "https://vfxvoice.com/scott-pilgrim-takes-off-as-an-anime-series-for-netflix/",
+      "tags": [
+        "anime",
+        "design",
+        "misunderstandings"
+      ],
+      "text": "The paparazzi in Scott Pilgrim Takes Off started out as ordinary photographers. According to the director, a series of misunderstood notes made them look like what instead?"
+    },
+    {
+      "category": "irina-the-vampire-cosmonaut",
+      "correctCompletion": "Cooking recipes",
+      "difficulty": "easy",
+      "id": "anime-s5k-142-001",
+      "sourceName": "TV Tokyo: Irina: The Vampire Cosmonaut episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/tsuki-laika/episodes/",
+      "tags": [
+        "anime",
+        "spaceflight",
+        "disguise"
+      ],
+      "text": "On her secret spaceflight in Irina: The Vampire Cosmonaut, Irina can’t give ordinary status updates over the radio. What does she read out instead?"
+    },
+    {
+      "category": "sket-dance",
+      "correctCompletion": "A series of illustrated cards",
+      "difficulty": "medium",
+      "id": "anime-s5k-143-002",
+      "sourceName": "TV Tokyo: SKET Dance episode archive 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/sp/episodes/episodes2/",
+      "tags": [
+        "anime",
+        "school",
+        "storytelling"
+      ],
+      "text": "The principal in SKET Dance wants the club to entertain his grandson. What do they use to tell the story in their paper theater show?"
+    },
+    {
+      "category": "polar-bear-cafe",
+      "correctCompletion": "Different kinds of penguin",
+      "difficulty": "easy",
+      "id": "anime-s5k-145-002",
+      "sourceName": "TV Tokyo: Polar Bear Café mobile episode archive 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/sp/episodes/episodes02/",
+      "tags": [
+        "anime",
+        "animals",
+        "collecting"
+      ],
+      "text": "In Polar Bear Café, three penguins meet at the café to figure out how to sell more trading cards. What do the cards teach buyers to identify?"
+    },
+    {
+      "category": "paris-ni-saku-etoile",
+      "correctCompletion": "Pigeons",
+      "difficulty": "medium",
+      "id": "anime-s5k-148-001",
+      "sourceName": "Shochiku: Paris ni Saku Étoile director interview",
+      "sourceUrl": "https://sh-anime.shochiku.co.jp/parieto-movie/special/interview-01.html",
+      "tags": [
+        "background-art",
+        "location",
+        "birds"
+      ],
+      "text": "In the teaser poster for Paris ni Saku Étoile, Fujiko leans out of an attic window with a strange bump beside it. What was the attic built to house?"
+    },
+    {
+      "category": "yu-gi-oh",
+      "correctCompletion": "Koalas",
+      "difficulty": "easy",
+      "id": "anime-s5k-149-002",
+      "sourceName": "TV Tokyo: Yu-Gi-Oh! GX 20th Remaster episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/yugioh-gx-20th-remaster/episodes/index_8.html",
+      "tags": [
+        "card-games",
+        "animals",
+        "family"
+      ],
+      "text": "When Chumley has to duel his own dad to stay at Duel Academy in Yu-Gi-Oh! GX, his monsters are themed around what Australian animal?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "The mess hall",
+      "difficulty": "medium",
+      "id": "anime-s5k-149-004",
+      "sourceName": "Ghibli Museum: Delicious! Animating Memorable Meals",
+      "sourceUrl": "https://www.ghibli-museum.jp/en/exhibitions/013127/",
+      "tags": [
+        "exhibitions",
+        "food",
+        "locations"
+      ],
+      "text": "The Ghibli Museum recreated a room from the airship in Castle in the Sky at full scale for a food exhibit. Which room did visitors get to see?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "Mr. Mime",
+      "difficulty": "medium",
+      "id": "anime-s5k-153-003",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_13.html",
+      "tags": [
+        "friendship",
+        "runaway",
+        "pokemon"
+      ],
+      "text": "Pikachu gets fed up with Ash spending so much time training Riolu. Which Pokémon runs after him when he leaves the lab?"
+    },
+    {
+      "category": "penguin-highway",
+      "correctCompletion": "Aoyama, the young lead",
+      "difficulty": "medium",
+      "id": "anime-s5k-156-003",
+      "sourceName": "Anime Limited: Interview with Tomihiko Morimi",
+      "sourceUrl": "https://blog.alltheanime.com/interview-tomihiko-morimi/",
+      "tags": [
+        "character-design",
+        "manga",
+        "adaptation"
+      ],
+      "text": "The novelist behind Penguin Highway initially said no to the anime after seeing the team’s sample work. Which character didn’t match the image in his head?"
+    },
+    {
+      "category": "black-clover",
+      "correctCompletion": "Change shape and move",
+      "difficulty": "medium",
+      "id": "anime-s5k-157-002",
+      "sourceName": "TV Tokyo: Black Clover episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/bclover_1st/episodes/index_9.html",
+      "tags": [
+        "magic",
+        "buildings",
+        "ghosts"
+      ],
+      "text": "In Black Clover, the Black Bulls think their headquarters is haunted. What can the building’s real owner make the whole mansion do?"
+    },
+    {
+      "category": "trigun",
+      "correctCompletion": "The inside of an egg",
+      "difficulty": "medium",
+      "id": "anime-s5k-160-001",
+      "sourceName": "MANTANWEB: Interview with Trigun Stargaze director Masako Sato",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20260203dog00m200106000a.html",
+      "tags": [
+        "food",
+        "animation",
+        "cg"
+      ],
+      "text": "Trigun Stargaze’s director planned to draw one bit of food by hand because it was so tricky in 3D. What food did the CG team manage anyway?"
+    },
+    {
+      "category": "frieren",
+      "correctCompletion": "An upstairs window",
+      "difficulty": "medium",
+      "id": "anime-s5k-160-003",
+      "sourceName": "Anime Trending: Interview with Frieren art designer Seiko Yoshioka",
+      "sourceUrl": "https://www.animetrending.com/news/2026/04/12/seiko-yoshioka-frieren-interview",
+      "tags": [
+        "easter-eggs",
+        "sets",
+        "design"
+      ],
+      "text": "On which part of Richter’s shop did Frieren’s background artists hide the letter R?"
+    },
+    {
+      "category": "dorohedoro",
+      "correctCompletion": "Kayōkyoku",
+      "difficulty": "medium",
+      "id": "anime-s5k-160-005",
+      "sourceName": "Anime Atelier: Interview with Dorohedoro composer R・O・N",
+      "sourceUrl": "https://www.anime-atelier.com/interview-ron-know-name-dorohedoro-music/",
+      "tags": [
+        "soundtrack",
+        "retro-pop",
+        "genre"
+      ],
+      "text": "What vintage Japanese music style did Dorohedoro’s composer get to try on the track “Dream Mushroom”?"
+    },
+    {
+      "category": "totto-chan",
+      "correctCompletion": "Train enthusiasts",
+      "difficulty": "easy",
+      "id": "anime-s5k-167-002",
+      "sourceName": "Otaku News: Shinnosuke Yakuwa on Totto-chan",
+      "sourceUrl": "https://otakunews.com/Article/12078/an-interview-with-shinnosuke-yakuwa-diretor-of-totto-chan-the-little-girl-at-the",
+      "tags": [
+        "animation",
+        "transportation",
+        "trains"
+      ],
+      "text": "Animator Takuya Wada checked the vehicles in Totto-chan: The Little Girl at the Window. Which notoriously picky group of enthusiasts did the director joke they’d managed to please?"
+    },
+    {
+      "category": "ghost-cat-anzu",
+      "correctCompletion": "Their voices from the live shoot",
+      "difficulty": "medium",
+      "id": "anime-s5k-168-001",
+      "sourceName": "Manga Mavericks: Yoko Kuno on Ghost Cat Anzu",
+      "sourceUrl": "https://mangamavericks.com/2024/the-wonder-of-ghost-cat-anzu-interview-with-co-director-yoko-kuno/",
+      "tags": [
+        "voice",
+        "acting",
+        "animation"
+      ],
+      "text": "Ghost Cat Anzu was shot with actors before it was animated. Even after replacing the filmed people with drawings, what part of their performances did the crew keep?"
+    },
+    {
+      "category": "le-chevalier-deon",
+      "correctCompletion": "The location and time of day",
+      "difficulty": "medium",
+      "id": "anime-s5k-171-004",
+      "sourceName": "Production I.G: Le Chevalier D’Eon color design with Idumi Hirose",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000667.html",
+      "tags": [
+        "color",
+        "production",
+        "settings"
+      ],
+      "text": "In Le Chevalier D’Eon, a single character sometimes needed 20 to 30 color schemes for one episode. What kept changing enough to make the crew need them?"
+    },
+    {
+      "category": "den-noh-coil",
+      "correctCompletion": "Paprika",
+      "difficulty": "medium",
+      "id": "anime-s5k-177-001",
+      "sourceName": "Full Frontal: Toshiyuki Inoue on working with Mitsuo Iso",
+      "sourceUrl": "https://fullfrontal.moe/toshiyuki-inoue-interview/",
+      "tags": [
+        "production",
+        "scheduling"
+      ],
+      "text": "Animator Toshiyuki Inoue took two weeks off from which Satoshi Kon film to help animate episode two of Dennō Coil?"
+    },
+    {
+      "category": "look-back",
+      "correctCompletion": "Durian",
+      "difficulty": "easy",
+      "id": "anime-s5k-180-001",
+      "sourceName": "Kawaii Kakkoii Sugoi: Kiyotaka Oshiyama interview",
+      "sourceUrl": "https://www.kawaiikakkoiisugoi.com/interview-kiyotaka-oshiyama-looks-back-on-the-past-and-to-the-future/56857/",
+      "tags": [
+        "production",
+        "names",
+        "food"
+      ],
+      "text": "The director of Look Back named his studio after a fruit he loves because it divides opinion much like his art. What fruit?"
+    },
+    {
+      "category": "xxxholic",
+      "correctCompletion": "A framed portrait",
+      "difficulty": "easy",
+      "id": "anime-s5k-182-002",
+      "sourceName": "Production I.G: xxxHOLiC episode 18",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/43_/s02_/000573.html",
+      "tags": [
+        "art",
+        "cats",
+        "supernatural"
+      ],
+      "text": "Watanuki is cleaning a storeroom in xxxHOLiC when a life-size cat lady in a green kimono jumps out of what?"
+    },
+    {
+      "category": "planetes",
+      "correctCompletion": "Actors",
+      "difficulty": "medium",
+      "id": "anime-s5k-184-001",
+      "sourceName": "Full Frontal: Gorō Taniguchi long interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "tags": [
+        "character-design",
+        "space"
+      ],
+      "text": "To get away from stylized manga bodies, the director of Planetes gave his character designer photos of people in what profession?"
+    },
+    {
+      "category": "yo-kai-watch",
+      "correctCompletion": "One year",
+      "difficulty": "easy",
+      "id": "anime-s5k-188-003",
+      "sourceName": "TV Tokyo: Yo-kai Watch! episode guide (4)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/youkai-watch2021/episodes/index_4.html",
+      "tags": [
+        "spirits",
+        "alarm"
+      ],
+      "text": "A cicada spirit in Yo-kai Watch! asks two friends to set an alarm for him. How long does he want them to let him sleep?"
+    },
+    {
+      "category": "one-punch-man",
+      "correctCompletion": "Playing video games",
+      "difficulty": "easy",
+      "id": "anime-s5k-191-003",
+      "sourceName": "One-Punch Man official anime character visual guide",
+      "sourceUrl": "https://onepunchman-anime.net/news/archives/6279",
+      "tags": [
+        "heroes",
+        "gaming"
+      ],
+      "text": "People in One-Punch Man call King the strongest man on Earth. What does he actually spend his free time doing with Saitama?"
+    },
+    {
+      "category": "play-it-cool-guys",
+      "correctCompletion": "The author himself",
+      "difficulty": "easy",
+      "id": "anime-s5k-193-001",
+      "sourceName": "TV Tokyo: Play It Cool, Guys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/cooldoji/episodes/",
+      "tags": [
+        "homework",
+        "comedy"
+      ],
+      "text": "In Play It Cool, Guys, Shun needs to write a book report but won’t read the novel. Who does he contact for help?"
+    },
+    {
+      "category": "doraemon",
+      "correctCompletion": "A camera",
+      "difficulty": "easy",
+      "id": "anime-s5k-199-002",
+      "sourceName": "TV Asahi: Doraemon February 16 2018 episode guide",
+      "sourceUrl": "https://www.tv-asahi.co.jp/doraemon/story/0512/",
+      "tags": [
+        "robots",
+        "gadgets"
+      ],
+      "text": "In Doraemon, Nobita and Suneo build a working robot copy of Gian. What gadget gives them the parts after they secretly aim it at him?"
+    },
+    {
+      "category": "crayon-shin-chan",
+      "correctCompletion": "Fishing",
+      "difficulty": "easy",
+      "id": "anime-s5k-200-002",
+      "sourceName": "TV Asahi: Crayon Shin-chan April 30, 2022 episode guide",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0162/index.html",
+      "tags": [
+        "dating",
+        "comedy"
+      ],
+      "text": "Miss Matsuzaka hopes to meet someone at a singles mixer in Crayon Shin-chan. What activity are all the singles doing there?"
+    },
+    {
+      "category": "miss-kobayashis-dragon-maid",
+      "correctCompletion": "A heated table called a kotatsu",
+      "difficulty": "easy",
+      "id": "anime-s5k-202-002",
+      "sourceName": "ANIPLUS: Miss Kobayashi’s Dragon Maid",
+      "sourceUrl": "https://www.aniplus-asia.com/show/miss-kobayashis-dragon-maid/",
+      "tags": [
+        "lottery",
+        "home"
+      ],
+      "text": "In Miss Kobayashi’s Dragon Maid, Tohru enters a lottery hoping for a hot springs trip. What piece of furniture does she win instead?"
+    },
+    {
+      "category": "space-brothers",
+      "correctCompletion": "It’s completely white",
+      "difficulty": "easy",
+      "id": "anime-s5k-205-001",
+      "sourceName": "Yomiuri TV: Space Brothers episode 16",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20120715.html",
+      "tags": [
+        "astronauts",
+        "puzzles"
+      ],
+      "text": "During astronaut selection in Space Brothers, Mutta has to put together a jigsaw puzzle. What makes it harder than an ordinary one?"
+    },
+    {
+      "category": "gintama",
+      "correctCompletion": "Cursed glasses",
+      "difficulty": "medium",
+      "id": "anime-s5k-213-001",
+      "sourceName": "TV Tokyo official Gintama episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gintama/episodes/index_4.html",
+      "tags": [
+        "shinpachi",
+        "sports-day"
+      ],
+      "text": "When guardian spirits start fighting to help their hosts win an ordinary sports day in Gintama, what lets Shinpachi see them?"
+    },
+    {
+      "category": "the-girl-who-leapt-through-time",
+      "correctCompletion": "Volleyball",
+      "difficulty": "medium",
+      "id": "anime-s5k-215-001",
+      "sourceName": "Ian Condry, The Soul of Anime (Duke University Press)",
+      "sourceUrl": "https://www.dukeupress.edu/The-Soul-of-Anime",
+      "tags": [
+        "visual-research",
+        "bedrooms"
+      ],
+      "text": "While figuring out what a teenager’s bedroom should look like in The Girl Who Leapt Through Time, the filmmakers watched a documentary about a girls’ team in what sport?"
+    },
+    {
+      "category": "revolutionary-girl-utena",
+      "correctCompletion": "The Batmobile",
+      "difficulty": "medium",
+      "id": "anime-s5k-217-001",
+      "sourceName": "Full Frontal, Hiroshi Nagahama and Uki Satake’s Japan Expo Orléans panels",
+      "sourceUrl": "https://fullfrontal.moe/hiroshi-nagahama-uki-satake-japan-expo-orleans-2023/",
+      "tags": [
+        "movie",
+        "car-design"
+      ],
+      "text": "For the Revolutionary Girl Utena movie, the director asked a designer to imagine which superhero’s signature vehicle redesigned for Utena?"
+    },
+    {
+      "category": "natsume-yuujinchou",
+      "correctCompletion": "Its touch freezes everything",
+      "difficulty": "medium",
+      "id": "anime-s5k-226-002",
+      "sourceName": "TV Tokyo, Natsume’s Book of Friends selection episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/natsume_selection/episodes/index.html",
+      "tags": [
+        "mokumoku",
+        "snow"
+      ],
+      "text": "A little snowman-like spirit goes looking for something warm in Natsume’s Book of Friends. Why is it so hard for the spirit to hold on to anything warm?"
+    },
+    {
+      "category": "patlabor",
+      "correctCompletion": "Toshio Suzuki",
+      "difficulty": "medium",
+      "id": "anime-s5k-231-003",
+      "sourceName": "Production I.G interview with Kenji Kamiyama",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/02_/s08_/index.html",
+      "tags": [
+        "captain-goto",
+        "references"
+      ],
+      "text": "While working on the Patlabor short MiniPato, Kenji Kamiyama learned from Mamoru Oshii that Captain Goto had been modeled on which Studio Ghibli producer?"
+    },
+    {
+      "category": "sgt-frog",
+      "correctCompletion": "5,000 yen",
+      "difficulty": "medium",
+      "id": "anime-s5k-233-003",
+      "sourceName": "TV Tokyo, Sgt. Frog story archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_2.html",
+      "tags": [
+        "space-auction",
+        "flying-saucer"
+      ],
+      "text": "In Sgt. Frog, Keroro buys a limited-edition flying saucer worth at least five million yen. What suspiciously low price does he pay before it breaks down?"
+    },
+    {
+      "category": "the-tunnel-to-summer",
+      "correctCompletion": "Water",
+      "difficulty": "medium",
+      "id": "anime-s5k-234-001",
+      "sourceName": "Tokyo International Film Festival panel report, Creating Worlds with Animation",
+      "sourceUrl": "https://2022.tiff-jp.net/news/en/?p=17652",
+      "tags": [
+        "reflections",
+        "tomohisa-taguchi"
+      ],
+      "text": "In The Tunnel to Summer, the director wanted the teenagers to be forced to look at themselves without relying on mirrors. What did he use for their reflections?"
+    },
+    {
+      "category": "blood-plus",
+      "correctCompletion": "A Filipino pub",
+      "difficulty": "medium",
+      "id": "anime-s5k-235-001",
+      "sourceName": "Production I.G interview with producer Yutaka Omatsu",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000223.html",
+      "tags": [
+        "location-scouting",
+        "real-world-inspiration"
+      ],
+      "text": "The Blood+ crew scouted real Okinawa locations. What kind of place in Koza made such an impression on the producer that he recreated a similar one in the anime?"
+    },
+    {
+      "category": "memories",
+      "correctCompletion": "Mac computers",
+      "difficulty": "medium",
+      "id": "anime-s5k-241-002",
+      "sourceName": "Full Frontal account of the Otomo and Kitakubo Niigata festival panel",
+      "sourceUrl": "https://fullfrontal.moe/katushiro-otomo-hiroyuki-kitabuko-talk/",
+      "tags": [
+        "computer-animation",
+        "behind-the-scenes"
+      ],
+      "text": "When Magnetic Rose added computer graphics late in production, Kōji Morimoto had to take extra illustration work. What did that work help pay for?"
+    },
+    {
+      "category": "dagashi-kashi",
+      "correctCompletion": "Three",
+      "difficulty": "medium",
+      "id": "anime-s5k-244-002",
+      "sourceName": "TBS Dagashi Kashi official Blu-ray listing",
+      "sourceUrl": "https://www.tbs.co.jp/anime/dagashi/1st/disc/disc01.html",
+      "tags": [
+        "home-video",
+        "marketing"
+      ],
+      "text": "The Japanese Dagashi Kashi Blu-rays turned bonus items into a candy-prize-style challenge. If you had no gold or silver token, how many copper ones did you need to redeem a prize?"
+    },
+    {
+      "category": "servant-x-service",
+      "correctCompletion": "A pink toy rabbit",
+      "difficulty": "easy",
+      "id": "anime-s5k-248-003",
+      "sourceName": "Crunchyroll report incorporating the official Servant x Service promotional photos",
+      "sourceUrl": "https://www.crunchyroll.com/id/news/latest/2013/8/16/servant-x-service-section-manager-reports-to-exhibition-in-akihabara",
+      "tags": [
+        "workplace-comedy",
+        "animals"
+      ],
+      "text": "In the municipal office comedy Servant x Service, the section manager appears at work by remote control. What does he look like?"
+    },
+    {
+      "category": "mob-psycho-100",
+      "correctCompletion": "A hot-springs inn",
+      "difficulty": "medium",
+      "id": "anime-s5k-250-003",
+      "sourceName": "Crunchyroll Mob Psycho 100 company-trip OVA synopsis",
+      "sourceUrl": "https://www.crunchyroll.com/watch/GR1X11XKR/",
+      "tags": [
+        "supernatural",
+        "workplace-comedy"
+      ],
+      "text": "Reigen’s first company trip in Mob Psycho 100 doubles as a job investigating a parallel world. What sort of place are he and his team staying at?"
+    },
+    {
+      "category": "the-disastrous-life-of-saiki-k",
+      "correctCompletion": "Damp hand towels",
+      "difficulty": "medium",
+      "id": "anime-s5k-254-003",
+      "sourceName": "TV Tokyo The Disastrous Life of Saiki K. official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "tags": [
+        "psychic-powers",
+        "cafe-comedy"
+      ],
+      "text": "When Aiura and Toritsuka get noisy at a café in The Disastrous Life of Saiki K., Saiki uses telekinesis to shove what table item into their mouths?"
+    },
+    {
+      "category": "belle",
+      "correctCompletion": "His junk mail folder",
+      "difficulty": "medium",
+      "id": "anime-s5k-255-001",
+      "sourceName": "Animation World Network interview with Belle production designer Eric Wong and director Mamoru Hosoda",
+      "sourceUrl": "https://www.awn.com/animationworld/mamoru-hosodas-belle-learning-become-your-truest-self",
+      "tags": [
+        "production-design",
+        "hiring"
+      ],
+      "text": "The London architect who designed the internet city in Belle almost missed the invitation to work on it. Where did he find the email?"
+    },
+    {
+      "category": "march-comes-in-like-a-lion",
+      "correctCompletion": "Cats",
+      "difficulty": "easy",
+      "id": "anime-s5k-260-002",
+      "sourceName": "Aniplex of America: March Comes in Like a Lion Episode 8",
+      "sourceUrl": "https://3lion-usa.com/sp/story/08.html",
+      "tags": [
+        "story",
+        "games",
+        "animals"
+      ],
+      "text": "In March Comes in Like a Lion, Nikaidou makes a shogi picture book to teach two sisters how to play. What animals fill the book?"
+    },
+    {
+      "category": "bleach",
+      "correctCompletion": "The final ending sequence",
+      "difficulty": "medium",
+      "id": "anime-s5k-261-001",
+      "sourceName": "Full Frontal: Masashi Kudo interview",
+      "sourceUrl": "https://fullfrontal.moe/interview-masashi-kudo/",
+      "tags": [
+        "production",
+        "credits"
+      ],
+      "text": "Bleach character designer Masashi Kudo finally got to run a production himself on one short piece of the original series. What did he take charge of?"
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+{
+  "contentPackId": "anime-s5k-126-267-04",
+  "questions": [
+    {
+      "category": "pokemon",
+      "correctCompletion": "His belly",
+      "difficulty": "medium",
+      "id": "anime-s5k-130-003",
+      "sourceName": "Dengeki Online: Pokémon Concierge making-of staff remarks",
+      "sourceUrl": "https://dengekionline.com/articles/216005/",
+      "tags": [
+        "anime",
+        "stop-motion",
+        "character"
+      ],
+      "text": "For Pokémon Concierge, the director pointed out a limitation that helped shape Psyduck’s awkward movements. What part of his own body can he not reach with his hands?"
+    },
+    {
+      "category": "dungeon-people",
+      "correctCompletion": "His face",
+      "difficulty": "medium",
+      "id": "anime-s5k-132-001",
+      "sourceName": "Prime Video: Dungeon People season-one episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0T95S24UABO31F7N2IWJLCCXCE?tr=pr",
+      "tags": [
+        "anime",
+        "hiring",
+        "monsters"
+      ],
+      "text": "Clay interviews job candidates to work as monsters in Dungeon People. What about one applicant looks nothing like the résumé suggests?"
+    },
+    {
+      "category": "the-prince-of-tennis",
+      "correctCompletion": "A department store",
+      "difficulty": "medium",
+      "id": "anime-s5k-140-002",
+      "sourceName": "TV Tokyo: The Prince of Tennis original series, story archive 26",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/tennipri/story/story_26.html",
+      "tags": [
+        "anime",
+        "comedy",
+        "shopping"
+      ],
+      "text": "In a Prince of Tennis short where the team plays one family, Dad’s secret savings are discovered. Where does the rest of the family go to spend them?"
+    },
+    {
+      "category": "gintama",
+      "correctCompletion": "An attendance stamp",
+      "difficulty": "easy",
+      "id": "anime-s5k-143-005",
+      "sourceName": "TV Tokyo: Gintama episode guide, around episodes 182–191",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gintama/episodes/index_21.html",
+      "tags": [
+        "anime",
+        "routines",
+        "summer"
+      ],
+      "text": "In Gintama, Kagura rushes out every morning when she hears the radio exercises start. What little mark does she get for making it there in time?"
+    },
+    {
+      "category": "the-disastrous-life-of-saiki-k",
+      "correctCompletion": "Fewer spoilers from reading their minds",
+      "difficulty": "medium",
+      "id": "anime-s5k-146-001",
+      "sourceName": "TV Tokyo: The Disastrous Life of Saiki K. Season 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/saikikusuo/episodes/index_2.html",
+      "tags": [
+        "school",
+        "telepathy",
+        "books"
+      ],
+      "text": "In The Disastrous Life of Saiki K., why does the telepath prefer a school reading room whose monitors barely read books?"
+    },
+    {
+      "category": "on-gaku",
+      "correctCompletion": "Zero",
+      "difficulty": "medium",
+      "id": "anime-s5k-147-004",
+      "sourceName": "Cartoon Brew: Interview with Kenji Iwaisawa",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/kenji-iwaisawa-100-meters-on-gaku-255354.html",
+      "tags": [
+        "rerelease",
+        "editing",
+        "animation"
+      ],
+      "text": "For the re-release of On-Gaku: Our Sound, the director polished the drawings but made a rule about how many new shots he could add. What was his limit?"
+    },
+    {
+      "category": "yo-kai-watch",
+      "correctCompletion": "Spilled milk",
+      "difficulty": "medium",
+      "id": "anime-s5k-150-001",
+      "sourceName": "TV Tokyo: Yo-kai Watch original episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/youkai-watch/episodes/index_16.html",
+      "tags": [
+        "school",
+        "smell",
+        "food"
+      ],
+      "text": "A classroom in Yo-kai Watch is overwhelmed by the smell of a rag left to dry during lunch. What had the rag been used to mop up?"
+    },
+    {
+      "category": "rilakkuma-and-kaoru",
+      "correctCompletion": "They had live actors reenact it",
+      "difficulty": "medium",
+      "id": "anime-s5k-151-002",
+      "sourceName": "Real Sound: Rilakkuma’s Theme Park Adventure production interview",
+      "sourceUrl": "https://realsound.jp/movie/2022/12/post-1214249.html",
+      "tags": [
+        "stop-motion",
+        "crowd-scenes",
+        "live-reference"
+      ],
+      "text": "Before animating a crowded control-room scene in Rilakkuma’s Theme Park Adventure, how did the animators study where everyone would look?"
+    },
+    {
+      "category": "naruto",
+      "correctCompletion": "A different name",
+      "difficulty": "medium",
+      "id": "anime-s5k-155-003",
+      "sourceName": "TV Tokyo: Boruto episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_4.html",
+      "tags": [
+        "cats",
+        "character",
+        "mystery"
+      ],
+      "text": "Mitsuki finds his missing cat in Boruto and realizes it has a second human feeding it. What else has that person given the cat?"
+    },
+    {
+      "category": "school-rumble",
+      "correctCompletion": "His goatee",
+      "difficulty": "easy",
+      "id": "anime-s5k-161-003",
+      "sourceName": "TV Tokyo: School Rumble Second Semester episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/school-rumble/story_in_14-.html",
+      "tags": [
+        "school",
+        "comedy",
+        "accidents"
+      ],
+      "text": "In School Rumble, a classroom full of students is making cheerleading pom-poms. What does Eri accidentally snip off the classmate who’s fallen asleep?"
+    },
+    {
+      "category": "fairy-tail",
+      "correctCompletion": "Ice",
+      "difficulty": "easy",
+      "id": "anime-s5k-163-001",
+      "sourceName": "TV Tokyo: Fairy Tail episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/fairytail2015/episodes/index_5.html",
+      "tags": [
+        "magic",
+        "cooking",
+        "mountains"
+      ],
+      "text": "In Fairy Tail, the guild takes a job on Mount Hakobe to fetch a magical cure-all that also improves the taste of food. What are the wizards sent to bring back?"
+    },
+    {
+      "category": "welcome-to-the-ballroom",
+      "correctCompletion": "Anime Expo in Los Angeles",
+      "difficulty": "medium",
+      "id": "anime-s5k-163-005",
+      "sourceName": "Animation Scoop: Welcome to the Ballroom staff press conference",
+      "sourceUrl": "https://www.animationscoop.com/anime-expo-when-dancing-becomes-a-battle-welcome-to-the-ballroom/",
+      "tags": [
+        "premieres",
+        "dance",
+        "conventions"
+      ],
+      "text": "The first two episodes of Welcome to the Ballroom had their world premiere outside Japan. At which U.S. anime convention did the audience see them?"
+    },
+    {
+      "category": "natsume-yuujinchou",
+      "correctCompletion": "A high-school girl",
+      "difficulty": "easy",
+      "id": "anime-s5k-165-001",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends, season 1 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/natsume/episodes/episodes01/index.html",
+      "tags": [
+        "disguise",
+        "comedy"
+      ],
+      "text": "In Natsume’s Book of Friends, Nyanko-sensei storms out after a fight and bothers two of Natsume’s friends in disguise. What kind of person does the cat spirit pretend to be?"
+    },
+    {
+      "category": "carole-and-tuesday",
+      "correctCompletion": "What Carole looked like",
+      "difficulty": "medium",
+      "id": "anime-s5k-165-004",
+      "sourceName": "The Dot and Line: Q&A with the singing voices of Carole & Tuesday",
+      "sourceUrl": "https://dotandline.net/q-tuesday-speak-up/",
+      "tags": [
+        "voice",
+        "music",
+        "production"
+      ],
+      "text": "The real singer for Carole in Carole & Tuesday read some of the story before going into the studio. What did she only find out on her first day of recording?"
+    },
+    {
+      "category": "k-on",
+      "correctCompletion": "The club’s pet turtle",
+      "difficulty": "medium",
+      "id": "anime-s5k-166-001",
+      "sourceName": "TBS: K-On!! second-season staff comments",
+      "sourceUrl": "https://www.tbs.co.jp/anime/k-on/k-on_tv/special/comments2.html",
+      "tags": [
+        "animation",
+        "pets",
+        "music"
+      ],
+      "text": "K-On!!’s cinematography director dared fans to spot the scene in episode 25 where a member of the music club was secretly 3D animated. Which animal is it?"
+    },
+    {
+      "category": "wolf-children",
+      "correctCompletion": "Eat you alive",
+      "difficulty": "medium",
+      "id": "anime-s5k-167-004",
+      "sourceName": "NEW PEOPLE Travel: Mamoru Hosoda, part 4",
+      "sourceUrl": "https://newpeople.jp/eng/hosoda-4.html",
+      "tags": [
+        "locations",
+        "nature",
+        "production"
+      ],
+      "text": "Director Mamoru Hosoda joked that if you got into trouble in the mountains he chose for Wolf Children, nature felt ready to do what to you?"
+    },
+    {
+      "category": "blood-plus",
+      "correctCompletion": "Amélie",
+      "difficulty": "medium",
+      "id": "anime-s5k-170-002",
+      "sourceName": "Production I.G: Making of the third Blood+ opening, part 2",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000548.html",
+      "tags": [
+        "opening",
+        "color",
+        "cinema"
+      ],
+      "text": "The director of the third Blood+ opening wanted one particular color to jump out in each scene. Which French film by Jean-Pierre Jeunet gave him the idea?"
+    },
+    {
+      "category": "windy-tales",
+      "correctCompletion": "A bath towel",
+      "difficulty": "easy",
+      "id": "anime-s5k-174-001",
+      "sourceName": "Production I.G: Windy Tales, episode 4",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/05_/s02_/000330.html",
+      "tags": [
+        "animals",
+        "household",
+        "comedy"
+      ],
+      "text": "Jun tries to teach a pet flying squirrel how to glide in Windy Tales. What household item does he drape over his shoulders to demonstrate?"
+    },
+    {
+      "category": "my-hero-academia",
+      "correctCompletion": "Against the Current",
+      "difficulty": "medium",
+      "id": "anime-s5k-176-002",
+      "sourceName": "My Hero Academia official news: Hero too performance and soundtrack",
+      "sourceUrl": "https://heroaca.com/news/6861/",
+      "tags": [
+        "music",
+        "casting",
+        "rock"
+      ],
+      "text": "For Jiro’s school-festival song in My Hero Academia, producers brought in Chrissy Costanza to sing as her. What American rock band does Costanza front?"
+    },
+    {
+      "category": "sgt-frog",
+      "correctCompletion": "Breathe",
+      "difficulty": "easy",
+      "id": "anime-s5k-181-001",
+      "sourceName": "TV Tokyo: Sgt. Frog season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26_1.html",
+      "tags": [
+        "water",
+        "comedy",
+        "inventions"
+      ],
+      "text": "In Sgt. Frog, Fuyuki finally feels comfortable swimming after Keroro floods the inside of his house. What can he do underwater that he can’t at a normal pool?"
+    },
+    {
+      "category": "hamtaro",
+      "correctCompletion": "A robot",
+      "difficulty": "easy",
+      "id": "anime-s5k-181-005",
+      "sourceName": "TV Tokyo: Hamtaro episode archive part 4",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/hamutaro2012/episodes/episodes04/",
+      "tags": [
+        "animals",
+        "inventions",
+        "comedy"
+      ],
+      "text": "A new Hamtaro playmate looks like an ordinary hamster until Laura’s grandfather’s handiwork comes to light. What is the little guy?"
+    },
+    {
+      "category": "komi-cant-communicate",
+      "correctCompletion": "Her teammates are elementary school kids",
+      "difficulty": "easy",
+      "id": "anime-s5k-186-001",
+      "sourceName": "TV Tokyo: Komi Can't Communicate episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/",
+      "tags": [
+        "school",
+        "winter"
+      ],
+      "text": "In Komi Can’t Communicate, Komi joins a snowball fight in the park. What’s odd about the team she plays for, given that she’s in high school?"
+    },
+    {
+      "category": "fruits-basket",
+      "correctCompletion": "A trip to a hot spring",
+      "difficulty": "easy",
+      "id": "anime-s5k-191-004",
+      "sourceName": "TV Tokyo: Fruits Basket episodes (2)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/fruba/episodes/index_2.html",
+      "tags": [
+        "white-day",
+        "gifts"
+      ],
+      "text": "In the 2019 Fruits Basket, Momiji springs a White Day gift on Tohru that isn’t something she can unwrap. What does he give her?"
+    },
+    {
+      "category": "monthly-girls-nozaki-kun",
+      "correctCompletion": "The drama club",
+      "difficulty": "easy",
+      "id": "anime-s5k-194-001",
+      "sourceName": "TV Tokyo: Monthly Girls’ Nozaki-kun episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/episodes/",
+      "tags": [
+        "school",
+        "manga"
+      ],
+      "text": "Chiyo asks for someone who could inspire a handsome character in Monthly Girls’ Nozaki-kun. The popular ‘prince’ she meets turns out to be a girl from which school club?"
+    },
+    {
+      "category": "inu-oh",
+      "correctCompletion": "A carp streamer",
+      "difficulty": "medium",
+      "id": "anime-s5k-203-001",
+      "sourceName": "Full Frontal: Yoshimichi Kameda long interview",
+      "sourceUrl": "https://fullfrontal.moe/kameda/",
+      "tags": [
+        "visual-effects",
+        "concerts"
+      ],
+      "text": "In the last concert in Inu-Oh, a fire dragon swoops through the scene. What kind of giant outdoor decoration did the director want it to resemble?"
+    },
+    {
+      "category": "bocchi-the-rock",
+      "correctCompletion": "A typhoon",
+      "difficulty": "easy",
+      "id": "anime-s5k-210-003",
+      "sourceName": "Bocchi the Rock! official episode 8",
+      "sourceUrl": "https://bocchi.rocks/tv/story/?id=08",
+      "tags": [
+        "music",
+        "weather"
+      ],
+      "text": "Friends and family cancel one by one before Kessoku Band’s first gig as a four-piece in Bocchi the Rock! What’s keeping them away?"
+    },
+    {
+      "category": "kemono-friends",
+      "correctCompletion": "A footrace",
+      "difficulty": "easy",
+      "id": "anime-s5k-210-004",
+      "sourceName": "TV Tokyo: Kemono Friends 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/kemono-friends2/episodes/",
+      "tags": [
+        "animals",
+        "contests"
+      ],
+      "text": "In Kemono Friends 2, Kyururu’s group just wants help figuring out where to go next. What unexpected contest do they enter to get the information?"
+    },
+    {
+      "category": "gurren-lagann",
+      "correctCompletion": "Candles",
+      "difficulty": "medium",
+      "id": "anime-s5k-211-001",
+      "sourceName": "Anime Style interview with Hiroyuki Imaishi & Masahiko Otsuka (Full Frontal translation)",
+      "sourceUrl": "https://fullfrontal.moe/episodic-gurren-lagann-interviews-5/",
+      "tags": [
+        "lighting",
+        "adai"
+      ],
+      "text": "The director of Gurren Lagann wondered how dark he could make episode 5 before viewers complained. What was supposed to be the underground village’s only light source?"
+    },
+    {
+      "category": "one-piece",
+      "correctCompletion": "Curry",
+      "difficulty": "medium",
+      "id": "anime-s5k-212-003",
+      "sourceName": "ONE PIECE.com anime episode guide",
+      "sourceUrl": "https://one-piece.com/anime/o3081/index.html",
+      "tags": [
+        "marines",
+        "food"
+      ],
+      "text": "In One Piece, Luffy wanders into a Marine cafeteria deep in enemy territory. What is he happily eating when Nami catches up with him?"
+    },
+    {
+      "category": "pokemon",
+      "correctCompletion": "A waterfall",
+      "difficulty": "medium",
+      "id": "anime-s5k-213-002",
+      "sourceName": "The Pokémon Company, Diamond and Pearl episode guide",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/10/episode-39-steamboat-willies",
+      "tags": [
+        "pachirisu",
+        "boat"
+      ],
+      "text": "In Pokémon’s ‘Steamboat Willies,’ Pachirisu accidentally turns the steering wheel while Team Rocket’s trap is going off. What does the boat end up heading straight for?"
+    },
+    {
+      "category": "oblivion-island",
+      "correctCompletion": "About 1,000",
+      "difficulty": "medium",
+      "id": "anime-s5k-215-003",
+      "sourceName": "Production I.G interview with Naoyoshi Shiotani, part 2",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/71_/s08_/001008.html",
+      "tags": [
+        "background-art",
+        "shio",
+        "tani"
+      ],
+      "text": "To keep Oblivion Island’s look consistent, Naoyoshi Shiotani often worked until the next morning. Roughly how many scenes did he draw background reference art for?"
+    },
+    {
+      "category": "space-dandy",
+      "correctCompletion": "To give her the role",
+      "difficulty": "medium",
+      "id": "anime-s5k-217-003",
+      "sourceName": "Full Frontal, Hiroshi Nagahama and Uki Satake’s Japan Expo Orléans panels",
+      "sourceUrl": "https://fullfrontal.moe/hiroshi-nagahama-uki-satake-japan-expo-orleans-2023/",
+      "tags": [
+        "voice-acting",
+        "qt"
+      ],
+      "text": "Uki Satake stumbled over “three percent” while auditioning for the robot QT in Space Dandy. What did the director decide after hearing her mistake?"
+    },
+    {
+      "category": "horimiya",
+      "correctCompletion": "His family runs a cake shop",
+      "difficulty": "medium",
+      "id": "anime-s5k-223-003",
+      "sourceName": "Aniplex, Horimiya: The Missing Pieces story guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/horimiya-piece-anime/story/",
+      "tags": [
+        "valentines",
+        "miyamura"
+      ],
+      "text": "In Horimiya: The Missing Pieces, Hori plans to be the one receiving chocolate on Valentine’s Day. Why does she expect Miyamura to handle the sweets?"
+    },
+    {
+      "category": "studio-ghibli",
+      "correctCompletion": "Taking off his hat",
+      "difficulty": "medium",
+      "id": "anime-s5k-224-001",
+      "sourceName": "Full Frontal interview with The Boy and the Heron animation director Takeshi Honda",
+      "sourceUrl": "https://fullfrontal.moe/takeshi-honda-the-boy-and-the-heron-interview/",
+      "tags": [
+        "mahito",
+        "character-design"
+      ],
+      "text": "Miyazaki changed Mahito’s character design almost as soon as animation started on The Boy and the Heron. What ordinary gesture made him want to give the boy longer hair?"
+    },
+    {
+      "category": "sound-euphonium",
+      "correctCompletion": "Between the strings",
+      "difficulty": "medium",
+      "id": "anime-s5k-224-003",
+      "sourceName": "Anime Trending interview with composer Kensuke Ushio",
+      "sourceUrl": "https://anitrendz.net/news/2018/10/25/interview-liz-and-the-blue-bird-composer-kensuke-ushio/",
+      "tags": [
+        "prepared-piano",
+        "kensuke-ushio"
+      ],
+      "text": "Where did the composer of Liz and the Blue Bird put items like erasers and nails to give the piano its ethereal sound?"
+    },
+    {
+      "category": "city-the-animation",
+      "correctCompletion": "In a customer’s bag",
+      "difficulty": "medium",
+      "id": "anime-s5k-225-002",
+      "sourceName": "Prime Video, CITY THE ANIMATION episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0S1DSDV3YPNM8W8GZQK8FJTZ9H?tr=in",
+      "tags": [
+        "yakisoba",
+        "restaurant"
+      ],
+      "text": "In the first episode of CITY THE ANIMATION, Nagumo watches crispy fried noodles land somewhere they definitely don’t belong. Where do they end up?"
+    },
+    {
+      "category": "lupin-iii",
+      "correctCompletion": "He had driven one",
+      "difficulty": "medium",
+      "id": "anime-s5k-237-001",
+      "sourceName": "Yasuo Otsuka interview in Lupin III Perfect Book, translated by Full Frontal",
+      "sourceUrl": "https://fullfrontal.moe/yasuo-otsuka-special-interview/",
+      "tags": [
+        "vehicle-animation",
+        "real-world-inspiration"
+      ],
+      "text": "Lupin III animator Yasuo Otsuka kept putting a little Fiat 500 into the show. How did he know the car well enough to make it move convincingly?"
+    },
+    {
+      "category": "digimon",
+      "correctCompletion": "He came across much younger",
+      "difficulty": "medium",
+      "id": "anime-s5k-237-003",
+      "sourceName": "TV Tokyo Plus interview with series director Kimitoshi Chioka",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/260765.html",
+      "tags": [
+        "voice-acting",
+        "character-development"
+      ],
+      "text": "The Digimon Ghost Game director pictured Gammamon as more of a brat. What did Miyuki Sawashiro’s performance help change about him?"
+    },
+    {
+      "category": "urusei-yatsura",
+      "correctCompletion": "An ox-drawn carriage",
+      "difficulty": "medium",
+      "id": "anime-s5k-238-002",
+      "sourceName": "Urusei Yatsura All Stars official episode guide",
+      "sourceUrl": "https://uy-allstars.com/story/ep10/",
+      "tags": [
+        "comedy",
+        "vehicles"
+      ],
+      "text": "Parents’ day goes sideways in the 2022 Urusei Yatsura when Lum’s mom lands her spaceship on another mother’s ride. What did Mrs. Mendo arrive in?"
+    },
+    {
+      "category": "tekkonkinkreet",
+      "correctCompletion": "His own English translation",
+      "difficulty": "medium",
+      "id": "anime-s5k-239-001",
+      "sourceName": "Animation World Network interview with Studio 4°C producer Eiko Tanaka",
+      "sourceUrl": "https://www.awn.com/animationworld/studio-behind-all-you-need-kill-eiko-tanaka-interview",
+      "tags": [
+        "adaptation",
+        "translation"
+      ],
+      "text": "The Tekkonkinkreet script sounded so different when it was translated back into Japanese that the crew had to revisit the manga. What edition had the director worked from?"
+    },
+    {
+      "category": "neon-genesis-evangelion",
+      "correctCompletion": "Having a picnic",
+      "difficulty": "medium",
+      "id": "anime-s5k-244-001",
+      "sourceName": "Full Frontal interview with set designer Yasuhiro Yoshiura",
+      "sourceUrl": "https://fullfrontal.moe/interview-yasuhiro-yoshiura/",
+      "tags": [
+        "set-design",
+        "director-interview"
+      ],
+      "text": "Hideaki Anno told a designer that an aquatic lab scene in Evangelion: 2.0 would speak to humanity’s fate. What were the characters actually doing in the scene?"
+    },
+    {
+      "category": "the-concierge",
+      "correctCompletion": "Being extinct",
+      "difficulty": "easy",
+      "id": "anime-s5k-244-003",
+      "sourceName": "Aniplex official synopsis for The Concierge",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/hokkyoku/",
+      "tags": [
+        "worldbuilding",
+        "animal-characters"
+      ],
+      "text": "In The Concierge, a department store only serves animals. What gets a species classified as a V.I.A., or Very Important Animal?"
+    },
+    {
+      "category": "little-witch-academia",
+      "correctCompletion": "A real animal moving",
+      "difficulty": "medium",
+      "id": "anime-s5k-246-001",
+      "sourceName": "Anime! Anime! interview with director Yoh Yoshinari",
+      "sourceUrl": "https://s.animeanime.jp/article/2016/12/26/31933.html",
+      "tags": [
+        "animation",
+        "creature-design"
+      ],
+      "text": "What kind of everyday movement did Little Witch Academia’s director say was harder to animate convincingly than a magical move?"
+    },
+    {
+      "category": "cells-at-work",
+      "correctCompletion": "An upbeat orientation video",
+      "difficulty": "easy",
+      "id": "anime-s5k-251-001",
+      "sourceName": "Aniplex Cells at Work! Code Black official episode guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/saibou-black/story/",
+      "tags": [
+        "workplace-comedy",
+        "adaptation"
+      ],
+      "text": "The rookie red blood cells in Cells at Work! Code Black expect a cheerful workplace, but their first shift is brutal. What gave them the wrong idea?"
+    },
+    {
+      "category": "kill-la-kill",
+      "correctCompletion": "In the wash",
+      "difficulty": "easy",
+      "id": "anime-s5k-253-001",
+      "sourceName": "Crunchyroll Kill la Kill licensed episode guide",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G60975JG6/dawn-of-a-miserable-morning",
+      "tags": [
+        "school-comedy",
+        "costume"
+      ],
+      "text": "On Honnouji Academy’s No-Late Day in Kill la Kill, Ryuko has to brave the school’s obstacle course without her living uniform. Where is Senketsu?"
+    },
+    {
+      "category": "kabaneri-of-the-iron-fortress",
+      "correctCompletion": "Snowpiercer",
+      "difficulty": "medium",
+      "id": "anime-s5k-258-001",
+      "sourceName": "Full Frontal interview with director Tetsurō Araki and WIT staff",
+      "sourceUrl": "https://fullfrontal.moe/wit-studios-creative-process-encounter-with-tetsuro-araki/",
+      "tags": [
+        "live-action-influence",
+        "trains"
+      ],
+      "text": "Which live-action movie set aboard a train did Tetsurō Araki confirm as an influence on Kabaneri of the Iron Fortress?"
+    },
+    {
+      "category": "le-chevalier-deon",
+      "correctCompletion": "Photos of another room",
+      "difficulty": "medium",
+      "id": "anime-s5k-262-001",
+      "sourceName": "Production I.G: Hiroshi Ono art director interview",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/44_/s08_/000596.html",
+      "tags": [
+        "production",
+        "backgrounds",
+        "history"
+      ],
+      "text": "For Le Chevalier D’Eon, the art director could only find photos of the queen’s chamber and king’s study from one direction. What did he use to imagine the reverse angle?"
+    },
+    {
+      "category": "code-geass",
+      "correctCompletion": "A late-night slot",
+      "difficulty": "medium",
+      "id": "anime-s5k-265-002",
+      "sourceName": "Full Frontal: Gorō Taniguchi long interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "tags": [
+        "production",
+        "television"
+      ],
+      "text": "Code Geass already had CLAMP on board when it lost its first bid for a TV slot. To what kind of slot did the producers take it for a second try?"
+    },
+    {
+      "category": "giovannis-island",
+      "correctCompletion": "A train",
+      "difficulty": "easy",
+      "id": "anime-s5k-266-003",
+      "sourceName": "Animation World Network: Yoshiki Sakurai career interview",
+      "sourceUrl": "https://www.awn.com/animationworld/cyborgs-war-dramas-and-evangelions-career-anime",
+      "tags": [
+        "story",
+        "animation"
+      ],
+      "text": "Early in Giovanni’s Island, a stove inside a house turns into part of a vehicle traveling through space. What vehicle is it?"
+    }
+  ]
+}
