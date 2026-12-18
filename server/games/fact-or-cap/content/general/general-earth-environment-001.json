@@ -1,0 +1,1237 @@
+{
+  "contentPackId": "general-earth-environment-001",
+  "questions": [
+    {
+      "id": "atmosphere-nitrogen",
+      "text": "About ____ percent of Earth's atmosphere is nitrogen.",
+      "correctCompletion": "78",
+      "sourceName": "NASA — Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "category": "science/nature",
+      "difficulty": "easy",
+      "tags": [
+        "Earth",
+        "atmosphere",
+        "nitrogen"
+      ]
+    },
+    {
+      "id": "atmosphere-oxygen",
+      "text": "About ____ percent of Earth's atmosphere is oxygen.",
+      "correctCompletion": "21",
+      "sourceName": "NASA — Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "category": "science/nature",
+      "difficulty": "easy",
+      "tags": [
+        "Earth",
+        "atmosphere",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "earth-lightning-sprites",
+      "text": "Brief red flashes above thunderstorms, occurring high in the atmosphere, are called ____.",
+      "correctCompletion": "sprites",
+      "sourceName": "NASA — Sprites and Elves",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/",
+      "category": "earth",
+      "difficulty": "hard",
+      "tags": [
+        "lightning",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "general-s5k-016-006",
+      "text": "A weather balloon put up by the U.S. National Weather Service might start only five feet wide. About how wide can it get before bursting?",
+      "correctCompletion": "20 to 25 feet",
+      "sourceName": "National Weather Service",
+      "sourceUrl": "https://www.weather.gov/media/key/KEY%20-%20Weather%20Balloon%20Poster.pdf#page=1",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "weather-balloon",
+        "radiosonde",
+        "expansion"
+      ]
+    },
+    {
+      "id": "general-s5k-019-004",
+      "text": "Francis Beaufort’s early wind scale didn’t give a speed. What did it tell sailors about their own ship?",
+      "correctCompletion": "How much sail to carry",
+      "sourceName": "NOAA",
+      "sourceUrl": "https://www.noaa.gov/jetstream/ocean/waves/jetstream-max-wind-and-sea-scales",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "beaufort",
+        "wind",
+        "sailing"
+      ]
+    },
+    {
+      "id": "general-s5k-022-004",
+      "text": "After a storm you could find hollow rolls of snow that look like rolled-up carpets. What can roll them into shape on level ground?",
+      "correctCompletion": "Wind",
+      "sourceName": "Idaho Department of Education",
+      "sourceUrl": "https://www.sde.idaho.gov/wp-content/uploads/2025/09/Snow-Rollers.pdf#page=1",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "snow-rollers",
+        "wind",
+        "winter"
+      ]
+    },
+    {
+      "id": "general-s5k-040-001",
+      "text": "After dark at Kentucky’s Cumberland Falls, what lights up the waterfall mist to make a moonbow?",
+      "correctCompletion": "Moonlight",
+      "sourceName": "Kentucky State Parks",
+      "sourceUrl": "https://parks.ky.gov/explore/cumberland-falls-state-resort-park-7786",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "cumberland-falls",
+        "moonbow",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "general-s5k-066-005",
+      "text": "A fogbow can look almost white instead of showing a rainbow’s distinct colours. What’s different about the droplets that make it?",
+      "correctCompletion": "They are much smaller",
+      "sourceName": "Australian Bureau of Meteorology",
+      "sourceUrl": "https://media.bom.gov.au/social/blog/1807/explainer-what-is-fog/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "fogbow",
+        "white",
+        "water-droplets"
+      ]
+    },
+    {
+      "id": "general-s5k-067-002",
+      "text": "A ‘sun dog’ is a bright spot that can appear beside the Sun. What in the atmosphere bends the light that makes it?",
+      "correctCompletion": "Ice crystals",
+      "sourceName": "National Weather Service",
+      "sourceUrl": "https://www.weather.gov/media/directives/010_pdfs_archived/pd01013015c.pdf#page=128",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "sun-dog",
+        "parhelion",
+        "ice-crystals"
+      ]
+    },
+    {
+      "id": "general-s5k-067-003",
+      "text": "Lightning doesn’t always start in a cloud. Where can a bolt that travels upward begin?",
+      "correctCompletion": "On a tall tower",
+      "sourceName": "Cambridge University Press, Rakov and Uman",
+      "sourceUrl": "https://www.cambridge.org/core/books/abs/lightning/upward-lightning-initiated-by-groundbased-objects/E102AE4C375EF4864A09AAF8AB5F3CD2",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "upward-lightning",
+        "towers"
+      ]
+    },
+    {
+      "id": "general-s5k-088-001",
+      "text": "What passing vehicle can trigger a big gap in a cloud layer known as a fallstreak hole?",
+      "correctCompletion": "An airplane",
+      "sourceName": "UK Met Office",
+      "sourceUrl": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations/fallstreak-hole",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "unusual",
+        "clouds",
+        "aviation"
+      ]
+    },
+    {
+      "id": "general-s5k-088-002",
+      "text": "Why can high, wispy noctilucent clouds still glow when the Sun has already set for people watching from the ground?",
+      "correctCompletion": "Sunlight still reaches their altitude",
+      "sourceName": "UK Met Office",
+      "sourceUrl": "https://www.metoffice.gov.uk/blog/2026/weird-weather-nine-unusual-phenomena-explained-",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "clouds",
+        "night",
+        "weather",
+        "light"
+      ]
+    },
+    {
+      "id": "general-s5k-106-001",
+      "text": "What creatures sat in twelve bottles of George Merryweather's Victorian machine that was meant to ring a bell before a storm?",
+      "correctCompletion": "Leeches",
+      "sourceName": "Whitby Museum",
+      "sourceUrl": "https://whitbymuseum.org.uk/tempest-prognosticator/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "invention",
+        "victorian",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-106-004",
+      "text": "On a handheld 1915 weather forecaster by Negretti and Zambra, what did you turn to read a prediction after checking the wind and barometer?",
+      "correctCompletion": "Brass discs",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co54425/weather-forecaster-negretti-and-zambra-1915",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "instruments",
+        "history",
+        "brass"
+      ]
+    },
+    {
+      "id": "general-s5k-112-004",
+      "text": "What does Earth’s atmosphere do to sunlight to cause a brief green flash at sunset?",
+      "correctCompletion": "It bends the light",
+      "sourceName": "U.S. National Weather Service",
+      "sourceUrl": "https://www.weather.gov/media/chs/newsletters/StormCourier_2010.pdf#page=8",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "sunset",
+        "atmosphere",
+        "optics",
+        "refraction"
+      ]
+    },
+    {
+      "id": "general-s5k-129-002",
+      "text": "An ice cube can sometimes grow a little spike upward as it freezes. What gets pushed out through a hole in the frozen surface to build the spike?",
+      "correctCompletion": "Liquid water",
+      "sourceName": "UK Met Office",
+      "sourceUrl": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/frost-and-ice",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "ice",
+        "crystal",
+        "physics",
+        "freezing"
+      ]
+    },
+    {
+      "id": "general-s5k-132-002",
+      "text": "At the start of a lake-effect snow event around the Great Lakes, what provides a relatively warm surface beneath the cold air?",
+      "correctCompletion": "Open lake water",
+      "sourceName": "U.S. National Weather Service",
+      "sourceUrl": "https://www.weather.gov/safety/winter-lake-effect-snow",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "great",
+        "lakes",
+        "snow",
+        "weather",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-171-002",
+      "text": "A lenticular cloud can seem to hover over a mountain. What’s the air doing while the cloud appears stationary?",
+      "correctCompletion": "Flowing through the cloud",
+      "sourceName": "U.S. National Weather Service, The Weather Guide",
+      "sourceUrl": "https://www.weather.gov/media/sgx/documents/The_Weather_Guide.pdf#page=173",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "clouds",
+        "weather",
+        "mountain-waves"
+      ]
+    },
+    {
+      "id": "general-s5k-172-002",
+      "text": "When sea smoke forms in the Antarctic, what does the open water supply that condenses into the visible plumes?",
+      "correctCompletion": "Water vapor",
+      "sourceName": "NASA Earth Observatory, Streaming Snow and Sea Smoke",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/streaming-snow-and-sea-smoke-153509/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "antarctica",
+        "fog",
+        "weather"
+      ]
+    },
+    {
+      "id": "general-s5k-178-001",
+      "text": "If you look down on a cloud and see a ring of rainbow colors called a glory, what point is at its center?",
+      "correctCompletion": "The shadow of your head",
+      "sourceName": "NOAA National Weather Service Glossary, Glory",
+      "sourceUrl": "https://forecast.weather.gov/glossary.php?word=GLORY",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "atmospheric-optics",
+        "clouds",
+        "shadows"
+      ]
+    },
+    {
+      "id": "general-s5k-194-002",
+      "text": "What makes up the ‘tablecloth’ that sometimes spills over the sides of Cape Town’s Table Mountain?",
+      "correctCompletion": "Clouds",
+      "sourceName": "South African National Parks, Table Mountain",
+      "sourceUrl": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/table-mountain",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "cape-town",
+        "mountains",
+        "weather"
+      ]
+    },
+    {
+      "id": "general-s5k-209-004",
+      "text": "What evidence do investigators examine to estimate a tornado’s wind speed on the Enhanced Fujita scale?",
+      "correctCompletion": "The damage it caused",
+      "sourceName": "NOAA, Weather Glossary: Enhanced Fujita Scale",
+      "sourceUrl": "https://www.noaa.gov/jetstream/appendix/weather-glossary-e",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "tornadoes",
+        "weather",
+        "scientific-scales"
+      ]
+    },
+    {
+      "id": "general-s5k-215-002",
+      "text": "Mount Tambora’s eruption was followed by the famous ‘year without a summer.’ In which year did that chilly summer fall?",
+      "correctCompletion": "1816",
+      "sourceName": "NASA Earth Observatory, Mount Tambora Volcano",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "indonesia",
+        "volcanoes",
+        "climate-history"
+      ]
+    },
+    {
+      "id": "general-s5k-262-001",
+      "text": "What common storm event energizes the low-frequency electromagnetic waves known as Schumann resonances?",
+      "correctCompletion": "Lightning",
+      "sourceName": "NASA Science, Schumann resonance animation",
+      "sourceUrl": "https://science.nasa.gov/svs/schumann-resonance-animation/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "atmosphere",
+        "lightning",
+        "earth-physics"
+      ]
+    },
+    {
+      "id": "general-s5k-285-003",
+      "text": "On which side of a cloud do mammatus pouches hang?",
+      "correctCompletion": "Underneath",
+      "sourceName": "UK Met Office",
+      "sourceUrl": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "clouds",
+        "shapes"
+      ]
+    },
+    {
+      "id": "general-s5k-293-002",
+      "text": "Why does the white box around an outdoor weather thermometer have slatted sides rather than solid walls?",
+      "correctCompletion": "To let air flow through",
+      "sourceName": "UK Met Office",
+      "sourceUrl": "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/weather-station/thermometer",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "thermometer",
+        "science",
+        "stevenson",
+        "screen"
+      ]
+    },
+    {
+      "id": "general-s5k-293-004",
+      "text": "A ‘storm glass’ was sold as a weather predictor. What did its users watch forming inside the sealed glass?",
+      "correctCompletion": "Crystals",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1184645",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "weather",
+        "history",
+        "crystals",
+        "storm",
+        "glass"
+      ]
+    },
+    {
+      "id": "general-s5k-315-002",
+      "text": "What happens to warm, moist air as it travels over the North Sea and forms coastal fog called haar?",
+      "correctCompletion": "It cools over colder water",
+      "sourceName": "UK Met Office",
+      "sourceUrl": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "haar",
+        "coastal",
+        "fog",
+        "north",
+        "sea",
+        "weather"
+      ]
+    },
+    {
+      "id": "general-s5k-329-002",
+      "text": "In Antarctica, what makes cold air start moving downhill as a katabatic wind?",
+      "correctCompletion": "Gravity pulls the denser air down",
+      "sourceName": "Australian Antarctic Program",
+      "sourceUrl": "https://www.antarctica.gov.au/about-antarctica/weather-and-climate/weather/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "antarctica",
+        "katabatic",
+        "wind",
+        "gravity",
+        "cold"
+      ]
+    },
+    {
+      "id": "general-s5k-339-001",
+      "text": "In a psychrometer, why does the thermometer wrapped in wet material read cooler than the dry one in unsaturated air?",
+      "correctCompletion": "Evaporation cools it",
+      "sourceName": "NOAA National Weather Service",
+      "sourceUrl": "https://forecast.weather.gov/glossary.php?word=psychrometer",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "humidity",
+        "wet",
+        "bulb",
+        "thermometer",
+        "evaporation"
+      ]
+    },
+    {
+      "id": "general-s5k-346-001",
+      "text": "Fine strands of ‘hair ice’ can sprout from rotting wood. What kind of living organism helps give the ice its hairlike shape?",
+      "correctCompletion": "A fungus",
+      "sourceName": "Hofmann, Preuss and Mätzler, Biogeosciences",
+      "sourceUrl": "https://bg.copernicus.org/articles/12/4261/2015/index.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "hair",
+        "ice",
+        "winter",
+        "fungal",
+        "wood"
+      ]
+    },
+    {
+      "id": "general-s5k-376-002",
+      "text": "A weather station’s ceilometer points a laser straight up. What height does it measure when it gets a return from clouds?",
+      "correctCompletion": "The height of the cloud base",
+      "sourceName": "NOAA National Weather Service",
+      "sourceUrl": "https://www.weather.gov/asos/Ceilometer.html",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "station",
+        "ceilometer",
+        "cloud",
+        "height"
+      ]
+    },
+    {
+      "id": "general-s5k-389-002",
+      "text": "The Hoh Rain Forest is wet but nearby Sequim is much drier. What large feature puts Sequim in a rain shadow?",
+      "correctCompletion": "The Olympic Mountains",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/olym/planyourvisit/deer-park-area-brochure.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "olympic",
+        "peninsula",
+        "sequim",
+        "rain",
+        "shadow"
+      ]
+    },
+    {
+      "id": "general-s5k-391-001",
+      "text": "In a double rainbow, how many times does light reflect inside a raindrop to form the outer bow?",
+      "correctCompletion": "Twice",
+      "sourceName": "NOAA National Weather Service",
+      "sourceUrl": "https://www.weather.gov/fgz/Rainbow",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "double",
+        "rainbow",
+        "raindrop",
+        "optical",
+        "physics"
+      ]
+    },
+    {
+      "id": "general-s5k-426-003",
+      "text": "An atmospheric river can carry an Amazon-sized flow without any riverbank. In what form is most of that water traveling?",
+      "correctCompletion": "Water vapor",
+      "sourceName": "NOAA Climate Prediction Center",
+      "sourceUrl": "https://www.cpc.ncep.noaa.gov/products/outreach/CDPW/43/oral-sessions/presentations/tues/Guan%20CDPW%20Santa%20Barbara.pdf#page=3",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "atmospheric-rivers",
+        "weather",
+        "water-vapor"
+      ]
+    },
+    {
+      "id": "general-s5k-462-002",
+      "text": "In a superior mirage over cold coastal water, where does a ship’s image appear compared with the real ship?",
+      "correctCompletion": "Above it",
+      "sourceName": "NOAA U.S. Coast Pilot",
+      "sourceUrl": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp2/CPB2_WEB.pdf#page=187",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "mirages",
+        "coastal",
+        "refraction"
+      ]
+    },
+    {
+      "id": "general-s5k-464-001",
+      "text": "What did a Massachusetts observatory send up in 1894 to carry a temperature recorder high into the air without an aircraft?",
+      "correctCompletion": "A kite",
+      "sourceName": "Blue Hill Observatory",
+      "sourceUrl": "https://bluehill.org/about/great-blue-hill-weather-history/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "kites",
+        "meteorology"
+      ]
+    },
+    {
+      "id": "general-s5k-523-002",
+      "text": "When streaks of rain hang from a cloud but fade away before reaching the ground, where did the rain go?",
+      "correctCompletion": "It evaporated into the air",
+      "sourceName": "National Weather Service",
+      "sourceUrl": "https://www.weather.gov/spotterguide/downbursts",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "virga",
+        "weather",
+        "rain"
+      ]
+    },
+    {
+      "id": "general-s5k-531-001",
+      "text": "Weather stations use a liquid-filled ‘snow pillow’ to measure how much water the snow would yield. What does the pillow sense as snow piles up?",
+      "correctCompletion": "The weight pressing down",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://pubs.usgs.gov/of/1984/0600/report.pdf#page=38",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "snowpack",
+        "snow-pillow",
+        "water-equivalent"
+      ]
+    },
+    {
+      "id": "general-s5k-532-002",
+      "text": "How does a weather balloon’s instrument tell scientists the temperature and humidity it’s measuring high above them before the balloon comes down?",
+      "correctCompletion": "It radios the data to Earth",
+      "sourceName": "National Weather Service",
+      "sourceUrl": "https://www.weather.gov/upperair/factsheet",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "radiosondes",
+        "weather-balloons",
+        "measurements"
+      ]
+    },
+    {
+      "id": "general-s5k-571-001",
+      "text": "What difference in wind speed makes Kelvin–Helmholtz clouds curl like breaking waves?",
+      "correctCompletion": "The upper layer moves faster",
+      "sourceName": "UK Met Office: Kelvin–Helmholtz cloud",
+      "sourceUrl": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations/kelvin-helmholtz",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "clouds",
+        "weather",
+        "turbulence"
+      ]
+    },
+    {
+      "id": "general-s5k-626-003",
+      "text": "The English cloud observer Luke Howard chose terms like cirrus and cumulus. Which language did he use to make the cloud names descriptive and consistent?",
+      "correctCompletion": "Latin",
+      "sourceName": "Science Museum Group: Luke Howard",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/people/ap26333/howard-luke",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "clouds",
+        "language",
+        "weather",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-679-002",
+      "text": "According to the National Weather Service's five-stage model, what's the first sign of a fair-weather waterspout?",
+      "correctCompletion": "A dark spot on the water",
+      "sourceName": "National Weather Service, Key West",
+      "sourceUrl": "https://www.weather.gov/key/Waterspouts",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "waterspout",
+        "weather",
+        "observation"
+      ]
+    },
+    {
+      "id": "general-s5k-681-001",
+      "text": "A U.S. Geological Survey investigation attributed some North Carolina ‘ghost lights’ to fog interacting with an everyday source of light. What was the source?",
+      "correctCompletion": "Vehicle headlights",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/news/featured-story/science-or-superstition",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "brown-mountain",
+        "lights",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-715-002",
+      "text": "How can a blizzard develop when no new snow is falling?",
+      "correctCompletion": "Strong winds lift snow off the ground",
+      "sourceName": "National Weather Service Snow Storm Safety",
+      "sourceUrl": "https://www.weather.gov/safety/winter-snow",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "blizzard",
+        "blowing-snow"
+      ]
+    },
+    {
+      "id": "general-s5k-740-001",
+      "text": "What was unusual about the number of times the strongest pressure wave from Tonga’s 2022 Hunga eruption passed around Earth?",
+      "correctCompletion": "It circled Earth several times",
+      "sourceName": "Matoza and colleagues in Science",
+      "sourceUrl": "https://www2.whoi.edu/staff/averbuch/wp-content/uploads/sites/302/2023/04/2022_atmospheric-waves.pdf#page=7",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "hunga",
+        "tonga",
+        "pressure",
+        "wave"
+      ]
+    },
+    {
+      "id": "general-s5k-776-003",
+      "text": "On a calm sunny coast a sea breeze brings air onto land. In the reverse circulation that can set up at night, which way does the surface wind blow?",
+      "correctCompletion": "From land out to sea",
+      "sourceName": "U.S. National Weather Service",
+      "sourceUrl": "https://www.weather.gov/media/zhu/ZHU_Training_Page/Met_Tutorials/Meteorological_Techniques.pdf#page=74",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "sea-breeze",
+        "land-breeze",
+        "weather",
+        "coasts"
+      ]
+    },
+    {
+      "id": "general-s5k-800-001",
+      "text": "Researchers caught a rare ball lightning event on instruments after a bolt hit the ground. The glowing ball gave off the light signature of elements from what nearby material?",
+      "correctCompletion": "Soil",
+      "sourceName": "Physical Review Letters, Cen et al.",
+      "sourceUrl": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.035001",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "ball-lightning",
+        "spectroscopy",
+        "soil",
+        "thunderstorm"
+      ]
+    },
+    {
+      "id": "general-s5k-805-001",
+      "text": "A chinook wind hit Spearfish, South Dakota, in 1943. In only two minutes, by how many degrees Fahrenheit did the reported temperature rise?",
+      "correctCompletion": "49°F",
+      "sourceName": "U.S. National Weather Service",
+      "sourceUrl": "https://www.weather.gov/unr/1943-01-22",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "chinook",
+        "spearfish",
+        "temperature",
+        "weather-extremes"
+      ]
+    },
+    {
+      "id": "general-s5k-835-001",
+      "text": "NOAA compares the water carried by an average atmospheric river to the Mississippi’s flow. Its estimate for an exceptionally strong atmospheric river is up to how many Mississippis?",
+      "correctCompletion": "Fifteen",
+      "sourceName": "National Oceanic and Atmospheric Administration",
+      "sourceUrl": "https://www.noaa.gov/stories/what-are-atmospheric-rivers",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "atmospheric",
+        "river",
+        "mississippi",
+        "water",
+        "vapor"
+      ]
+    },
+    {
+      "id": "general-s5k-841-002",
+      "text": "In February 2021, a dust plume made snow in the Alps turn orange. What desert did that dust travel from?",
+      "correctCompletion": "The Sahara",
+      "sourceName": "Copernicus Atmosphere Monitoring Service",
+      "sourceUrl": "https://atmosphere.copernicus.eu/what-saharan-dust-and-how-does-it-change-atmosphere-and-air-we-breathe",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "sahara",
+        "dust",
+        "alps",
+        "orange",
+        "snow"
+      ]
+    },
+    {
+      "id": "general-s5k-844-003",
+      "text": "Sleet arrives as little ice pellets. What usually happens to freezing rain instead?",
+      "correctCompletion": "It freezes on contact",
+      "sourceName": "U.S. National Weather Service",
+      "sourceUrl": "https://www.weather.gov/jkl/measure_icing",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "freezing",
+        "rain",
+        "sleet",
+        "supercooled",
+        "drops"
+      ]
+    },
+    {
+      "id": "ozone-layer-stratosphere",
+      "text": "Earth's ozone layer is located mainly in the ____.",
+      "correctCompletion": "stratosphere",
+      "sourceName": "NASA — Ozone",
+      "sourceUrl": "https://science.nasa.gov/mission/aura/ozone/",
+      "category": "science",
+      "difficulty": "medium",
+      "tags": [
+        "atmosphere",
+        "ozone",
+        "Earth"
+      ]
+    },
+    {
+      "id": "volcanic-lightning-ash",
+      "text": "Lightning can occur in volcanic plumes when ash particles collide and become electrically ____.",
+      "correctCompletion": "charged",
+      "sourceName": "USGS — Volcanic Lightning",
+      "sourceUrl": "https://www.usgs.gov/programs/VHP/volcanic-lightning",
+      "category": "earth",
+      "difficulty": "medium",
+      "tags": [
+        "volcanoes",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "earth-equatorial-bulge-cause",
+      "text": "Earth's equatorial bulge is caused by the planet's ____.",
+      "correctCompletion": "rotation",
+      "sourceName": "National Geographic Education — Equator",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/equator/",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "Earth",
+        "rotation",
+        "geophysics"
+      ]
+    },
+    {
+      "id": "earth-inner-core-solid",
+      "text": "Earth's inner core is solid mainly because immense ____ prevents its iron-rich material from melting.",
+      "correctCompletion": "pressure",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "medium",
+      "tags": [
+        "earth-layers",
+        "core"
+      ]
+    },
+    {
+      "id": "earth-mantle-most-volume",
+      "text": "The layer making up most of Earth's volume is the ____.",
+      "correctCompletion": "mantle",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "easy",
+      "tags": [
+        "earth-layers",
+        "interior"
+      ]
+    },
+    {
+      "id": "earth-outer-core-liquid",
+      "text": "Earth's outer core is predominantly ____.",
+      "correctCompletion": "liquid",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "easy",
+      "tags": [
+        "earth-layers",
+        "core"
+      ]
+    },
+    {
+      "id": "earthquake-epicenter-surface",
+      "text": "The point on Earth's surface directly above an earthquake's focus is the ____.",
+      "correctCompletion": "epicenter",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "easy",
+      "tags": [
+        "earthquakes",
+        "seismology"
+      ]
+    },
+    {
+      "id": "earthquake-focus-underground",
+      "text": "The point inside Earth where an earthquake rupture begins is the ____.",
+      "correctCompletion": "focus",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "medium",
+      "tags": [
+        "earthquakes",
+        "seismology"
+      ]
+    },
+    {
+      "id": "earthquake-liquefaction-saturated",
+      "text": "During liquefaction, water-saturated loose sediment can temporarily behave more like a ____.",
+      "correctCompletion": "liquid",
+      "sourceName": "USGS — Liquefaction",
+      "sourceUrl": "https://www.usgs.gov/programs/earthquake-hazards/liquefaction",
+      "category": "earth",
+      "difficulty": "medium",
+      "tags": [
+        "earthquakes",
+        "soil"
+      ]
+    },
+    {
+      "id": "earthquake-sand-boils",
+      "text": "When liquefaction forces water and sand to the surface, the deposits can form features called sand ____.",
+      "correctCompletion": "boils",
+      "sourceName": "USGS — Liquefaction",
+      "sourceUrl": "https://www.usgs.gov/programs/earthquake-hazards/liquefaction",
+      "category": "earth",
+      "difficulty": "hard",
+      "tags": [
+        "earthquakes",
+        "soil"
+      ]
+    },
+    {
+      "id": "equator-rotational-speed",
+      "text": "At the Equator, Earth's surface spins at about ____ kilometers per hour.",
+      "correctCompletion": "1,670",
+      "sourceName": "National Geographic Education — Equator",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/equator/",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "Earth",
+        "rotation",
+        "Equator"
+      ]
+    },
+    {
+      "id": "freshwater-share-earth-water",
+      "text": "Less than ____ percent of all Earth's water is fresh water.",
+      "correctCompletion": "one",
+      "sourceName": "NOAA Ocean Service — How Much Water Is in the Ocean?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/oceanwater.html",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "water",
+        "Earth",
+        "freshwater"
+      ]
+    },
+    {
+      "id": "general-s5k-017-005",
+      "text": "In July 2025, a pool inside Nevada’s Devils Hole started sloshing after a disturbance nearly 4,000 miles away. What was it?",
+      "correctCompletion": "An earthquake off Russia’s Kamchatka Peninsula",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/deva/learn/news/devils-hole-2025-07-29.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "devils-hole",
+        "nevada",
+        "seiche",
+        "earthquake"
+      ]
+    },
+    {
+      "id": "general-s5k-017-007",
+      "text": "An area of ground is rising just north of Yellowstone Lake. What has happened to beaches on the lake’s north shore as the basin tilts south?",
+      "correctCompletion": "They’ve grown wider",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "yellowstone-lake",
+        "sour-creek",
+        "uplift"
+      ]
+    },
+    {
+      "id": "general-s5k-022-005",
+      "text": "Naturally formed ice discs on rivers and lakes can be 100 metres across. What movement has been observed even at that size?",
+      "correctCompletion": "Rotating in the water",
+      "sourceName": "Environmental Fluid Mechanics research article",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s10652-023-09912-6",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "ice-disks",
+        "winter",
+        "freshwater"
+      ]
+    },
+    {
+      "id": "general-s5k-044-002",
+      "text": "Oregon’s Crater Lake gets roughly twice as much precipitation as it loses to evaporation. Why doesn’t it overflow?",
+      "correctCompletion": "Water seeps out through porous rock",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/crla/faqs.htm?fullweb=1",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "crater-lake",
+        "seepage",
+        "water-balance"
+      ]
+    },
+    {
+      "id": "general-s5k-142-002",
+      "text": "ESA's GOCE 'geoid' shows what kind of surface Earth would have if there were no tides or currents and gravity alone set the shape?",
+      "correctCompletion": "A global ocean surface",
+      "sourceName": "European Space Agency",
+      "sourceUrl": "https://www.esa.int/media/goce-geoid",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "esa",
+        "geoid",
+        "gravity",
+        "oceangeography"
+      ]
+    },
+    {
+      "id": "general-s5k-144-005",
+      "text": "A railroad causeway divides Utah’s Great Salt Lake. Why are the microbes that turn the northern part pink especially suited to that side?",
+      "correctCompletion": "The water is saltier there",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://eros.usgs.gov/earthshots/great-salt-lake-causeway",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "great",
+        "salt",
+        "lake",
+        "utah",
+        "ecology",
+        "colors"
+      ]
+    },
+    {
+      "id": "general-s5k-146-001",
+      "text": "During a seiche on Lake Superior, what happens to water that wind has piled up at one end of the lake?",
+      "correctCompletion": "It sloshes back and forth",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/piro/learn/nature/lake-superior.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "lake-superior",
+        "waves",
+        "weather",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-190-002",
+      "text": "In an Alaskan icefield experiment, what happened to the sunlight reflected by snow when red microbes grew in it?",
+      "correctCompletion": "The snow reflected less light",
+      "sourceName": "Ganey et al., Nature Geoscience, The role of microbes in snowmelt and radiative forcing on an Alaskan icefield",
+      "sourceUrl": "https://www.nature.com/articles/ngeo3027",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "glaciers",
+        "algae",
+        "sunlight"
+      ]
+    },
+    {
+      "id": "general-s5k-194-001",
+      "text": "What survives in tiny bubbles inside Antarctic ice cores that lets scientists sample the ancient atmosphere?",
+      "correctCompletion": "Trapped air",
+      "sourceName": "National Science Foundation, Science on the Ice: The United States Antarctic Program",
+      "sourceUrl": "https://www.nsf.gov/geo/opp/documents/NSF%20Science%20on%20the%20Ice_fifth_edition.pdf#page=32",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "antarctica",
+        "ice-cores",
+        "climate"
+      ]
+    },
+    {
+      "id": "general-s5k-210-003",
+      "text": "At Earth’s North Pole, about how long would a Foucault pendulum take for its swing direction to appear to make one full turn?",
+      "correctCompletion": "About a day",
+      "sourceName": "Smithsonian Institution, Foucault Pendulum",
+      "sourceUrl": "https://www.si.edu/spotlight/foucault-pendulum",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "earth-rotation",
+        "pendulum",
+        "poles"
+      ]
+    },
+    {
+      "id": "general-s5k-225-002",
+      "text": "Why is the summit of Ecuador’s Chimborazo farther from Earth’s center than Everest, even though it’s lower above sea level?",
+      "correctCompletion": "Earth bulges at the equator",
+      "sourceName": "NASA Earth Observatory, Chimborazo and Tungurahua, Ecuador",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/chimborazo-and-tungurahua-ecuador-6099/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "ecuador",
+        "everest",
+        "shape-of-earth"
+      ]
+    },
+    {
+      "id": "general-s5k-271-003",
+      "text": "Dust crossing the Atlantic from the Sahara helps replenish which nutrient in the Amazon rainforest?",
+      "correctCompletion": "Phosphorus",
+      "sourceName": "NASA Scientific Visualization Studio, Satellite Tracks Saharan Dust to Amazon in 3-D",
+      "sourceUrl": "https://science.nasa.gov/svs/satellite-tracks-saharan-dust-to-amazon-in-3-d/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "sahara",
+        "amazon",
+        "ecosystems"
+      ]
+    },
+    {
+      "id": "general-s5k-288-003",
+      "text": "Satellite images show dust blowing from the Aralkum Desert. What used to cover much of that ground?",
+      "correctCompletion": "The waters of the Aral Sea",
+      "sourceName": "NASA Earth Observatory",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/a-dusty-day-over-the-aral-sea-146487/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "aral",
+        "sea",
+        "dust",
+        "desert",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-374-003",
+      "text": "When the Isthmus of Panama formed a land bridge, which two continents could land animals move between?",
+      "correctCompletion": "North and South America",
+      "sourceName": "Smithsonian Tropical Research Institute",
+      "sourceUrl": "https://stri.si.edu/why-panama",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "panama",
+        "land",
+        "bridge",
+        "continental",
+        "interchange"
+      ]
+    },
+    {
+      "id": "general-s5k-477-001",
+      "text": "What change in ground level let salt water kill the coastal cedars in Washington’s Copalis River ghost forest after an earthquake?",
+      "correctCompletion": "The land suddenly sank",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/programs/earthquake-hazards/introduction-paleoseismology",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "cascadia",
+        "ghost-forest",
+        "earthquake"
+      ]
+    },
+    {
+      "id": "general-s5k-508-001",
+      "text": "In many false-color satellite images, what invisible light that healthy vegetation reflects strongly is shown as bright red?",
+      "correctCompletion": "Near-infrared light",
+      "sourceName": "NASA Earth Observatory",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "satellite",
+        "imagery",
+        "vegetation",
+        "infrared"
+      ]
+    },
+    {
+      "id": "general-s5k-510-002",
+      "text": "When raindrops hit dry soil, what carries some of the earthy-smelling chemicals up into the air?",
+      "correctCompletion": "Tiny airborne droplets",
+      "sourceName": "Texas A&M University",
+      "sourceUrl": "https://stories.tamu.edu/news/2018/09/03/why-you-can-smell-rain/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "petrichor",
+        "geosmin",
+        "aerosols"
+      ]
+    },
+    {
+      "id": "general-s5k-556-003",
+      "text": "Yellowstone's Morning Glory Pool cooled and changed color. What does the U.S. Geological Survey point to as a likely cause?",
+      "correctCompletion": "Visitors throwing things in",
+      "sourceName": "U.S. Geological Survey: Hot Spring Cleaning!",
+      "sourceUrl": "https://www.usgs.gov/observatories/yvo/news/hot-spring-cleaning",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "yellowstone",
+        "hot",
+        "springs",
+        "color"
+      ]
+    },
+    {
+      "id": "general-s5k-675-003",
+      "text": "To reconstruct pollution from ancient Europe's silver and lead mining, scientists measured lead trapped where in Greenland?",
+      "correctCompletion": "Deep ice",
+      "sourceName": "McConnell and colleagues in PNAS",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984509/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "greenland",
+        "ice",
+        "cores",
+        "pollution"
+      ]
+    },
+    {
+      "id": "general-s5k-684-003",
+      "text": "At Tennessee's Reelfoot Lake, what can still be seen from the landscape that was suddenly submerged after the New Madrid earthquakes?",
+      "correctCompletion": "Tree stumps",
+      "sourceName": "U.S. Geological Survey, Otto Nuttli historical overview",
+      "sourceUrl": "https://www.usgs.gov/programs/earthquake-hazards/science/1811-1812-new-madrid-earthquakes-overview-otto-w-nuttli-1974",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "reelfoot",
+        "earthquakes",
+        "landscape"
+      ]
+    },
+    {
+      "id": "general-s5k-704-003",
+      "text": "How far did the moss balls nicknamed “glacier mice” travel per day at their median speed in an Alaska study?",
+      "correctCompletion": "About 2.5 centimeters",
+      "sourceName": "Hotaling, Bartholomaus and Gilbert in Polar Biology",
+      "sourceUrl": "https://www.nps.gov/wrst/learn/upload/Hotaling-et-al-_2020_Rolling-stones-gather-moss-movement-and-longevity-508.pdf#page=1",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "glacier",
+        "mice",
+        "moss",
+        "motion"
+      ]
+    }
+  ]
+}

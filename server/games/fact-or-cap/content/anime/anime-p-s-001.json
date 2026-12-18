@@ -1,0 +1,1288 @@
+{
+  "contentPackId": "anime-p-s-001",
+  "questions": [
+    {
+      "id": "anime-s5k-121-005",
+      "text": "The first Panty & Stocking came out of casual drinks. According to the staff, who was in the room in suits for the comeback’s much less casual meetings?",
+      "correctCompletion": "Compliance officers",
+      "sourceName": "Dorkaholics Anime Expo press roundtable with Imaishi, Wakabayashi and Koyama",
+      "sourceUrl": "https://www.dorkaholics.com/new-panty-stocking-with-garterbelt-meet-hiroyuki-imaishi-hiromi-wakabayashi-shigeto-koyama/",
+      "category": "panty-and-stocking-with-garterbelt",
+      "difficulty": "medium",
+      "tags": [
+        "development",
+        "reboot"
+      ]
+    },
+    {
+      "id": "anime-s5k-121-006",
+      "text": "Fans spent years wondering what the original Panty & Stocking cliffhanger was setting up. What did the staff say they meant it as at the time?",
+      "correctCompletion": "Just a joke",
+      "sourceName": "Dorkaholics Anime Expo press roundtable with Imaishi, Wakabayashi and Koyama",
+      "sourceUrl": "https://www.dorkaholics.com/new-panty-stocking-with-garterbelt-meet-hiroyuki-imaishi-hiromi-wakabayashi-shigeto-koyama/",
+      "category": "panty-and-stocking-with-garterbelt",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "ending"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-014",
+      "text": "Satoshi Kon wanted Paprika’s nightmare parade to start somewhere far from city life. Where does it begin?",
+      "correctCompletion": "in a desert",
+      "sourceName": "Mark Slutsky: Satoshi Kon — The Lost Interview",
+      "sourceUrl": "https://www.markslutsky.com/archive/something-good-28-satoshi-kon/",
+      "category": "paprika",
+      "difficulty": "medium",
+      "tags": [
+        "setting-design",
+        "visual-storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-098-005",
+      "text": "Satoshi Kon and the novelist who wrote Paprika both lent their voices to the movie. What job do their two characters share?",
+      "correctCompletion": "Bartending",
+      "sourceName": "Animation World Network: Paprika, Satori with Satoshi",
+      "sourceUrl": "https://www.awn.com/animationworld/paprika-satori-satoshi",
+      "category": "paprika",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "casting",
+        "cameo"
+      ]
+    },
+    {
+      "id": "anime-s5k-098-006",
+      "text": "Frogs join the marching band in Paprika’s recurring dream parade. What bulky kitchen appliance dances along with them?",
+      "correctCompletion": "Refrigerators",
+      "sourceName": "Animation World Network: Paprika, Satori with Satoshi",
+      "sourceUrl": "https://www.awn.com/animationworld/paprika-satori-satoshi",
+      "category": "paprika",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "dreams",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-173-003",
+      "text": "To make the talking plushie in Paranoia Agent sound both cute and creepy, what did the English voice director ask its actor to do with her pitch?",
+      "correctCompletion": "Push it as high as possible",
+      "sourceName": "Animefringe: Paranoia Agent English voice director Jonathan Klein interview",
+      "sourceUrl": "https://www.animefringe.com/magazine/2005/01/feature/01.php",
+      "category": "paranoia-agent",
+      "difficulty": "easy",
+      "tags": [
+        "voice",
+        "acting",
+        "toys",
+        "dubbing"
+      ]
+    },
+    {
+      "id": "anime-b009-parasyte-foodchain",
+      "text": "What childhood viewing helped inspire Hitoshi Iwaaki to create Parasyte?",
+      "correctCompletion": "documentaries about food chains in nature",
+      "sourceName": "Kodansha - Creator Interview with Hitoshi Iwaaki about Parasyte",
+      "sourceUrl": "https://kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-on-parasyte/",
+      "category": "parasyte",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-b009-parasyte-left-hand",
+      "text": "If a parasite had to take one of Hitoshi Iwaaki’s hands, which side did he say would be slightly preferable, and why?",
+      "correctCompletion": "the left, because he is right-handed",
+      "sourceName": "Kodansha - Creator Interview with Hitoshi Iwaaki about Parasyte",
+      "sourceUrl": "https://kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-on-parasyte/",
+      "category": "parasyte",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-anecdote"
+      ]
+    },
+    {
+      "id": "anime-b009-parasyte-talking-tumor",
+      "text": "Which kinds of folkloric monsters did Iwaaki mention as possible inspiration for Migi?",
+      "correctCompletion": "a hand with eyes or a talking tumor",
+      "sourceName": "Kodansha - Creator Interview with Hitoshi Iwaaki about Parasyte",
+      "sourceUrl": "https://kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-on-parasyte/",
+      "category": "parasyte",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "folklore-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-148-001",
+      "text": "In the teaser poster for Paris ni Saku Étoile, Fujiko leans out of an attic window with a strange bump beside it. What was the attic built to house?",
+      "correctCompletion": "Pigeons",
+      "sourceName": "Shochiku: Paris ni Saku Étoile director interview",
+      "sourceUrl": "https://sh-anime.shochiku.co.jp/parieto-movie/special/interview-01.html",
+      "category": "paris-ni-saku-etoile",
+      "difficulty": "medium",
+      "tags": [
+        "background-art",
+        "location",
+        "birds"
+      ]
+    },
+    {
+      "id": "anime-s5k-148-002",
+      "text": "In Paris ni Saku Étoile, the animators gave a ballet prodigy a problem left over from martial arts training. Which part of her body did she struggle to turn out?",
+      "correctCompletion": "Her hips",
+      "sourceName": "Shochiku: Interview with ballet animation director Hiroko Yaguchi",
+      "sourceUrl": "https://sh-anime.shochiku.co.jp/parieto-movie/special/interview-02.html",
+      "category": "paris-ni-saku-etoile",
+      "difficulty": "medium",
+      "tags": [
+        "ballet",
+        "character-motion",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-060-001",
+      "text": "The idea for Patema Inverted came from the director feeling like he might fall into the sky as a kid. Where was he when that happened?",
+      "correctCompletion": "Lying on the grass in a park",
+      "sourceName": "Japan Foundation JFF Theater: Interview with Yasuhiro Yoshiura on Time of Eve and Patema Inverted",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/yasuhiroyoshiura/",
+      "category": "patema-inverted",
+      "difficulty": "medium",
+      "tags": [
+        "gravity",
+        "childhood",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-060-004",
+      "text": "A drawing of Patema sitting upside down on the ceiling confused people on the Patema Inverted crew. Which part of her appearance did they wrongly expect to be sticking up?",
+      "correctCompletion": "Her hair",
+      "sourceName": "Japan Foundation JFF Theater: Interview with Yasuhiro Yoshiura on Time of Eve and Patema Inverted",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/yasuhiroyoshiura/",
+      "category": "patema-inverted",
+      "difficulty": "medium",
+      "tags": [
+        "gravity",
+        "character-design",
+        "misunderstanding"
+      ]
+    },
+    {
+      "id": "anime-s5k-060-007",
+      "text": "For Patema Inverted, the director wanted buildings like Brasília’s. The art director suggested studying Chandigarh instead. Which country is it in?",
+      "correctCompletion": "India",
+      "sourceName": "WEB The Television: Patema Inverted director interview, part 3",
+      "sourceUrl": "https://thetv.jp/news/detail/45659/",
+      "category": "patema-inverted",
+      "difficulty": "medium",
+      "tags": [
+        "architecture",
+        "design",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-153-001",
+      "text": "Where did the makers of Patema Inverted get the footage for the four short episodes they released online to promote the movie?",
+      "correctCompletion": "They split up the film’s first twenty minutes",
+      "sourceName": "Projected Figures: Interview with Yasuhiro Yoshiura",
+      "sourceUrl": "https://projectedfigures.com/2014/06/20/yoshiura-yasuhiro-interview/",
+      "category": "patema-inverted",
+      "difficulty": "medium",
+      "tags": [
+        "release",
+        "promotion",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-009-011",
+      "text": "The first Patlabor: The Early Days ends a big mecha moment with a half-finished line and just one sound. What everyday sound does the writer remember?",
+      "correctCompletion": "A bell ringing",
+      "sourceName": "MANTANWEB: Kazunori Ito on writing Mobile Police Patlabor",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20260814dog00m200044000a.html",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "audio-punchline",
+        "production-limits"
+      ]
+    },
+    {
+      "id": "anime-s5k-081-002",
+      "text": "A sign gave Patlabor’s writer an idea for Captain Goto’s retirement in a follow-up novel. What business did he picture Goto running?",
+      "correctCompletion": "a sushi restaurant",
+      "sourceName": "MANTANWEB: Kazunori Ito interview on Patlabor 2 and the Goto follow-up novel",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20260814dog00m200044000a.html",
+      "category": "patlabor",
+      "difficulty": "easy",
+      "tags": [
+        "writer",
+        "inspiration",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-114-003",
+      "text": "The Patlabor shorts called MiniPato use digital animation to imitate what kind of handmade theater?",
+      "correctCompletion": "Cardboard puppets on sticks",
+      "sourceName": "Production I.G MiniPato official film overview",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/12_/index.html",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "parody"
+      ]
+    },
+    {
+      "id": "anime-s5k-114-004",
+      "text": "A MiniPato short promises to expose the secrets of Patlabor’s robot police unit. Which very ordinary facility does the captain talk about instead?",
+      "correctCompletion": "The kitchen",
+      "sourceName": "Production I.G MiniPato official film overview",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/12_/index.html",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "parody",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-231-003",
+      "text": "While working on the Patlabor short MiniPato, Kenji Kamiyama learned from Mamoru Oshii that Captain Goto had been modeled on which Studio Ghibli producer?",
+      "correctCompletion": "Toshio Suzuki",
+      "sourceName": "Production I.G interview with Kenji Kamiyama",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/02_/s08_/index.html",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "captain-goto",
+        "references"
+      ]
+    },
+    {
+      "id": "anime-s5k-265-004",
+      "text": "When Yasuhiro Yoshiura heard that Patlabor might get a short remake, what did he ask the team to let him do as a longtime fan?",
+      "correctCompletion": "Direct it",
+      "sourceName": "Full Frontal: Yasuhiro Yoshiura interview",
+      "sourceUrl": "https://fullfrontal.moe/interview-yasuhiro-yoshiura/",
+      "category": "patlabor",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "filmmaking"
+      ]
+    },
+    {
+      "id": "anime-s5k-077-001",
+      "text": "The director of Penguin Highway didn’t want his mysterious penguins looking too expressive. What did he ask the designer not to do with their eyes?",
+      "correctCompletion": "Draw them cross-eyed",
+      "sourceName": "ecrit-o: Penguin Highway interview with Hiroyasu Ishida and Yojiro Arai",
+      "sourceUrl": "https://ecrito.fever.jp/20180817215959",
+      "category": "penguin-highway",
+      "difficulty": "medium",
+      "tags": [
+        "animal-design",
+        "animation",
+        "visual-storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-109-001",
+      "text": "When the usually meticulous boy in Penguin Highway gets excited, the director lets his notebook give him away. What do his handwritten characters stop fitting inside?",
+      "correctCompletion": "The squares on his graph paper",
+      "sourceName": "Penguin Highway official site: Hiroyasu Ishida interview",
+      "sourceUrl": "https://penguin-highway.com/interview/",
+      "category": "penguin-highway",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "props",
+        "visual-storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-156-003",
+      "text": "The novelist behind Penguin Highway initially said no to the anime after seeing the team’s sample work. Which character didn’t match the image in his head?",
+      "correctCompletion": "Aoyama, the young lead",
+      "sourceName": "Anime Limited: Interview with Tomihiko Morimi",
+      "sourceUrl": "https://blog.alltheanime.com/interview-tomihiko-morimi/",
+      "category": "penguin-highway",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "manga",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-233-002",
+      "text": "In Penguin Highway, the boy gets his first real clue to where the penguins come from when a dental assistant throws something that turns into one. What did she throw?",
+      "correctCompletion": "A Coke can",
+      "sourceName": "Japan Media Arts Festival, Penguin Highway film synopsis",
+      "sourceUrl": "https://www.bunka.go.jp/j-mediaarts-festival/en/award/single/penguin-highway/index-2.html",
+      "category": "penguin-highway",
+      "difficulty": "medium",
+      "tags": [
+        "penguins",
+        "transformation"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-007",
+      "text": "A colleague told Satoshi Kon he’d had no idea what kind of film Perfect Blue was becoming. When did he finally find out?",
+      "correctCompletion": "at the first staff screening",
+      "sourceName": "Anime News Network: Satoshi Kon interview on Perfect Blue",
+      "sourceUrl": "https://my.worldacg.com/interview/2008-08-21/satoshi-kon",
+      "category": "perfect-blue",
+      "difficulty": "medium",
+      "tags": [
+        "production-surprise",
+        "editing"
+      ]
+    },
+    {
+      "id": "anime-s5k-038-003",
+      "text": "Perfect Blue’s art director says the toughest place to get approved wasn’t a set from Mima’s acting job. Which everyday space took the most work?",
+      "correctCompletion": "Mima’s room",
+      "sourceName": "Pia: Perfect Blue art director Nobutaka Ike’s public talk on Satoshi Kon",
+      "sourceUrl": "https://lp.p.pia.jp/article/news/414621/index.html",
+      "category": "perfect-blue",
+      "difficulty": "medium",
+      "tags": [
+        "background-approval",
+        "everyday-setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-067-002",
+      "text": "Perfect Blue uses the internet to show how a stranger might see its lead character. To research that part of the film, Satoshi Kon had to buy his first ____.",
+      "correctCompletion": "computer",
+      "sourceName": "Midnight Eye: Satoshi Kon interview",
+      "sourceUrl": "https://old.midnighteye.com/interviews/satoshi_kon.shtml",
+      "category": "perfect-blue",
+      "difficulty": "easy",
+      "tags": [
+        "director",
+        "research",
+        "technology"
+      ]
+    },
+    {
+      "id": "anime-s5k-045-002",
+      "text": "For the colors of plants and buildings in Pigtails, the director consulted a photo book about a real place. What kind of place was it?",
+      "correctCompletion": "A filmmaker’s seaside garden",
+      "sourceName": "All the Anime: Pigtails director Yoshimi Itazu interview",
+      "sourceUrl": "https://blog.alltheanime.com/interview-yoshimi-itazu/",
+      "category": "pigtails",
+      "difficulty": "medium",
+      "tags": [
+        "color-reference",
+        "seaside-landscape"
+      ]
+    },
+    {
+      "id": "anime-s5k-045-006",
+      "text": "Pigtails was originally planned as a mixed-media show. While the animation played on screen, how would the audience hear the dialogue?",
+      "correctCompletion": "actors reading the lines live",
+      "sourceName": "All the Anime: Pigtails director Yoshimi Itazu interview",
+      "sourceUrl": "https://blog.alltheanime.com/interview-yoshimi-itazu/",
+      "category": "pigtails",
+      "difficulty": "medium",
+      "tags": [
+        "mixed-media",
+        "screening-format"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-008",
+      "text": "The director of Ping Pong the Animation liked one feature of the manga so much he could practically copy and paste it. What was it?",
+      "correctCompletion": "the panel layouts",
+      "sourceName": "Psychocinematography: Talks With Directors: Masaaki Yuasa",
+      "sourceUrl": "https://psychocinematography.com/2017/08/25/talks-with-directors-masaaki-yuasa/",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "visual-layout"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-002",
+      "text": "Before Planetes put ninjas on the Moon, its director imagined a lunar team using low gravity to pull off wild moves. What sport would they play?",
+      "correctCompletion": "baseball",
+      "sourceName": "Full Frontal: Gorō Taniguchi long interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "category": "planetes",
+      "difficulty": "medium",
+      "tags": [
+        "discarded-idea",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-184-001",
+      "text": "To get away from stylized manga bodies, the director of Planetes gave his character designer photos of people in what profession?",
+      "correctCompletion": "Actors",
+      "sourceName": "Full Frontal: Gorō Taniguchi long interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "category": "planetes",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "space"
+      ]
+    },
+    {
+      "id": "anime-s5k-265-001",
+      "text": "The director of Planetes almost rejected a writer over a confusing episode of another anime. What did he read that convinced him the writer wasn’t to blame?",
+      "correctCompletion": "The original script",
+      "sourceName": "Full Frontal: Gorō Taniguchi long interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "category": "planetes",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-193-001",
+      "text": "In Play It Cool, Guys, Shun needs to write a book report but won’t read the novel. Who does he contact for help?",
+      "correctCompletion": "The author himself",
+      "sourceName": "TV Tokyo: Play It Cool, Guys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/cooldoji/episodes/",
+      "category": "play-it-cool-guys",
+      "difficulty": "easy",
+      "tags": [
+        "homework",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-193-002",
+      "text": "In Play It Cool, Guys, Takayuki is so rattled by a demo he tries at work that he wants to sleep at a friend’s apartment. What was he testing?",
+      "correctCompletion": "A horror game",
+      "sourceName": "TV Tokyo: Play It Cool, Guys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/cooldoji/episodes/",
+      "category": "play-it-cool-guys",
+      "difficulty": "easy",
+      "tags": [
+        "video-games",
+        "workplace"
+      ]
+    },
+    {
+      "id": "anime-s5k-061-001",
+      "text": "When the director of Playing Death Games to Put Food on the Table read the original novel, he pictured paintings of ballet dancers by ____.",
+      "correctCompletion": "Edgar Degas",
+      "sourceName": "WebNewtype: Producer Takaaki Kayama interview, Part 1",
+      "sourceUrl": "https://webnewtype.com/report/staff/entry-37002.html",
+      "category": "playing-death-games-to-put-food-on-the-table",
+      "difficulty": "easy",
+      "tags": [
+        "visual-inspiration",
+        "art",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-061-002",
+      "text": "For the eerie inner monologue in Playing Death Games to Put Food on the Table, Yuki's actor recorded each line twice: once as “I” and once in ____.",
+      "correctCompletion": "the third person",
+      "sourceName": "WebNewtype: Producer Takaaki Kayama interview, Part 2",
+      "sourceUrl": "https://webnewtype.com/report/staff/entry-37004.html",
+      "category": "playing-death-games-to-put-food-on-the-table",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "sound-design",
+        "direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-002",
+      "text": "In Pokémon Journeys, Jessie finds a discouraged Ditto hiding in her bag. What career does she decide to coach it for?",
+      "correctCompletion": "acting",
+      "sourceName": "TV Tokyo: Pokémon Journeys Episode Guide, Ditto’s Transformation Battle",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_14.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "pokemon-career",
+        "comic-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-005",
+      "text": "With Meowth sick in Pokémon Journeys, Jessie and James try to decode Pikachu’s speech. What do they do with their secret footage?",
+      "correctCompletion": "dub their own lines over it",
+      "sourceName": "TV Tokyo: Pokémon Journeys Episode Guide, Pikachu Dubbing Segment",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_12.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "comic-training",
+        "pokemon-speech"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-008",
+      "text": "In Pokémon’s Orange Islands, Meowth falls from the sky and gets the royal treatment. Who do the islanders think he is?",
+      "correctCompletion": "the Meowth from a local legend",
+      "sourceName": "TV Tokyo: Pokémon Orange Islands Episode Guide, Meowth Rules!",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon/poke_en/epi_en/enepi/index_19.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "mistaken-identity",
+        "island-legend"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-028",
+      "text": "For Pokémon Concierge, what feature did the puppet makers remove from the Pokémon’s eye design to get more expressive faces?",
+      "correctCompletion": "Traditional eye sockets",
+      "sourceName": "The Pokémon Company: The artistry of Pokémon Concierge",
+      "sourceUrl": "https://corporate.pokemon.co.jp/en/topics/detail/t-13/",
+      "category": "pokemon",
+      "difficulty": "hard",
+      "tags": [
+        "stop-motion",
+        "puppet-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-003",
+      "text": "Pikachu’s voice actor doesn’t just get a script full of ‘Pika!’ What does the Pokémon writer put underneath those sounds?",
+      "correctCompletion": "What Pikachu means to say",
+      "sourceName": "Japan Foundation JFF Theater: Masafumi Mima on creating sound for anime",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/masafumimima/",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "voice-direction",
+        "script"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-018",
+      "text": "Ash enters a Pokémon tournament that tests emergency-response skills instead of battling. What real-world job is the contest modeled on?",
+      "correctCompletion": "Firefighting",
+      "sourceName": "TV Tokyo: Pokémon, The Fire-ing Squad episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon/pokemon/episodes/epipoke/index_6.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "competition",
+        "unlikely-job"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-002",
+      "text": "In Pokémon, Ash and his friends mistake a giant X in a field for a possible crop circle. It’s actually a target in a ____ competition.",
+      "correctCompletion": "hot-air balloon",
+      "sourceName": "TV Tokyo: Pokémon, Johto balloon tournament episode synopsis",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon/pokemon/episodes/epipoke/index_17.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "misdirection",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-016-005",
+      "text": "Team Rocket has been living off big meals and naps in Pokémon the Series: Diamond and Pearl. When Jessie looks at Meowth, what familiar detail has practically disappeared?",
+      "correctCompletion": "The coin on his forehead",
+      "sourceName": "TV Tokyo: Pokémon Diamond and Pearl episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/pokemon_dp/episodes/episodes08/index.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-017-001",
+      "text": "Sarah Natochenny compared her Pokémon audition to Ash Ketchum’s first morning as a trainer. What nearly made her miss the audition?",
+      "correctCompletion": "She forgot to check her calendar",
+      "sourceName": "Kotaku: Interview with Sarah Natochenny on voicing Ash Ketchum",
+      "sourceUrl": "https://kotaku.com/pokemon-ash-ketchum-voice-actor-sarah-natochenny-anime-1850234947",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "casting-surprise",
+        "life-mirrors-fiction"
+      ]
+    },
+    {
+      "id": "anime-s5k-020-001",
+      "text": "Brock is holding rice balls in an early Pokémon episode, but that’s not what his English dub calls them. What does he say they are?",
+      "correctCompletion": "Jelly donuts",
+      "sourceName": "ComicBuzz: Interview with Brock’s English voice actor Eric Stuart",
+      "sourceUrl": "https://comicbuzz.com/interview-with-eric-stuart/",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "food-localization",
+        "visual-mismatch"
+      ]
+    },
+    {
+      "id": "anime-s5k-021-004",
+      "text": "Before seeing her Pokémon Horizons script, Poppy’s Japanese actor thought the job might be just one line. What kind of background character had she expected to play?",
+      "correctCompletion": "A student",
+      "sourceName": "Animate Times: Pokémon Horizons interview with Poppy actor Miria Takagishi",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1718948571",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "casting-surprise",
+        "wrong-assumption"
+      ]
+    },
+    {
+      "id": "anime-s5k-036-002",
+      "text": "While dubbing Pokémon: The First Movie, Ash’s actor didn’t see the full stretch where he lies silent after turning to stone. Where did she finally see it?",
+      "correctCompletion": "In a movie theater",
+      "sourceName": "Vulture: Veronica Taylor on recording Pokémon: The First Movie",
+      "sourceUrl": "https://www.vulture.com/article/veronica-taylor-on-ashs-death-in-pokmon-the-first-movie.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "dubbing-limits",
+        "delayed-reveal"
+      ]
+    },
+    {
+      "id": "anime-s5k-050-002",
+      "text": "In Pokémon Horizons, a hungry Snorlax keeps waking up when it’s supposed to help other Pokémon sleep. What dish does everyone make to get it to nod off?",
+      "correctCompletion": "Butter curry",
+      "sourceName": "TV Tokyo: Pokémon Horizons, episode 146 synopsis",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/episodes/index_2.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "sleep",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-050-006",
+      "text": "In a Pokémon Horizons contest, Liko has to follow an idol group whose members are all the same species. What kind of Pokémon is onstage?",
+      "correctCompletion": "Pikachu",
+      "sourceName": "TV Tokyo: Pokémon Horizons, episode 147 synopsis",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/episodes/index_2.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "contest",
+        "idols",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-103-005",
+      "text": "Game Freak was skeptical about Pokémon saying their own names in the anime. Whose voice did the team play on repeat to sell the idea?",
+      "correctCompletion": "Pikachu’s",
+      "sourceName": "Game Informer: Junichi Masuda on the Pokémon anime",
+      "sourceUrl": "https://gameinformer.com/b/features/archive/2017/08/17/pokemons-creators-on-the-anime-we-werent-really-sure-about-it",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "voice-acting",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-128-001",
+      "text": "In a Pokémon side story, Meowth gets a part-time job to pay for a statue of himself. Where does he work?",
+      "correctCompletion": "A pizza shop",
+      "sourceName": "TV Tokyo: Pokémon side-story episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon/poke_hoso/epi_hoso/hosoepi/index_4.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "side-story",
+        "team-rocket"
+      ]
+    },
+    {
+      "id": "anime-s5k-128-002",
+      "text": "James dresses as Professor Oak to sell merchandise at a Pokémon festival. What does the crowd rope him into doing instead?",
+      "correctCompletion": "Giving Professor Oak’s lecture",
+      "sourceName": "TV Tokyo: Pokémon Diamond and Pearl episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/pokemon_dp/episodes/episodes12/index.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "disguise",
+        "team-rocket"
+      ]
+    },
+    {
+      "id": "anime-s5k-128-003",
+      "text": "Team Rocket stages a talent contest in the Pokémon anime. What’s the real prize they have in mind for the best performers?",
+      "correctCompletion": "Join Team Rocket",
+      "sourceName": "TV Tokyo: Pokémon Diamond and Pearl episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/pokemon_dp/episodes/episodes12/index.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "contests",
+        "team-rocket"
+      ]
+    },
+    {
+      "id": "anime-s5k-130-003",
+      "text": "For Pokémon Concierge, the director pointed out a limitation that helped shape Psyduck’s awkward movements. What part of his own body can he not reach with his hands?",
+      "correctCompletion": "His belly",
+      "sourceName": "Dengeki Online: Pokémon Concierge making-of staff remarks",
+      "sourceUrl": "https://dengekionline.com/articles/216005/",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "stop-motion",
+        "character"
+      ]
+    },
+    {
+      "id": "anime-s5k-130-004",
+      "text": "Before helping design the stop-motion Pokémon resort, Tadahiro Uesugi won an Annie for his work on what stop-motion film about a girl who finds a second family?",
+      "correctCompletion": "Coraline",
+      "sourceName": "Dengeki Online: Pokémon Concierge making-of staff remarks",
+      "sourceUrl": "https://dengekionline.com/articles/216005/",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "stop-motion",
+        "concept-art"
+      ]
+    },
+    {
+      "id": "anime-s5k-144-001",
+      "text": "In Pokémon the Series: Sun & Moon, Ash and Pikachu enter a race that they can lose by dropping breakfast. What must they carry in a stack without toppling it?",
+      "correctCompletion": "Pancakes",
+      "sourceName": "TV Tokyo: Pokémon Sun & Moon episode guide, early Alola",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_14.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "alola",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-144-002",
+      "text": "At an Akala Island festival in Pokémon the Series: Sun & Moon, a Marowak grabs a ceremonial crown. What is the crown supposed to do for Pokémon that wear it?",
+      "correctCompletion": "Make them stronger",
+      "sourceName": "TV Tokyo: Pokémon Sun & Moon episode guide, Akala Island",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_12.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "alola",
+        "festival"
+      ]
+    },
+    {
+      "id": "anime-s5k-144-003",
+      "text": "In Pokémon the Series: Sun & Moon, the school pairs every student with a Stoutland for an outdoor lesson. What are the students and Pokémon sent to do?",
+      "correctCompletion": "Hunt for treasure",
+      "sourceName": "TV Tokyo: Pokémon Sun & Moon episode guide, Akala Island",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_12.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "alola",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-153-003",
+      "text": "Pikachu gets fed up with Ash spending so much time training Riolu. Which Pokémon runs after him when he leaves the lab?",
+      "correctCompletion": "Mr. Mime",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_13.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "friendship",
+        "runaway",
+        "pokemon"
+      ]
+    },
+    {
+      "id": "anime-s5k-153-004",
+      "text": "After becoming managers of a traveling show in Pokémon, Team Rocket get put in charge of what group whose usual job is putting out fires?",
+      "correctCompletion": "The Squirtle Squad",
+      "sourceName": "TV Tokyo: Pokémon: Aim to Be a Pokémon Master episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "firefighting",
+        "show-business",
+        "pokemon"
+      ]
+    },
+    {
+      "id": "anime-s5k-175-001",
+      "text": "Two circus performers in Pokémon Journeys plan to evolve their Eevee for a show. What goes wrong with the evolutions?",
+      "correctCompletion": "They get each other’s intended forms",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_6.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "circus",
+        "pokemon",
+        "evolution"
+      ]
+    },
+    {
+      "id": "anime-s5k-175-002",
+      "text": "In Pokémon Journeys, Ash and Goh try to cheer up a lovelorn Pinsir by taking it to one of Gym Leader Erika’s classes. What does she teach?",
+      "correctCompletion": "Flower arranging",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_6.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "pokemon",
+        "flowers",
+        "classes"
+      ]
+    },
+    {
+      "id": "anime-s5k-175-003",
+      "text": "To recruit new members in Pokémon Journeys, Team Rocket starts its own radio show. How many listeners do they have at first?",
+      "correctCompletion": "Zero",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_5.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "radio",
+        "pokemon",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-213-002",
+      "text": "In Pokémon’s ‘Steamboat Willies,’ Pachirisu accidentally turns the steering wheel while Team Rocket’s trap is going off. What does the boat end up heading straight for?",
+      "correctCompletion": "A waterfall",
+      "sourceName": "The Pokémon Company, Diamond and Pearl episode guide",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/10/episode-39-steamboat-willies",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "pachirisu",
+        "boat"
+      ]
+    },
+    {
+      "id": "anime-s5k-271-001",
+      "text": "In Pokémon Journeys, water makes Sobble invisible. When it gets frightened, what unexpected source of water makes it vanish?",
+      "correctCompletion": "Its own tears",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode guide, page 13",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_13.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "powers"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-031",
+      "text": "In Polar Bear Café, Panda lands a part-time job at the zoo. What role is he hired to play twice a week?",
+      "correctCompletion": "a panda",
+      "sourceName": "TV Tokyo: Polar Bear Café Episode Guide, Early Episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes01/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "career-gag",
+        "animal-world"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-034",
+      "text": "In Polar Bear Café, Penguin finally gets his license. What does he ask Panda and Polar Bear to help him rehearse?",
+      "correctCompletion": "a date behind the wheel",
+      "sourceName": "TV Tokyo: Polar Bear Café Episode Guide, Early Episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes01/",
+      "category": "polar-bear-cafe",
+      "difficulty": "medium",
+      "tags": [
+        "dating-gag",
+        "animal-world"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-037",
+      "text": "In Polar Bear Café, Sloth is determined to reach the hot springs. How does he insist on getting there?",
+      "correctCompletion": "walking the whole way",
+      "sourceName": "TV Tokyo: Polar Bear Café Episode Guide, Later Episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes04/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "animal-comedy",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-129-004",
+      "text": "Grizzly panics when an otter says he ate a polar bear in Polar Bear Café. What was the supposed polar bear actually made of?",
+      "correctCompletion": "Shaved ice",
+      "sourceName": "TV Tokyo: Polar Bear Café episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes02/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "food",
+        "misunderstandings"
+      ]
+    },
+    {
+      "id": "anime-s5k-129-005",
+      "text": "One Polar Bear Café actor found gaps in his lines so long that he had to speak unusually slowly just to match the mouth movements. What animal was he playing?",
+      "correctCompletion": "A sloth",
+      "sourceName": "TV Tokyo: Polar Bear Café recording cast interview",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/afreco/shirokumacafe.html",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "voice-acting",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-145-001",
+      "text": "In Polar Bear Café, Masaki loves his first cup of the café’s black coffee so much that he apprentices to a master roaster. What animal is his new teacher?",
+      "correctCompletion": "A tree kangaroo",
+      "sourceName": "TV Tokyo: Polar Bear Café mobile episode archive 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/sp/episodes/episodes02/",
+      "category": "polar-bear-cafe",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "coffee",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-145-002",
+      "text": "In Polar Bear Café, three penguins meet at the café to figure out how to sell more trading cards. What do the cards teach buyers to identify?",
+      "correctCompletion": "Different kinds of penguin",
+      "sourceName": "TV Tokyo: Polar Bear Café mobile episode archive 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/sp/episodes/episodes02/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "animals",
+        "collecting"
+      ]
+    },
+    {
+      "id": "anime-s5k-177-002",
+      "text": "In Polar Bear Café, a shy wolf quits his job, but Tiger and Lion still say he has a remarkable talent. What was he making at work?",
+      "correctCompletion": "Bread",
+      "sourceName": "TV Tokyo: Polar Bear Café, episodes 27–39",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes03/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "animals",
+        "jobs",
+        "baking"
+      ]
+    },
+    {
+      "id": "anime-s5k-214-001",
+      "text": "In Polar Bear Café, Panda’s mom and King Penguin go to a concert together. What prickly animal is the idol group named after?",
+      "correctCompletion": "A porcupine",
+      "sourceName": "TV Tokyo, Polar Bear Café episodes 27–38",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes03/",
+      "category": "polar-bear-cafe",
+      "difficulty": "medium",
+      "tags": [
+        "idol-concert",
+        "animal-puns"
+      ]
+    },
+    {
+      "id": "anime-s5k-214-002",
+      "text": "The Polar Bear Café regulars challenge Grizzly’s team of wild animals. What sport do the café customers take them on in?",
+      "correctCompletion": "Baseball",
+      "sourceName": "TV Tokyo, Polar Bear Café episodes 27–38",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes03/",
+      "category": "polar-bear-cafe",
+      "difficulty": "medium",
+      "tags": [
+        "baseball",
+        "grizzly"
+      ]
+    },
+    {
+      "id": "anime-s5k-038-005",
+      "text": "Pompo: The Cinéphile’s crew faced the same kind of editing squeeze as the filmmaker in their story. What exact runtime were they trying to hit?",
+      "correctCompletion": "Ninety minutes",
+      "sourceName": "Animation Scoop: Pompo: The Cinéphile director Takayuki Hirao interview",
+      "sourceUrl": "https://www.animationscoop.com/interview-pompo-the-cinephile-director-on-amazing-movie-about-movies/",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "runtime-constraint",
+        "film-within-film"
+      ]
+    },
+    {
+      "id": "anime-s5k-047-003",
+      "text": "In the Pompo: The Cinéphile manga, a character lists Magical Sisters Yoyo & Nene as a favorite. Why did that surprise the director adapting Pompo?",
+      "correctCompletion": "he’d directed that movie himself",
+      "sourceName": "Anime News Network: Interview with Pompo: The Cinéphile Director Takayuki Hirao",
+      "sourceUrl": "https://my.worldacg.com/interview/2021-06-07/pompo-the-cinephile-director-takayuki-hirao/.165277",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "coincidence",
+        "movies"
+      ]
+    },
+    {
+      "id": "anime-s5k-121-004",
+      "text": "Pompo: The Cinéphile almost lost the scene in which Gene passes out and Nathalie asks a question. What is she questioning the point of?",
+      "correctCompletion": "Making movies",
+      "sourceName": "Asia Pacific Arts interview with Pompo director Takayuki Hirao",
+      "sourceUrl": "https://asiapacificarts.org/2022/04/17/exploring-pompo-the-cinephile-with-director-takayuki-hirao/",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-209-001",
+      "text": "The director of Pompo: The Cinéphile included a classic Italian film about a boy discovering movies as a nod to its influence on Gene. What film?",
+      "correctCompletion": "Cinema Paradiso",
+      "sourceName": "Animation Scoop: Pompo the Cinephile director interview",
+      "sourceUrl": "https://www.animationscoop.com/interview-pompo-the-cinephile-director-on-amazing-movie-about-movies/",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "cinema",
+        "homage"
+      ]
+    },
+    {
+      "id": "anime-s5k-019-004",
+      "text": "Pop Team Epic was originally planned for 15 minutes but got a half-hour TV slot. How did the producer use the extra airtime without writing a whole second batch of scenes?",
+      "correctCompletion": "Repeated the scenes with different actors",
+      "sourceName": "Anime News Network: Pop Team Epic producer Kotaro Sudo interview",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-09-14/pop-team-epic-producer-kotaro-sudo/.136805",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "broadcast-workaround",
+        "recasting"
+      ]
+    },
+    {
+      "id": "anime-s5k-019-007",
+      "text": "In Pop Team Epic, Tomokazu Sugita improvised a lyric that sounds like the rock song ‘Born to Be Wild.’ What food did he turn it into a song about?",
+      "correctCompletion": "Ramen",
+      "sourceName": "Anime News Network: Pop Team Epic producer Kotaro Sudo interview",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-09-14/pop-team-epic-producer-kotaro-sudo/.136805",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "lyric-mishearing",
+        "improvised-song"
+      ]
+    },
+    {
+      "id": "anime-s5k-019-008",
+      "text": "Pop Team Epic briefly cuts to a live-action scene where the voice actors yell at someone. What is the job of the person on the receiving end?",
+      "correctCompletion": "The show’s producer",
+      "sourceName": "Anime News Network: Pop Team Epic producer Kotaro Sudo interview",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-09-14/pop-team-epic-producer-kotaro-sudo/.136805",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "live-action",
+        "producer-cameo"
+      ]
+    },
+    {
+      "id": "anime-s5k-046-003",
+      "text": "Pop Team Epic’s Hellshake Yano concert sketch took more than ten tries in the studio. How did its performers make the pictures move?",
+      "correctCompletion": "Flipping through paper drawings",
+      "sourceName": "Anime News Network: Interview with Pop Team Epic Producer Kotaro Sudo",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-09-14/pop-team-epic-producer-kotaro-sudo/.136805",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "performance",
+        "animation",
+        "concert"
+      ]
+    },
+    {
+      "id": "anime-s5k-046-007",
+      "text": "In Pop Team Epic, Popuko’s head stretches upward when Pipimi pets her. Which video game inspired that gag?",
+      "correctCompletion": "Undertale",
+      "sourceName": "Anime News Network: Interview with Pop Team Epic Producer Kotaro Sudo",
+      "sourceUrl": "https://my.worldacg.com/interview/2018-09-14/pop-team-epic-producer-kotaro-sudo/.136805",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "video-games",
+        "homage"
+      ]
+    },
+    {
+      "id": "anime-s5k-256-002",
+      "text": "In Star Detective PreCure!, Anna uses a magical lip gloss to change outfits when she’s helping Kurea. What outfit does it give her for the job?",
+      "correctCompletion": "A pastry chef’s uniform",
+      "sourceName": "Toei Animation Star Detective PreCure! official episode guide",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/precure/episode/17/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "magical-girl",
+        "costume"
+      ]
+    },
+    {
+      "id": "anime-s5k-084-002",
+      "text": "In Princess Principal, Ange and the princess greet each other politely at a party. What are they hiding behind those formal introductions?",
+      "correctCompletion": "they already know each other",
+      "sourceName": "Akiba Souken: Interview with Princess Principal director Masaki Tachibana",
+      "sourceUrl": "https://bukuro-souken.com/en/article/18990/",
+      "category": "princess-principal",
+      "difficulty": "easy",
+      "tags": [
+        "visual-storytelling",
+        "relationships",
+        "direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-033",
+      "text": "Which famous ballet’s melodies did composer Kaoru Wada keep rearranging throughout Princess Tutu?",
+      "correctCompletion": "The Nutcracker",
+      "sourceName": "Ushicon Princess Tutu: Concept to Anime panel transcript",
+      "sourceUrl": "https://musingsofanotaku.com/verbatim-transcript-ushicon-2019-princess-tutu-concept-to-anime-panel-02-16-2019/",
+      "category": "princess-tutu",
+      "difficulty": "medium",
+      "tags": [
+        "classical-music",
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-036",
+      "text": "In what country did the Princess Tutu team scout real locations for its fairy-tale setting?",
+      "correctCompletion": "Germany",
+      "sourceName": "Ushicon Princess Tutu: Concept to Anime panel transcript",
+      "sourceUrl": "https://musingsofanotaku.com/verbatim-transcript-ushicon-2019-princess-tutu-concept-to-anime-panel-02-16-2019/",
+      "category": "princess-tutu",
+      "difficulty": "medium",
+      "tags": [
+        "location-research",
+        "fairy-tale"
+      ]
+    },
+    {
+      "id": "anime-s5k-055-001",
+      "text": "The creator of the ballet anime Princess Tutu had trouble putting her idea into words. Which martial arts star did she turn to for a line about feeling something instead of explaining it?",
+      "correctCompletion": "Bruce Lee",
+      "sourceName": "Ushicon 2019: Princess Tutu, Concept to Anime panel transcript",
+      "sourceUrl": "https://musingsofanotaku.com/verbatim-transcript-ushicon-2019-princess-tutu-concept-to-anime-panel-02-16-2019/",
+      "category": "princess-tutu",
+      "difficulty": "medium",
+      "tags": [
+        "creative-direction",
+        "crossover",
+        "ballet"
+      ]
+    },
+    {
+      "id": "anime-s5k-164-003",
+      "text": "The English actor for the soft-spoken prince in Princess Tutu said one of his trickiest lines wasn’t a word at all. He had to imitate a ____.",
+      "correctCompletion": "crow",
+      "sourceName": "Ushicon Princess Tutu: Concept to Anime panel transcript",
+      "sourceUrl": "https://musingsofanotaku.com/verbatim-transcript-ushicon-2019-princess-tutu-concept-to-anime-panel-02-16-2019/",
+      "category": "princess-tutu",
+      "difficulty": "easy",
+      "tags": [
+        "dubbing",
+        "voice",
+        "acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-120-004",
+      "text": "Guinness lists the first commercially released feature based on a puzzle videogame. Which game series got there first with an anime film?",
+      "correctCompletion": "Professor Layton",
+      "sourceName": "Guinness World Records: First movie based on a puzzle videogame",
+      "sourceUrl": "https://www.guinnessworldrecords.com/world-records/95603-first-movie-based-on-a-puzzle-videogame",
+      "category": "professor-layton",
+      "difficulty": "medium",
+      "tags": [
+        "games",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-120-005",
+      "text": "In Professor Layton and the Eternal Diva, an opera is rumored to grant its audience ____.",
+      "correctCompletion": "immortality",
+      "sourceName": "Japanese Film Database official synopsis for Professor Layton and the Eternal Diva",
+      "sourceUrl": "https://jfdb.jp/en/title/2114",
+      "category": "professor-layton",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "mystery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1227 @@
+{
+  "contentPackId": "general-earth-environment-002",
+  "questions": [
+    {
+      "id": "general-s5k-707-002",
+      "text": "At Cameroon's Lake Nyos, which gas slowly built up in deep water before escaping in the 1986 event?",
+      "correctCompletion": "Carbon dioxide",
+      "sourceName": "U.S. Geological Survey Lake Nyos investigation",
+      "sourceUrl": "https://pubs.usgs.gov/of/1987/0097/report.pdf#page=4",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "lake",
+        "nyos",
+        "limnic",
+        "gas"
+      ]
+    },
+    {
+      "id": "general-s5k-741-003",
+      "text": "When scientists map stripes of alternating magnetism beside an ocean ridge, what has flipped back and forth over time to make the pattern?",
+      "correctCompletion": "Earth's magnetic polarity",
+      "sourceName": "U.S. Geological Survey This Dynamic Earth",
+      "sourceUrl": "https://pubs.usgs.gov/gip/dynamic/stripes.html",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "ocean",
+        "floor",
+        "magnetic",
+        "stripes"
+      ]
+    },
+    {
+      "id": "general-s5k-767-002",
+      "text": "The New Madrid earthquakes left pale patches where groundwater erupted onto the surface. What did the water bring up with it?",
+      "correctCompletion": "Sand",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/programs/earthquake-hazards/new-madrid-seismic-zone",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "new-madrid",
+        "earthquakes",
+        "liquefaction",
+        "sand-blows"
+      ]
+    },
+    {
+      "id": "general-s5k-819-003",
+      "text": "At South Dakota’s Wind Cave, air can rush in on one visit and blow out on another. What difference between the cave and the outside drives that reversal?",
+      "correctCompletion": "Air pressure",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/thingstodo/wind-cave-natural-entrance.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "wind-cave",
+        "barometric-pressure",
+        "cave-airflow"
+      ]
+    },
+    {
+      "id": "geomagnetic-field-reversals",
+      "text": "Earth's magnetic field has reversed polarity many times in geological ____.",
+      "correctCompletion": "history",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "medium",
+      "tags": [
+        "magnetism",
+        "geology"
+      ]
+    },
+    {
+      "id": "lake-baikal-freshwater-share",
+      "text": "UNESCO says Lake Baikal contains about ____ of the world's unfrozen freshwater reserve.",
+      "correctCompletion": "20%",
+      "sourceName": "UNESCO World Heritage Centre — Lake Baikal",
+      "sourceUrl": "https://whc.unesco.org/en/list/754/",
+      "category": "earth",
+      "difficulty": "hard",
+      "tags": [
+        "freshwater",
+        "lakes",
+        "geography"
+      ]
+    },
+    {
+      "id": "subduction-oceanic-plate",
+      "text": "In subduction, one tectonic plate sinks beneath another into the ____.",
+      "correctCompletion": "mantle",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "medium",
+      "tags": [
+        "subduction",
+        "tectonics"
+      ]
+    },
+    {
+      "id": "tectonic-boundary-convergent",
+      "text": "At a convergent plate boundary, tectonic plates move ____ one another.",
+      "correctCompletion": "toward",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "easy",
+      "tags": [
+        "tectonics",
+        "plate-boundaries"
+      ]
+    },
+    {
+      "id": "tectonic-boundary-spreading",
+      "text": "At a divergent plate boundary, tectonic plates move ____ from one another.",
+      "correctCompletion": "apart",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "easy",
+      "tags": [
+        "tectonics",
+        "plate-boundaries"
+      ]
+    },
+    {
+      "id": "antarctic-blood-falls-iron",
+      "text": "The red color of Antarctica’s Blood Falls comes from iron-rich salty water that oxidizes when it reaches the ____.",
+      "correctCompletion": "air",
+      "sourceName": "National Science Foundation — Blood Falls",
+      "sourceUrl": "https://www.nsf.gov/news/special_reports/science_nation/bloodfalls.jsp",
+      "category": "earth",
+      "difficulty": "medium",
+      "tags": [
+        "antarctica",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "basalt-glass-palagonite",
+      "text": "Basaltic volcanic glass altered by seawater can develop a layer called ____.",
+      "correctCompletion": "palagonite",
+      "sourceName": "USGS — Volcanic Glasses, Their Origins and Alteration Processes",
+      "sourceUrl": "https://www.usgs.gov/publications/volcanic-glasses-their-origins-and-alteration-processes",
+      "category": "earth",
+      "difficulty": "hard",
+      "tags": [
+        "volcanoes",
+        "geochemistry"
+      ]
+    },
+    {
+      "id": "basalt-ocean-floor",
+      "text": "The most common rock type of oceanic crust is ____.",
+      "correctCompletion": "basalt",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "medium",
+      "tags": [
+        "rocks",
+        "ocean-floor"
+      ]
+    },
+    {
+      "id": "columnar-joints-basalt",
+      "text": "Some cooling lava forms striking polygonal columns as the rock contracts and fractures into ____ joints.",
+      "correctCompletion": "columnar",
+      "sourceName": "USGS — Columnar Jointing",
+      "sourceUrl": "https://www.usgs.gov/observatories/cascades-volcano-observatory/science/columnar-jointing",
+      "category": "earth",
+      "difficulty": "medium",
+      "tags": [
+        "volcanoes",
+        "landforms"
+      ]
+    },
+    {
+      "id": "desert-varnish-rock",
+      "text": "The dark coating found on many desert rocks is commonly called desert ____.",
+      "correctCompletion": "varnish",
+      "sourceName": "USGS — Desert Varnish",
+      "sourceUrl": "https://www.usgs.gov/centers/geosciences-and-environmental-change-science-center/science/desert-varnish",
+      "category": "earth",
+      "difficulty": "hard",
+      "tags": [
+        "deserts",
+        "geochemistry"
+      ]
+    },
+    {
+      "id": "earth-crust-oceanic-denser",
+      "text": "Compared with continental crust, oceanic crust is generally more ____.",
+      "correctCompletion": "dense",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "medium",
+      "tags": [
+        "crust",
+        "tectonics"
+      ]
+    },
+    {
+      "id": "earth-crust-oceanic-thinner",
+      "text": "Compared with continental crust, oceanic crust is generally ____.",
+      "correctCompletion": "thinner",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "medium",
+      "tags": [
+        "crust",
+        "tectonics"
+      ]
+    },
+    {
+      "id": "earth-four-main-layers",
+      "text": "Earth's four main layers, from the center outward, are inner core, outer core, mantle, and ____.",
+      "correctCompletion": "crust",
+      "sourceName": "NASA — Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "Earth",
+        "geology",
+        "structure"
+      ]
+    },
+    {
+      "id": "earth-tectonic-plates",
+      "text": "Earth's lithosphere is divided into huge moving ____.",
+      "correctCompletion": "plates",
+      "sourceName": "NASA — Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/",
+      "category": "science/nature",
+      "difficulty": "medium",
+      "tags": [
+        "Earth",
+        "geology",
+        "tectonics"
+      ]
+    },
+    {
+      "id": "erosion-transport-sediment",
+      "text": "The removal and transport of weathered material by water, wind, ice, or gravity is ____.",
+      "correctCompletion": "erosion",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "easy",
+      "tags": [
+        "erosion",
+        "sediment"
+      ]
+    },
+    {
+      "id": "feldspar-common-mineral",
+      "text": "The most abundant group of minerals in Earth's crust is ____.",
+      "correctCompletion": "feldspar",
+      "sourceName": "USGS Earth Science",
+      "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
+      "category": "earth_science",
+      "difficulty": "medium",
+      "tags": [
+        "minerals",
+        "crust"
+      ]
+    },
+    {
+      "id": "fossil-amber-resin",
+      "text": "Amber is fossilized tree ____, and it can preserve small organisms trapped long ago.",
+      "correctCompletion": "resin",
+      "sourceName": "Smithsonian National Museum of Natural History — Amber",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources/fossils/amber",
+      "category": "earth",
+      "difficulty": "easy",
+      "tags": [
+        "fossils",
+        "preservation"
+      ]
+    },
+    {
+      "id": "fossil-coprolite-poop",
+      "text": "A fossilized piece of animal dung is known to paleontologists as a ____.",
+      "correctCompletion": "coprolite",
+      "sourceName": "Natural History Museum — Coprolites",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/what-is-a-coprolite.html",
+      "category": "earth",
+      "difficulty": "medium",
+      "tags": [
+        "fossils",
+        "paleontology"
+      ]
+    },
+    {
+      "id": "fulgurite-lightning-sand",
+      "text": "When lightning melts sand into natural glassy tubes, the formations are called ____.",
+      "correctCompletion": "fulgurites",
+      "sourceName": "USGS — Volcanic Glasses, Their Origins and Alteration Processes",
+      "sourceUrl": "https://www.usgs.gov/publications/volcanic-glasses-their-origins-and-alteration-processes",
+      "category": "earth",
+      "difficulty": "hard",
+      "tags": [
+        "lightning",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-012-006",
+      "text": "Lava made the pillars at California’s Devils Postpile. What later scraped grooves across the tops and polished them?",
+      "correctCompletion": "A glacier",
+      "sourceName": "U.S. Geological Survey — Vertical Columns of Volcanic Rock at Devils Postpile",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/long-valley-caldera/science/vertical-columns-volcanic-rock-devils-postpile-national",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "devils-postpile",
+        "california",
+        "erosion"
+      ]
+    },
+    {
+      "id": "general-s5k-016-007",
+      "text": "At White Sands National Park, what mineral makes up the bright white dunes?",
+      "correctCompletion": "Gypsum",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/places/cool-to-the-touch.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "white-sands",
+        "gypsum",
+        "dunes"
+      ]
+    },
+    {
+      "id": "general-s5k-017-006",
+      "text": "Yellowstone Lake can freeze over in winter. What hot features did researchers find erupting on its floor?",
+      "correctCompletion": "Underwater geysers",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "yellowstone-lake",
+        "hydrothermal",
+        "geysers"
+      ]
+    },
+    {
+      "id": "general-s5k-020-005",
+      "text": "Golden-brown strands called Pele’s hair can form during a Hawaiian eruption. What are these hairlike threads made of?",
+      "correctCompletion": "Volcanic glass",
+      "sourceName": "USGS Hawaiian Volcano Observatory",
+      "sourceUrl": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-peles-hairs-a-beautiful-hazard-island-hawaii",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "peles-hair",
+        "volcanic-glass",
+        "hawaii"
+      ]
+    },
+    {
+      "id": "general-s5k-020-006",
+      "text": "Utah’s round ‘Moqui marbles’ began as sandstone underground. Which material deposited by groundwater helped turn them into hard, dark balls?",
+      "correctCompletion": "Iron oxide",
+      "sourceName": "Utah Geological Survey",
+      "sourceUrl": "https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/moqui-marbles/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "moqui-marbles",
+        "navajo-sandstone",
+        "iron-oxide"
+      ]
+    },
+    {
+      "id": "general-s5k-025-003",
+      "text": "At Colorado’s Great Sand Dunes, what event can make an entire dune give off a deep humming sound?",
+      "correctCompletion": "An avalanche of sand",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/grsa/learn/nature/geology.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "great-sand-dunes",
+        "singing-sand",
+        "avalanche"
+      ]
+    },
+    {
+      "id": "general-s5k-028-002",
+      "text": "Bubbles still rise through the La Brea Tar Pits in Los Angeles. What gas makes up most of those bubbles?",
+      "correctCompletion": "Methane",
+      "sourceName": "La Brea Tar Pits Museum",
+      "sourceUrl": "https://tarpits.org/experience-tar-pits/la-brea-tar-pits-and-hancock-park",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "la-brea",
+        "tar-pits",
+        "methane"
+      ]
+    },
+    {
+      "id": "general-s5k-029-002",
+      "text": "At Mesa Verde, why does rainwater that sinks through sandstone come back out of the cliff as a spring?",
+      "correctCompletion": "Shale underneath blocks its downward path",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/meve/learn/nature/geology.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "mesa-verde",
+        "seep-spring",
+        "sandstone"
+      ]
+    },
+    {
+      "id": "general-s5k-036-006",
+      "text": "How did some of the round holes in solid lava at Hawaiʻi Volcanoes National Park get their shape?",
+      "correctCompletion": "Lava hardened around tree trunks",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/places/tree-molds.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "hawaii",
+        "lava-tree",
+        "mould"
+      ]
+    },
+    {
+      "id": "general-s5k-044-003",
+      "text": "Rocks in Death Valley’s Racetrack Playa leave tracks across the mud. What was seen pushing multiple rocks in the first direct observations?",
+      "correctCompletion": "Wind-driven sheets of floating ice",
+      "sourceName": "PLOS ONE field research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25162535/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "racetrack-playa",
+        "sliding-rocks",
+        "floating-ice"
+      ]
+    },
+    {
+      "id": "general-s5k-054-004",
+      "text": "Lechuguilla Cave in New Mexico has formations nicknamed chandeliers, some about as tall as a two-storey house. What mineral forms them?",
+      "correctCompletion": "Gypsum",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/cave/learn/nature/lechuguilla_cave.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "lechuguilla",
+        "gypsum-chandeliers",
+        "cave"
+      ]
+    },
+    {
+      "id": "general-s5k-059-001",
+      "text": "Despite its name, Yellowstone’s Old Faithful doesn’t run like clockwork. About how many minutes pass between eruptions on average?",
+      "correctCompletion": "About 90 minutes",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/old-faithful-geyser.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "old-faithful",
+        "geyser",
+        "intervals"
+      ]
+    },
+    {
+      "id": "general-s5k-059-002",
+      "text": "On Japan’s Aogashima island, the Maruyama volcanic cone rises from inside what much larger feature?",
+      "correctCompletion": "An older volcanic crater",
+      "sourceName": "Japan Meteorological Agency",
+      "sourceUrl": "https://www.data.jma.go.jp/vois/data/filing/souran_eng/volcanoes/065_aogashima.pdf#page=1",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "aogashima",
+        "maruyama",
+        "volcano"
+      ]
+    },
+    {
+      "id": "general-s5k-063-001",
+      "text": "Alongside seeds, researchers dated traces from what part of conifer trees to help work out the age of ancient footprints at White Sands?",
+      "correctCompletion": "Pollen",
+      "sourceName": "U.S. Geological Survey research data release",
+      "sourceUrl": "https://www.usgs.gov/data/date-release-humans-experienced-abrupt-environmental-changes-white-sands-during-last-glacial",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "white-sands",
+        "footprints",
+        "conifer-pollen"
+      ]
+    },
+    {
+      "id": "general-s5k-068-001",
+      "text": "What are the ‘waterpockets’ that give Utah’s Waterpocket Fold its name?",
+      "correctCompletion": "Rock depressions that hold water",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/care/planyourvisit/waterpocketdistrict.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "capitol-reef",
+        "waterpocket-fold",
+        "sandstone"
+      ]
+    },
+    {
+      "id": "general-s5k-080-002",
+      "text": "Some logs at Arizona's Petrified Forest National Park look as if they were sliced with a chainsaw. What actually split them into those neat sections?",
+      "correctCompletion": "Stress fracturing the quartz",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/pefo/learn/nature/petrified-wood.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "fossils",
+        "geology",
+        "arizona",
+        "quartz"
+      ]
+    },
+    {
+      "id": "general-s5k-104-001",
+      "text": "What makes the little pops and pings reported at Death Valley's Devils Golf Course?",
+      "correctCompletion": "Salt crystals breaking apart",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/thingstodo/check-out-devils-golf-course.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "death-valley",
+        "salt",
+        "geology",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-105-002",
+      "text": "Most Grand Canyon fossils are the remains of animals that lived in what kind of environment?",
+      "correctCompletion": "An ancient sea",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-grand-canyon-national-park",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "grand-canyon",
+        "marine",
+        "fossils",
+        "arizona"
+      ]
+    },
+    {
+      "id": "general-s5k-107-002",
+      "text": "What do microbial mats trap in repeated layers as they build the rocklike columns called stromatolites?",
+      "correctCompletion": "Sediment",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/glac/learn/nature/fossils.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "stromatolites",
+        "geology",
+        "microbial",
+        "mats"
+      ]
+    },
+    {
+      "id": "general-s5k-129-005",
+      "text": "Compared with white glacier ice, deep blue glacier ice contains much less of what?",
+      "correctCompletion": "Trapped air",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/places/why-is-the-ice-blue-in-glacier-bay.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "geology",
+        "glaciers",
+        "blue",
+        "ice",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-134-005",
+      "text": "Roughly what percentage of the continent Zealandia lies beneath the ocean?",
+      "correctCompletion": "About 94%",
+      "sourceName": "Earth Sciences New Zealand, GNS Science",
+      "sourceUrl": "https://www.gns.cri.nz/research-projects/crustal-structure-of-zealandia/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "zealandia",
+        "new-zealand",
+        "continent",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-137-001",
+      "text": "Why can gypsum build up into a vast dunefield at New Mexico's White Sands instead of being washed downstream and out to sea?",
+      "correctCompletion": "The basin has no outlet",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/im/chdn/dune-dynamics.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "white-sands",
+        "gypsum",
+        "new-mexico",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-140-003",
+      "text": "As water from Mammoth Hot Springs reaches the surface and builds pale stone terraces, what gas escapes from it?",
+      "correctCompletion": "Carbon dioxide",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/places/000/mammoth-hot-springs-lower-terraces.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "yellowstone",
+        "travertine",
+        "geochemistry"
+      ]
+    },
+    {
+      "id": "general-s5k-154-001",
+      "text": "What gradually pushed a wall at California Memorial Stadium out of alignment even without a big earthquake?",
+      "correctCompletion": "Slow creep along the Hayward Fault",
+      "sourceName": "U.S. Geological Survey, Open-File Report 2008–1135",
+      "sourceUrl": "https://pubs.usgs.gov/of/2008/1135/of2008-1135.pdf#page=34",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "geology",
+        "stadiums",
+        "earthquakes"
+      ]
+    },
+    {
+      "id": "general-s5k-160-003",
+      "text": "To infer what prehistoric plants grew near a Libyan Desert lightning strike, what did researchers analyze inside tiny bubbles in the resulting glass?",
+      "correctCompletion": "Trapped gases",
+      "sourceName": "Gonzalez et al., Geology, via U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/publications/paleoecology-reconstruction-trapped-gases-a-fulgurite-late-pleistocene-libyan-desert",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "deserts",
+        "lightning",
+        "paleoclimate"
+      ]
+    },
+    {
+      "id": "general-s5k-161-003",
+      "text": "Which acid dissolved the limestone to help create New Mexico’s Carlsbad Cavern?",
+      "correctCompletion": "Sulfuric acid",
+      "sourceName": "National Park Service, Carlsbad Caverns: Geologic Formations",
+      "sourceUrl": "https://www.nps.gov/cave/learn/nature/geologicformations.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "caves",
+        "geology",
+        "new-mexico"
+      ]
+    },
+    {
+      "id": "general-s5k-174-003",
+      "text": "A USGS study traced the Texas sinkhole known as Wink Sink to underground layers of what mineral dissolving?",
+      "correctCompletion": "Salt",
+      "sourceName": "U.S. Geological Survey, Development of the Wink Sink in west Texas due to salt dissolution and collapse",
+      "sourceUrl": "https://pubs.usgs.gov/publication/70015673",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "sinkholes",
+        "geology",
+        "texas"
+      ]
+    },
+    {
+      "id": "general-s5k-184-003",
+      "text": "What gives Canada’s Lake Louise its turquoise tint?",
+      "correctCompletion": "Suspended rock dust",
+      "sourceName": "U.S. Geological Survey, Where do those mesmerizing beautiful blue colors in Yellowstone’s pools come from?",
+      "sourceUrl": "https://www.usgs.gov/observatories/yvo/news/where-do-those-mesmerizing-beautiful-blue-colors-yellowstones-pools-come",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "canada",
+        "glaciers",
+        "lake-color"
+      ]
+    },
+    {
+      "id": "general-s5k-194-003",
+      "text": "What moving liquid can hollow out a cave inside a glacier, even though the cave is made of ice?",
+      "correctCompletion": "Meltwater",
+      "sourceName": "National Park Service, Ice Caves",
+      "sourceUrl": "https://www.nps.gov/subjects/caves/ice-caves.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "glaciers",
+        "ice",
+        "caves",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-226-003",
+      "text": "In a rocky riverbed, what can swirling water spin like a natural drill to grind out a round pothole?",
+      "correctCompletion": "Loose stones",
+      "sourceName": "U.S. Geological Survey, Scientific Investigations Report 2008–5210",
+      "sourceUrl": "https://pubs.usgs.gov/sir/2008/5210/sir2008-5210.pdf#page=16",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "rivers",
+        "erosion",
+        "bedrock"
+      ]
+    },
+    {
+      "id": "general-s5k-230-002",
+      "text": "The Grand Canyon began forming about five to six million years ago. About how old is the Kaibab Formation at the top of its main rock layers?",
+      "correctCompletion": "About 270 million years",
+      "sourceName": "National Park Service, Grand Canyon Geology",
+      "sourceUrl": "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "grand-canyon",
+        "deep-time",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-233-001",
+      "text": "In 1980, what suddenly slid away from Mount St. Helens, allowing the eruption to blast sideways instead of just upward?",
+      "correctCompletion": "The volcano’s north flank",
+      "sourceName": "U.S. Geological Survey, 1980 Cataclysmic Eruption",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/mount-st.-helens/science/1980-cataclysmic-eruption",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "volcanoes",
+        "landslides",
+        "washington-state"
+      ]
+    },
+    {
+      "id": "general-s5k-242-003",
+      "text": "At California’s Devils Postpile, about what share of the volcanic columns actually have the classic six sides?",
+      "correctCompletion": "About half",
+      "sourceName": "U.S. Geological Survey, Vertical columns of volcanic rock at Devils Postpile",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/long-valley-caldera/science/vertical-columns-volcanic-rock-devils-postpile-national",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "basalt",
+        "columns",
+        "california"
+      ]
+    },
+    {
+      "id": "general-s5k-250-001",
+      "text": "Unlike the stalactites in limestone caves, what drips from the ceiling to form stalactite-like shapes in a growing lava tube?",
+      "correctCompletion": "Molten rock",
+      "sourceName": "National Park Service, Lava Caves/Tubes",
+      "sourceUrl": "https://www.nps.gov/subjects/caves/lava-caves-or-tubes.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "volcanoes",
+        "caves",
+        "lava"
+      ]
+    },
+    {
+      "id": "general-s5k-262-002",
+      "text": "What had scattered many of the stones across New England farmland before settlers gathered them into field walls?",
+      "correctCompletion": "Ancient ice sheets",
+      "sourceName": "National Park Service, Stone Walls of Minute Man NHP",
+      "sourceUrl": "https://home.nps.gov/articles/000/stone-walls-of-minute-man.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "glaciers",
+        "new-england",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-266-003",
+      "text": "At Joshua Tree, some ancient rock carvings show up against a dark rock coating. How did the carvers create that contrast?",
+      "correctCompletion": "They cut through the dark coating",
+      "sourceName": "U.S. Geological Survey, Geology of Joshua Tree National Park",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-joshua-tree-national-park",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "petroglyphs",
+        "deserts",
+        "rock-art"
+      ]
+    },
+    {
+      "id": "general-s5k-274-003",
+      "text": "In which century did people first try to divert lava from Mount Etna away from Catania, according to the USGS?",
+      "correctCompletion": "The 17th century",
+      "sourceName": "U.S. Geological Survey, Diversion of lava during the 1983 eruption of Mount Etna",
+      "sourceUrl": "https://pubs.usgs.gov/publication/70169254",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "sicily",
+        "etna",
+        "history-of-geology"
+      ]
+    },
+    {
+      "id": "general-s5k-290-003",
+      "text": "After two dams were removed from Washington’s Elwha River, what did downstream sediment create at the river mouth?",
+      "correctCompletion": "New land",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/publications/vegetation-responses-large-dam-removal-elwha-river-washington-usa",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "washington",
+        "river",
+        "delta",
+        "dam",
+        "removal"
+      ]
+    },
+    {
+      "id": "general-s5k-298-003",
+      "text": "What mineral leaves white streaks in the red rock layers around Devils Tower in Wyoming?",
+      "correctCompletion": "Gypsum",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/deto/learn/nature/geologicformations.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "wyoming",
+        "minerals",
+        "sedimentary",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-317-003",
+      "text": "Alongside petrified wood, what element is concentrated in some of the dark bands in Oregon’s Painted Hills?",
+      "correctCompletion": "Manganese",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2215343?filename=joda_gri_rpt_view.pdf#page=52",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "painted",
+        "hills",
+        "geology",
+        "colors",
+        "oregon"
+      ]
+    },
+    {
+      "id": "general-s5k-322-003",
+      "text": "What keeps the boulder called Balanced Rock in Utah’s Arches National Park from simply rolling off its pedestal?",
+      "correctCompletion": "It’s still attached to the pedestal",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/arch/planyourvisit/balancedrock.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "balanced",
+        "rock",
+        "arches",
+        "erosion",
+        "utah"
+      ]
+    },
+    {
+      "id": "general-s5k-324-002",
+      "text": "Despite its name, how much of Yosemite’s Half Dome does the National Park Service say remains?",
+      "correctCompletion": "More than half",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/yose/learn/nature/geology-exhibits.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "yosemite",
+        "half",
+        "dome",
+        "geology",
+        "erosion"
+      ]
+    },
+    {
+      "id": "general-s5k-324-003",
+      "text": "When erosion removes the outside of an old volcano, what hardened part can be left sticking up as its ‘neck’?",
+      "correctCompletion": "Its former magma conduit",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/articles/000/volcanic-necks-and-plugs.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "volcano",
+        "erosion",
+        "volcanic",
+        "neck",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-327-003",
+      "text": "What happens to water inside cracks at Bryce Canyon that helps split the rock into hoodoos?",
+      "correctCompletion": "It freezes and expands",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/brca/learn/nature/hoodoos.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "hoodoos",
+        "bryce",
+        "canyon",
+        "frost",
+        "wedging"
+      ]
+    },
+    {
+      "id": "general-s5k-356-002",
+      "text": "Mesosaurus was a small reptile that lived in fresh or brackish water. Its fossils helped link Africa to which other continent?",
+      "correctCompletion": "South America",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://volcano.wr.usgs.gov/about/edu/dynamicplanet/wegener/puzzlelegend.pdf#page=1",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "continental",
+        "drift",
+        "mesosaurus",
+        "fossil",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-368-001",
+      "text": "Frost can lift soil and the pavement over it. What grows beneath the surface to push the ground upward?",
+      "correctCompletion": "Layers of ice",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://pubs.usgs.gov/pp/p1386a/pdf/pp1386a-5-web.pdf#page=45",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "frost",
+        "heave",
+        "ice",
+        "lenses",
+        "ground"
+      ]
+    },
+    {
+      "id": "general-s5k-379-003",
+      "text": "Geological evidence points to a huge flood refilling the Mediterranean about 5.3 million years ago. What ocean supplied the water?",
+      "correctCompletion": "The Atlantic Ocean",
+      "sourceName": "Garcia-Castellanos et al., Nature",
+      "sourceUrl": "https://www.nature.com/articles/nature08555",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "zanclean",
+        "flood",
+        "mediterranean",
+        "geology",
+        "ocean"
+      ]
+    },
+    {
+      "id": "general-s5k-395-001",
+      "text": "Which present-day lake in Utah is a salty remnant of the much bigger prehistoric Lake Bonneville?",
+      "correctCompletion": "The Great Salt Lake",
+      "sourceName": "Utah Geological Survey",
+      "sourceUrl": "https://geology.utah.gov/popular/great-salt-lake/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "great",
+        "salt",
+        "lake",
+        "bonneville",
+        "prehistoric",
+        "utah"
+      ]
+    },
+    {
+      "id": "general-s5k-402-002",
+      "text": "What gives the mineral ulexite, nicknamed TV rock, its ability to carry an image from one face to the other?",
+      "correctCompletion": "Naturally aligned transparent crystal fibers",
+      "sourceName": "University of Iowa Physics and Astronomy",
+      "sourceUrl": "https://instructional-resources.physics.uiowa.edu/6a4440-fiber-optics-light-pipes-single-mode-fiber",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "ulexite",
+        "minerals",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-409-003",
+      "text": "What conspicuous part did Carnegie’s 1915 Apatosaurus display leave off because experts couldn’t agree what it looked like?",
+      "correctCompletion": "The skull",
+      "sourceName": "Carnegie Museum of Natural History",
+      "sourceUrl": "https://carnegiemnh.org/the-two-headed-dinosaur/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "dinosaurs",
+        "apatosaurus",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-410-001",
+      "text": "A ring of what natural features traces part of the buried Chicxulub impact crater on Mexico’s Yucatán Peninsula?",
+      "correctCompletion": "Sinkholes called cenotes",
+      "sourceName": "Lunar and Planetary Institute",
+      "sourceUrl": "https://www.lpi.usra.edu/science/kring/Chicxulub/discovery/",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "chicxulub",
+        "yucatan",
+        "impact-crater"
+      ]
+    },
+    {
+      "id": "general-s5k-412-001",
+      "text": "At Utah’s St. George Dinosaur Discovery Site, what part of a dinosaur left scrape marks beside a trackway as the animal climbed a sandbar?",
+      "correctCompletion": "Its tail",
+      "sourceName": "Utah Geological Survey",
+      "sourceUrl": "https://geology.utah.gov/map-pub/survey-notes/geosights/st-george-dinosaur-discovery/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "tracks",
+        "dinosaurs",
+        "utah"
+      ]
+    },
+    {
+      "id": "general-s5k-418-002",
+      "text": "When struck, some diabase boulders in Pennsylvania’s ringing rock fields sound like what familiar instrument?",
+      "correctCompletion": "A bell",
+      "sourceName": "Montgomery County, Pennsylvania",
+      "sourceUrl": "https://www.montgomerycountypa.gov/DocumentCenter/View/3265#page=28",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "ringing-rocks",
+        "diabase",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-419-001",
+      "text": "In Iran’s Zagros Mountains, some glacier-like flows are made of what familiar mineral instead of ice?",
+      "correctCompletion": "Rock salt",
+      "sourceName": "NASA Earth Observatory",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/irans-salt-glaciers-4168/",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "zagros",
+        "glaciers",
+        "salt"
+      ]
+    },
+    {
+      "id": "general-s5k-421-003",
+      "text": "What left long scratches and grooves in some of the exposed bedrock in New York’s Central Park?",
+      "correctCompletion": "A moving glacier",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://pubs.usgs.gov/gf/083/text.pdf#page=14",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "central-park",
+        "glaciers",
+        "erosion"
+      ]
+    },
+    {
+      "id": "general-s5k-423-002",
+      "text": "The word ‘fluorescence’ was coined from the name of what mineral also called fluorspar?",
+      "correctCompletion": "Fluorite",
+      "sourceName": "University of Minnesota, Common Minerals",
+      "sourceUrl": "https://commonminerals.esci.umn.edu/minerals-f/fluorite",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "fluorite",
+        "minerals",
+        "fluorescence"
+      ]
+    },
+    {
+      "id": "general-s5k-428-001",
+      "text": "What animal waste can harden into a substance that preserves old leaves and seeds in packrat nests?",
+      "correctCompletion": "Packrat urine",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/articles/000/preserved-remains.htm",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "packrats",
+        "fossils",
+        "preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-430-002",
+      "text": "What deposit in ice cores from both poles helped identify a major volcanic eruption around 1809, even though its source is uncertain?",
+      "correctCompletion": "A spike in sulfate",
+      "sourceName": "Journal of Climate paper archived by NOAA",
+      "sourceUrl": "https://repository.library.noaa.gov/view/noaa/64762/noaa_64762_DS1.pdf#page=1",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "volcanism",
+        "ice-cores",
+        "sulfate"
+      ]
+    },
+    {
+      "id": "general-s5k-431-002",
+      "text": "What lightweight volcanic rock has been used as an abrasive in some pencil erasers, as well as in foot scrubbers?",
+      "correctCompletion": "Pumice",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/orpi/learn/nature/geology.htm",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "volcanic-rock",
+        "pumice",
+        "erasers"
+      ]
+    },
+    {
+      "id": "general-s5k-434-002",
+      "text": "To forecast when Old Faithful might erupt again, what do rangers measure about the eruption they just saw?",
+      "correctCompletion": "How long it lasted",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://www.usgs.gov/observatories/yvo/news/beyond-bathroom-top-visitor-questions-yellowstones-thermal-areas?page=0",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "old-faithful",
+        "geyser",
+        "forecasting"
+      ]
+    },
+    {
+      "id": "general-s5k-450-001",
+      "text": "What coming out of warm vents on Antarctica’s Mount Erebus can freeze into towers that look like ice chimneys?",
+      "correctCompletion": "Steam from the volcano",
+      "sourceName": "New Zealand Journal of Geology and Geophysics research article",
+      "sourceUrl": "https://dev.cloudfile.egi.utah.edu/files/GL03370/GL03370.pdf#page=6",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "erebus",
+        "antarctica",
+        "fumaroles"
+      ]
+    },
+    {
+      "id": "general-s5k-458-003",
+      "text": "What did researchers find mixed into a fossilized tyrannosaur dropping that showed the animal swallowed more than just meat?",
+      "correctCompletion": "Fragments of bone",
+      "sourceName": "Nature research article hosted by University of Maryland",
+      "sourceUrl": "https://science.umd.edu/biology/dudashlab/Dudash%20PDFs/DudashCarr1998Nature.pdf#page=1",
+      "category": "earth-environment",
+      "difficulty": "easy",
+      "tags": [
+        "tyrannosaur",
+        "coprolite",
+        "paleontology"
+      ]
+    },
+    {
+      "id": "general-s5k-466-002",
+      "text": "Which element’s isotopes in layers of stalagmite calcite can give scientists clues about ancient rainfall?",
+      "correctCompletion": "Oxygen",
+      "sourceName": "Climate of the Past research article hosted by Cornell College",
+      "sourceUrl": "https://www.cornellcollege.edu/academics/our-faculty/faculty-profile/source/rdenniston/Denniston%20et%20al%20%282018%29.pdf",
+      "category": "earth-environment",
+      "difficulty": "medium",
+      "tags": [
+        "caves",
+        "climate",
+        "stalagmites"
+      ]
+    }
+  ]
+}

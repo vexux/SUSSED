@@ -1,0 +1,1432 @@
+{
+  "contentPackId": "general-culture-society-008",
+  "questions": [
+    {
+      "id": "general-s5k-106-003",
+      "text": "The 1904 St. Louis Olympics included roque, an American version of what lawn game played with mallets?",
+      "correctCompletion": "Croquet",
+      "sourceName": "IOC venue overview and Olympic Studies Centre archive",
+      "sourceUrl": "https://www.olympics.com/ioc/news/st-louis-1904-olympic-venues-overview",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "olympics",
+        "mallets",
+        "st-louis",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-110-002",
+      "text": "How does poolside support staff signal that an S11 para-swimmer is approaching the end of the pool?",
+      "correctCompletion": "A tap on the swimmer",
+      "sourceName": "World Para Swimming Competition Rules",
+      "sourceUrl": "https://www.paralympic.org/sites/default/files/2026-01/2025_12_06_World%20Para%20Swimming%20Rules%20and%20Regulations%201%20February%202026%20-FINAL%20REDLINE_0.pdf#page=50",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "para",
+        "swimming",
+        "accessibility",
+        "sport"
+      ]
+    },
+    {
+      "id": "general-s5k-110-003",
+      "text": "In a 15-metre speed climbing competition, what happens to the arrangement of the holds between rounds?",
+      "correctCompletion": "It stays exactly the same",
+      "sourceName": "World Climbing",
+      "sourceUrl": "https://www1.ifsc-climbing.org/~/speed/index",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "climbing",
+        "speed",
+        "rules",
+        "sports",
+        "walls"
+      ]
+    },
+    {
+      "id": "general-s5k-113-001",
+      "text": "What do Major League Baseball clubhouse staff rub on factory-fresh baseballs to take away some of their slickness?",
+      "correctCompletion": "Special rubbing mud",
+      "sourceName": "Major League Baseball",
+      "sourceUrl": "https://www.mlb.com/news/inside-the-clubhouse-mud-rub/c-107166472",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "baseball",
+        "field",
+        "equipment",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-136-002",
+      "text": "The historic cricket scoreboard at Adelaide Oval wasn't electronic. Across how many storeys did its operators work it by hand?",
+      "correctCompletion": "Four",
+      "sourceName": "South Australian Heritage Register",
+      "sourceUrl": "https://maps.sa.gov.au/heritagesearch/HeritageItem.aspx?p_heritageno=1702",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "cricket",
+        "scoreboard",
+        "australia",
+        "heritage"
+      ]
+    },
+    {
+      "id": "general-s5k-140-002",
+      "text": "Under rugby union’s 2021 laws, a ball carrier brushes a corner flag but stays in bounds and doesn’t ground the ball against the post. What happens next?",
+      "correctCompletion": "Play continues",
+      "sourceName": "World Rugby Laws of the Game 2021",
+      "sourceUrl": "https://resources.world.rugby/worldrugby/document/2021/02/22/9b1f768b-7ee1-4169-ad61-42224d236737/World-Rugby-Laws-2021-EN-v4.pdf#page=120",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "rugby",
+        "union",
+        "laws",
+        "corner",
+        "flag"
+      ]
+    },
+    {
+      "id": "general-s5k-153-001",
+      "text": "On a tactile tournament chessboard, when does the touch-move rule count a piece as touched?",
+      "correctCompletion": "When they lift it out",
+      "sourceName": "International Chess Federation, Laws of Chess",
+      "sourceUrl": "https://handbook.fide.com/chapter/E012023",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "chess",
+        "accessibility",
+        "rules"
+      ]
+    },
+    {
+      "id": "general-s5k-157-001",
+      "text": "Under MLB’s 2026 rules, where does the batter go if a third strike gets stuck in the catcher’s mask and stays out of play?",
+      "correctCompletion": "First base",
+      "sourceName": "Major League Baseball, Official Baseball Rules 2026",
+      "sourceUrl": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf#page=47",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "baseball",
+        "official-rules",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-157-002",
+      "text": "Under USGA Rule 10.1a, how many strokes count if your club accidentally hits the ball twice during one swing?",
+      "correctCompletion": "One stroke",
+      "sourceName": "United States Golf Association, How to Make a Stroke and Multiple Hits",
+      "sourceUrl": "https://rules.usga.org/courses/rules-for-teams-2025/lessons/playing-the-ball-2/topic/accidentally-hitting-the-ball-more-than-once/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "golf",
+        "official-rules",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-157-003",
+      "text": "Under the IHF indoor handball rules, how many court players can a team use at once if it takes off its goalkeeper?",
+      "correctCompletion": "Seven",
+      "sourceName": "International Handball Federation, Rules of the Game: Indoor Handball",
+      "sourceUrl": "https://www.ihf.info/sites/default/files/2025-07/09A%20-%20Rules%20of%20the%20Game_Indoor%20Handball_E.pdf#page=13",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "handball",
+        "official-rules",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-169-002",
+      "text": "The Frisbee’s name comes from the Frisbie Pie Company: what did students reportedly toss for fun long before plastic versions?",
+      "correctCompletion": "Metal pie plates",
+      "sourceName": "The Henry Ford, Frisbie’s Pies Plate, circa 1935",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/artifact/350954",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "toys",
+        "play",
+        "design-history"
+      ]
+    },
+    {
+      "id": "general-s5k-172-001",
+      "text": "In a traditional Mongolian game where players flick marble pieces across wood, what are the targets made from?",
+      "correctCompletion": "Sheep knuckle bones",
+      "sourceName": "UNESCO, Decision 9.COM 10.29, Mongolian knuckle-bone shooting",
+      "sourceUrl": "https://ich.unesco.org/en/decisions/9.COM/10.29",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "mongolia",
+        "traditional-games",
+        "pastimes"
+      ]
+    },
+    {
+      "id": "general-s5k-179-001",
+      "text": "Before a curling match, what do ice makers sprinkle onto the rink to create the tiny bumps called pebble?",
+      "correctCompletion": "Water droplets",
+      "sourceName": "World Curling Federation, The Rules of Curling",
+      "sourceUrl": "https://worldcurling.org/wp-content/uploads/2023/07/2023-The-Rules-of-Curling.pdf#page=66",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "curling",
+        "ice",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-184-001",
+      "text": "In the 2026 UCI track cycling points race, what could a rider do to score four times as much as winning an intermediate sprint?",
+      "correctCompletion": "Lap the main group",
+      "sourceName": "Union Cycliste Internationale, 2026 Track Cycling World Championships events explained",
+      "sourceUrl": "https://www.uci.org/article/2026-tissot-uci-track-cycling-world-championships-the-events-on-the-programme-explained/46eP11hzhWrEIl7J8CRrIT",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "track-cycling",
+        "racing",
+        "rules"
+      ]
+    },
+    {
+      "id": "general-s5k-223-001",
+      "text": "The suits in a fifteenth-century hunting-themed deck included horns, hound tethers and game nooses. What other item worn by hunting dogs was a suit?",
+      "correctCompletion": "Dog collars",
+      "sourceName": "The Metropolitan Museum of Art, The Cloisters Playing Cards",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/475513?imgno=0&tabname=object-information",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "playing-cards",
+        "medieval-art",
+        "games"
+      ]
+    },
+    {
+      "id": "general-s5k-257-001",
+      "text": "In golf, a ball comes to rest against the flagstick. How much of it needs to be in the hole below the putting surface to count as holed?",
+      "correctCompletion": "Any part of the ball",
+      "sourceName": "The R&A, Rules of Golf",
+      "sourceUrl": "https://assets.randa.org/c42c7bf4-dca7-00ea-4f2e-373223f80f76/48712d47-76dc-4fd3-add1-53972c021580/2023%20Rules%20of%20Golf.pdf#page=113",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "golf",
+        "official-rules",
+        "flagstick"
+      ]
+    },
+    {
+      "id": "general-s5k-257-002",
+      "text": "What upward aerodynamic force are ski jumpers trying to gain by spreading their skis into a V?",
+      "correctCompletion": "Lift",
+      "sourceName": "Smithsonian Science Education Center, Falling with style: The science of ski jumping",
+      "sourceUrl": "https://ssec.si.edu/stemvisions-blog/falling-style-science-ski-jumping",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ski-jumping",
+        "aerodynamics",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-269-001",
+      "text": "Under the 2025 World Rowing rules, what could an underweight coxswain carry in the boat to make up the difference?",
+      "correctCompletion": "Ballast placed near them",
+      "sourceName": "World Rowing, 2025 Rules of Racing and Related Byelaws",
+      "sourceUrl": "https://worldrowing.com/wp-content/uploads/2025/04/2025-World-Rowing-Rules-of-Racing-Overall-Classic-rowing-Related-byelaws_March2025.pdf#page=8",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "rowing",
+        "coxswains",
+        "official-rules"
+      ]
+    },
+    {
+      "id": "general-s5k-269-002",
+      "text": "In the FIH’s May 2026 outdoor hockey regulations, how long is the clock stopped for defenders to put on protective gear at an initial penalty corner?",
+      "correctCompletion": "40 seconds",
+      "sourceName": "International Hockey Federation, Outdoor Tournament Regulations May 2026",
+      "sourceUrl": "https://www.fih.hockey/static-assets/pdf/fih-outdoor-tournament-regulations-may-2026.pdf?v=1.3#page=23",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "field-hockey",
+        "protection",
+        "rules"
+      ]
+    },
+    {
+      "id": "general-s5k-313-001",
+      "text": "What plant material was traditionally woven into the ball for the Southeast Asian sport sepak takraw?",
+      "correctCompletion": "Rattan",
+      "sourceName": "Singapore National Heritage Board",
+      "sourceUrl": "https://www.roots.gov.sg/ich-landing/ich/sepak-takraw",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "takraw",
+        "southeastasia",
+        "sport",
+        "rattan",
+        "weaving"
+      ]
+    },
+    {
+      "id": "general-s5k-327-002",
+      "text": "Before celluloid took over, what material was inside the wrapped ball in Jaques’s early ‘Gossima’ table-tennis set?",
+      "correctCompletion": "Cork",
+      "sourceName": "International Table Tennis Federation Museum",
+      "sourceUrl": "https://www.ittf.com/history/documents/historyoftabletennis/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "table",
+        "tennis",
+        "gossima",
+        "cork",
+        "ball",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-332-001",
+      "text": "In 2026 National Beep Baseball rules, the ball beeps. Which two bases can make a steady buzz to guide runners?",
+      "correctCompletion": "First and third base",
+      "sourceName": "National Beep Baseball Association",
+      "sourceUrl": "https://www.nbba.org/2026-nbba-rules/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "beep",
+        "baseball",
+        "accessible",
+        "sport",
+        "bases"
+      ]
+    },
+    {
+      "id": "general-s5k-333-001",
+      "text": "Before Wham-O made its plastic Hula Hoop, what material were the hoops Joan Anderson saw people swivelling in Australia?",
+      "correctCompletion": "Wood",
+      "sourceName": "The Strong National Museum of Play",
+      "sourceUrl": "https://www.museumofplay.org/toys/hula-hoop/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hula",
+        "hoop",
+        "australia",
+        "toy",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-340-002",
+      "text": "Before basketball had its own ball, what kind did James Naismith’s students throw into the peach baskets?",
+      "correctCompletion": "A soccer ball",
+      "sourceName": "National Basketball Association",
+      "sourceUrl": "https://jr.nba.com/james-naismith-invention-basketball",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "basketball",
+        "naismith",
+        "original",
+        "equipment",
+        "sports"
+      ]
+    },
+    {
+      "id": "general-s5k-340-003",
+      "text": "What tree-derived material made up 19th-century ‘guttie’ golf balls?",
+      "correctCompletion": "Gutta-percha",
+      "sourceName": "United States Golf Association",
+      "sourceUrl": "https://www.usga.org/content/dam/usga/pdf/science-of-golf/high-school/The-Ball/aerodynamics_facilitator_guide_HS.pdf#page=26",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "golf",
+        "gutta",
+        "percha",
+        "sports",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-342-003",
+      "text": "In FIDE’s tactile chessboard specification, which squares are raised so players can tell the colours apart by feel?",
+      "correctCompletion": "The black squares",
+      "sourceName": "FIDE Handbook",
+      "sourceUrl": "https://handbook.fide.com/chapter/E012023",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "chess",
+        "tactile",
+        "board",
+        "accessibility",
+        "fide"
+      ]
+    },
+    {
+      "id": "general-s5k-356-003",
+      "text": "Which long-used table-tennis ball material did the sport’s international federation decide to move away from in 2014?",
+      "correctCompletion": "Celluloid",
+      "sourceName": "International Table Tennis Federation",
+      "sourceUrl": "https://www.ittf.com/2020/01/28/transition-celluloid-plastic-balls/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "table",
+        "tennis",
+        "ball",
+        "celluloid",
+        "equipment"
+      ]
+    },
+    {
+      "id": "general-s5k-368-002",
+      "text": "Sherman Poppen’s first prototype Snurfer looked like an early snowboard. What did he fasten side by side to make it?",
+      "correctCompletion": "Two children’s skis",
+      "sourceName": "Smithsonian Lemelson Center",
+      "sourceUrl": "https://invention.si.edu/invention-stories/sherman-poppens-snurfer",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "snurfer",
+        "snowboard",
+        "invention",
+        "skis"
+      ]
+    },
+    {
+      "id": "general-s5k-369-002",
+      "text": "On a skeleton sled, which part of the racer’s body leads the way down the track?",
+      "correctCompletion": "The head",
+      "sourceName": "International Bobsleigh & Skeleton Federation",
+      "sourceUrl": "https://www.ibsf.org/fileadmin/user_upload/News/imported/Previews_as_PDF/Previews_19-20/WBERG/E/Preview_BMW_IBSF_World_Cup_19-20_WB.pdf#page=1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "skeleton",
+        "winter",
+        "sport",
+        "sledding"
+      ]
+    },
+    {
+      "id": "general-s5k-380-001",
+      "text": "What crushed material makes up the red top layer of Roland-Garros’s ‘clay’ tennis courts?",
+      "correctCompletion": "Crushed brick",
+      "sourceName": "Roland-Garros",
+      "sourceUrl": "https://www.rolandgarros.com/en-us/article/roland-garros-2018-diary-day-1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "roland",
+        "garros",
+        "tennis",
+        "clay",
+        "court"
+      ]
+    },
+    {
+      "id": "general-s5k-388-002",
+      "text": "What modern sport did William G. Morgan originally call ‘Mintonette’?",
+      "correctCompletion": "Volleyball",
+      "sourceName": "International Volleyball Federation",
+      "sourceUrl": "https://www.fivb.com/volleyball/the-game/history/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "volleyball",
+        "mintonette",
+        "sport",
+        "origin"
+      ]
+    },
+    {
+      "id": "general-s5k-402-003",
+      "text": "Before it became a race through all five boroughs, the first New York City Marathon was run entirely in what park?",
+      "correctCompletion": "Central Park",
+      "sourceName": "New York Road Runners",
+      "sourceUrl": "https://webassets.nyrr.org/nyrrwebsiteassets/TCSNYCM25_Media%20Guide_DIGITAL_M.pdf#page=141",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "marathon",
+        "new-york",
+        "running"
+      ]
+    },
+    {
+      "id": "general-s5k-403-003",
+      "text": "According to The Strong’s toy museum, what toy starred in the first TV commercial made for a toy?",
+      "correctCompletion": "Mr. Potato Head",
+      "sourceName": "The Strong National Museum of Play",
+      "sourceUrl": "https://www.museumofplay.org/toys/mr-potato-head/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "toys",
+        "television",
+        "advertising"
+      ]
+    },
+    {
+      "id": "general-s5k-407-001",
+      "text": "When Toronto’s Maple Leaf Gardens became partly a grocery store, what did a red dot in a shopping aisle mark?",
+      "correctCompletion": "The original rink’s center ice",
+      "sourceName": "National Hockey League",
+      "sourceUrl": "https://www.nhl.com/news/centennial-classic-maple-leaf-gardens-285182134",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "hockey",
+        "toronto",
+        "arenas"
+      ]
+    },
+    {
+      "id": "general-s5k-415-003",
+      "text": "What stood in playable territory on the grassy hill that used to rise out of center field at the Houston Astros’ ballpark?",
+      "correctCompletion": "A full-size flagpole",
+      "sourceName": "Major League Baseball",
+      "sourceUrl": "https://www.mlb.com/mets/news/carlos-beltran-makes-over-the-shoulder-catch-on-tal-s-hill",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "baseball",
+        "houston",
+        "ballparks"
+      ]
+    },
+    {
+      "id": "general-s5k-431-001",
+      "text": "The London 2012 Olympic velodrome used more than 50 kilometers of what material to build its 250-meter cycling track?",
+      "correctCompletion": "Wood",
+      "sourceName": "UK Olympic Delivery Authority",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/137964/ODA_Venue_Factfile_Olympic_Park_venues.pdf#page=12",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "velodrome",
+        "olympics",
+        "cycling"
+      ]
+    },
+    {
+      "id": "general-s5k-459-003",
+      "text": "What building material from temporary housing put up after Japan’s 2011 earthquake was recycled into Olympic symbols on the Tokyo 2020 medal podiums?",
+      "correctCompletion": "Aluminum",
+      "sourceName": "International Olympic Committee",
+      "sourceUrl": "https://www.olympics.com/ioc/news/tokyo-2020-s-first-medals-awarded",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tokyo-olympics",
+        "recycling",
+        "podiums"
+      ]
+    },
+    {
+      "id": "general-s5k-460-001",
+      "text": "What change to the high-jump landing pit helped make Dick Fosbury’s back-first technique practical?",
+      "correctCompletion": "Soft foam padding",
+      "sourceName": "Smithsonian Lemelson Center",
+      "sourceUrl": "https://www.invention.si.edu/invention-stories/fosbury-flop-game-changing-technique",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "high-jump",
+        "fosbury",
+        "olympics"
+      ]
+    },
+    {
+      "id": "general-s5k-468-001",
+      "text": "A shuttlecock used for a 1964 Xavante ceremonial game was made without feathers. What plant material formed both its ball and its tail?",
+      "correctCompletion": "Corn husks",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://www.si.edu/object/shuttlecock%3Anmnhanthropology_8545598",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "shuttlecocks",
+        "xavante",
+        "cornhusks"
+      ]
+    },
+    {
+      "id": "general-s5k-478-003",
+      "text": "The strip that warned outfielders they were nearing the wall at the original Yankee Stadium started as what kind of track?",
+      "correctCompletion": "A running track",
+      "sourceName": "Major League Baseball",
+      "sourceUrl": "https://www.mlb.com/cut4/how-yankee-stadium-s-monument-park-was-created-c286873704",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "baseball",
+        "yankee-stadium",
+        "warning-track"
+      ]
+    },
+    {
+      "id": "general-s5k-490-001",
+      "text": "What part of the original peach-basket goals had to be cut away so a scored basketball could drop through on its own?",
+      "correctCompletion": "The bottoms",
+      "sourceName": "Springfield College",
+      "sourceUrl": "https://springfield.edu/about/birthplace-of-basketball",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "basketball",
+        "peach-baskets",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-491-003",
+      "text": "At the 1964 Tokyo Olympics, what graphic shorthand could show a sport without visitors needing to read its name?",
+      "correctCompletion": "Pictograms",
+      "sourceName": "International Olympic Committee",
+      "sourceUrl": "https://www.olympics.com/ioc/news/the-olympic-pictograms-a-long-and-fascinating-story",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tokyo-olympics",
+        "visual-design",
+        "signage"
+      ]
+    },
+    {
+      "id": "general-s5k-497-002",
+      "text": "What do some visiting baseball players do inside Fenway Park’s Green Monster, where the public cannot normally see them do it?",
+      "correctCompletion": "Sign the wall behind the scoreboard",
+      "sourceName": "Major League Baseball",
+      "sourceUrl": "https://www.mlb.com/news/cubs-rookies-make-their-mark-on-green-monster",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "fenway",
+        "baseball",
+        "traditions"
+      ]
+    },
+    {
+      "id": "general-s5k-521-001",
+      "text": "What dance lent its name to Wham-O’s hoop toy because of the hip movements used to keep it spinning?",
+      "correctCompletion": "Hula",
+      "sourceName": "The Strong National Museum of Play",
+      "sourceUrl": "https://www.museumofplay.org/toys/hula-hoop/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hula-hoop",
+        "toys",
+        "dance"
+      ]
+    },
+    {
+      "id": "general-s5k-539-002",
+      "text": "In the early form of chess, what animal did the piece that became the bishop originally represent?",
+      "correctCompletion": "An elephant",
+      "sourceName": "Metropolitan Museum of Art Bulletin",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Islamic_Art_The_Metropolitan_Museum_of_Art_Bulletin_v_33_no_1_Spring_1975.pdf#page=50",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "chess",
+        "history",
+        "bishop"
+      ]
+    },
+    {
+      "id": "general-s5k-551-001",
+      "text": "At Tottenham Hotspur Stadium, what has to slide out of the way to uncover the field for NFL games?",
+      "correctCompletion": "The grass soccer pitch",
+      "sourceName": "Tottenham Hotspur: First tray for retractable pitch",
+      "sourceUrl": "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "stadium",
+        "London",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-558-001",
+      "text": "The lights for Major League Baseball's first night game came on in Cincinnati. Where did President Franklin Roosevelt throw the ceremonial switch?",
+      "correctCompletion": "At the White House",
+      "sourceName": "National Baseball Hall of Fame: Night games gave access to baseball to millions",
+      "sourceUrl": "https://baseballhall.org/discover/night-games-gave-access-to-baseball-to-millions",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "baseball",
+        "night",
+        "games",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-561-003",
+      "text": "What two materials form the core of a traditional leather cricket ball?",
+      "correctCompletion": "Cork and wool",
+      "sourceName": "Khadi and Village Industries Commission: Jalandhar leather sports goods report",
+      "sourceUrl": "https://kviconline.gov.in/KRDPPORTAL/portal%20data/3rd%20tranche%20condns/condn%2017%20final%20ltr%20progress%20report%20VI%20clusters.pdf#page=220",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cricket",
+        "equipment",
+        "materials",
+        "india"
+      ]
+    },
+    {
+      "id": "general-s5k-565-002",
+      "text": "On a traditional Onondaga lacrosse stick in the Smithsonian, what material was laced through the bent wooden head for the pocket?",
+      "correctCompletion": "Hide",
+      "sourceName": "Smithsonian National Museum of the American Indian: Lacrosse stick",
+      "sourceUrl": "https://www.si.edu/object/lacrosse-stick%3ANMAI_143024",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "lacrosse",
+        "onondaga",
+        "sports",
+        "heritage"
+      ]
+    },
+    {
+      "id": "general-s5k-565-003",
+      "text": "The Smithsonian's Joe DiMaggio Louisville Slugger is made from which tree's wood?",
+      "correctCompletion": "Ash",
+      "sourceName": "Smithsonian National Museum of American History: Genuine Joe DiMaggio Louisville Slugger",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_1120897",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "baseball",
+        "wood",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-577-002",
+      "text": "Where is the water deepest in the pit of a standard 3,000 m steeplechase?",
+      "correctCompletion": "Right after the barrier",
+      "sourceName": "World Athletics: 3000 Metres Steeplechase",
+      "sourceUrl": "https://worldathletics.org/disciplines/middle-long-distance/3000-metres-steeplechase",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "athletics",
+        "steeplechase",
+        "track"
+      ]
+    },
+    {
+      "id": "general-s5k-582-003",
+      "text": "Which team event at the 1912 Stockholm Olympics involved two groups pulling in opposite directions?",
+      "correctCompletion": "Tug-of-war",
+      "sourceName": "International Olympic Committee: Stockholm 1912 Olympic venues overview",
+      "sourceUrl": "https://www.olympics.com/ioc/news/stockholm-1912-olympic-venues-overview",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "olympics",
+        "history",
+        "stockholm"
+      ]
+    },
+    {
+      "id": "general-s5k-591-002",
+      "text": "On the wooden toy called Jacob's Ladder, what holds the blocks together while making one seem to tumble all the way down?",
+      "correctCompletion": "Ribbons",
+      "sourceName": "Smithsonian National Museum of Natural History: Jacob’s Ladder",
+      "sourceUrl": "https://www.si.edu/object/jacobs-ladder%3Anmnheducation_11020350",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "toys",
+        "illusion",
+        "folk",
+        "craft"
+      ]
+    },
+    {
+      "id": "general-s5k-619-001",
+      "text": "Under FIBA’s 2024 rules, your team accidentally puts the ball through its own basket from behind the three-point line. How many points does the other team get?",
+      "correctCompletion": "Two points",
+      "sourceName": "FIBA Official Basketball Rules 2024, Article 16.2.2",
+      "sourceUrl": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2024-v10a.pdf#page=21",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "basketball",
+        "fiba",
+        "scoring"
+      ]
+    },
+    {
+      "id": "general-s5k-619-002",
+      "text": "Under 2026 ITF tennis rules, a player throws their racket and it hits the ball back into the correct court while out of their hand. What’s the ruling?",
+      "correctCompletion": "The player loses the point",
+      "sourceName": "ITF 2026 Rules of Tennis",
+      "sourceUrl": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf#page=13",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tennis",
+        "itf",
+        "rules",
+        "sport"
+      ]
+    },
+    {
+      "id": "general-s5k-640-001",
+      "text": "Which game became much easier to understand once Johnny Carson and Eva Gabor tangled themselves up on a colored mat on The Tonight Show?",
+      "correctCompletion": "Twister",
+      "sourceName": "The Strong National Museum of Play: Twister",
+      "sourceUrl": "https://www.museumofplay.org/toys/twister/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "toys",
+        "game",
+        "television"
+      ]
+    },
+    {
+      "id": "general-s5k-640-002",
+      "text": "Teacher Eleanor Abbott designed which colorful board game to keep children entertained as they recovered from polio in hospital?",
+      "correctCompletion": "Candy Land",
+      "sourceName": "The Strong National Museum of Play: Candy Land",
+      "sourceUrl": "https://www.museumofplay.org/toys/candy-land/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "board",
+        "games",
+        "toy",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-640-004",
+      "text": "What did squares like Honor and Idleness represent in Milton Bradley’s original Checkered Game of Life?",
+      "correctCompletion": "Virtues and vices",
+      "sourceName": "Smithsonian National Museum of American History: Checkered Game of Life",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_321475",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "milton",
+        "bradley",
+        "game",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-652-001",
+      "text": "Pac-Man's creator Toru Iwatani said he saw the shape for the character while eating which sliced food?",
+      "correctCompletion": "Pizza",
+      "sourceName": "Game Developer: Interview with Toru Iwatani",
+      "sourceUrl": "https://media.gdcvault.com/GD_Mag_Archives/GDM_December_2005.pdf#page=28",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "video",
+        "games",
+        "design",
+        "pac",
+        "man"
+      ]
+    },
+    {
+      "id": "general-s5k-671-001",
+      "text": "In Chess960, although the back rank is shuffled, the king still has to start somewhere between which two pieces?",
+      "correctCompletion": "The two rooks",
+      "sourceName": "FIDE Rules Commission",
+      "sourceUrl": "https://rcc.fide.com/guidelinesii/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "chess960",
+        "starting",
+        "layout"
+      ]
+    },
+    {
+      "id": "general-s5k-677-001",
+      "text": "Before rubber inserts, what part of a pig could be inflated to make the inside of a rugby ball?",
+      "correctCompletion": "The bladder",
+      "sourceName": "World Rugby Museum",
+      "sourceUrl": "https://worldrugbymuseum.com/from-the-vaults/evolution-of-rugby/the-evolution-of-the-rugby-ball",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "rugby",
+        "ball",
+        "equipment",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-681-003",
+      "text": "A traditional pinball machine can detect a hard shove when what hanging part swings into a metal ring?",
+      "correctCompletion": "A pendulum",
+      "sourceName": "U.S. Patent 5,611,731, technical background",
+      "sourceUrl": "https://patents.google.com/patent/US5611731A/en",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pinball",
+        "tilt",
+        "games"
+      ]
+    },
+    {
+      "id": "general-s5k-693-001",
+      "text": "In FIVB volleyball, which defensive specialist must wear a uniform whose main color differs from the rest of the team's?",
+      "correctCompletion": "The libero",
+      "sourceName": "FIVB Official Volleyball Rules 2025–2028",
+      "sourceUrl": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf#page=44",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "volleyball",
+        "uniform",
+        "rules"
+      ]
+    },
+    {
+      "id": "general-s5k-693-002",
+      "text": "In track races using a certified start system, what reaction time triggers a possible false-start alert?",
+      "correctCompletion": "Under a tenth of a second",
+      "sourceName": "World Athletics Competition and Technical Rules",
+      "sourceUrl": "https://worldathletics.org/download/download?filename=8ad6b6e0-12a5-44e7-a449-2de401c719ef.pdf&urlslug=C1.1+%26+C2.1+-+Competition+Rules+%26+Technical+Rules#page=63",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "athletics",
+        "starting",
+        "blocks",
+        "timing"
+      ]
+    },
+    {
+      "id": "general-s5k-697-002",
+      "text": "In a traditional ‘Genji incense’ game, each vertical line on a player's answer card stands for what?",
+      "correctCompletion": "A scent",
+      "sourceName": "The Metropolitan Museum of Art, The Tale of Genji exhibition catalogue",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Tale_of_Genji_A_Japanese_Classic_Illuminated.pdf#page=256",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "genjiko",
+        "incense",
+        "game"
+      ]
+    },
+    {
+      "id": "general-s5k-718-001",
+      "text": "What black-and-white striped outfit did Barbie wear for her debut in 1959?",
+      "correctCompletion": "A swimsuit",
+      "sourceName": "Mattel archive, Debut Barbie Gold Label notes",
+      "sourceUrl": "https://m.service.mattel.com/us/Technical/TechnicalProductDetail?catid=529&prodno=N5006&siteid=27",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "barbie",
+        "toy",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-744-002",
+      "text": "An early basketball scoreboard had a clock and two nails. What was hung on the nails rather than shown with electric lights?",
+      "correctCompletion": "The teams' scores",
+      "sourceName": "Smithsonian National Museum of American History, Nissen Scoremaster",
+      "sourceUrl": "https://www.si.edu/object/nissen-scoremaster-cadet-scoreboard%3Anmah_1372122",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "basketball",
+        "early",
+        "scoreboard"
+      ]
+    },
+    {
+      "id": "general-s5k-749-002",
+      "text": "What holds the wooden rods together in a Yamato block puzzle at the Smithsonian?",
+      "correctCompletion": "Notches cut into them",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/yamato-block-puzzle-once-owned-olive-c-hazlett%3Anmah_1692561",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "yamato",
+        "japanese",
+        "puzzle"
+      ]
+    },
+    {
+      "id": "general-s5k-762-002",
+      "text": "Before it was marketed under Ernő Rubik's name, what was his twisting puzzle originally called?",
+      "correctCompletion": "Magic Cube",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_1030876",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "rubik",
+        "puzzle",
+        "original",
+        "name"
+      ]
+    },
+    {
+      "id": "general-s5k-780-002",
+      "text": "The original Zamboni was developed for a rink called Iceland. In what U.S. state was that rink?",
+      "correctCompletion": "California",
+      "sourceName": "Frank J. Zamboni & Co.",
+      "sourceUrl": "https://zamboni.com/zamboni-company-celebrates-60th-anniversary/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "zamboni",
+        "ice-rink",
+        "sports",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-788-002",
+      "text": "How could artistic swimmers at London 2012 hear their routine’s music when they were completely under the surface?",
+      "correctCompletion": "Underwater speakers",
+      "sourceName": "London 2012 Olympic Games official guide",
+      "sourceUrl": "https://library.olympics.com/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=158773&parentDocumentId=71295&skipCopyright=true&skipWatermark=true#page=51",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "artistic-swimming",
+        "olympics",
+        "music",
+        "speakers"
+      ]
+    },
+    {
+      "id": "general-s5k-791-003",
+      "text": "The 1988 commercial bungy jump near Queenstown sent customers off the Kawarau River Bridge. How high above the river was the bridge?",
+      "correctCompletion": "43 metres",
+      "sourceName": "Te Ara, Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/mi/tourist-industry/print",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "kawarau",
+        "bungy",
+        "bridge",
+        "queenstown"
+      ]
+    },
+    {
+      "id": "general-s5k-793-001",
+      "text": "The original Ferris wheel at Chicago’s 1893 World’s Fair carried people in 36 enclosed cars. How many riders fit in just one car?",
+      "correctCompletion": "Sixty",
+      "sourceName": "Chicago History Museum, Chicago Historical Society",
+      "sourceUrl": "https://www.chicagohistory.org/app/uploads/2016/10/chm-historylab-ferriswheel-01.pdf#page=1",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ferris-wheel",
+        "chicago",
+        "worlds-fair",
+        "capacity"
+      ]
+    },
+    {
+      "id": "general-s5k-803-003",
+      "text": "Australia scored 31 goals against American Samoa in a 2001 World Cup qualifier. How many did just one player, Archie Thompson, score?",
+      "correctCompletion": "Thirteen",
+      "sourceName": "FIFA",
+      "sourceUrl": "https://ipt.fifa.com/tournaments/mens/worldcup/2002korea-japan/news/the-story-behind-an-unlikely-world-record",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "world-cup-qualifying",
+        "archie-thompson",
+        "football",
+        "goals"
+      ]
+    },
+    {
+      "id": "general-s5k-806-001",
+      "text": "In a study of horse vision, white, yellow and bright blue all stood out better than which familiar color then used to mark jumps?",
+      "correctCompletion": "Orange",
+      "sourceName": "Applied Animal Behaviour Science, Paul and Stevens",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988441/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "horse-vision",
+        "horseracing",
+        "jumps",
+        "contrast"
+      ]
+    },
+    {
+      "id": "general-s5k-808-001",
+      "text": "A folding game board made in fifteenth-century Venice had chess squares on one side. What game could you play after flipping it over?",
+      "correctCompletion": "Backgammon",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/469715",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "venice",
+        "chess",
+        "backgammon",
+        "folding",
+        "board"
+      ]
+    },
+    {
+      "id": "general-s5k-810-002",
+      "text": "To decide how many tiles of each letter to put in Scrabble, Alfred Butts counted letters from the front page of which newspaper?",
+      "correctCompletion": "The New York Times",
+      "sourceName": "Hasbro, Scrabble history",
+      "sourceUrl": "https://investor.hasbro.com/static-files/8d5bbfea-18c9-4bf1-8e70-0585a4cfb756#page=2",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "scrabble",
+        "letters",
+        "alfred-butts",
+        "newspapers"
+      ]
+    },
+    {
+      "id": "general-s5k-822-001",
+      "text": "On Wrigley Field’s hand-operated scoreboard, what color tells the crowd that the inning displayed is still in progress?",
+      "correctCompletion": "Yellow",
+      "sourceName": "Chicago Cubs, MLB",
+      "sourceUrl": "https://www.mlb.com/cubs/guide/wrigley-field-scoreboard",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "baseball",
+        "wrigley-field",
+        "scoreboard",
+        "innings"
+      ]
+    },
+    {
+      "id": "general-s5k-822-003",
+      "text": "A nineteenth-century jigsaw called Clemens’ Silent Teacher broke its illustrated board into pieces. What school subject was assembling it meant to teach?",
+      "correctCompletion": "Geography",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1692386",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jigsaw",
+        "silent-teacher",
+        "clemens",
+        "map"
+      ]
+    },
+    {
+      "id": "general-s5k-831-002",
+      "text": "Fenway Park’s Green Monster used to have a net above it. Why did stadium employees need a ladder to reach the top of the wall?",
+      "correctCompletion": "To collect baseballs from the net",
+      "sourceName": "Boston Red Sox, MLB",
+      "sourceUrl": "https://www.mlb.com/redsox/news/fenway-park-green-monster-ladder-history",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "fenway",
+        "green-monster",
+        "ladder",
+        "baseballs"
+      ]
+    },
+    {
+      "id": "go-board-black-white",
+      "text": "The strategy board game Go is played with black and white stones on a grid, traditionally a ____-by-19 board.",
+      "correctCompletion": "19",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "games",
+        "go"
+      ]
+    },
+    {
+      "id": "judo-origin-japan",
+      "text": "Judo was developed in ____ by Kanō Jigorō.",
+      "correctCompletion": "Japan",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "martial-arts"
+      ]
+    },
+    {
+      "id": "mahjong-four-players",
+      "text": "The traditional Chinese tile game Mahjong is most commonly played by ____ players.",
+      "correctCompletion": "four",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "games",
+        "mahjong"
+      ]
+    },
+    {
+      "id": "marathon-distance-km",
+      "text": "The official marathon distance is 42.195 ____.",
+      "correctCompletion": "kilometers",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "running"
+      ]
+    },
+    {
+      "id": "olympic-rings-five",
+      "text": "The Olympic symbol consists of ____ interlaced rings.",
+      "correctCompletion": "five",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "sudoku-nine-by-nine",
+      "text": "A standard Sudoku puzzle uses a ____-by-9 grid.",
+      "correctCompletion": "9",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "puzzles",
+        "sudoku"
+      ]
+    },
+    {
+      "id": "general-s5k-005-009",
+      "text": "Nepal’s two-part flag has a crescent in the upper section and what white symbol in the lower section?",
+      "correctCompletion": "The Sun",
+      "sourceName": "Constitution of Nepal — Article 8, hosted on WIPO Lex",
+      "sourceUrl": "https://cdn.nestjs.wipolex.wji.prd.web1.wipo.int/wipolex/en/legislation/details/16153",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "nepal",
+        "flags",
+        "symbols"
+      ]
+    },
+    {
+      "id": "general-s5k-021-001",
+      "text": "Canada simplified its original 13-point maple leaf design so it would be easier to recognise on a windy day. How many points did it keep?",
+      "correctCompletion": "11",
+      "sourceName": "Canadian Heritage",
+      "sourceUrl": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "canada",
+        "maple-leaf",
+        "flag-design"
+      ]
+    },
+    {
+      "id": "general-s5k-021-002",
+      "text": "On Bhutan’s flag, what is the white dragon clutching to represent the country’s wealth?",
+      "correctCompletion": "Jewels",
+      "sourceName": "Bhutan Ministry of Foreign Affairs",
+      "sourceUrl": "https://www.mfa.gov.bt/wp-content/uploads/2022/12/window-on-Bhutan-2022.pdf#page=49",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "bhutan",
+        "dragon",
+        "flag"
+      ]
+    },
+    {
+      "id": "general-s5k-021-004",
+      "text": "In 2017, Montréal added a tree to the centre of its flag to represent Indigenous peoples. What kind of tree did it choose?",
+      "correctCompletion": "A white pine",
+      "sourceName": "City of Montréal",
+      "sourceUrl": "https://montreal.ca/en/articles/montreals-flag-and-coat-arms-38303",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "montreal",
+        "flag",
+        "white-pine"
+      ]
+    },
+    {
+      "id": "general-s5k-084-002",
+      "text": "What sits in the center stripe of New Zealand's coat of arms to represent its sea trade?",
+      "correctCompletion": "Three ships",
+      "sourceName": "Manatū Taonga, New Zealand Ministry for Culture and Heritage",
+      "sourceUrl": "https://www.mch.govt.nz/our-work/flags-anthems-and-emblems/coat-arms",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "new-zealand",
+        "national-symbols",
+        "heraldry"
+      ]
+    },
+    {
+      "id": "general-s5k-144-003",
+      "text": "Which Himalayan country chose the takin, a stocky hoofed mammal with a resemblance to both a goat and an antelope, as its national animal?",
+      "correctCompletion": "Bhutan",
+      "sourceName": "Bhutan Ministry of Energy and Natural Resources; San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://www.moenr.gov.bt/wp-content/uploads/2024/04/water-bhutan-future.pdf#page=14",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "bhutan",
+        "national",
+        "animal",
+        "mammals"
+      ]
+    },
+    {
+      "id": "general-s5k-312-002",
+      "text": "The Statue of Liberty has a detail that visitors can’t see from the ground: what lies broken near her feet?",
+      "correctCompletion": "Chains",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/stli/faqs.htm",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "statue",
+        "liberty",
+        "sculpture",
+        "symbolism",
+        "newyork"
+      ]
+    },
+    {
+      "id": "general-s5k-346-002",
+      "text": "After World War I, New Zealand soldiers at Sling Camp in England cut the image of what bird into a chalk hillside?",
+      "correctCompletion": "A kiwi",
+      "sourceName": "Governor-General of New Zealand",
+      "sourceUrl": "https://gg.govt.nz/publications/kiwi-release-otanewainuku-forest",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "newzealand",
+        "kiwi",
+        "chalk",
+        "hillside",
+        "england"
+      ]
+    },
+    {
+      "id": "general-s5k-382-002",
+      "text": "Nunavut’s flag shows an inuksuk. What kind of real-world landmark is it based on?",
+      "correctCompletion": "A marker made of stones",
+      "sourceName": "Commissioner of Nunavut",
+      "sourceUrl": "https://commissioner.gov.nu.ca/en/symbols.pdf#page=1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "nunavut",
+        "flag",
+        "inuksuk",
+        "symbols"
+      ]
+    },
+    {
+      "id": "general-s5k-408-001",
+      "text": "What animal appears with wings and an open book on the city of Venice’s coat of arms?",
+      "correctCompletion": "A lion",
+      "sourceName": "City of Venice",
+      "sourceUrl": "https://dam.comune.venezia.it/api/resource/c3a97309-8f43-4773-96d2-5ee51d381db5#page=13",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "venice",
+        "heraldry",
+        "emblems"
+      ]
+    },
+    {
+      "id": "general-s5k-427-001",
+      "text": "The U.S. Great Seal repeats the number of original colonies in several places. How many arrows is the eagle holding?",
+      "correctCompletion": "Thirteen",
+      "sourceName": "U.S. Citizenship and Immigration Services",
+      "sourceUrl": "https://www.uscis.gov/sites/default/files/document/guides/M-76.pdf#page=32",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "great-seal",
+        "united-states",
+        "heraldry"
+      ]
+    },
+    {
+      "id": "general-s5k-501-001",
+      "text": "Canada planned a canoe image for its new one-dollar coin. Why did the mint put a loon on it instead?",
+      "correctCompletion": "The original dies went missing",
+      "sourceName": "Royal Canadian Mint",
+      "sourceUrl": "https://www.mint.ca/en/blog/2022-07-a-tale-of-two-designs-loonie",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "canada",
+        "loonie",
+        "coin-design"
+      ]
+    }
+  ]
+}

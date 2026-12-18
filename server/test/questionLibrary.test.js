@@ -37,36 +37,9 @@ test("loads all General JSON content packs with existing answer and source data"
         loaded.find(({ id }) => id === "wombat-cubes").sourceUrl,
         "https://www.nature.com/articles/s41586-018-0751-9"
     );
-    const loadedPackIds = new Set(loaded.map(({ contentPackId }) => contentPackId));
-    assert.deepEqual(loadedPackIds, new Set(reconciliation.packCounts.map(({ contentPackId }) => contentPackId)));
-    for (const historicalPackId of [
-        "wildlife",
-        "space",
-        "world-and-culture",
-        "general-facts-batch-2026-10",
-        "general-expansion-pilot-2026-10",
-        "general-expansion-batch-001",
-        "general-expansion-batch-001-reviewed-2026-10-15",
-        "general-expansion-batch-002-reviewed-2026-10-15",
-        "general-expansion-recovery-2026-10",
-        "general-research-pilot-2026-10-15",
-        "general-expansion-batch-001-500-reviewed-2026-10-15",
-        "general-expansion-batch-001-recovery-reviewed-2026-10-15"
-    ]) {
-        assert.ok(loadedPackIds.has(historicalPackId), `Missing historical pack ${historicalPackId}`);
-    }
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "general-expansion-batch-001-500-reviewed-2026-10-15").length,
-        483
-    );
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "general-expansion-batch-001-recovery-reviewed-2026-10-15").length,
-        138
-    );
-    assert.equal(
-        loaded.filter(({ contentPackId }) => contentPackId === "general-expansion-batch-002-reviewed-2026-10-15").length,
-        12
-    );
+    const expected = generalLedger.questionRecords.map(({ legacyIdentity: { contentPackId, questionId } }) =>
+        `${contentPackId}/${questionId}`);
+    assert.deepEqual(loaded.map(({ contentPackId, id }) => `${contentPackId}/${id}`).sort(), expected.sort());
     assert.equal(
         loaded.find(({ id }) => id === "lyrebird-sound-mimicry").correctCompletion,
         "engines"

@@ -1,0 +1,835 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-mystery-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-towel-exhibit",
+      "prompt": "A museum exhibits a damp towel under glass. What legendary event does {{player1}} claim made it famous?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "target-one",
+        "tone-surreal",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-001-013",
+      "prompt": "The doorbell camera shows {{player1}} arriving with no bags. What's in the next frame that proves they're moving in?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-002-010",
+      "prompt": "{{player1}} got their shopping bag mixed up with a magician's. What's the first thing they pull out that isn't a prop?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-003-007",
+      "prompt": "The laundromat has one tiny washing machine marked “Staff Only.” What's inside when {{player1}} finally gets a look?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-003-017",
+      "prompt": "{{player1}} finds their house keys inside a prize claw machine. What's the one thing in the pile they try to grab first instead?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-003-020",
+      "prompt": "{{player1}} volunteers to draw the sketch for a witness who only saw the suspect from behind. What detail do they shade in extra dark?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-003-025",
+      "prompt": "Three pigeons wait outside {{player1}}'s window every morning. Today they each have the same thing in their beaks. Name it.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-004-017",
+      "prompt": "A stranger shakes {{player1}}'s hand and says, “You kept your end of the deal.” What's in the stranger's other hand?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-005-016",
+      "prompt": "{{player1}} hands the dog walker a sealed envelope. What's in it that makes the walker address the dog differently?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-006-003",
+      "prompt": "{{player1}} borrowed a cat carrier so their landlord would think they had a cat. What do they actually have to coax out of it?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-006-018",
+      "prompt": "{{player1}} opens a secret compartment in the library desk. What's written on the note that stops them from opening the second one?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-006-021",
+      "prompt": "{{player1}} takes a stuffed toy to the dry cleaner. What comes back clipped to its ear that means someone recognized it?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-007-005",
+      "prompt": "{{player1}} expects a dead battery when their alarm stops. What does the note under the clock demand instead?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-007-010",
+      "prompt": "The lost-and-found hands {{player1}} a left shoe. What clue inside makes them refuse to tell anyone whose it is?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-007-015",
+      "prompt": "{{player1}} goes to the beach with a metal detector and finds something that scoots away when it beeps. Name it.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-007-017",
+      "prompt": "{{player1}} comes home to find the couch still warm. They live alone. What's the one thing the visitor tidied?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-008-024",
+      "prompt": "{{player1}} opens a fan letter that says “biggest fan” twelve times. What's enclosed that makes the claim hard to argue with?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-009-002",
+      "prompt": "The teacup at the flea market has {{player1}}'s name on it. What's the seller's reason for refusing to let them buy it?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-009-020",
+      "prompt": "{{player1}} gives a friend the wrong key before their trip. What does it unlock that makes the friend delay coming home?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-010-009",
+      "prompt": "{{player1}} reads yesterday's newspaper at breakfast. The crossword clues are all about their own evening. Give us 1 Across.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-012-009",
+      "prompt": "The cloakroom hands {{player1}} a formal jacket with a medal inside. Name the achievement printed on the medal that makes them put it on.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-013-002",
+      "prompt": "At a wedding, {{player1}} opens a card that says “Check under your chair.” There's no cash there. Write the three words on the object they find.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-013-014",
+      "prompt": "At dawn, a paper plane lands on {{player1}}'s pillow. It isn't a love note. Unfold it and write the one sentence inside.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-014-005",
+      "prompt": "The coat check has lost {{player1}}'s jacket and brought back the same jacket in a doll's size. Give us the clerk's completely straight-faced explanation.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-015-003",
+      "prompt": "The judge asks {{player1}} if the evidence can be eaten. Give us the lawyer's reply that gets them handed a fork.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-015-010",
+      "prompt": "{{player1}}'s library card starts giving them one-word hints about who borrowed the book last. Type the hint they wish they hadn't read.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-015-016",
+      "prompt": "“Dear {{player1}}, thanks for lending me your keys.” Finish the note from someone who borrowed the keys but never went through a door.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-017-003",
+      "prompt": "At the library, {{player1}} spots a due-date slip for a book that hasn't been written. Give it a title that makes them miss the due date on purpose.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-017-006",
+      "prompt": "{{player1}} puts a bowl outside labeled “Take one.” A neighbor leaves one instead. Write the note attached to the thing they leave.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-017-017",
+      "prompt": "The restaurant calls {{player1}} to ask if they left a hat behind. Write their reply after they realize it belongs to a statue they walked past.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-018-003",
+      "prompt": "The detective says the footprints go in circles. {{player1}} points out they aren't human. Name the unlikely thing that made them.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-018-021",
+      "prompt": "The lift doors jam just high enough for {{player1}} to see a pair of shoes. What do the shoes say first?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-018-025",
+      "prompt": "{{player1}} takes a thermos to a fortune teller. Type the one thing the fortune teller sees in the steam instead of the future.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-019-020",
+      "prompt": "A fortune teller points to the only unpaid item in {{player1}}'s shopping cart and refuses to read their future. Name the item.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-020-017",
+      "prompt": "At the barber, {{player1}} says “Just take a little off.” The barber unties a cord instead. Name the thing that comes loose.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-020-023",
+      "prompt": "The hotel lobby has a fountain full of room keys. {{player1}} fishes one out. Write the tiny engraving that makes it worth a complaint.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-021-020",
+      "prompt": "A single lamp in {{player1}}'s flat blinks every time a neighbor says their name. Give us the text they send when it won't stop.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-022-006",
+      "prompt": "“Two minutes for cross-examination.” Give {{player1}} the first question for the toddler who may have eaten the evidence.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-022-017",
+      "prompt": "The blindfold is lifted and {{player1}} sees twelve identical donuts, except one has a tiny flag. Write what's on the flag.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-023-010",
+      "prompt": "In the middle of a serious tour, {{player1}} finds a button labeled “Turn me back into a statue.” Give the guide's hurried next sentence.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-025-018",
+      "prompt": "The stairwell echoes someone saying “nice try.” {{player1}} hasn't done anything yet. Type the angry line they yell back.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-027-008",
+      "prompt": "A balloon floats in through {{player1}}'s attic window with a party invitation on it. Write the location line that isn't “the attic.”",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-027-020",
+      "prompt": "When the jury comes back, {{player1}} is thanked for the snacks but nobody mentions the verdict. Give the line they say to bring it back up.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-028-017",
+      "prompt": "“Use your inside voice,” says the court clerk. {{player1}} hands over a note instead. Write the note that somehow gets them told to lower it again.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-028-020",
+      "prompt": "At sunrise, {{player1}} finds a photo of yesterday's sunset stuck to the inside of the window. Write the caption that proves it wasn't taken yesterday.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-029-005",
+      "prompt": "At an antique shop, {{player1}} gets a free key with every purchase. Write the clerk's whispered warning about using more than one.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-029-018",
+      "prompt": "The library book has a tiny arrow pointing out of {{player1}}'s window. Type the footnote they find on the page with the arrow.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-030-019",
+      "prompt": "An empty package arrives for {{player1}} with “This side up” on six sides. Write the instruction the courier gives before leaving it.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-032-012",
+      "prompt": "At the aquarium, two schools of fish exchange places the second {{player1}} gets there. Give the tour guide's theory without naming the species.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-032-017",
+      "prompt": "The court orders {{player1}} to reenact how they let the cake fall, but gives them a pillow instead. Describe the moment the jury still gasps.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-032-024",
+      "prompt": "“Please forward this to the right person.” Give the first complaint in {{player1}}'s letter to whoever keeps leaving miniature stairs in the stairwell.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-033-015",
+      "prompt": "A club claims {{player1}} has been an honorary member since birth. Give the one-line perk on their new card that makes them refuse it.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-034-014",
+      "prompt": "The local aquarium holds one seat at its gala for {{player1}}. The invitation is scented like a fish's worst fear. Name the scent.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-036-006",
+      "prompt": "{{player1}} claims a glove at lost property. The little finger is worn through from the inside. What’s the clerk’s theory?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-038-020",
+      "prompt": "Every clock in the station stops when {{player1}} says “one last thing.” Give the last thing that finally makes the staff start them again.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-039-022",
+      "prompt": "“It can't possibly be the lock.” Give the locksmith's conclusion after {{player1}} inserts a spoon and the drawer says hello.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-040-009",
+      "prompt": "“Do not open until Friday.” {{player1}} opens it on Thursday and finds a complaint already on top. Give the first line.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-002-017",
+      "prompt": "{{player1}} keeps leaving the balcony light on. {{player2}} across the street thinks it's a signal. What shows up in response?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-003-016",
+      "prompt": "{{player1}} claims a coffee ring on {{player2}}'s desk is a map. Where does it actually lead?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-007-006",
+      "prompt": "{{player1}} gets home just in time to tell {{player2}} not to open the curtains. What is the whole street waiting to see?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-008-007",
+      "prompt": "{{player1}} stashes a note in a bowling ball. {{player2}} sticks their fingers in and pulls it out. What were they not supposed to read?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-009-015",
+      "prompt": "{{player1}} is sure {{player2}} has been using their bicycle. They don't check the lock. What detail on the seat proves it?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-012-004",
+      "prompt": "{{player1}} accuses {{player2}} of pulling too hard on the wishbone, then realizes they can prove it. Name the piece of evidence.",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-013-022",
+      "prompt": "{{player1}} rescues {{player2}}'s lost gloves from a pawn shop. One has been used. Write the extremely specific task on the pawn ticket.",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-015-025",
+      "prompt": "{{player1}} and {{player2}} both claim a chair is theirs. Instead of a name underneath it, there's an instruction. Write it.",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-031-013",
+      "prompt": "“Can we agree it was all a dream?” Write {{player1}}'s follow-up after {{player2}} produces a receipt with both their names on it.",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-032-010",
+      "prompt": "{{player1}} and {{player2}} come home from the airport with the same stranger’s suitcase. How do they describe it to lost property?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-dot-034-010",
+      "prompt": "At the rental desk, {{player1}} and {{player2}} both get blamed for the same missing paddle. Give the one thing the paddle did that clears them.",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    },
+    {
+      "id": "bruh-b003-r14-missing-snack-wrong-clue",
+      "prompt": "{{player1}}, {{player2}}, and {{player3}} investigate who took the office’s last snack. What clue points them in the completely wrong direction?",
+      "requiredPlayers": 3,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-mystery-001"
+    }
+  ]
+}

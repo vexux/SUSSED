@@ -1,0 +1,1117 @@
+{
+  "contentPackId": "general-space-astronomy-003",
+  "questions": [
+    {
+      "id": "general-s5k-002-002",
+      "text": "On a live Apollo 7 broadcast, Walter Schirra steered a floating pen around the capsule without touching it. What did he use to push it?",
+      "correctCompletion": "His breath",
+      "sourceName": "NASA — Space Pens, Pencils, and How NASA Takes Notes in Space",
+      "sourceUrl": "https://www.nasa.gov/technology/tech-transfer-spinoffs/space-pens-pencils-and-how-nasa-takes-notes-in-space/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "television",
+        "weightlessness"
+      ]
+    },
+    {
+      "id": "general-s5k-003-004",
+      "text": "Voyager’s Golden Record sleeve tells whoever finds it how fast to play it, using a unit based on which element’s atom?",
+      "correctCompletion": "Hydrogen",
+      "sourceName": "NASA Science — Golden Record Cover",
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/golden-record-cover/",
+      "category": "space-astronomy",
+      "difficulty": "hard",
+      "tags": [
+        "voyager",
+        "golden-record",
+        "timekeeping"
+      ]
+    },
+    {
+      "id": "general-s5k-003-005",
+      "text": "The map on Voyager’s Golden Record uses naturally flashing objects as landmarks to show where we live. What are they?",
+      "correctCompletion": "Pulsars",
+      "sourceName": "NASA Science — Golden Record Cover",
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/golden-record-cover/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "voyager",
+        "star-maps",
+        "golden-record"
+      ]
+    },
+    {
+      "id": "general-s5k-014-003",
+      "text": "Soviet controllers steered Lunokhod 2 from Earth. What did the rover send back so they could see where they were driving?",
+      "correctCompletion": "Pictures from its TV cameras",
+      "sourceName": "NASA",
+      "sourceUrl": "https://solarsystem.nasa.gov/system/downloadable_items/159_Technology_Reports_-EE-Report_FINAL_20072.pdf#page=87",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "lunokhod",
+        "moon",
+        "lunar-rover"
+      ]
+    },
+    {
+      "id": "general-s5k-014-004",
+      "text": "Why did NASA put a tiny patch of uranium on the cover of the Voyager Golden Record?",
+      "correctCompletion": "To let finders estimate its age",
+      "sourceName": "NASA",
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/golden-record-cover/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "voyager",
+        "golden-record",
+        "uranium"
+      ]
+    },
+    {
+      "id": "general-s5k-017-003",
+      "text": "When Apollo 11’s moonwalk camera first sent a picture to the Goldstone station, what was wrong with its orientation?",
+      "correctCompletion": "It was upside down",
+      "sourceName": "NASA Apollo Lunar Surface Journal",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/ApolloTV-Acrobat5.pdf#page=2",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo-11",
+        "moonwalk",
+        "goldstone"
+      ]
+    },
+    {
+      "id": "general-s5k-022-002",
+      "text": "NASA reported that Space Shuttle heat-shield tiles needed to be waterproofed again after flights. What removed the waterproofing?",
+      "correctCompletion": "Heat during atmospheric reentry",
+      "sourceName": "NASA Technical Reports Server",
+      "sourceUrl": "https://ntrs.nasa.gov/api/citations/19970001904/downloads/19970001904.pdf#page=37",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "space-shuttle",
+        "heat-tiles",
+        "waterproofing"
+      ]
+    },
+    {
+      "id": "general-s5k-042-005",
+      "text": "With no breeze on the Moon, what held the top of Apollo 11’s flag out so the fabric wouldn’t just hang down?",
+      "correctCompletion": "A horizontal telescoping rod",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/50-years-ago-one-small-step-one-giant-leap/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo-11",
+        "flag",
+        "metal-rod"
+      ]
+    },
+    {
+      "id": "general-s5k-042-007",
+      "text": "What optical device did astronauts use aboard early Mercury capsules to get a precise look at Earth below?",
+      "correctCompletion": "A periscope",
+      "sourceName": "Smithsonian National Air and Space Museum",
+      "sourceUrl": "https://www.si.edu/object/periscope-mercury%3Anasm_A19770561000",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "project-mercury",
+        "periscope",
+        "nasa"
+      ]
+    },
+    {
+      "id": "general-s5k-046-005",
+      "text": "What did astronaut Rodolfo Neri Vela bring aboard Atlantis in 1985 that the crew found could hold sandwich fillings without shedding bread crumbs?",
+      "correctCompletion": "Tortillas",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/space-station-20th-food-on-iss/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "rodolfo-neri-vela",
+        "shuttle",
+        "tortillas"
+      ]
+    },
+    {
+      "id": "general-s5k-046-006",
+      "text": "On his first orbital flight, John Glenn ate food squeezed from a toothpaste-like tube. What was in it?",
+      "correctCompletion": "Applesauce",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/space-station-20th-food-on-iss/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "john-glenn",
+        "mercury",
+        "space-food"
+      ]
+    },
+    {
+      "id": "general-s5k-050-007",
+      "text": "Apollo 8 astronauts took Silly Putty along. What practical job did it do in weightlessness?",
+      "correctCompletion": "Kept tools from floating away",
+      "sourceName": "The Strong National Museum of Play",
+      "sourceUrl": "https://www.museumofplay.org/toys/silly-putty/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "silly-putty",
+        "apollo-8",
+        "tools"
+      ]
+    },
+    {
+      "id": "general-s5k-051-003",
+      "text": "Two small Skylab passengers named Arabella and Anita were sent up to see how they built structures in weightlessness. What animals were they?",
+      "correctCompletion": "Spiders",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/50-years-ago-second-skylab-crew-begins-record-breaking-mission/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "skylab",
+        "arabella",
+        "anita"
+      ]
+    },
+    {
+      "id": "general-s5k-055-007",
+      "text": "The James Webb Space Telescope’s sunshield is about the size of a tennis court. How many separate layers does it use to insulate the cold side?",
+      "correctCompletion": "Five",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/webbs-sunshield/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "webb",
+        "sunshield",
+        "layers"
+      ]
+    },
+    {
+      "id": "general-s5k-057-001",
+      "text": "When Apollo 17’s lunar rover lost a fender extension, astronauts taped four paper objects together to replace it. What were they?",
+      "correctCompletion": "Maps of the Moon",
+      "sourceName": "NASA human spaceflight technical brief",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-023-extraterrestrial-surface-transport-vehicles-rovers.pdf?emrc=681a62b34ba9e#page=11",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo-17",
+        "rover",
+        "fender"
+      ]
+    },
+    {
+      "id": "general-s5k-065-001",
+      "text": "NASA’s Ingenuity helicopter took a postage-stamp-sized piece of cloth to Mars. Which earlier aircraft did the cloth come from?",
+      "correctCompletion": "The Wright Flyer",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "ingenuity",
+        "mars",
+        "wright-flyer",
+        "cloth"
+      ]
+    },
+    {
+      "id": "general-s5k-080-001",
+      "text": "A piece of what famous tree went into orbit aboard Space Shuttle Atlantis in 2010?",
+      "correctCompletion": "Newton's apple tree",
+      "sourceName": "NASA Kennedy Space Center annual report",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2015/03/534076main_annrpt10.pdf#page=13",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "nasa",
+        "space",
+        "shuttle",
+        "gravity",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-081-005",
+      "text": "On a Soviet test flight before Yuri Gagarin's, what voices were played from orbit so listeners wouldn't mistake the test mannequin for a lone cosmonaut?",
+      "correctCompletion": "A choir",
+      "sourceName": "NASA History, Challenge to Apollo",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-NAS-PURL-gpo156748/pdf/GOVPUB-NAS-PURL-gpo156748.pdf#page=283",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "space",
+        "history",
+        "soviet",
+        "radio"
+      ]
+    },
+    {
+      "id": "general-s5k-084-006",
+      "text": "NASA loaded a memory card with more than 1.1 million public submissions onto Parker Solar Probe. What did people send in?",
+      "correctCompletion": "Their names",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/missions/parker-solar-probe/more-than-11-million-names-installed-on-nasas-parker-solar-probe/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "nasa",
+        "sun",
+        "spacecraft",
+        "outreach"
+      ]
+    },
+    {
+      "id": "general-s5k-095-002",
+      "text": "When Voyager couldn't send some readings straight back to Earth, what kind of recording medium could it save them on?",
+      "correctCompletion": "Magnetic tape",
+      "sourceName": "NASA Planetary Data System and Voyager Digital Recorder image",
+      "sourceUrl": "https://pds.nasa.gov/ds-view/pds/viewContext.jsp?identifier=urn%3Anasa%3Apds%3Acontext%3Ainstrument_host%3Aspacecraft.vg1&version=1.5",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "voyager",
+        "nasa",
+        "storage",
+        "spacecraft"
+      ]
+    },
+    {
+      "id": "general-s5k-109-005",
+      "text": "What happened to Alexei Leonov's spacesuit after he stepped out of his capsule in the first spacewalk?",
+      "correctCompletion": "It puffed up",
+      "sourceName": "Smithsonian National Air and Space Museum",
+      "sourceUrl": "https://airandspace.si.edu/exhibition/outside-spacecraft/floating.html",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "spacewalk",
+        "leonov",
+        "spacesuits",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-121-001",
+      "text": "What bird supplied the feather David Scott dropped alongside a hammer on the Moon during Apollo 15?",
+      "correctCompletion": "A falcon",
+      "sourceName": "NASA Space Science Data Coordinated Archive",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html?MobileOptOut=1",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "apollo",
+        "moon",
+        "gravity",
+        "feather"
+      ]
+    },
+    {
+      "id": "general-s5k-121-002",
+      "text": "What did Apollo 14 astronaut Alan Shepard use as the shaft for his makeshift lunar golf club?",
+      "correctCompletion": "A lunar sample-collection handle",
+      "sourceName": "NASA, Kennedy Space Center",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2015/05/feb2016.pdf#page=20",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "moon",
+        "golf",
+        "tools"
+      ]
+    },
+    {
+      "id": "general-s5k-121-003",
+      "text": "In 2010, two Japanese astronauts performed a duet of 'Sakura, Sakura' in orbit. What part of the ISS's Japanese module served as their stage?",
+      "correctCompletion": "Its airlock",
+      "sourceName": "NASA History",
+      "sourceUrl": "https://www.nasa.gov/history/space-station-20th-music-on-iss/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "space",
+        "station",
+        "music",
+        "japan"
+      ]
+    },
+    {
+      "id": "general-s5k-159-002",
+      "text": "What did NASA’s Stardust spacecraft catch in a slab of aerogel and bring back to Earth?",
+      "correctCompletion": "Dust from a comet",
+      "sourceName": "NASA Science, Particle Tracks in Aerogel",
+      "sourceUrl": "https://science.nasa.gov/photojournal/particle-tracks-in-aerogel/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "comets",
+        "missions",
+        "sample-return"
+      ]
+    },
+    {
+      "id": "general-s5k-179-003",
+      "text": "The Opportunity rover found iron-mineral spheres about the size of BBs on Mars; which fruit did scientists nickname them after?",
+      "correctCompletion": "Blueberries",
+      "sourceName": "NASA Science, Meridiani Planum",
+      "sourceUrl": "https://science.nasa.gov/resource/meridiani-planum-2/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "mars",
+        "rocks",
+        "planetary-science"
+      ]
+    },
+    {
+      "id": "general-s5k-191-001",
+      "text": "What touched the Moon first to trigger Apollo 11’s landing contact light before the footpads reached the surface?",
+      "correctCompletion": "Probes below the footpads",
+      "sourceName": "NASA, Apollo 11 Press Kit",
+      "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Apollo_11.pdf#page=45",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "landing",
+        "spacecraft"
+      ]
+    },
+    {
+      "id": "general-s5k-198-001",
+      "text": "The Philae lander bounced on comet 67P instead of stopping immediately. Counting the final landing, how many times did it touch down?",
+      "correctCompletion": "Three",
+      "sourceName": "European Space Agency Operations, Rosetta",
+      "sourceUrl": "https://esoc.esa.int/index.php/content/rosetta",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "comets",
+        "spacecraft",
+        "landings"
+      ]
+    },
+    {
+      "id": "general-s5k-198-002",
+      "text": "The Huygens probe made the first spacecraft landing in the outer solar system. Which moon was it on?",
+      "correctCompletion": "Titan",
+      "sourceName": "NASA Science, Huygens",
+      "sourceUrl": "https://science.nasa.gov/mission/cassini-huygens/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "saturn",
+        "moons",
+        "spacecraft"
+      ]
+    },
+    {
+      "id": "general-s5k-200-002",
+      "text": "What technology let NASA’s Magellan map Venus’s surface through clouds that block ordinary photographs?",
+      "correctCompletion": "Radar",
+      "sourceName": "NASA Planetary Data System, Magellan Radar System",
+      "sourceUrl": "https://pds.nasa.gov/ds-view/pds/viewContext.jsp?identifier=urn%3Anasa%3Apds%3Acontext%3Ainstrument%3Amgn.rdrs&version=1.3",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "venus",
+        "radar",
+        "mapping"
+      ]
+    },
+    {
+      "id": "general-s5k-213-003",
+      "text": "What vegetable does NASA use as a nickname for its squat, ribbed super-pressure research balloons?",
+      "correctCompletion": "Pumpkin",
+      "sourceName": "NASA Scientific Balloons, Types of Scientific Balloons",
+      "sourceUrl": "https://www.nasa.gov/scientificballoons/types-of-balloons/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "nasa",
+        "balloons",
+        "high-altitude"
+      ]
+    },
+    {
+      "id": "general-s5k-219-002",
+      "text": "NASA’s twin GRAIL spacecraft flew in tandem around the Moon. What tiny change between the pair told scientists about uneven lunar gravity?",
+      "correctCompletion": "A change in their separation",
+      "sourceName": "NASA Jet Propulsion Laboratory, GRAIL",
+      "sourceUrl": "https://www.jpl.nasa.gov/missions/gravity-recovery-and-interior-laboratory-grail/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "moon",
+        "gravity",
+        "space-missions"
+      ]
+    },
+    {
+      "id": "general-s5k-221-002",
+      "text": "As NASA’s Galileo approached Jupiter, its tape recorder got stuck doing what familiar thing to anyone who remembers cassette tapes?",
+      "correctCompletion": "Rewinding",
+      "sourceName": "NASA History, Mission to Jupiter: A History of the Galileo Project",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf#page=220",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "jupiter",
+        "galileo",
+        "recording-history"
+      ]
+    },
+    {
+      "id": "general-s5k-229-002",
+      "text": "Voyager 1’s eerie recording from interstellar space wasn’t made with a microphone. What kind of waves did its instrument pick up?",
+      "correctCompletion": "Plasma waves",
+      "sourceName": "NASA Science, 10 Things: Going Interstellar",
+      "sourceUrl": "https://science.nasa.gov/solar-system/10-things-going-interstellar/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "voyager",
+        "interstellar-space",
+        "sounds"
+      ]
+    },
+    {
+      "id": "general-s5k-231-003",
+      "text": "What kind of instrument was the planned impact of Apollo 12’s discarded lunar-module stage intended to calibrate on the Moon?",
+      "correctCompletion": "A seismometer",
+      "sourceName": "NASA, Apollo 12 mission documents",
+      "sourceUrl": "https://science.nasa.gov/wp-content/uploads/2023/09/Apollo_12.pdf#page=20",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "moon",
+        "earthquakes",
+        "science"
+      ]
+    },
+    {
+      "id": "general-s5k-237-001",
+      "text": "NASA compares the size of Sputnik 1’s silver sphere to what piece of seaside sporting equipment?",
+      "correctCompletion": "A beach ball",
+      "sourceName": "NASA Science, Hubble History Timeline",
+      "sourceUrl": "https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "sputnik",
+        "satellites",
+        "scale"
+      ]
+    },
+    {
+      "id": "general-s5k-240-001",
+      "text": "During Apollo 13, what shape were the spare carbon dioxide filters that didn’t fit the lunar module’s round openings?",
+      "correctCompletion": "Square",
+      "sourceName": "NASA, Apollo 13 Mission Details",
+      "sourceUrl": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo-13",
+        "spaceflight",
+        "problem-solving"
+      ]
+    },
+    {
+      "id": "general-s5k-243-001",
+      "text": "When NASA stopped painting the Space Shuttle’s giant external tank white, about how much weight did it save?",
+      "correctCompletion": "About six hundred pounds",
+      "sourceName": "NASA History, 50 Years Ago: NASA Selects Contractor for Space Shuttle External Tank",
+      "sourceUrl": "https://www.nasa.gov/history/50-years-ago-nasa-selects-contractor-for-space-shuttle-external-tank/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "space-shuttle",
+        "design",
+        "weight"
+      ]
+    },
+    {
+      "id": "general-s5k-250-003",
+      "text": "What onboard instrument supplied the sound samples used to reconstruct the noise of Huygens descending through Titan’s haze?",
+      "correctCompletion": "A microphone",
+      "sourceName": "NASA Science, Titan, Here We Come",
+      "sourceUrl": "https://science.nasa.gov/resource/titan-here-we-come/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "titan",
+        "huygens",
+        "planetary-atmosphere"
+      ]
+    },
+    {
+      "id": "general-s5k-252-001",
+      "text": "The Spirit rover had a color calibration target shaped like what old shadow-based timekeeper?",
+      "correctCompletion": "A sundial",
+      "sourceName": "NASA Science, Mars Exploration Rovers Science Instruments",
+      "sourceUrl": "https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/science-instruments/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "mars",
+        "rover",
+        "cameras",
+        "sundial"
+      ]
+    },
+    {
+      "id": "general-s5k-258-003",
+      "text": "A camera on the Space Shuttle Atlantis photographed smoke over Sumatra for KidSat. Who could link to the camera from Earth as part of the project?",
+      "correctCompletion": "School students",
+      "sourceName": "NASA Science, Map of Northern Sumatra, Indonesia",
+      "sourceUrl": "https://science.nasa.gov/photojournal/map-of-northern-sumatra-indonesia/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "kidSat",
+        "nasa",
+        "classrooms"
+      ]
+    },
+    {
+      "id": "general-s5k-259-001",
+      "text": "How do Europe’s twin Proba-3 satellites make an artificial solar eclipse without waiting for the Moon?",
+      "correctCompletion": "One casts a shadow on the other",
+      "sourceName": "European Space Agency, Proba-3 Science payloads",
+      "sourceUrl": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Proba_Missions/Proba-3_Science_payloads",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "proba-3",
+        "solar-corona",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-263-004",
+      "text": "Whose earlier calculations and emergency charts did NASA draw on when Apollo 13 had to return without landing?",
+      "correctCompletion": "Katherine Johnson’s",
+      "sourceName": "NASA, Katherine G. Johnson",
+      "sourceUrl": "https://www.nasa.gov/people-of-nasa/katherine-g-johnson/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "apollo-13",
+        "mathematics",
+        "people"
+      ]
+    },
+    {
+      "id": "general-s5k-265-002",
+      "text": "How did NASA’s Lunar Reconnaissance Orbiter help researchers know where to aim lasers to try again for a signal from the lost Lunokhod 1 rover?",
+      "correctCompletion": "It imaged the rover’s location",
+      "sourceName": "NASA Scientific Visualization Studio, Ten Cool Things Seen in the First Year of LRO",
+      "sourceUrl": "https://science.nasa.gov/svs/ten-cool-things-seen-in-the-first-year-of-lro/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "lunokhod",
+        "lunar-reconnaissance",
+        "space"
+      ]
+    },
+    {
+      "id": "general-s5k-267-002",
+      "text": "The starbursts in James Webb telescope images aren’t part of the stars. What parts of the telescope create the pattern?",
+      "correctCompletion": "Its mirror and support struts",
+      "sourceName": "NASA Science, Webb’s Diffraction Spikes",
+      "sourceUrl": "https://science.nasa.gov/asset/webb/webbs-diffraction-spikes/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "webb",
+        "telescope",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-272-002",
+      "text": "What did closer analysis find in the strange orange soil collected by Apollo 17?",
+      "correctCompletion": "Tiny glass beads",
+      "sourceName": "NASA, 50 Years Ago: Apollo 17 Astronauts Return to Houston",
+      "sourceUrl": "https://www.nasa.gov/history/50-years-ago-apollo-17-astronauts-return-to-houston/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "moon",
+        "geology"
+      ]
+    },
+    {
+      "id": "general-s5k-275-003",
+      "text": "Where did the film for humanity’s first photographs of the Moon’s far side get developed?",
+      "correctCompletion": "Aboard Luna 3",
+      "sourceName": "NASA History, 60 Years Ago: Luna 2 Makes Impact in Moon Race",
+      "sourceUrl": "https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "moon",
+        "photography",
+        "soviet-spaceflight"
+      ]
+    },
+    {
+      "id": "general-s5k-282-002",
+      "text": "Japan’s first Hayabusa mission brought back grains from what kind of celestial body?",
+      "correctCompletion": "An asteroid",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/mission/hayabusa/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "spaceflight",
+        "hayabusa",
+        "itokawa"
+      ]
+    },
+    {
+      "id": "general-s5k-290-002",
+      "text": "For a one-week mission, how many tampons did NASA engineers ask Sally Ride if she would need?",
+      "correctCompletion": "100",
+      "sourceName": "NASA Johnson Space Center Oral History Project",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2024/11/ridesk-10-22-02.pdf#page=36",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "nasa",
+        "sally",
+        "ride",
+        "spaceflight",
+        "oral",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-290-004",
+      "text": "Inside the lunar module, what did Apollo crews compare the smell of Moon dust to?",
+      "correctCompletion": "Burnt gunpowder",
+      "sourceName": "European Space Agency",
+      "sourceUrl": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/the-toxic-side-of-the-moon",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "moon",
+        "smell",
+        "astronaut",
+        "dust"
+      ]
+    },
+    {
+      "id": "general-s5k-312-005",
+      "text": "What type of passenger jet was modified to carry Space Shuttle orbiters piggyback between NASA facilities?",
+      "correctCompletion": "A Boeing 747",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/shuttle-carrier-aircraft-recordation/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "space",
+        "shuttle",
+        "nasa",
+        "ferry",
+        "aircraft"
+      ]
+    },
+    {
+      "id": "general-s5k-325-002",
+      "text": "What liquid kept the Spitzer Space Telescope’s infrared instruments cold during the first part of its mission?",
+      "correctCompletion": "Liquid helium",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/mission/spitzer/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "spitzer",
+        "infrared",
+        "space",
+        "telescope",
+        "coolant"
+      ]
+    },
+    {
+      "id": "general-s5k-332-003",
+      "text": "Parker Solar Probe’s heat shield is a sandwich of carbon plates around what lightweight core?",
+      "correctCompletion": "Carbon foam",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "parker",
+        "solar",
+        "probe",
+        "heat",
+        "shield",
+        "foam"
+      ]
+    },
+    {
+      "id": "general-s5k-364-003",
+      "text": "What was added to Michael Collins’s mechanical pencil so he could attach it to something during Apollo 11?",
+      "correctCompletion": "A hook-and-loop fastener",
+      "sourceName": "Smithsonian National Air and Space Museum",
+      "sourceUrl": "https://access.si.edu/object/nasm_A19850141000",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "11",
+        "michael",
+        "collins",
+        "pencil",
+        "velcro"
+      ]
+    },
+    {
+      "id": "general-s5k-369-003",
+      "text": "NASA’s Black Marble data can show city lights, moonlight reflected off Earth and what glowing atmospheric phenomenon?",
+      "correctCompletion": "Auroras",
+      "sourceName": "NASA Earth Observatory",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/picturing-earth-in-a-new-light/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "satellite",
+        "nighttime",
+        "earth",
+        "aurora",
+        "nasa"
+      ]
+    },
+    {
+      "id": "general-s5k-403-001",
+      "text": "What part of the giant Saturn V rocket was adapted into the main workshop of Skylab, America’s first space station?",
+      "correctCompletion": "The third stage",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/skylab/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "skylab",
+        "saturn-v",
+        "space-stations"
+      ]
+    },
+    {
+      "id": "general-s5k-422-001",
+      "text": "What did Apollo 12 astronauts sleep in aboard their lunar module that Apollo 11 hadn’t carried for sleeping?",
+      "correctCompletion": "Hammocks",
+      "sourceName": "NASA Apollo 12 Mission Report",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a12/A12_MissionReport.pdf#page=141",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "moon",
+        "astronauts"
+      ]
+    },
+    {
+      "id": "general-s5k-426-001",
+      "text": "What sat in the driver’s seat of the Tesla Roadster launched on the first Falcon Heavy flight?",
+      "correctCompletion": "A spacesuited mannequin",
+      "sourceName": "NASA History",
+      "sourceUrl": "https://www.nasa.gov/history/5-years-ago-first-flight-of-the-falcon-heavy-rocket/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "spaceflight",
+        "roadster",
+        "starman"
+      ]
+    },
+    {
+      "id": "general-s5k-451-001",
+      "text": "What deli lunch did astronaut John Young sneak aboard Gemini III in his suit pocket, where loose crumbs soon became a concern?",
+      "correctCompletion": "A corned beef on rye sandwich",
+      "sourceName": "NASA History",
+      "sourceUrl": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "gemini",
+        "space-food",
+        "sandwiches"
+      ]
+    },
+    {
+      "id": "general-s5k-457-003",
+      "text": "On Skylab, what happened to the used shower water that couldn’t simply run down a drain in weightlessness?",
+      "correctCompletion": "It was sucked up by vacuum",
+      "sourceName": "NASA History, Skylab: A Chronology",
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4011.pdf#page=274",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "skylab",
+        "showers",
+        "microgravity"
+      ]
+    },
+    {
+      "id": "general-s5k-489-001",
+      "text": "What everyday presentation material did astronaut Don Pettit use to make the first prototype of his zero-gravity coffee cup?",
+      "correctCompletion": "Overhead transparency film",
+      "sourceName": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/station/iss-research/nasa-astronaut-don-pettits-science-of-opportunity-on-space-station/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "space-cup",
+        "nasa",
+        "prototypes"
+      ]
+    },
+    {
+      "id": "general-s5k-506-003",
+      "text": "Why don’t the soles on Neil Armstrong’s spacesuit boots match the famous Apollo 11 footprints? What did astronauts wear over those boots outside?",
+      "correctCompletion": "Separate lunar overshoes",
+      "sourceName": "Smithsonian National Air and Space Museum",
+      "sourceUrl": "https://airandspace.si.edu/stories/editorial/overshoes-last-man-moon",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "apollo",
+        "moon-footprints",
+        "overshoes"
+      ]
+    },
+    {
+      "id": "general-s5k-530-002",
+      "text": "How many times did lightning strike Apollo 12 just after liftoff?",
+      "correctCompletion": "Twice",
+      "sourceName": "NASA technical memorandum",
+      "sourceUrl": "https://ntrs.nasa.gov/api/citations/20240011265/downloads/12-3-24%2020240011265.pdf?attachment=true#page=28",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo-12",
+        "lightning",
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "general-s5k-548-004",
+      "text": "Which rival drinks did NASA send on the same 1985 shuttle flight so astronauts could compare their special dispensers?",
+      "correctCompletion": "Coca-Cola and Pepsi",
+      "sourceName": "Smithsonian: Coca-Cola Can, STS 51-F",
+      "sourceUrl": "https://www.si.edu/object/nasm_A19850814000",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "space",
+        "shuttle",
+        "beverages",
+        "taste"
+      ]
+    },
+    {
+      "id": "general-s5k-549-001",
+      "text": "After its first touchdown on Mars in 1997, what did the airbag-covered Pathfinder do more than 15 times before stopping?",
+      "correctCompletion": "Bounced",
+      "sourceName": "NASA Science: How We Land on Mars",
+      "sourceUrl": "https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/how-we-land-on-mars/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "mars",
+        "spacecraft",
+        "airbags"
+      ]
+    },
+    {
+      "id": "general-s5k-554-002",
+      "text": "How did JAXA get a functioning ion engine when the original Hayabusa probe ran short of working engines on its way home?",
+      "correctCompletion": "It combined parts from two failing engines",
+      "sourceName": "JAXA TODAY: August 2010",
+      "sourceUrl": "https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday002.pdf#page=8",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "spacecraft",
+        "jaxa",
+        "asteroid"
+      ]
+    },
+    {
+      "id": "general-s5k-561-001",
+      "text": "In 1966, what did Lunar Orbiter 1 do to its freshly developed film to turn the photos into signals it could send home?",
+      "correctCompletion": "Scanned it",
+      "sourceName": "NASA Science: Lunar Orbiter 1",
+      "sourceUrl": "https://science.nasa.gov/mission/lunar-orbiter-1/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "moon",
+        "nasa",
+        "photography"
+      ]
+    },
+    {
+      "id": "general-s5k-561-002",
+      "text": "Which part of the Hasselblad camera system did Apollo moonwalkers take back with them when they left the camera bodies behind?",
+      "correctCompletion": "The film magazines",
+      "sourceName": "Hasselblad: Hasselblad in Space",
+      "sourceUrl": "https://www.hasselblad.com/about/history/hasselblad-in-space/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "apollo",
+        "moon",
+        "photography"
+      ]
+    },
+    {
+      "id": "general-s5k-563-001",
+      "text": "A Space Shuttle meal tray in the Smithsonian has a strap to hold it to an astronaut's leg. What kept the utensils from floating away?",
+      "correctCompletion": "A magnet",
+      "sourceName": "Smithsonian National Air and Space Museum: Food Tray, Space Shuttle",
+      "sourceUrl": "https://www.si.edu/object/food-tray-space-shuttle%3Anasm_A19870117000",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "space",
+        "meals",
+        "nasa"
+      ]
+    },
+    {
+      "id": "general-s5k-580-001",
+      "text": "Which Chuck Berry recording is traveling with NASA's Voyager Golden Record?",
+      "correctCompletion": "Johnny B. Goode",
+      "sourceName": "Library of Congress: Recording and Retelling",
+      "sourceUrl": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/access-text/recording-and-retelling/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "voyager",
+        "rock",
+        "music",
+        "space"
+      ]
+    },
+    {
+      "id": "general-s5k-595-004",
+      "text": "What state of buoyancy do astronauts aim for in NASA’s pool when rehearsing spacewalks?",
+      "correctCompletion": "Neutral buoyancy",
+      "sourceName": "NASA: Crew & Operations Training",
+      "sourceUrl": "https://www.nasa.gov/reference/jsc-crew-operations-training/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "astronaut",
+        "training",
+        "buoyancy",
+        "nasa"
+      ]
+    },
+    {
+      "id": "general-s5k-644-002",
+      "text": "To fix Hubble's blurry vision without replacing its main mirror, astronauts added a correction device called COSTAR. What tiny objects inside it redirected light to the instruments?",
+      "correctCompletion": "Small mirrors",
+      "sourceName": "NASA Science: Hubble optics and COSTAR",
+      "sourceUrl": "https://science.nasa.gov/mission/hubble/observatory/design/optics/",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "hubble",
+        "nasa",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-652-003",
+      "text": "Roughly how long did Venera 13 keep operating on the surface of Venus?",
+      "correctCompletion": "Roughly two hours",
+      "sourceName": "NASA Technical Reports Server: Venus Surface Platforms white paper",
+      "sourceUrl": "https://ntrs.nasa.gov/api/citations/20205007297/downloads/Venus%20Platform%20white%20paper%20-%20final%209-8-2020.pdf#page=2",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "venus",
+        "exploration",
+        "venera"
+      ]
+    },
+    {
+      "id": "general-s5k-662-004",
+      "text": "After local sunset on the Moon, three Surveyor landers saw a thin line of light along what part of the landscape?",
+      "correctCompletion": "The western horizon",
+      "sourceName": "NASA Technical Reports Server",
+      "sourceUrl": "https://ntrs.nasa.gov/search.jsp?R=19740054216",
+      "category": "space-astronomy",
+      "difficulty": "medium",
+      "tags": [
+        "surveyor",
+        "moon",
+        "sunset"
+      ]
+    },
+    {
+      "id": "general-s5k-664-004",
+      "text": "The first probe sent into Jupiter's atmosphere opened a pilot parachute. What did it deploy two seconds later?",
+      "correctCompletion": "Its main parachute",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/solar-system/resources/faq/what-was-the-galileo-probe-and-what-did-it-do-at-jupiter/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "galileo",
+        "jupiter",
+        "probe"
+      ]
+    },
+    {
+      "id": "general-s5k-669-003",
+      "text": "In a NASA study of spacewalk gloves, what part of astronauts’ hands sometimes began to lift and separate from the tissue underneath?",
+      "correctCompletion": "The fingernails",
+      "sourceName": "NASA Technical Reports Server",
+      "sourceUrl": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20150003049.pdf",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "spacewalk",
+        "gloves",
+        "ergonomics"
+      ]
+    },
+    {
+      "id": "general-s5k-676-001",
+      "text": "What gas fills the NASA cabinets used to store Apollo Moon rocks?",
+      "correctCompletion": "Nitrogen",
+      "sourceName": "NASA curation scientist, We Asked a NASA Scientist",
+      "sourceUrl": "https://www.nasa.gov/science-research/astromaterials/where-are-the-moon-rocks-we-asked-a-nasa-scientist-episode-49/",
+      "category": "space-astronomy",
+      "difficulty": "easy",
+      "tags": [
+        "moon",
+        "rocks",
+        "nasa",
+        "curation"
+      ]
+    }
+  ]
+}

@@ -10,6 +10,11 @@ const { incoming, ledgers, directories } = require("../server/inventory");
 const repo = path.resolve(__dirname, "../..");
 const filename = "studio-trial-candidate.json";
 const id = digest(filename);
+function firstPack(root, directory) {
+  const name = fs.readdirSync(path.join(root, directory)).sort().find((file) => file.endsWith(".json"));
+  assert.ok(name, `Expected a published pack in ${directory}`);
+  return path.join(directory, name);
+}
 function fixture(t) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "studio-draft-"));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
@@ -102,7 +107,7 @@ test("Anime assignments, review history and exact revision invalidation", (t) =>
   const f = fixture(t);
   const protectedFiles = [
     ...Object.values(ledgers),
-    directories.anime + "/anime-bizarre-batch-009.json",
+    firstPack(f.root, directories.anime),
   ].map((n) => path.join(f.root, n));
   const hashes = () => protectedFiles.map((n) => digest(fs.readFileSync(n)));
   const before = hashes();
@@ -174,11 +179,7 @@ test("General classifications and target-bank exact, normalized and ID matches",
   d = f.act(d, "metadata", { metadata: manifest });
   const existing = JSON.parse(
     fs.readFileSync(
-      path.join(
-        f.root,
-        directories.general,
-        "general-expansion-batch-001.json",
-      ),
+      path.join(f.root, firstPack(f.root, directories.general)),
     ),
   ).questions[0];
   const pack = {

@@ -1,0 +1,1441 @@
+{
+  "contentPackId": "general-culture-society-005",
+  "questions": [
+    {
+      "id": "general-s5k-642-003",
+      "text": "Some large Malaysian wau kites are fitted with a bow that hums in flight. What supplies the energy to make the hum?",
+      "correctCompletion": "The wind vibrating the bow",
+      "sourceName": "Kelantan Tourism: Gelanggang Seni brochure",
+      "sourceUrl": "https://tourism.kelantan.my/index.php/arkib/arkib-muat-turun?download=19%3Abrosur-gelanggang-seni#page=3",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "malaysia",
+        "kites",
+        "craft",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-643-001",
+      "text": "The Free Library of Philadelphia holds Grip, the preserved pet of Charles Dickens. What sort of animal was Grip?",
+      "correctCompletion": "A raven",
+      "sourceName": "Free Library of Philadelphia: Charles Dickens Meets Edgar Allan Poe",
+      "sourceUrl": "https://libwww.freelibrary.org/digital/item/37240",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "literature",
+        "charles",
+        "dickens",
+        "collections"
+      ]
+    },
+    {
+      "id": "general-s5k-647-003",
+      "text": "Japan's Hakone Open-Air Museum built its Picasso collection around a group of 188 works bought from his daughter Maya. What medium were those works in?",
+      "correctCompletion": "Ceramics",
+      "sourceName": "Hakone Open-Air Museum: Permanent Exhibits",
+      "sourceUrl": "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "picasso",
+        "japan",
+        "museum",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "general-s5k-648-001",
+      "text": "Yale's Beinecke rare-book library appears to have glowing windows without clear views outside. What supposedly opaque stone forms those light-filtering panels?",
+      "correctCompletion": "Marble",
+      "sourceName": "Yale Library: Beinecke History and Architecture",
+      "sourceUrl": "https://beinecke.library.yale.edu/beinecke/about-us/history-and-architecture",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "yale",
+        "libraries",
+        "architecture",
+        "light"
+      ]
+    },
+    {
+      "id": "general-s5k-651-001",
+      "text": "The National Palace Museum's Meat-shaped Stone looks like pork belly because the original material has layers that resemble fat and meat. Which mineral is it?",
+      "correctCompletion": "Banded jasper",
+      "sourceName": "National Palace Museum: A Gathering of Treasures",
+      "sourceUrl": "https://theme.npm.edu.tw/exh106/NorthandSouth-4/en/index.html",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "taiwan",
+        "carving",
+        "mineral",
+        "art"
+      ]
+    },
+    {
+      "id": "general-s5k-651-003",
+      "text": "A clear medieval Fatimid pouring vessel in the V&A looks as if it might have been blown from glass. What natural material was its body carved from instead?",
+      "correctCompletion": "Rock crystal",
+      "sourceName": "Museum With No Frontiers, V&A collection entry: Ewer",
+      "sourceUrl": "https://islamicart.museumwnf.org/database_item.php?id=object%3BISL%3Buk%3BMus02%3B1%3Ben",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "fatimid",
+        "art",
+        "quartz",
+        "vessels"
+      ]
+    },
+    {
+      "id": "general-s5k-655-001",
+      "text": "Mozart wrote the quintet now catalogued as K. 617 for flute, oboe, viola, cello and what unusual instrument played with damp fingers?",
+      "correctCompletion": "Glass harmonica",
+      "sourceName": "Musical Instruments Museum Brussels: Glass harmonica",
+      "sourceUrl": "https://www.mim.be/en/collection-piece/glass-harmonica",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "mozart",
+        "musical",
+        "instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-656-003",
+      "text": "A long-running Swiss dispute between St Gallen and Zurich was settled in part by making an exact replica of what object showing both the Earth and sky?",
+      "correctCompletion": "A globe",
+      "sourceName": "Swiss Federal Office for Civil Protection: Forum 22",
+      "sourceUrl": "https://www.babs.admin.ch/dam/de/sd-web/fHDv1x9-jpu1/forum22dfie.pdf#page=58",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "swiss",
+        "libraries",
+        "maps",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-660-002",
+      "text": "A traditional knitter tucks a wooden sheath into their belt. What goes into the little hole at the top?",
+      "correctCompletion": "A knitting needle",
+      "sourceName": "Knitting & Crochet Guild Collection",
+      "sourceUrl": "https://kcguild.omeka.net/exhibits/show/100-objects/100-objects-91-100",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "knitting",
+        "tools",
+        "clothing"
+      ]
+    },
+    {
+      "id": "general-s5k-661-001",
+      "text": "How does the volume pedal change the sound coming from a pipe organ’s enclosed swell chamber?",
+      "correctCompletion": "It opens shutters",
+      "sourceName": "Organ Historical Society",
+      "sourceUrl": "https://organhistoricalsociety.org/OrganHistory/works/works09.htm",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "organ",
+        "music",
+        "shutters"
+      ]
+    },
+    {
+      "id": "general-s5k-662-003",
+      "text": "A nineteenth-century water vessel collected in South Africa looks like a whole egg. What bird actually laid it?",
+      "correctCompletion": "An ostrich",
+      "sourceName": "Pitt Rivers Museum",
+      "sourceUrl": "https://web.prm.ox.ac.uk/LGweb/vessels/2004_142_1110.htm",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ostrich",
+        "vessels",
+        "south-africa"
+      ]
+    },
+    {
+      "id": "general-s5k-663-004",
+      "text": "Some Tyrolean devotional pictures were made to hang in a window so light could shine through. What fragile material took the place of canvas?",
+      "correctCompletion": "Cobweb",
+      "sourceName": "American Institute for Conservation, 2025 research posters",
+      "sourceUrl": "https://www.culturalheritage.org/viewdocument/2025-posters?CommunityKey=26b18640-6d22-477d-b7c6-01926afc8652&tab=librarydocuments",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tyrol",
+        "painting",
+        "conservation"
+      ]
+    },
+    {
+      "id": "general-s5k-665-001",
+      "text": "A Smithsonian wedding gown was sewn from the very piece of equipment that had saved the groom's life. What was it?",
+      "correctCompletion": "A parachute",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/collections/snapshot/parachute-wedding-dress",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "wedding",
+        "textiles",
+        "reuse"
+      ]
+    },
+    {
+      "id": "general-s5k-665-002",
+      "text": "The University of Sydney keeps two Victorian albums of pressed specimens. What did their collectors use instead of flowers from a garden?",
+      "correctCompletion": "Seaweed",
+      "sourceName": "University of Sydney Library",
+      "sourceUrl": "https://www.library.sydney.edu.au/stories/pressed-seaweed-albums",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "victorian",
+        "collecting",
+        "seaweed"
+      ]
+    },
+    {
+      "id": "general-s5k-666-003",
+      "text": "A seventeenth-century Dutch wine goblet has bumps all around the stem. What problem might they have helped solve at dinner?",
+      "correctCompletion": "Slippery fingers",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/188923",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "goblet",
+        "glass",
+        "tableware"
+      ]
+    },
+    {
+      "id": "general-s5k-667-003",
+      "text": "The long Māori trumpet called a pūkaea can be made from a split and hollowed piece of wood. What wraps around it to hold the halves together?",
+      "correctCompletion": "Vine",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/126935",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maori",
+        "trumpet",
+        "craftsmanship"
+      ]
+    },
+    {
+      "id": "general-s5k-668-003",
+      "text": "A tiny rolled metal tube found at Jamestown is called an aglet. What part of a garment did it protect from fraying?",
+      "correctCompletion": "The end of a lace",
+      "sourceName": "Historic Jamestowne",
+      "sourceUrl": "https://historicjamestowne.org/collections/artifacts/aglet/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jamestown",
+        "clothing",
+        "aglet"
+      ]
+    },
+    {
+      "id": "general-s5k-672-003",
+      "text": "On a Hawaiian quilt in the Smithsonian, a night-blooming cactus stands for a corral. What were the corrals meant to hold?",
+      "correctCompletion": "Cattle",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/ne/collections/object/nmah_556256",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "hawaiian",
+        "quilt",
+        "cactus"
+      ]
+    },
+    {
+      "id": "general-s5k-675-002",
+      "text": "Women wearing a wal me string bag in Papua New Guinea may leave the bag on even when empty, to cover which part of the body?",
+      "correctCompletion": "The upper back",
+      "sourceName": "Horniman Museum and Gardens",
+      "sourceUrl": "https://www.horniman.ac.uk/object/13.4.66/5/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "bilum",
+        "papua-new-guinea",
+        "clothing"
+      ]
+    },
+    {
+      "id": "general-s5k-675-004",
+      "text": "A seventeenth-century Caucasus rug in the Met has such geometric animals that they can be hard to spot. Which creatures give this type of carpet its name?",
+      "correctCompletion": "Dragons",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/447580",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "caucasus",
+        "carpet",
+        "motifs"
+      ]
+    },
+    {
+      "id": "general-s5k-687-004",
+      "text": "Medieval potters could make glazed ceramics look as if they carried a thin coat of metal. Which pair of metals supplied the pigments in a classic luster paint?",
+      "correctCompletion": "Silver and copper",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_from_the_Department_of_Islamic_Art_in_The_Metropolitan_Museum_of_Art.pdf#page=41",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "lusterware",
+        "ceramic",
+        "pigments"
+      ]
+    },
+    {
+      "id": "general-s5k-692-002",
+      "text": "What do the round motifs on Meissen’s famous “Onion Pattern” china actually represent?",
+      "correctCompletion": "Stylized fruits",
+      "sourceName": "Porcelain Manufactory Meissen",
+      "sourceUrl": "https://www.meissen.com/net/geschichte",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "meissen",
+        "porcelain",
+        "motifs"
+      ]
+    },
+    {
+      "id": "general-s5k-692-004",
+      "text": "A Burmese marbled lacquer box in the British Museum gets its shimmer from gold powder. Where was the powder put?",
+      "correctCompletion": "Between lacquer layers",
+      "sourceName": "British Museum, Burma to Myanmar exhibition",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2023-11/Burma_to_Myanmar_large_print_guide.pdf#page=111",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "myanmar",
+        "marbled",
+        "lacquer"
+      ]
+    },
+    {
+      "id": "general-s5k-694-004",
+      "text": "A bowl from the Nishapur region ends its inscription with just ‘al,’ the Arabic word for ‘the.’ What is unusual about what comes next?",
+      "correctCompletion": "There is no next word",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449711",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "nishapur",
+        "calligraphy",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "general-s5k-700-004",
+      "text": "In Tudor England, an ‘apostle spoon’ could be a gift from a wealthy godparent. On what occasion was it given?",
+      "correctCompletion": "A christening",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/471576",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tudor",
+        "silver",
+        "christening"
+      ]
+    },
+    {
+      "id": "general-s5k-701-001",
+      "text": "An eighteenth-century ‘trembleuse’ saucer has a raised ring around the cup. What was the ring probably designed to stop?",
+      "correctCompletion": "The cup sliding off",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/199120",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "trembleuse",
+        "porcelain",
+        "saucer"
+      ]
+    },
+    {
+      "id": "general-s5k-702-003",
+      "text": "What sort of collection does “manga” describe in the title Hokusai Manga?",
+      "correctCompletion": "A collection of drawing studies",
+      "sourceName": "The Metropolitan Museum of Art Bulletin, Hokusai",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Hokusai_The_Metropolitan_Museum_of_Art_Bulletin_v_43_no_1_Summer_1985.pdf#page=9",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hokusai",
+        "manga",
+        "drawing"
+      ]
+    },
+    {
+      "id": "general-s5k-704-004",
+      "text": "Before elaborate sashiko patterns became decorative, what practical job did the repeated running stitches do for Japanese work clothes?",
+      "correctCompletion": "Reinforced the fabric",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/50805",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "sashiko",
+        "textiles",
+        "repair"
+      ]
+    },
+    {
+      "id": "general-s5k-705-001",
+      "text": "Harvard's Blaschka glass plants were made for teaching botany. What material sometimes reinforces the models from the inside?",
+      "correctCompletion": "Wire",
+      "sourceName": "Harvard Museum of Natural History",
+      "sourceUrl": "https://www.hmnh.harvard.edu/glass-flowers",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "glass",
+        "flowers",
+        "botanical",
+        "models"
+      ]
+    },
+    {
+      "id": "general-s5k-708-003",
+      "text": "Red stains on the unicorn in the Met's medieval garden tapestry may look like blood. The museum reads them as juice from what fruit overhead?",
+      "correctCompletion": "Pomegranates",
+      "sourceName": "The Metropolitan Museum of Art, The Unicorn Rests in a Garden",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/467642?amp=&sortBy=Relevance",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "unicorn",
+        "tapestry",
+        "pomegranate"
+      ]
+    },
+    {
+      "id": "general-s5k-709-002",
+      "text": "A silver Scottish quaich in the Met has lines that imitate the joined staves of an older vessel. What was that earlier version made from?",
+      "correctCompletion": "Wood",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/204888",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "quaich",
+        "scotland",
+        "silver"
+      ]
+    },
+    {
+      "id": "general-s5k-710-003",
+      "text": "Some painted mummy portraits from Roman Egypt use encaustic, a technique that mixes pigment with what material from a beehive?",
+      "correctCompletion": "Beeswax",
+      "sourceName": "The Metropolitan Museum of Art, Ancient Faces exhibition",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2000/mummy-portraits",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "mummy",
+        "portraits",
+        "painting"
+      ]
+    },
+    {
+      "id": "general-s5k-720-001",
+      "text": "A traditional Ethiopian healing scroll was made to protect its owner from head to toe. What measurement determined how long to make it?",
+      "correctCompletion": "The person's height",
+      "sourceName": "Smithsonian National Museum of African Art",
+      "sourceUrl": "https://africa.si.edu/collection/selected-artwork/1991",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ethiopia",
+        "healing-scroll",
+        "parchment"
+      ]
+    },
+    {
+      "id": "general-s5k-722-002",
+      "text": "When Fabergé's Danish Palaces Egg opens, what folding surprise comes out to display the tiny painted palace scenes?",
+      "correctCompletion": "A gold screen",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/238736",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "faberge",
+        "danish-palaces",
+        "egg"
+      ]
+    },
+    {
+      "id": "general-s5k-724-001",
+      "text": "During which season could Venetians wear their masquerade costumes for much of the time under eighteenth-century rules?",
+      "correctCompletion": "Winter",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/112631",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "venice",
+        "masks",
+        "costume",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-726-001",
+      "text": "To make the tiny repeated flower patterns in historic millefiori glass, craftsmen fused thin slices cut from what?",
+      "correctCompletion": "Colored glass rods",
+      "sourceName": "British Museum Islamic Gallery",
+      "sourceUrl": "https://islamicworld.britishmuseum.org/collection/RRM15357/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "millefiori",
+        "glass",
+        "pattern"
+      ]
+    },
+    {
+      "id": "general-s5k-729-003",
+      "text": "What instrumental accompaniment is traditional for Portugal’s two-part choral music called Cante Alentejano?",
+      "correctCompletion": "None",
+      "sourceName": "UNESCO Intangible Cultural Heritage Committee",
+      "sourceUrl": "https://ich.unesco.org/en/decisions/9.COM/10.35",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "portugal",
+        "alentejo",
+        "choral"
+      ]
+    },
+    {
+      "id": "general-s5k-730-003",
+      "text": "In silverwork decorated with niello, where does the black material go?",
+      "correctCompletion": "It fills engraved lines",
+      "sourceName": "The Metropolitan Museum of Art, Guide to the Collections: Prints",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Metropolitan_Museum_of_Art_Guide_to_the_Collections_Prints.pdf#page=6",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "niello",
+        "silver",
+        "engraving"
+      ]
+    },
+    {
+      "id": "general-s5k-731-003",
+      "text": "In Jacques de Gheyn II's still life, what floats over a skull and is so fragile that it serves as an image of life's brevity?",
+      "correctCompletion": "A soap bubble",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436485",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "vanitas",
+        "paintings",
+        "bubbles"
+      ]
+    },
+    {
+      "id": "general-s5k-732-001",
+      "text": "Early film stock could be tinted so audiences read a scene as lit by moonlight. Which tint was sold for that effect?",
+      "correctCompletion": "Blue",
+      "sourceName": "Library of Congress MARC standards, Motion Picture",
+      "sourceUrl": "https://loc.gov/marc/bibliographic/bd007m.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "silent",
+        "film",
+        "tint",
+        "moonlight"
+      ]
+    },
+    {
+      "id": "general-s5k-733-001",
+      "text": "In a historic silk slit tapestry examined by Met conservators, where do the little slits appear?",
+      "correctCompletion": "Where two color fields meet",
+      "sourceName": "The Metropolitan Museum of Art textile conservation exhibition",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2013/invisible-visible",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tapestry",
+        "weaving",
+        "color"
+      ]
+    },
+    {
+      "id": "general-s5k-733-003",
+      "text": "On a traditional canoe in Te Papa’s collection, what part is called the ama?",
+      "correctCompletion": "The outrigger float",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/95646",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "canoe",
+        "waka",
+        "ama",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-735-002",
+      "text": "A maker of Boulle marquetry cuts two stacked sheets at once. If one finished design shows brass on dark shell, what does the matching design show?",
+      "correctCompletion": "Dark shell on brass",
+      "sourceName": "Canadian Conservation Institute proceedings, catalogued by Smithsonian MCI",
+      "sourceUrl": "https://mci.si.edu/node/1290274",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "boulle",
+        "marquetry",
+        "pattern"
+      ]
+    },
+    {
+      "id": "general-s5k-735-003",
+      "text": "Two major styles of eastern India's Chhau dance use masks: Seraikella and Purulia. What is unusual about the Mayurbhanj style?",
+      "correctCompletion": "It does not use masks",
+      "sourceName": "UNESCO, Chhau dance",
+      "sourceUrl": "https://ich.unesco.org/en/RL/chhau-dance-00337",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "chhau",
+        "mayurbhanj",
+        "dance"
+      ]
+    },
+    {
+      "id": "general-s5k-736-001",
+      "text": "Turner's Fighting Temeraire shows a sunset behind the ship, but according to the National Gallery, in which direction did he place it?",
+      "correctCompletion": "East",
+      "sourceName": "The National Gallery, London, catalogue entry",
+      "sourceUrl": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "turner",
+        "temeraire",
+        "sunset"
+      ]
+    },
+    {
+      "id": "general-s5k-737-003",
+      "text": "A Ming porcelain drinking vessel in the Met is called a kendi, a word adopted from the region it was first made for. What language is the name from?",
+      "correctCompletion": "Malay",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/42210",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "kendi",
+        "ming",
+        "trade"
+      ]
+    },
+    {
+      "id": "general-s5k-738-002",
+      "text": "An Arctic kayak paddler wore a skirt overlapping the cockpit. What did it keep out if the kayak rolled?",
+      "correctCompletion": "Water",
+      "sourceName": "Smithsonian Lemelson Center, Inventing for the Outdoors",
+      "sourceUrl": "https://invention.si.edu/invention-stories/inventing-outdoors",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "arctic",
+        "kayak",
+        "skirt"
+      ]
+    },
+    {
+      "id": "general-s5k-738-003",
+      "text": "A medieval stained-glass technique called silver stain uses a silver compound on the back of the glass. What color shows up after treatment?",
+      "correctCompletion": "Yellow",
+      "sourceName": "The Metropolitan Museum of Art, The Cloisters",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Cloisters_Medieval_Art_and_Architecture_2005.pdf#page=188",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "stained",
+        "glass",
+        "silver",
+        "stain"
+      ]
+    },
+    {
+      "id": "general-s5k-740-002",
+      "text": "In Hvar, Croatia, Benedictine nuns make lace with threads drawn from which part of a fresh plant?",
+      "correctCompletion": "Leaves",
+      "sourceName": "UNESCO Lacemaking in Croatia",
+      "sourceUrl": "https://ich.unesco.org/en/RL/lacemaking-in-croatia-00245",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hvar",
+        "lace",
+        "plant",
+        "fiber"
+      ]
+    },
+    {
+      "id": "general-s5k-744-001",
+      "text": "How did the maker of a Qing brush holder get intricate patterns onto the surface of a gourd?",
+      "correctCompletion": "Molded while it grew",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/781822?showOnly=openAccess",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "qing",
+        "gourd",
+        "craft"
+      ]
+    },
+    {
+      "id": "general-s5k-746-003",
+      "text": "William Harnett's painted letter rack in the Met looks as if envelopes are held in place by what strip of colored material?",
+      "correctCompletion": "Pink tape",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/10993",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "harnett",
+        "letter",
+        "rack",
+        "painting"
+      ]
+    },
+    {
+      "id": "general-s5k-748-004",
+      "text": "What shaped the miniature cliff and cave in a Chinese scholar’s rock at the Met?",
+      "correctCompletion": "Natural erosion",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/77797",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "scholar",
+        "rock",
+        "chinese",
+        "sculpture"
+      ]
+    },
+    {
+      "id": "general-s5k-750-001",
+      "text": "At what stage do artists sprinkle metal powder onto the lacquer in Japanese maki-e?",
+      "correctCompletion": "While it is still damp",
+      "sourceName": "The Metropolitan Museum of Art, Lacquerware of East Asia",
+      "sourceUrl": "https://www.metmuseum.org/pt/essays/lacquerware-of-east-asia",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maki-e",
+        "lacquer",
+        "decoration"
+      ]
+    },
+    {
+      "id": "general-s5k-752-002",
+      "text": "Traditional purple wampum beads get their color from the original material. What are the beads carved from?",
+      "correctCompletion": "Clam shell",
+      "sourceName": "The Metropolitan Museum of Art, Color and Shape in American Indian Art",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Color_and_Shape_in_American_Indian_Art.pdf#page=15",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "wampum",
+        "shell",
+        "beadwork"
+      ]
+    },
+    {
+      "id": "general-s5k-753-002",
+      "text": "In 1929 J. M. Barrie gave the rights to his Peter Pan work to what kind of institution?",
+      "correctCompletion": "A children's hospital",
+      "sourceName": "Great Ormond Street Hospital Charity",
+      "sourceUrl": "https://www.gosh.org/about-us/peter-pan/?vAction=swpTextOnly",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "peter",
+        "pan",
+        "barrie",
+        "gift"
+      ]
+    },
+    {
+      "id": "general-s5k-754-001",
+      "text": "Punjab's Thathera metalworkers polish brass and copper utensils with sand and juice from what sour fruit often used in cooking?",
+      "correctCompletion": "Tamarind",
+      "sourceName": "UNESCO Intangible Cultural Heritage",
+      "sourceUrl": "https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845?RL=00845",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "punjab",
+        "thathera",
+        "metalwork"
+      ]
+    },
+    {
+      "id": "general-s5k-755-002",
+      "text": "In the Southeast Asian wind instrument that uses a buffalo horn as its body, which part of the horn holds the vibrating reed?",
+      "correctCompletion": "A hole in the side",
+      "sourceName": "Acoustical Society of America, James Cottingham presentation",
+      "sourceUrl": "https://acoustics.org/pressroom/httpdocs/160th/cottingham.html",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "buffalo",
+        "horn",
+        "reed",
+        "instrument"
+      ]
+    },
+    {
+      "id": "general-s5k-758-001",
+      "text": "To decorate the inside wall of a Chinese snuff bottle without widening its neck, what shape did the artist's bamboo pen tip have?",
+      "correctCompletion": "It was angled",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/41546",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "qing",
+        "inside-painted",
+        "bottle"
+      ]
+    },
+    {
+      "id": "general-s5k-760-002",
+      "text": "A Persian glass sprinkler has a tiny opening for flicking out scented water. What flowers does the Met name as one source of the scent?",
+      "correctCompletion": "Roses",
+      "sourceName": "The Metropolitan Museum of Art, Sprinkler",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/443143",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "persian",
+        "glass",
+        "rosewater"
+      ]
+    },
+    {
+      "id": "general-s5k-762-003",
+      "text": "What distinguishes the way a Persian “open” pile knot wraps around two warp threads in the Met’s close-up of an Iranian carpet?",
+      "correctCompletion": "It wraps them asymmetrically",
+      "sourceName": "The Metropolitan Museum of Art, Making the Invisible Visible",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2013/invisible-visible?vid=c71d09fd-4983-44d1-80a9-c4c3393d0590",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "persian",
+        "carpet",
+        "pile",
+        "knot"
+      ]
+    },
+    {
+      "id": "general-s5k-764-001",
+      "text": "A traditional Korean moon jar has a seam around its widest point. What two shapes did the potter join there?",
+      "correctCompletion": "Two hemispheres",
+      "sourceName": "The Metropolitan Museum of Art, Moon jar",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/45432",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "joseon",
+        "moon",
+        "jar",
+        "pottery"
+      ]
+    },
+    {
+      "id": "general-s5k-766-002",
+      "text": "What does a player pull to start the reed vibrating on the most common Indigenous Taiwanese jaw harp?",
+      "correctCompletion": "A string",
+      "sourceName": "Open Museum, Taiwan",
+      "sourceUrl": "https://openmuseum.tw/muse/exhibition/4d8016412cd0bd0a255170a03e64f0aa",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "taiwan",
+        "jaw-harp",
+        "instruments",
+        "austronesian"
+      ]
+    },
+    {
+      "id": "general-s5k-768-002",
+      "text": "At Lloyd’s of London, one strike of the Lutine Bell meant an overdue ship was lost. How many meant it came back safely?",
+      "correctCompletion": "Two",
+      "sourceName": "Lloyd’s of London",
+      "sourceUrl": "https://www.lloyds.com/about-lloyds/history/catastrophes-and-claims/hms-lutine",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "lutine-bell",
+        "ships",
+        "insurance",
+        "lloyds"
+      ]
+    },
+    {
+      "id": "general-s5k-772-002",
+      "text": "Hawaiian kiʻi often represent gods or revered ancestors as wooden carvings. Some were carved instead into the spines of what sea creature?",
+      "correctCompletion": "Sea urchins",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/puho/learn/historyculture/kii.htm",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "hawaii",
+        "kii",
+        "carving",
+        "sea-urchins"
+      ]
+    },
+    {
+      "id": "general-s5k-774-002",
+      "text": "A nineteenth-century Iranian playing card shows a lion attacking a rider. Damage along its edge reveals printing in what unexpected language?",
+      "correctCompletion": "English",
+      "sourceName": "British Museum Islamic Gallery",
+      "sourceUrl": "https://islamicworld.britishmuseum.org/collection/RRM18591",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "iran",
+        "qajar",
+        "playing-cards",
+        "conservation"
+      ]
+    },
+    {
+      "id": "general-s5k-775-001",
+      "text": "In a traditional Portuguese fado performance, how many strings are on the pear-shaped guitarra that accompanies the singer?",
+      "correctCompletion": "Twelve",
+      "sourceName": "UNESCO Intangible Cultural Heritage",
+      "sourceUrl": "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "fado",
+        "portugal",
+        "guitarra",
+        "music"
+      ]
+    },
+    {
+      "id": "general-s5k-775-003",
+      "text": "A Tudor signet ring in the British Museum doubled as a wax seal. What kind of transparent stone let its maker show colored foil through the engraved crest?",
+      "correctCompletion": "Rock crystal",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://wb.britishmuseum.org/MCN2469",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tudor",
+        "signet",
+        "wax-seal",
+        "rock-crystal"
+      ]
+    },
+    {
+      "id": "general-s5k-777-002",
+      "text": "Clap in front of the main pyramid at Chichén Itzá and the stairs can send back a chirping echo. What bird has researchers compared it to?",
+      "correctCompletion": "A quetzal",
+      "sourceName": "Acoustical Society of America, David Lubman",
+      "sourceUrl": "https://acoustics.org/pressroom/httpdocs/160th/lubman.html",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "chichen-itza",
+        "kukulkan",
+        "acoustics",
+        "quetzal"
+      ]
+    },
+    {
+      "id": "general-s5k-784-003",
+      "text": "On a bronze pouring vessel from Nishapur, what does the Met’s audio guide say the tiny ornament atop the handle resembles?",
+      "correctCompletion": "A jug",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449450",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "nishapur",
+        "bronze",
+        "jug",
+        "ewer",
+        "audio-guide"
+      ]
+    },
+    {
+      "id": "general-s5k-787-002",
+      "text": "A dancer can make a single Hawaiian pūʻili rustle by tapping it against their palm. How are two of these bamboo instruments played together?",
+      "correctCompletion": "They’re struck against each other",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/501363",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "pu-ili",
+        "hawaii",
+        "hula",
+        "bamboo",
+        "rattles"
+      ]
+    },
+    {
+      "id": "general-s5k-789-003",
+      "text": "The Bowes Museum’s silver swan moves its neck, appears to fish and plays music. How many separate clockwork mechanisms run those effects?",
+      "correctCompletion": "Three",
+      "sourceName": "The Bowes Museum",
+      "sourceUrl": "https://thebowesmuseum.org.uk/collections/the-silver-swan/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "silver-swan",
+        "automaton",
+        "clocks",
+        "bowes"
+      ]
+    },
+    {
+      "id": "general-s5k-796-003",
+      "text": "The Hermitage’s Peacock Clock features a peacock, an owl and a rooster. Amid all those moving birds, what small object actually contains the clock dial?",
+      "correctCompletion": "A mushroom",
+      "sourceName": "State Hermitage Museum",
+      "sourceUrl": "https://www.hermitagemuseum.org/panorama/small_hermitage/?lng=en",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "peacock-clock",
+        "hermitage",
+        "mushroom",
+        "automaton"
+      ]
+    },
+    {
+      "id": "general-s5k-798-001",
+      "text": "A medieval poulaine had a toe far longer than its wearer’s foot. What soft plant material could be packed inside to hold up the point?",
+      "correctCompletion": "Moss",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/81228",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "poulaine",
+        "crakows",
+        "medieval",
+        "shoes",
+        "moss"
+      ]
+    },
+    {
+      "id": "general-s5k-800-003",
+      "text": "Te Papa has a rare ceremonial Māori poi woven from a single strand of flax fibre. Which animal supplied the hair used to decorate it?",
+      "correctCompletion": "A dog",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://collections.tepapa.govt.nz/topic/3207",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maori",
+        "poi",
+        "flax",
+        "dog-hair",
+        "weaving"
+      ]
+    },
+    {
+      "id": "general-s5k-807-002",
+      "text": "The ancient Pueblo building called Agate House in Arizona was built from what material once part of living trees?",
+      "correctCompletion": "Petrified wood",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/pefo/planyourvisit/fast-facts.htm",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "agate-house",
+        "petrified-wood",
+        "pueblo",
+        "masonry"
+      ]
+    },
+    {
+      "id": "general-s5k-813-001",
+      "text": "Adelaide Robineau carved rice-grain-shaped holes in a porcelain vase. What did she use to fill the holes so light could still pass through?",
+      "correctCompletion": "Translucent glaze",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/718143",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "porcelain",
+        "rice-grain",
+        "robineau",
+        "glaze",
+        "ceramics"
+      ]
+    },
+    {
+      "id": "general-s5k-813-002",
+      "text": "A publicity photo for Philadelphia’s Wanamaker Organ put what animal inside one of the giant instrument’s wooden pipes?",
+      "correctCompletion": "A Shetland pony",
+      "sourceName": "Friends of the Wanamaker Organ",
+      "sourceUrl": "https://wanamakerorgan.com/about-friends/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "wanamaker",
+        "organ",
+        "pipe",
+        "shetland",
+        "pony"
+      ]
+    },
+    {
+      "id": "general-s5k-815-002",
+      "text": "Yup’ik mittens made to keep hands dry while kayaking could use the skin of what fish instead of a land animal’s hide?",
+      "correctCompletion": "Salmon",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://www.si.edu/object/fish-skin-mittens%3Anmnhanthropology_8469240",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "yupik",
+        "salmon-skin",
+        "mittens",
+        "kayak"
+      ]
+    },
+    {
+      "id": "general-s5k-817-003",
+      "text": "Technical analysis of Margareta Haverman’s flower painting found Prussian blue mixed with yellow. What did the artist turn that blue into on the canvas?",
+      "correctCompletion": "Green foliage",
+      "sourceName": "Metropolitan Museum Journal",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Metropolitan_Museum_Journal_v_54_2019.pdf#page=154",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "haverman",
+        "pigments",
+        "prussian-blue",
+        "flowers"
+      ]
+    },
+    {
+      "id": "general-s5k-818-002",
+      "text": "The original Kermit puppet was made from Jim Henson’s mother’s old coat and some jeans. What sport supplied the round white pieces used for his eyes?",
+      "correctCompletion": "Table tennis",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1396955",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kermit",
+        "henson",
+        "puppet",
+        "ping-pong"
+      ]
+    },
+    {
+      "id": "general-s5k-819-002",
+      "text": "A Pasadena Rose Parade float can use seeds and bark as well as flowers. What rule do those materials help it meet?",
+      "correctCompletion": "The surface must use natural materials",
+      "sourceName": "City of Pasadena",
+      "sourceUrl": "https://www.cityofpasadena.net/about-pasadena/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "rose-parade",
+        "pasadena",
+        "floats",
+        "natural-materials"
+      ]
+    },
+    {
+      "id": "general-s5k-820-003",
+      "text": "In a Japanese carving of mythical fishermen Ashinaga and Tenaga, one has exceptionally long legs. What exaggerated feature helps the other reach their catch?",
+      "correctCompletion": "Long arms",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/59399",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "netsuke",
+        "ashinaga",
+        "tenaga",
+        "folklore"
+      ]
+    },
+    {
+      "id": "general-s5k-821-002",
+      "text": "The Batmobile driven in the 1960s Batman TV series began as a concept car from what American luxury marque?",
+      "correctCompletion": "Lincoln",
+      "sourceName": "The Henry Ford",
+      "sourceUrl": "https://www.thehenryford.org/collections/explore/articles/concept-cars",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "batmobile",
+        "lincoln",
+        "futura",
+        "tv",
+        "props"
+      ]
+    },
+    {
+      "id": "general-s5k-822-002",
+      "text": "A medieval rosary bead recovered from the Thames has a young woman carved on one side and a skull on the other. What was it carved from?",
+      "correctCompletion": "Animal bone",
+      "sourceName": "British Museum, Report and Accounts 2023–24",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2024-09/Annual_Report_and_Accounts_2023-2024.pdf#page=11",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "mudlarking",
+        "thames",
+        "rosary",
+        "bead",
+        "carving"
+      ]
+    },
+    {
+      "id": "general-s5k-824-002",
+      "text": "An ancient Andean textile can show vivid blue-green and yellow without dyed thread. The Met traces those colored feathers to what kind of parrot?",
+      "correctCompletion": "A blue-and-yellow macaw",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/it/perspectives/golden-kingdoms-featherworks",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "andean",
+        "featherwork",
+        "macaw",
+        "textiles"
+      ]
+    },
+    {
+      "id": "general-s5k-831-001",
+      "text": "In traditional Indian chintz-making documented by the Met, cotton was soaked before dyeing so the colors wouldn’t bleed. What animal supplied the milk for that soak?",
+      "correctCompletion": "A buffalo",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/98307",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "indian",
+        "chintz",
+        "buffalo",
+        "milk",
+        "dyeing"
+      ]
+    },
+    {
+      "id": "general-s5k-832-001",
+      "text": "When steel was scarce, Salvatore Ferragamo made a wedge heel from what lightweight material better known for filling bottle necks?",
+      "correctCompletion": "Cork",
+      "sourceName": "Fondazione Ferragamo",
+      "sourceUrl": "https://fondazione.ferragamo.com/resource/blob/911388/9aa1b7b3bb3de96f3bd70b4bf8a3b854/salvatoreferragamo1898-1960-link-data.pdf#page=12",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ferragamo",
+        "wedge",
+        "shoe",
+        "cork",
+        "fashion"
+      ]
+    },
+    {
+      "id": "general-s5k-836-003",
+      "text": "In a medieval stained-glass window, what soft metal forms the thin dark strips that hold neighboring pieces of glass together?",
+      "correctCompletion": "Lead",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Art_A_Resource_for_Educators.pdf#page=153",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "stained-glass",
+        "cames",
+        "medieval",
+        "windows",
+        "metal"
+      ]
+    },
+    {
+      "id": "general-s5k-837-003",
+      "text": "The original 1903 Crayola box held red, orange, yellow, green, blue, violet and black. What was the eighth color?",
+      "correctCompletion": "Brown",
+      "sourceName": "Crayola, company history FAQ",
+      "sourceUrl": "https://www.crayola.com/faqs/what-were-the-original-eight-8-colors-in-the-1903-box-of-crayola-crayons-faq",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "crayola",
+        "crayons",
+        "original",
+        "colors",
+        "art-supplies"
+      ]
+    },
+    {
+      "id": "general-s5k-838-003",
+      "text": "A Fijian tabua is a polished whale tooth with a braided cord running through it. The cord is made from the husk of what fruit?",
+      "correctCompletion": "A coconut",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/396298",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tabua",
+        "fiji",
+        "whale-tooth",
+        "sennit"
+      ]
+    },
+    {
+      "id": "general-s5k-840-002",
+      "text": "How did Bridget Riley make the apparently vibrating lines in her 1964 work Current?",
+      "correctCompletion": "Hand-painted lines",
+      "sourceName": "Museum of Modern Art",
+      "sourceUrl": "https://www.moma.org/collection/works/79998",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "op-art",
+        "bridget-riley",
+        "current",
+        "painting"
+      ]
+    },
+    {
+      "id": "general-s5k-840-003",
+      "text": "A tiny enamelled gold case made around 1600 held a golden toothpick. What other grooming tool was tucked inside with it?",
+      "correctCompletion": "An ear pick",
+      "sourceName": "British Museum, Waddesdon Bequest",
+      "sourceUrl": "https://wb.britishmuseum.org/MCN6771",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "golden",
+        "toothpick",
+        "ear-pick",
+        "historic",
+        "grooming"
+      ]
+    },
+    {
+      "id": "general-s5k-841-001",
+      "text": "Te Papa’s stone hei tiki has blue-green pāua shell eyes. What red material holds those eyes in place?",
+      "correctCompletion": "Sealing wax",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/56145",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "hei-tiki",
+        "paua",
+        "sealing-wax",
+        "maori"
+      ]
+    },
+    {
+      "id": "general-s5k-843-003",
+      "text": "The dark surface of a French Sèvres ice-cream cooler imitated fashionable black lacquer. What was the cooler actually made of?",
+      "correctCompletion": "Porcelain",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/202683",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "sevres",
+        "ice-cream",
+        "cooler",
+        "lacquer",
+        "porcelain"
+      ]
+    },
+    {
+      "id": "haiku-traditional-syllable-pattern",
+      "text": "A traditional Japanese haiku in English-language teaching is commonly described by a 5-7-5 ____ pattern.",
+      "correctCompletion": "syllable",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "poetry",
+        "japan"
+      ]
+    },
+    {
+      "id": "ikebana-flower-arrangement",
+      "text": "The Japanese art of formal flower arrangement is called ____.",
+      "correctCompletion": "ikebana",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "arts",
+        "japan"
+      ]
+    },
+    {
+      "id": "intangible-heritage-oral-traditions",
+      "text": "UNESCO's intangible cultural heritage includes oral traditions, performing arts, rituals, and traditional ____.",
+      "correctCompletion": "craftsmanship",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "unesco",
+        "heritage"
+      ]
+    },
+    {
+      "id": "kabuki-theatre-japan",
+      "text": "Kabuki is a traditional form of Japanese ____ known for stylized acting and elaborate costumes.",
+      "correctCompletion": "theatre",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "performing-arts",
+        "japan"
+      ]
+    }
+  ]
+}

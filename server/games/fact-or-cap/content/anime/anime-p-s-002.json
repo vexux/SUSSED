@@ -1,0 +1,1277 @@
+{
+  "contentPackId": "anime-p-s-002",
+  "questions": [
+    {
+      "id": "anime-s5k-003-027",
+      "text": "Before the team settled on fire as the theme of Promare, the screenwriter pitched Les Misérables with ____.",
+      "correctCompletion": "zombies",
+      "sourceName": "Anime! Anime!: Hiroyuki Imaishi and Kazuki Nakashima on the Origin of Promare",
+      "sourceUrl": "https://animeanime.jp/article/2019/02/17/43469.html",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "abandoned-pitch",
+        "film-parody"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-031",
+      "text": "In Promare, the Burning Rescue crew takes down supernatural flames with water that’s been turned into what?",
+      "correctCompletion": "Ice",
+      "sourceName": "Anime Trending: Studio Trigger’s Promare interview",
+      "sourceUrl": "https://anitrendz.net/news/2019/09/16/studio-triggers-promare-anime-film-interview/",
+      "category": "promare",
+      "difficulty": "easy",
+      "tags": [
+        "power-logic",
+        "firefighting"
+      ]
+    },
+    {
+      "id": "anime-s5k-066-003",
+      "text": "Promare’s director had already tried a CG look without black outlines on which show about two angels?",
+      "correctCompletion": "Panty & Stocking with Garterbelt",
+      "sourceName": "Asia Pacific Arts: AX 2019 interview with TRIGGER and the Promare team",
+      "sourceUrl": "https://asiapacificarts.org/2019/08/18/ax-2019-interview-with-trigger-the-promare-team/",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "visual-style",
+        "crossover"
+      ]
+    },
+    {
+      "id": "anime-s5k-198-002",
+      "text": "Psychic School Wars nearly fell apart when a member of its creative team gave up. What did the director take over to keep the movie alive?",
+      "correctCompletion": "Writing the script",
+      "sourceName": "Full Frontal: Ryôsuke Nakamura and Mieko Hosoi interview",
+      "sourceUrl": "https://fullfrontal.moe/ryosuke-nakamura-mieko-hosoi/",
+      "category": "psychic-school-wars",
+      "difficulty": "easy",
+      "tags": [
+        "writing",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-030-004",
+      "text": "An early plan for Psycho-Pass was about rebuilding Japan after a disaster. What real-world event made the director feel that premise was too close to reality?",
+      "correctCompletion": "The 2011 Great East Japan Earthquake",
+      "sourceName": "Otaku News: Psycho-Pass director Naoyoshi Shiotani interview",
+      "sourceUrl": "https://www.otakunews.com/Article/2463/an-interview-with-psycho-pass-director-naoyoshi-shiotani",
+      "category": "psycho-pass",
+      "difficulty": "medium",
+      "tags": [
+        "abandoned-premise",
+        "real-world-event"
+      ]
+    },
+    {
+      "id": "anime-s5k-014-007",
+      "text": "A gang of robbers takes over a living car in Pui Pui Molcar. What does the car let fall all along the road as it drives?",
+      "correctCompletion": "The stolen money",
+      "sourceName": "anan: Tomoki Misato interview about making Pui Pui Molcar",
+      "sourceUrl": "https://ananweb.jp/categories/entertainment/17614",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "visual-gag",
+        "getaway-backfire"
+      ]
+    },
+    {
+      "id": "anime-s5k-014-008",
+      "text": "On Pui Pui Molcar: Driving School, the animators sometimes made the puppets act calmer than planned. What were they trying to keep from breaking?",
+      "correctCompletion": "The wire inside their legs",
+      "sourceName": "Real Sound: Hina Ono interview on Pui Pui Molcar Driving School, part 3",
+      "sourceUrl": "https://realsound.jp/movie/2022/10/post-1166450_3.html",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "on-set-workaround"
+      ]
+    },
+    {
+      "id": "anime-s5k-032-004",
+      "text": "The guinea pig cars in Pui Pui Molcar have wheels, but spinning them didn’t look cute enough. How do the cars get around instead?",
+      "correctCompletion": "they walk on all fours",
+      "sourceName": "anan: Pui Pui Molcar director Tomoki Misato interview",
+      "sourceUrl": "https://ananweb.jp/categories/entertainment/17614",
+      "category": "pui-pui-molcar",
+      "difficulty": "easy",
+      "tags": [
+        "stop-motion",
+        "hybrid-movement"
+      ]
+    },
+    {
+      "id": "anime-s5k-091-001",
+      "text": "Before animating the guinea pig cars for the Pui Pui Molcar movie MOLMAX, the studio already had 3D models of them. What had it built those models for?",
+      "correctCompletion": "A mobile game",
+      "sourceName": "CGWORLD: Interview with MOLMAX director Mankyu",
+      "sourceUrl": "https://cgworld.jp/article/2411-molcarmovie.html",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "animation",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-091-002",
+      "text": "The creator of Pui Pui Molcar gave the movie team a rule that made writing a logical plot harder: the living cars had to be no smarter than ____.",
+      "correctCompletion": "real guinea pigs",
+      "sourceName": "CGWORLD: Interview with MOLMAX director Mankyu",
+      "sourceUrl": "https://cgworld.jp/article/2411-molcarmovie.html",
+      "category": "pui-pui-molcar",
+      "difficulty": "easy",
+      "tags": [
+        "character",
+        "animals",
+        "fictional-rules"
+      ]
+    },
+    {
+      "id": "anime-s5k-148-003",
+      "text": "Who supplied the squeaks for the guinea pig cars in Pui Pui Molcar instead of a human voice actor?",
+      "correctCompletion": "The director’s pet guinea pig",
+      "sourceName": "Real Sound: Tomoki Misato on voicing the Molcars",
+      "sourceUrl": "https://realsound.jp/tech/2021/01/post-692765_3.html",
+      "category": "pui-pui-molcar",
+      "difficulty": "easy",
+      "tags": [
+        "stop-motion",
+        "voice-acting",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-148-004",
+      "text": "After a whole day moving the felt guinea pig cars frame by frame for Pui Pui Molcar, roughly how much finished movement did the director say they had?",
+      "correctCompletion": "Four seconds",
+      "sourceName": "Musashino Art University: Tomoki Misato interview",
+      "sourceUrl": "https://vcd.musabi.ac.jp/web/?p=19646",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "production",
+        "time"
+      ]
+    },
+    {
+      "id": "anime-s5k-249-003",
+      "text": "At the sports day in Pui Pui Molcar: Driving School, the guinea-pig cars compete in a relay and roll a giant ball. In what other schoolyard event do these living cars compete?",
+      "correctCompletion": "Tug-of-war",
+      "sourceName": "TV Tokyo Pui Pui Molcar: Driving School broadcast guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202211/26464_202211120700.html",
+      "category": "pui-pui-molcar",
+      "difficulty": "easy",
+      "tags": [
+        "sports-day",
+        "stop-motion"
+      ]
+    },
+    {
+      "id": "anime-s5k-164-004",
+      "text": "At the Punirunes school sports day, teams race to roll a giant vegetable instead of a giant ball. What do they roll?",
+      "correctCompletion": "A pumpkin",
+      "sourceName": "TV Tokyo: Punirunes, season 4 episode 7",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/punirunes/episodes/4_07.html",
+      "category": "punirunes",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "sports",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-b006-ranking-kings-raw-animation",
+      "text": "Ranking of Kings’ director wanted Bojji’s movement to feel raw rather than perfectly ____.",
+      "correctCompletion": "clean",
+      "sourceName": "Crunchyroll director interview",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2022/10/26/interview-ranking-of-kings-director-and-animation-producer-on-unbreakable-bonds-and-the-fans-that-gave-them-strength",
+      "category": "ranking-of-kings",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "ranking-of-kings"
+      ]
+    },
+    {
+      "id": "anime-s5k-037-004",
+      "text": "To make Bojji’s brisk walk audible in Ranking of Kings, MAYUKO used a marimba and a high-pitched version of what familiar school instrument?",
+      "correctCompletion": "A recorder",
+      "sourceName": "Anime Trending: Ranking of Kings composer MAYUKO interview",
+      "sourceUrl": "https://anitrendz.net/news/2022/04/14/interview-ranking-of-kings-music-composer-mayuko/",
+      "category": "ranking-of-kings",
+      "difficulty": "medium",
+      "tags": [
+        "character-movement",
+        "soundtrack-instrument"
+      ]
+    },
+    {
+      "id": "anime-s5k-098-004",
+      "text": "For Bojji’s conversations in Ranking of Kings, what did real sign-language users do for the animation team?",
+      "correctCompletion": "Performed the scenes on camera",
+      "sourceName": "PASH! Plus: Ranking of Kings production interview",
+      "sourceUrl": "https://www.pashplus.jp/interview/221667/",
+      "category": "ranking-of-kings",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "production",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "anime-s5k-229-002",
+      "text": "Although Yoshimichi Kameda usually worked digitally by then, he added messy brushstrokes to the Ranking of Kings: Treasure Chest of Courage opening. What did he draw it on?",
+      "correctCompletion": "Paper",
+      "sourceName": "Full Frontal interview with Yoshimichi Kameda",
+      "sourceUrl": "https://fullfrontal.moe/kameda/",
+      "category": "ranking-of-kings",
+      "difficulty": "medium",
+      "tags": [
+        "brushstrokes",
+        "opening"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-021",
+      "text": "The bouncy Ranma ½ ending song ‘Panda Girl’ hides awkward feelings in its lyrics. What kind of character attitude did the songwriter compare that contrast to?",
+      "correctCompletion": "a tsundere",
+      "sourceName": "Animate Times: Nishina on the Ranma ½ Season 2 Ending ‘Panda Girl,’ Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1758682040&p=2",
+      "category": "ranma-1-2",
+      "difficulty": "medium",
+      "tags": [
+        "songwriting",
+        "character-attitude"
+      ]
+    },
+    {
+      "id": "anime-s5k-021-003",
+      "text": "Before the 2024 Ranma ½ composer had much anime footage to work with, what did he use to imagine how the scenes should sound?",
+      "correctCompletion": "The original manga",
+      "sourceName": "Rumic World: Translation of Kaoru Wada interview, A Crazy Symphony",
+      "sourceUrl": "https://furinkan.com/features/interviews/wada.html",
+      "category": "ranma-1-2",
+      "difficulty": "medium",
+      "tags": [
+        "scoring-without-footage",
+        "source-workaround"
+      ]
+    },
+    {
+      "id": "anime-s5k-031-001",
+      "text": "In Ranma ½, a man on a runaway horse snatches Ranma off the street. His family practices a martial-arts version of which Japanese ritual?",
+      "correctCompletion": "the tea ceremony",
+      "sourceName": "Ranma ½ official anime site: ‘Martial Arts Tea Ceremony’ recap",
+      "sourceUrl": "https://ranma-pr.com/episode/28/",
+      "category": "ranma-1-2",
+      "difficulty": "hard",
+      "tags": [
+        "ritual-combat",
+        "arranged-marriage"
+      ]
+    },
+    {
+      "id": "anime-s5k-048-002",
+      "text": "In the 2024 Ranma ½, Kuno says he’ll date whichever of his two crushes reaches his house first. Neither is racing there for him. What contest sends them both to his door?",
+      "correctCompletion": "A martial-arts delivery race",
+      "sourceName": "Ranma ½ official guide: It’s Fast or It’s Free",
+      "sourceUrl": "https://ranma-pr.com/en/episode/17/",
+      "category": "ranma-1-2",
+      "difficulty": "medium",
+      "tags": [
+        "dating",
+        "delivery",
+        "competition"
+      ]
+    },
+    {
+      "id": "anime-s5k-048-006",
+      "text": "Ranma joins a battle royale for the part of Romeo in the 2024 Ranma ½. He isn’t after Juliet. What prize does he want?",
+      "correctCompletion": "A trip to China",
+      "sourceName": "Ranma ½ official guide: Not Your Typical Juliet",
+      "sourceUrl": "https://ranma-pr.com/en/episode/22/",
+      "category": "ranma-1-2",
+      "difficulty": "medium",
+      "tags": [
+        "theater",
+        "contest",
+        "prizes"
+      ]
+    },
+    {
+      "id": "anime-s5k-112-001",
+      "text": "The 2024 Ranma 1/2 team considered a real connection when recasting Happosai. What was the old voice actor to the new one?",
+      "correctCompletion": "His mentor",
+      "sourceName": "Newtype interview with Konosuke Uda (translated by Rumic World)",
+      "sourceUrl": "https://www.furinkan.com/features/interviews/newtype202601.html",
+      "category": "ranma-1-2",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "remake"
+      ]
+    },
+    {
+      "id": "anime-s5k-112-002",
+      "text": "In the Ranma 1/2 remake, Genma is already a panda when he squares up to Happosai. What happens to both of them during the stare-down?",
+      "correctCompletion": "They grow to giant size",
+      "sourceName": "Newtype interview with Konosuke Uda (translated by Rumic World)",
+      "sourceUrl": "https://www.furinkan.com/features/interviews/newtype202601.html",
+      "category": "ranma-1-2",
+      "difficulty": "medium",
+      "tags": [
+        "visual-gag",
+        "remake"
+      ]
+    },
+    {
+      "id": "anime-s5k-112-003",
+      "text": "The 2024 Ranma 1/2 remake wanted to feel like the 1980s manga. What did it put right on the screen instead of keeping the image clean?",
+      "correctCompletion": "Handwritten lettering",
+      "sourceName": "Konosuke Uda and Akane Hasegawa interview (translated by Rumic World)",
+      "sourceUrl": "https://www.furinkan.com/features/interviews/uda.html",
+      "category": "ranma-1-2",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "art-direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-216-001",
+      "text": "In the Ranma ½ remake’s ‘Embrace Me Tonight,’ Shampoo’s restaurant gets a delivery it never ordered. What kind of food can put whoever eats it under a suggestion?",
+      "correctCompletion": "A mushroom",
+      "sourceName": "Ranma ½ 2024 anime official episode guide",
+      "sourceUrl": "https://ranma-pr.com/episode/36/",
+      "category": "ranma-1-2",
+      "difficulty": "medium",
+      "tags": [
+        "shampoo",
+        "restaurant"
+      ]
+    },
+    {
+      "id": "anime-s5k-023-003",
+      "text": "Hibiki’s class is building a haunted house for the school festival in Re-Kan! Who does she bring in to help make it convincing?",
+      "correctCompletion": "Actual ghosts",
+      "sourceName": "TBS: Re-Kan! official episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/re-kan/story/",
+      "category": "re-kan",
+      "difficulty": "medium",
+      "tags": [
+        "school-festival",
+        "supernatural-shortcut"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-020",
+      "text": "The Re:Zero director wanted Subaru’s Return by Death scenes to include which sound source as part of the music?",
+      "correctCompletion": "human voices in the score",
+      "sourceName": "Animate Times: Re:Zero Director and Composer on the Score",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1469099850",
+      "category": "re-zero",
+      "difficulty": "medium",
+      "tags": [
+        "supernatural-audio",
+        "music-direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-023",
+      "text": "Re:Zero’s director first noticed his future composer after an unsettling cue over a still image in what kind of live-action drama?",
+      "correctCompletion": "a medical drama",
+      "sourceName": "Animate Times: Re:Zero Director and Composer on the Score",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1469099850",
+      "category": "re-zero",
+      "difficulty": "medium",
+      "tags": [
+        "composer-discovery",
+        "production-origins"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-016",
+      "text": "Which movie did Redline director Takeshi Koike cite as a favorite for both the desert setting and the car chases?",
+      "correctCompletion": "Mad Max",
+      "sourceName": "Cartoon Brew: Takeshi Koike on Redline and Lupin III",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/takeshi-koike-lupin-iii-redline-256426.html",
+      "category": "redline",
+      "difficulty": "medium",
+      "tags": [
+        "film-reference",
+        "racing-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-019",
+      "text": "The Redline crew wanted to use CGI for some tricky shots of cars. How did the director insist they make those shots?",
+      "correctCompletion": "draw them by hand",
+      "sourceName": "ZIMMERIT: Redline Creators Takeshi Koike and Katsuhito Ishii Talk",
+      "sourceUrl": "https://www.zimmerit.moe/takeshi-koike-katsuhito-ishii-talk/",
+      "category": "redline",
+      "difficulty": "medium",
+      "tags": [
+        "animation-technique",
+        "production-choice"
+      ]
+    },
+    {
+      "id": "anime-s5k-266-002",
+      "text": "Redline scriptwriter Yoshiki Sakurai originally wanted more focus on the rival drivers. What part of the story got more emphasis in the final racing anime than it had in his draft?",
+      "correctCompletion": "The romance",
+      "sourceName": "Animation World Network: Yoshiki Sakurai career interview",
+      "sourceUrl": "https://www.awn.com/animationworld/cyborgs-war-dramas-and-evangelions-career-anime",
+      "category": "redline",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "writing",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-039-003",
+      "text": "In Restaurant to Another World, a magical restaurant door appears before the Black Dragon. Where has she been living in total isolation?",
+      "correctCompletion": "on the moon",
+      "sourceName": "TV Tokyo: Restaurant to Another World official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/isekai-shokudo/episodes/",
+      "category": "restaurant-to-another-world",
+      "difficulty": "medium",
+      "tags": [
+        "magic-door",
+        "unexpected-location"
+      ]
+    },
+    {
+      "id": "anime-s5k-074-002",
+      "text": "A princess in Restaurant to Another World remembers eating clouds as a child. What dessert was she remembering?",
+      "correctCompletion": "A chocolate parfait",
+      "sourceName": "Apple TV: Restaurant to Another World season 1 episode guide",
+      "sourceUrl": "https://tv.apple.com/us/show/restaurant-to-another-world/umc.cmc.1eioy18vvkwh9mg5wyjcqv53z",
+      "category": "restaurant-to-another-world",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "childhood",
+        "visual-storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-117-004",
+      "text": "Camilla is a witch who lives on a cape in Restaurant to Another World. What does she teach humans to make instead of potions?",
+      "correctCompletion": "Fruit jelly",
+      "sourceName": "Restaurant to Another World 2 official character profiles",
+      "sourceUrl": "https://isekai-shokudo2.com/character.html",
+      "category": "restaurant-to-another-world",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-117-005",
+      "text": "Hilda takes mercenary jobs in a remote forest just to get to the restaurant in Restaurant to Another World. What dessert makes the work worthwhile?",
+      "correctCompletion": "Cheesecake",
+      "sourceName": "Restaurant to Another World 2 official Story & Menu guide",
+      "sourceUrl": "https://isekai-shokudo2.com/story.html",
+      "category": "restaurant-to-another-world",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "plot"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-012",
+      "text": "What blocked part of the audience’s view in the play that inspired Utena’s Shadow Girls?",
+      "correctCompletion": "A tower in the center",
+      "sourceName": "Utena stage program: Kunihiko Ikuhara and Kōtarō Yoshitani",
+      "sourceUrl": "https://ohtori.nu/creators/botwr/index.html",
+      "category": "revolutionary-girl-utena",
+      "difficulty": "hard",
+      "tags": [
+        "theater",
+        "visual-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-015",
+      "text": "Before Revolutionary Girl Utena repurposed them for duels, what had several of J. A. Seazer’s choral songs been written for?",
+      "correctCompletion": "Theater productions",
+      "sourceName": "Revolutionary Girl Utena Blu-ray booklet: J. A. Seazer",
+      "sourceUrl": "https://gwern.net/doc/anime/1997-utena",
+      "category": "revolutionary-girl-utena",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "song-reuse"
+      ]
+    },
+    {
+      "id": "anime-s5k-044-001",
+      "text": "An unused Revolutionary Girl Utena ending would have put Chu-Chu’s face across the whole screen. Where on his face would the other characters have appeared?",
+      "correctCompletion": "Inside his eyes",
+      "sourceName": "2011 Revolutionary Girl Utena box-set booklet: ending sequence commentary, archived English translation",
+      "sourceUrl": "https://gwern.net/doc/anime/1997-utena",
+      "category": "revolutionary-girl-utena",
+      "difficulty": "medium",
+      "tags": [
+        "unused-ending",
+        "offbeat-framing"
+      ]
+    },
+    {
+      "id": "anime-s5k-044-005",
+      "text": "In a Revolutionary Girl Utena kendo match, the remaster makes the students’ cheers sound as if they’re coming from ____.",
+      "correctCompletion": "the bamboo swords",
+      "sourceName": "2011 Revolutionary Girl Utena box-set booklet: sound remaster interview, archived English translation",
+      "sourceUrl": "https://gwern.net/doc/anime/1997-utena",
+      "category": "revolutionary-girl-utena",
+      "difficulty": "hard",
+      "tags": [
+        "surround-sound",
+        "misdirected-voices"
+      ]
+    },
+    {
+      "id": "anime-s5k-049-002",
+      "text": "The Revolutionary Girl Utena team wanted a Jaguar for Akio. Instead, a Corvette caught their eye. Where did they spot it?",
+      "correctCompletion": "In a miniature-car shop",
+      "sourceName": "Anime News Network: Inside the Director’s Toy Box, interview with Hiroshi Nagahama",
+      "sourceUrl": "https://my.worldacg.com/interview/2025-07-14/inside-the-director-toy-box-an-with-hiroshi-nagahama-at-animazement-2025/.225297",
+      "category": "revolutionary-girl-utena",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "models",
+        "cars"
+      ]
+    },
+    {
+      "id": "anime-s5k-112-004",
+      "text": "The curry episode of Revolutionary Girl Utena fell behind in production. An episode featuring what animal went out in its place?",
+      "correctCompletion": "A kangaroo",
+      "sourceName": "Kunihiko Ikuhara’s Revolutionary Girl Utena home-video booklet comments (translated transcription)",
+      "sourceUrl": "https://gwern.net/doc/anime/1997-utena",
+      "category": "revolutionary-girl-utena",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "anime-s5k-112-005",
+      "text": "Nanami from Revolutionary Girl Utena receives a priceless piece of Sebastian Dior jewelry. What is it actually made to go around?",
+      "correctCompletion": "A cow’s neck",
+      "sourceName": "Apple TV licensed Utena episode synopsis",
+      "sourceUrl": "https://tv.apple.com/at/episode/the-cowbell-of-happiness/umc.cmc.oo2m2zzekzvx0x6tv8gtslj1?l=en&showId=umc.cmc.41atzmfv4jbuozrs66jreiwly",
+      "category": "revolutionary-girl-utena",
+      "difficulty": "easy",
+      "tags": [
+        "fashion",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-217-001",
+      "text": "For the Revolutionary Girl Utena movie, the director asked a designer to imagine which superhero’s signature vehicle redesigned for Utena?",
+      "correctCompletion": "The Batmobile",
+      "sourceName": "Full Frontal, Hiroshi Nagahama and Uki Satake’s Japan Expo Orléans panels",
+      "sourceUrl": "https://fullfrontal.moe/hiroshi-nagahama-uki-satake-japan-expo-orleans-2023/",
+      "category": "revolutionary-girl-utena",
+      "difficulty": "medium",
+      "tags": [
+        "movie",
+        "car-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-083-003",
+      "text": "While researching Ride Your Wave, Masaaki Yuasa went to try surfing himself, but stopped before he even got in the water. What skill did he say he wasn’t very good at?",
+      "correctCompletion": "Swimming",
+      "sourceName": "Akiba Souken: Interview with Ride Your Wave director Masaaki Yuasa",
+      "sourceUrl": "https://bukuro-souken.com/en/article/75554/",
+      "category": "ride-your-wave",
+      "difficulty": "easy",
+      "tags": [
+        "research",
+        "sports",
+        "director"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-009",
+      "text": "The Rilakkuma and Kaoru director wanted the puppets to show what they were feeling even when silent. What special bit of puppet engineering made that possible?",
+      "correctCompletion": "Mechanical heads",
+      "sourceName": "Anime! Anime!: Rilakkuma and Kaoru director Masahito Kobayashi interview",
+      "sourceUrl": "https://animeanime.jp/article/2019/04/19/45003_2.html",
+      "category": "rilakkuma-and-kaoru",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "puppet-engineering"
+      ]
+    },
+    {
+      "id": "anime-s5k-086-001",
+      "text": "The usually slow-moving bear in Rilakkuma and Kaoru suddenly speeds up when the stop-motion team has him spot ____.",
+      "correctCompletion": "food",
+      "sourceName": "WEB The Television: Masahito Kobayashi on filming Rilakkuma and Kaoru",
+      "sourceUrl": "https://thetv.jp/news/detail/183652/",
+      "category": "rilakkuma-and-kaoru",
+      "difficulty": "easy",
+      "tags": [
+        "stop-motion",
+        "character",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-151-001",
+      "text": "When animators needed to make Rilakkuma look like a terrible rower, whose first-time boating videos did they watch?",
+      "correctCompletion": "Children at a rowing lesson",
+      "sourceName": "Real Sound: Rilakkuma’s Theme Park Adventure production interview",
+      "sourceUrl": "https://realsound.jp/movie/2022/12/post-1214249.html",
+      "category": "rilakkuma-and-kaoru",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "live-reference",
+        "boats"
+      ]
+    },
+    {
+      "id": "anime-s5k-151-002",
+      "text": "Before animating a crowded control-room scene in Rilakkuma’s Theme Park Adventure, how did the animators study where everyone would look?",
+      "correctCompletion": "They had live actors reenact it",
+      "sourceName": "Real Sound: Rilakkuma’s Theme Park Adventure production interview",
+      "sourceUrl": "https://realsound.jp/movie/2022/12/post-1214249.html",
+      "category": "rilakkuma-and-kaoru",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "crowd-scenes",
+        "live-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-151-003",
+      "text": "In the opening dance of Rilakkuma’s Theme Park Adventure, why do Rilakkuma’s paws move differently from everyone else’s?",
+      "correctCompletion": "He’s supposed to be bad at dancing",
+      "sourceName": "Real Sound: Rilakkuma’s Theme Park Adventure production interview",
+      "sourceUrl": "https://realsound.jp/movie/2022/12/post-1214249.html",
+      "category": "rilakkuma-and-kaoru",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "choreography",
+        "opening"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-044",
+      "text": "In Romantic Killer, Anzu flees her house and ends up bumping into Tsukasa in the rain. What drove her out in the first place?",
+      "correctCompletion": "a cockroach",
+      "sourceName": "Netflix: Romantic Killer Episode Guide",
+      "sourceUrl": "https://www.netflix.com/title/81318888",
+      "category": "romantic-killer",
+      "difficulty": "medium",
+      "tags": [
+        "comic-setup",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-172-003",
+      "text": "The matchmaking wizard in Romantic Killer takes away Anzu’s video games and chocolate to force her into a rom-com. What living thing does she lose too?",
+      "correctCompletion": "Her cat",
+      "sourceName": "Netflix Anime: Romantic Killer official trailer",
+      "sourceUrl": "https://www.youtube.com/watch?v=jcmnHOJm8-A",
+      "category": "romantic-killer",
+      "difficulty": "easy",
+      "tags": [
+        "romance",
+        "pets",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-172-004",
+      "text": "In Romantic Killer, Riri tries to create some romantic tension at Anzu’s house by spontaneously organizing what for her and two other teens?",
+      "correctCompletion": "A dinner",
+      "sourceName": "Netflix: Romantic Killer episodes",
+      "sourceUrl": "https://www.netflix.com/tt/title/81318888",
+      "category": "romantic-killer",
+      "difficulty": "easy",
+      "tags": [
+        "romance",
+        "food",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-b009-rooster-eastwood",
+      "text": "Which Clint Eastwood film did Sakuratani say may have influenced Rooster Fighter?",
+      "correctCompletion": "Gran Torino",
+      "sourceName": "Anime Corner - Interview with Rooster Fighter creator Shu Sakuratani",
+      "sourceUrl": "https://animecorner.me/interview-shu-sakuratani-rooster-fighter-manga-creator/",
+      "category": "rooster-fighter",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-b009-rooster-faces",
+      "text": "What does Sakuratani enjoy drawing for Rooster Fighter’s NFT collection that he says is too absurd for the manga?",
+      "correctCompletion": "Keiji’s exaggerated faces",
+      "sourceName": "Anime Corner - Interview with Rooster Fighter creator Shu Sakuratani",
+      "sourceUrl": "https://animecorner.me/interview-shu-sakuratani-rooster-fighter-manga-creator/",
+      "category": "rooster-fighter",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-anecdote"
+      ]
+    },
+    {
+      "id": "anime-b009-rooster-pet",
+      "text": "What kind of pet had Rooster Fighter creator Shu Sakuratani owned as a child?",
+      "correctCompletion": "a rooster",
+      "sourceName": "Anime Corner - Interview with Rooster Fighter creator Shu Sakuratani",
+      "sourceUrl": "https://animecorner.me/interview-shu-sakuratani-rooster-fighter-manga-creator/",
+      "category": "rooster-fighter",
+      "difficulty": "easy",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-241-003",
+      "text": "While joking about robot anime, the creators of Rōjin Z came up with a rider they’d never seen in one before. Who did they put aboard the robot?",
+      "correctCompletion": "An elderly man",
+      "sourceName": "Full Frontal account of the Otomo and Kitakubo Niigata festival panel",
+      "sourceUrl": "https://fullfrontal.moe/katushiro-otomo-hiroyuki-kitabuko-talk/",
+      "category": "roujin-z",
+      "difficulty": "medium",
+      "tags": [
+        "anime-history",
+        "premise"
+      ]
+    },
+    {
+      "id": "anime-s5k-073-001",
+      "text": "To cross the wasteland in Sabikui Bisco, Milo trains to ride a giant animal named Actagawa. What kind of animal is it?",
+      "correctCompletion": "A crab",
+      "sourceName": "Apple TV: Sabikui Bisco season 1 episode guide",
+      "sourceUrl": "https://tv.apple.com/in/show/sabikui-bisco/umc.cmc.erp503dq0pqap9pk7xv0qe9b",
+      "category": "sabikui-bisco",
+      "difficulty": "easy",
+      "tags": [
+        "animals",
+        "travel",
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-s5k-033-005",
+      "text": "The English voice of Sailor Venus had to email her callback. Where was she headed when she got the call saying she’d been cast in Sailor Moon?",
+      "correctCompletion": "Her own wedding rehearsal dinner",
+      "sourceName": "Anime News Network: Sailor Moon Viz dub cast interview",
+      "sourceUrl": "https://my.worldacg.com/interview/2014-07-16/exclusive-the-new-english-language-cast-of-sailor-moon/.76730",
+      "category": "sailor-moon",
+      "difficulty": "medium",
+      "tags": [
+        "casting-call",
+        "personal-coincidence"
+      ]
+    },
+    {
+      "id": "anime-s5k-216-002",
+      "text": "For Sailor Moon’s cherry-blossom picnic in episode 51, what unusual instruction did director Kunihiko Ikuhara write into the storyboards about how the characters should be drawn?",
+      "correctCompletion": "Use unusually thick outlines",
+      "sourceName": "Full Frontal interview with Sailor Moon animator Hisashi Kagawa",
+      "sourceUrl": "https://fullfrontal.moe/interview-hisashi-kagawa/",
+      "category": "sailor-moon",
+      "difficulty": "medium",
+      "tags": [
+        "storyboards",
+        "cherry-blossoms"
+      ]
+    },
+    {
+      "id": "anime-b009-sakamoto-first-draft-kills",
+      "text": "In the first draft of SAKAMOTO DAYS, what did Sakamoto do that changed before serialization?",
+      "correctCompletion": "he killed people",
+      "sourceName": "MANGA Plus by SHUEISHA - SAKAMOTO DAYS editor interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1293/",
+      "category": "sakamoto-days",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "draft-history"
+      ]
+    },
+    {
+      "id": "anime-b009-sakamoto-handyman-draft",
+      "text": "What kind of requests was Sakamoto originally going to solve in the manga’s first episodic plan?",
+      "correctCompletion": "everyday problems brought to his shop",
+      "sourceName": "MANGA Plus by SHUEISHA - SAKAMOTO DAYS editor interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1293/",
+      "category": "sakamoto-days",
+      "difficulty": "easy",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "draft-history"
+      ]
+    },
+    {
+      "id": "anime-b009-sakamoto-shin-gag",
+      "text": "Why did the editor say Shin was placed beside the reserved Sakamoto?",
+      "correctCompletion": "his mind-reading helps move the story along and enables the “Don’t kill me in your mind!” gag",
+      "sourceName": "MANGA Plus by SHUEISHA - SAKAMOTO DAYS editor interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1293/",
+      "category": "sakamoto-days",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-018-003",
+      "text": "The Sakamoto Days team modeled one amusement park ride in 3D first, then traced that motion for the anime. Which ride took all that extra work?",
+      "correctCompletion": "A roller coaster",
+      "sourceName": "Animation World Network: Interview with Sakamoto Days director Masaki Watanabe",
+      "sourceUrl": "https://www.awn.com/animationworld/masaki-watanabe-talks-sakamoto-days",
+      "category": "sakamoto-days",
+      "difficulty": "medium",
+      "tags": [
+        "animation-workaround",
+        "amusement-park"
+      ]
+    },
+    {
+      "id": "anime-s5k-042-005",
+      "text": "The producer of Sakamoto Days says its second season adopted an action workflow from another anime, starting with CG before drawing over it. Which anime did he name?",
+      "correctCompletion": "Demon Slayer",
+      "sourceName": "Animehunch: Sakamoto Days producer Ryota Hasegawa on season two’s action workflow",
+      "sourceUrl": "https://animehunch.com/exclusive-sakamoto-days-season-2-uses-animation-techniques-similar-to-demon-sayer-producer-reveals/",
+      "category": "sakamoto-days",
+      "difficulty": "medium",
+      "tags": [
+        "visual-workflow",
+        "cross-series-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-039-006",
+      "text": "In Sakura Quest, elderly villagers broadcast a coup from their homes. What local service were they about to lose?",
+      "correctCompletion": "their bus route",
+      "sourceName": "Sakura Quest official anime site: Episode 17 recap",
+      "sourceUrl": "https://sakura-quest.com/sp/story/17.html",
+      "category": "sakura-quest",
+      "difficulty": "medium",
+      "tags": [
+        "remote-protest",
+        "rural-infrastructure"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-006",
+      "text": "Shinichiro Watanabe thought Samurai Champloo needed a ridiculous breather before its final stretch. What modern sport did he drop into the samurai setting?",
+      "correctCompletion": "Baseball",
+      "sourceName": "Anime Corner: Shinichiro Watanabe on his creative process and flamenco",
+      "sourceUrl": "https://animecorner.me/interview-shinichiro-watanabe-on-creation-process-flamenco-idea-lazarus-more/",
+      "category": "samurai-champloo",
+      "difficulty": "medium",
+      "tags": [
+        "anachronism",
+        "sports-comedy"
+      ]
+    },
+    {
+      "id": "anime-b009-sanda-audience",
+      "text": "How did Anime Expo audiences react differently from Japanese audiences to SANDA’s stabbing scene, according to its producer?",
+      "correctCompletion": "the US audience laughed while Japanese audiences took it seriously",
+      "sourceName": "Anime Trending - SANDA creator and anime staff interview",
+      "sourceUrl": "https://anitrendz.net/news/2025/09/02/sanda-interview/",
+      "category": "sanda",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "audience-reaction"
+      ]
+    },
+    {
+      "id": "anime-b009-sanda-birthrate",
+      "text": "What real-world Japanese demographic issue did producer Kohei Sakita connect to SANDA’s premise?",
+      "correctCompletion": "the declining birth rate",
+      "sourceName": "Anime Trending - SANDA creator and anime staff interview",
+      "sourceUrl": "https://anitrendz.net/news/2025/09/02/sanda-interview/",
+      "category": "sanda",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-b009-sanda-santa-powers",
+      "text": "What unusual transformation does SANDA’s young protagonist undergo?",
+      "correctCompletion": "he becomes a muscular adult Santa Claus",
+      "sourceName": "Anime Trending - SANDA creator and anime staff interview",
+      "sourceUrl": "https://anitrendz.net/news/2025/09/02/sanda-interview/",
+      "category": "sanda",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "bizarre-worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-b008-sasaki-java-sparrow",
+      "text": "Which bird had Sasaki and Peeps voice actor Aoi Yuki once kept as a pet? Producer Kosuke Arai said it helped her voice Peeps's chirping.",
+      "correctCompletion": "a Java sparrow",
+      "sourceName": "Anime Trending - Interview with Sasaki and Peeps Producer Kosuke Arai",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/04/16/interview-sasaki-and-peeps-producer-kosuke-arai-on-the-fantasy-animes-appeal",
+      "category": "sasaki-and-peeps",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-008",
+        "sasaki-and-peeps",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-b009-sasaki-promo-cast",
+      "text": "Before casting the rest of Sasaki and Peeps’ cast by audition, how had Tomokazu Sugita and Aoi Yuki already been cast?",
+      "correctCompletion": "they had voiced the light novel’s promotional video",
+      "sourceName": "Anime Trending - Sasaki and Peeps producer interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/04/16/interview-sasaki-and-peeps-producer-kosuke-arai-on-the-fantasy-animes-appeal",
+      "category": "sasaki-and-peeps",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-b009-sasaki-unpublished",
+      "text": "What had the Sasaki and Peeps producer read before he developed the project proposal?",
+      "correctCompletion": "the still-unpublished original novel",
+      "sourceName": "Anime Trending - Sasaki and Peeps producer interview",
+      "sourceUrl": "https://www.anitrendz.com/news/2024/04/16/interview-sasaki-and-peeps-producer-kosuke-arai-on-the-fantasy-animes-appeal",
+      "category": "sasaki-and-peeps",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "production-origin"
+      ]
+    },
+    {
+      "id": "anime-s5k-134-001",
+      "text": "In Mamoru Hosoda’s Scarlet, sixteenth-century Denmark is drawn by hand. When the princess crosses into the Otherworld, what does the animation switch to?",
+      "correctCompletion": "Computer-generated animation",
+      "sourceName": "Cartoon Brew: Mamoru Hosoda on Scarlet",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/mamoru-hosoda-scarlet-interview-258032.html",
+      "category": "scarlet",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "technique",
+        "otherworld"
+      ]
+    },
+    {
+      "id": "anime-s5k-134-002",
+      "text": "In Hamlet, a dead father demands revenge. What does the princess’s father urge her to choose instead in Mamoru Hosoda’s anime Scarlet?",
+      "correctCompletion": "Forgiveness",
+      "sourceName": "Cartoon Brew: Mamoru Hosoda on Scarlet",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/mamoru-hosoda-scarlet-interview-258032.html",
+      "category": "scarlet",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "adaptation",
+        "shakespeare"
+      ]
+    },
+    {
+      "id": "anime-s5k-206-001",
+      "text": "At the school festival in School Babysitters, the nursery runs a themed café. What are all the toddlers dressed up as?",
+      "correctCompletion": "Vegetables",
+      "sourceName": "School Babysitters official anime story guide",
+      "sourceUrl": "https://gakubaby-anime.com/story/",
+      "category": "school-babysitters",
+      "difficulty": "easy",
+      "tags": [
+        "school-festival",
+        "costumes"
+      ]
+    },
+    {
+      "id": "anime-s5k-206-002",
+      "text": "A mysterious masked helper comes to Kotaro’s aid in School Babysitters. What had the stranger put over their head?",
+      "correctCompletion": "A paper bag",
+      "sourceName": "School Babysitters official anime story guide",
+      "sourceUrl": "https://gakubaby-anime.com/story/",
+      "category": "school-babysitters",
+      "difficulty": "easy",
+      "tags": [
+        "costumes",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-079-001",
+      "text": "Tenma can’t work up the nerve to tell her crush how she feels in School Rumble. What does she use to send her love notes from a distance?",
+      "correctCompletion": "A bow and arrows",
+      "sourceName": "Apple TV: School Rumble, ‘See and Sketch! Letter on an Arrow! Pajama Party Confessions!’",
+      "sourceUrl": "https://tv.apple.com/us/episode/see-and-sketch-letter-on-an-arrow-pajama-party-confessions/umc.cmc.5ng2qnd730eqrgycxg9lw8i0m?showId=umc.cmc.6dv4h1z1cp87g9e9fpvmk177u",
+      "category": "school-rumble",
+      "difficulty": "easy",
+      "tags": [
+        "school-comedy",
+        "romance",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-161-001",
+      "text": "In School Rumble, a fishing-boat captain helps Harima get back to making manga by giving him a pen handle carved from what?",
+      "correctCompletion": "A tuna bone",
+      "sourceName": "TV Tokyo: School Rumble Second Semester episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/school-rumble/story_in_14-.html",
+      "category": "school-rumble",
+      "difficulty": "medium",
+      "tags": [
+        "manga",
+        "art-tool",
+        "fishing"
+      ]
+    },
+    {
+      "id": "anime-s5k-161-002",
+      "text": "In School Rumble’s school production of Sleeping Beauty, what goes wrong when the prince finally gets to the sleeping princess’s bed?",
+      "correctCompletion": "Harima is asleep in it",
+      "sourceName": "TV Tokyo: School Rumble Second Semester episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/school-rumble/story_in.html",
+      "category": "school-rumble",
+      "difficulty": "medium",
+      "tags": [
+        "theater",
+        "school",
+        "fairy-tale"
+      ]
+    },
+    {
+      "id": "anime-s5k-161-003",
+      "text": "In School Rumble, a classroom full of students is making cheerleading pom-poms. What does Eri accidentally snip off the classmate who’s fallen asleep?",
+      "correctCompletion": "His goatee",
+      "sourceName": "TV Tokyo: School Rumble Second Semester episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/school-rumble/story_in_14-.html",
+      "category": "school-rumble",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "comedy",
+        "accidents"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-050",
+      "text": "The team behind Scott Pilgrim Takes Off referenced sketches that never made it into the books. Where had the creator shared them years earlier?",
+      "correctCompletion": "Instagram",
+      "sourceName": "Netflix Tudum: How a Legendary Anime Team Reinvented Scott Pilgrim in Scott Pilgrim Takes Off",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-animation?inapp=trueOs",
+      "category": "scott-pilgrim",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "unpublished-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-046-001",
+      "text": "Edgar Wright needed to get the 2010 Scott Pilgrim movie cast back together for the anime. What did he already have that let him ask them all at once?",
+      "correctCompletion": "Their old group email thread",
+      "sourceName": "Netflix Tudum: Scott Pilgrim Takes Off Cast Reprised Their Roles Through a 2010 Email Chain",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-cast-and-characters?inapp=trueOs",
+      "category": "scott-pilgrim",
+      "difficulty": "medium",
+      "tags": [
+        "casting",
+        "reunion",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-046-005",
+      "text": "To make a time machine in Scott Pilgrim Takes Off, Ramona puts spare parts from a DeLorean on her ____.",
+      "correctCompletion": "rollerblades",
+      "sourceName": "Netflix Tudum: All the Pop Culture Easter Eggs We Found in Scott Pilgrim Takes Off",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-easter-eggs?inapp=true%25",
+      "category": "scott-pilgrim",
+      "difficulty": "medium",
+      "tags": [
+        "crossover",
+        "props",
+        "time-travel"
+      ]
+    },
+    {
+      "id": "anime-s5k-046-008",
+      "text": "Edgar Wright suggested the name ‘Edgar Wrong’ for the director of a movie-within-the-anime in Scott Pilgrim Takes Off. Where had he heard the joke before?",
+      "correctCompletion": "From kids at primary school",
+      "sourceName": "Netflix Tudum: All the Pop Culture Easter Eggs We Found in Scott Pilgrim Takes Off",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-easter-eggs?inapp=true%25",
+      "category": "scott-pilgrim",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "childhood",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-067-003",
+      "text": "The director of Scott Pilgrim Takes Off looked to old anime and fighting games, but also to illustrations of which virtual band?",
+      "correctCompletion": "Gorillaz",
+      "sourceName": "Netflix Tudum: The Science Behind Scott Pilgrim Takes Off’s Animation",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-animation",
+      "category": "scott-pilgrim",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "visual-inspiration",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-101-006",
+      "text": "The security guards in Scott Pilgrim Takes Off are a cameo by Simon Pegg and Nick Frost, reprising their roles from what movie?",
+      "correctCompletion": "Hot Fuzz",
+      "sourceName": "Netflix Tudum: Scott Pilgrim Takes Off cast and characters",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-cast-and-characters",
+      "category": "scott-pilgrim",
+      "difficulty": "medium",
+      "tags": [
+        "casting",
+        "crossover",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-101-007",
+      "text": "In a school flashback in Scott Pilgrim Takes Off, teenage Scott and Kim bond by doodling the same animal. What do they draw?",
+      "correctCompletion": "Sheep",
+      "sourceName": "Netflix Tudum: Scott Pilgrim Takes Off cast and characters",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-cast-and-characters",
+      "category": "scott-pilgrim",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "romance",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-126-005",
+      "text": "Anamanaguchi helped score the Scott Pilgrim anime, but the band had already worked on Scott’s world in another medium. What had they scored back in 2010?",
+      "correctCompletion": "The Scott Pilgrim video game",
+      "sourceName": "Netflix Tudum: Scott Pilgrim Takes Off soundtrack interview",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/scott-pilgrim-takes-off-soundtrack",
+      "category": "scott-pilgrim",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "adaptation",
+        "games"
+      ]
+    },
+    {
+      "id": "anime-s5k-141-003",
+      "text": "The paparazzi in Scott Pilgrim Takes Off started out as ordinary photographers. According to the director, a series of misunderstood notes made them look like what instead?",
+      "correctCompletion": "Evil ninjas",
+      "sourceName": "VFX Voice: Scott Pilgrim Takes Off production interviews",
+      "sourceUrl": "https://vfxvoice.com/scott-pilgrim-takes-off-as-an-anime-series-for-netflix/",
+      "category": "scott-pilgrim",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "design",
+        "misunderstandings"
+      ]
+    },
+    {
+      "id": "anime-s5k-141-004",
+      "text": "When Scott Pilgrim Takes Off moves the story in a new direction, a detail about Ramona changes to remind viewers that it’s her show. What changes color?",
+      "correctCompletion": "Her hair",
+      "sourceName": "VFX Voice: Scott Pilgrim Takes Off production interviews",
+      "sourceUrl": "https://vfxvoice.com/scott-pilgrim-takes-off-as-an-anime-series-for-netflix/",
+      "category": "scott-pilgrim",
+      "difficulty": "easy",
+      "tags": [
+        "anime",
+        "hair",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-141-005",
+      "text": "Scott Pilgrim Takes Off mixes video-game pixels with the gritty texture of homemade punk publications. What office machine produced the publications’ look?",
+      "correctCompletion": "A photocopier",
+      "sourceName": "VFX Voice: Scott Pilgrim Takes Off production interviews",
+      "sourceUrl": "https://vfxvoice.com/scott-pilgrim-takes-off-as-an-anime-series-for-netflix/",
+      "category": "scott-pilgrim",
+      "difficulty": "medium",
+      "tags": [
+        "anime",
+        "texture",
+        "visual-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-248-003",
+      "text": "In the municipal office comedy Servant x Service, the section manager appears at work by remote control. What does he look like?",
+      "correctCompletion": "A pink toy rabbit",
+      "sourceName": "Crunchyroll report incorporating the official Servant x Service promotional photos",
+      "sourceUrl": "https://www.crunchyroll.com/id/news/latest/2013/8/16/servant-x-service-section-manager-reports-to-exhibition-in-akihabara",
+      "category": "servant-x-service",
+      "difficulty": "easy",
+      "tags": [
+        "workplace-comedy",
+        "animals"
+      ]
+    }
+  ]
+}

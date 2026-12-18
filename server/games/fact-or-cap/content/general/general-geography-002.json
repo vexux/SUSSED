@@ -1,0 +1,1180 @@
+{
+  "contentPackId": "general-geography-002",
+  "questions": [
+    {
+      "id": "general-s5k-200-003",
+      "text": "What were the ‘smokes’ that gave Alaska’s Valley of Ten Thousand Smokes its name after a 1912 eruption?",
+      "correctCompletion": "Steam and volcanic gas from vents",
+      "sourceName": "U.S. National Park Service, Valley of Ten Thousand Smokes and the 1912 Novarupta-Katmai Eruption",
+      "sourceUrl": "https://home.nps.gov/katm/learn/nature/valley-of-ten-thousand-smokes.htm/index.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "alaska",
+        "volcano",
+        "landscapes"
+      ]
+    },
+    {
+      "id": "general-s5k-206-003",
+      "text": "In Bali’s subak tradition, Lake Batur is regarded as the ultimate source of the island’s springs and rivers. What kind of feature holds the lake?",
+      "correctCompletion": "A volcanic crater",
+      "sourceName": "UNESCO World Heritage Centre, Cultural Landscape of Bali Province: the Subak System",
+      "sourceUrl": "https://whc.unesco.org/en/list/01194",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "bali",
+        "landscapes",
+        "lakes"
+      ]
+    },
+    {
+      "id": "general-s5k-208-002",
+      "text": "After an 1855 earthquake changed Wellington’s shoreline, a site once proposed as a shipping basin eventually became a ground for what sport?",
+      "correctCompletion": "Cricket",
+      "sourceName": "Te Ara, Historic earthquakes",
+      "sourceUrl": "https://teara.govt.nz/en/historic-earthquakes/print",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "wellington",
+        "earthquakes",
+        "sports-history"
+      ]
+    },
+    {
+      "id": "general-s5k-212-002",
+      "text": "In Colombia’s Coffee Cultural Landscape, the shifting belt of tropical rains helps create how many major coffee harvest peaks each year?",
+      "correctCompletion": "Two",
+      "sourceName": "UNESCO World Heritage Centre, Paisaje Cultural Cafetero nomination",
+      "sourceUrl": "https://whc.unesco.org/document/115771#page=14",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "colombia",
+        "coffee",
+        "rainfall",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-217-002",
+      "text": "Where in Antarctica’s ice-covered Lake Vanda is its surprisingly warm, salty water found?",
+      "correctCompletion": "Near the bottom",
+      "sourceName": "U.S. Geological Survey, Low deuterium content of Lake Vanda, Antarctica",
+      "sourceUrl": "https://pubs.usgs.gov/publication/70010807",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "antarctica",
+        "lakes",
+        "stratification"
+      ]
+    },
+    {
+      "id": "general-s5k-222-002",
+      "text": "How does sunlight reach patches of forest growing inside Brazil’s Janelão Cave?",
+      "correctCompletion": "Through openings in the roof",
+      "sourceName": "UNESCO World Heritage Centre, Peruaçu River Canyon decision",
+      "sourceUrl": "https://whc.unesco.org/en/decisions/8938/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "brazil",
+        "caves",
+        "subterranean-forest"
+      ]
+    },
+    {
+      "id": "general-s5k-224-003",
+      "text": "As you descend the Queen’s Stepwell at Patan, Gujarat, how many levels of stairs run through the monument?",
+      "correctCompletion": "Seven",
+      "sourceName": "UNESCO World Heritage Centre, Rani-ki-Vav",
+      "sourceUrl": "https://whc.unesco.org/en/list/922/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "gujarat",
+        "stepwells",
+        "historic-places"
+      ]
+    },
+    {
+      "id": "general-s5k-235-003",
+      "text": "Which animal’s seasonal migrations helped shape northern Sweden’s Laponian cultural landscape alongside Sámi herders?",
+      "correctCompletion": "Reindeer",
+      "sourceName": "UNESCO World Heritage Centre, Laponian Area",
+      "sourceUrl": "https://whc.unesco.org/en/list/774/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "sapmi",
+        "northern-sweden",
+        "herding"
+      ]
+    },
+    {
+      "id": "general-s5k-236-002",
+      "text": "What upright structures still mark the path of the former Route 66 roadbed through Petrified Forest National Park?",
+      "correctCompletion": "Telephone poles",
+      "sourceName": "National Park Service, Historic Route 66",
+      "sourceUrl": "https://home.nps.gov/pefo/learn/historyculture/historic-route-66.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "route-66",
+        "arizona",
+        "travel-history"
+      ]
+    },
+    {
+      "id": "general-s5k-245-003",
+      "text": "On the biggest tides, roughly how much can the water level change in Mont-Saint-Michel Bay?",
+      "correctCompletion": "About 16 metres",
+      "sourceName": "UNESCO World Heritage Centre and Ramsar, Converging towards success",
+      "sourceUrl": "https://whc.unesco.org/document/160325#page=18",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "france",
+        "tides",
+        "coastal-geography"
+      ]
+    },
+    {
+      "id": "general-s5k-249-002",
+      "text": "Why does relatively little direct sunlight reach the bottom of Colorado’s Black Canyon of the Gunnison?",
+      "correctCompletion": "Its walls are steep and close",
+      "sourceName": "National Park Service, Black Canyon of the Gunnison Wilderness and Backcountry Management Plan",
+      "sourceUrl": "https://www.nps.gov/blca/learn/management/upload/BLCA_CURE_WBMP_508small_2023-0322.pdf#page=23",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "colorado",
+        "canyons",
+        "sunlight"
+      ]
+    },
+    {
+      "id": "general-s5k-254-003",
+      "text": "How many outer towers were linked by the massive stone wall enclosing the central tower at Su Nuraxi in Sardinia?",
+      "correctCompletion": "Four",
+      "sourceName": "UNESCO World Heritage Centre, Su Nuraxi di Barumini",
+      "sourceUrl": "https://whc.unesco.org/en/list/833/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "sardinia",
+        "bronze-age",
+        "architecture"
+      ]
+    },
+    {
+      "id": "general-s5k-261-001",
+      "text": "In Georgia’s Okefenokee Swamp, the grassy floating islands locals call batteries are made of what bog material?",
+      "correctCompletion": "Peat",
+      "sourceName": "U.S. Geological Survey, Physical and Chemical Characteristics of the Okefenokee Swamp",
+      "sourceUrl": "https://pubs.usgs.gov/wsp/2373/report.pdf#page=12",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "okefenokee",
+        "wetlands",
+        "plant-matter"
+      ]
+    },
+    {
+      "id": "general-s5k-261-002",
+      "text": "In Kerala’s Kuttanad wetlands, what crop can be grown in reclaimed fields that sit below sea level?",
+      "correctCompletion": "Rice",
+      "sourceName": "FAO, Kuttanad Below Sea Level Farming System",
+      "sourceUrl": "https://www.fao.org/giahs/giahs-around-the-world/india-kuttanad-farming-system/en",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "kerala",
+        "agriculture",
+        "polders"
+      ]
+    },
+    {
+      "id": "general-s5k-264-003",
+      "text": "What were the raised blocks set across some of Pompeii’s streets for, long before painted stripes marked modern crossings?",
+      "correctCompletion": "Stepping stones for pedestrians",
+      "sourceName": "Pompeii Archaeological Park, Pompeii visitor guide",
+      "sourceUrl": "https://pompeiisites.org/wp-content/uploads/Pompei-ITA-LR-link.pdf#page=78",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "pompeii",
+        "streets",
+        "ancient-infrastructure"
+      ]
+    },
+    {
+      "id": "general-s5k-270-002",
+      "text": "What do the floating mats called phumdis in Manipur’s Loktak Lake consist mainly of?",
+      "correctCompletion": "Living and decaying plants",
+      "sourceName": "Wetlands atlas of India’s Ramsar sites, Loktak Lake",
+      "sourceUrl": "https://lsg.urban.rajasthan.gov.in/content/dam/environment/env-swa/PDFs/Atlas-Wetlands-International%20Importance-Ramsar-Convention.pdf#page=131",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "manipur",
+        "loktak",
+        "wetlands"
+      ]
+    },
+    {
+      "id": "general-s5k-272-001",
+      "text": "On Australia’s K’gari, what can build up in a sandy depression into a waterproof layer that helps a lake form above the water table?",
+      "correctCompletion": "Decaying plant matter",
+      "sourceName": "Australian Department of Climate Change, Energy, the Environment and Water, K’gari",
+      "sourceUrl": "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/kgari-fraser-island",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "kgari",
+        "lakes",
+        "sandy-islands"
+      ]
+    },
+    {
+      "id": "general-s5k-282-003",
+      "text": "In the story Death Valley tells about how Badwater Basin got its name, what animal refused to drink from the spring?",
+      "correctCompletion": "A mule",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/places/badwater-basin.htm",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "california",
+        "deathvalley",
+        "animal",
+        "folklore"
+      ]
+    },
+    {
+      "id": "general-s5k-298-002",
+      "text": "In one local tradition, what washed ashore from a wrecked canoe and became New Zealand’s Moeraki Boulders?",
+      "correctCompletion": "Food baskets",
+      "sourceName": "Te Ara, Te Maire Tau",
+      "sourceUrl": "https://teara.govt.nz/en/object/1646/the-moeraki-boulders",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "newzealand",
+        "moeraki",
+        "oral",
+        "traditions",
+        "coastal"
+      ]
+    },
+    {
+      "id": "general-s5k-304-003",
+      "text": "What has to happen before you can walk from Bar Harbor to Maine’s Bar Island without using a boat?",
+      "correctCompletion": "The tide has to go out",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/thingstodo/tidepooling-bar-island.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "acadia",
+        "bar",
+        "island",
+        "tides",
+        "maine"
+      ]
+    },
+    {
+      "id": "general-s5k-321-002",
+      "text": "Türkiye’s white terraces at Pamukkale have a name that translates to ‘palace’ made of what?",
+      "correctCompletion": "Cotton",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/485/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "pamukkale",
+        "turkey",
+        "terraces",
+        "place",
+        "names"
+      ]
+    },
+    {
+      "id": "general-s5k-330-002",
+      "text": "Why do many residents of the Australian desert town of Coober Pedy live in underground ‘dugouts’?",
+      "correctCompletion": "To escape the temperature extremes",
+      "sourceName": "District Council of Coober Pedy",
+      "sourceUrl": "https://www.cooberpedy.sa.gov.au/community",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "coober",
+        "pedy",
+        "australia",
+        "desert",
+        "architecture"
+      ]
+    },
+    {
+      "id": "general-s5k-370-003",
+      "text": "If you drive from Point Roberts, Washington, to the rest of the contiguous U.S., which country do you have to pass through?",
+      "correctCompletion": "Canada",
+      "sourceName": "British Columbia Intergovernmental Relations Secretariat",
+      "sourceUrl": "https://docs.openinfo.gov.bc.ca/Intergovernmental_Relations_Secretariat_Estimates_Notes_2021.pdf#page=18",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "point",
+        "roberts",
+        "border",
+        "exclave",
+        "canada"
+      ]
+    },
+    {
+      "id": "general-s5k-435-003",
+      "text": "What civic building now stands at Philadelphia’s original Center Square, one of the five public spaces on William Penn’s plan?",
+      "correctCompletion": "City Hall",
+      "sourceName": "City of Philadelphia Parks & Recreation",
+      "sourceUrl": "https://www.phila.gov/Newsletters/parksnrecsnewsletter/index_0417.html",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "philadelphia",
+        "city-planning",
+        "squares"
+      ]
+    },
+    {
+      "id": "general-s5k-436-002",
+      "text": "Why were the Outer Banks lighthouses given different patterns, such as the black-and-white spirals on Cape Hatteras?",
+      "correctCompletion": "So mariners could identify them by day",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/caha/learn/historyculture/aidtonavigationfaqs.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "lighthouses",
+        "navigation",
+        "daymarks"
+      ]
+    },
+    {
+      "id": "general-s5k-440-003",
+      "text": "What kind of sign does the city of Paris put at the corners of its underground sewer galleries, echoing the city above?",
+      "correctCompletion": "Street-name signs",
+      "sourceName": "City of Paris",
+      "sourceUrl": "https://www.paris.fr/pages/les-egouts-a-paris-2367",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "paris",
+        "sewers",
+        "street-signs"
+      ]
+    },
+    {
+      "id": "general-s5k-453-002",
+      "text": "In places like Aneyoshi, Japan, what stone markers tell later generations about where it was unsafe to build homes?",
+      "correctCompletion": "Tsunami warning stones",
+      "sourceName": "NOAA Library tsunami preparedness publication",
+      "sourceUrl": "https://repository.library.noaa.gov/view/noaa/36089/noaa_36089_DS1.pdf#page=15",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "japan",
+        "tsunami",
+        "history",
+        "markers"
+      ]
+    },
+    {
+      "id": "general-s5k-469-001",
+      "text": "What makes Yosemite’s Horsetail Fall look like glowing lava even though it’s a stream of water?",
+      "correctCompletion": "Sunset light behind the water",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/yose/planyourvisit/horsetailfall.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "yosemite",
+        "waterfall",
+        "sunset"
+      ]
+    },
+    {
+      "id": "general-s5k-492-001",
+      "text": "During Venice’s seasonal high water, what temporary structures let pedestrians cross some flooded streets without wading?",
+      "correctCompletion": "Raised walkways",
+      "sourceName": "City of Venice",
+      "sourceUrl": "https://www.comune.venezia.it/en/node/17774",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "venice",
+        "acqua-alta",
+        "walkways"
+      ]
+    },
+    {
+      "id": "general-s5k-496-001",
+      "text": "Before Manhattan’s High Line became an elevated park, what used its route to deliver goods to the upper floors of factories and warehouses?",
+      "correctCompletion": "Freight trains",
+      "sourceName": "Friends of the High Line",
+      "sourceUrl": "https://assets.thehighline.org/pdf/high_line_fact_sheet.pdf#page=1",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "high-line",
+        "manhattan",
+        "railways"
+      ]
+    },
+    {
+      "id": "general-s5k-628-002",
+      "text": "The colored pebbles at Fort Bragg's Glass Beach weren't mined as natural gemstones. What had occupied that shoreline before waves rounded the pieces now known as sea glass?",
+      "correctCompletion": "A rubbish dump",
+      "sourceName": "California Natural Resources Agency: Coastal Impact Assistance Program Plan",
+      "sourceUrl": "https://resources.ca.gov/CNRALegacyFiles/docs/ocean/CIAP/Final_CIAP_Plan_Appendix_B_State.pdf#page=138",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "california",
+        "glass",
+        "beach",
+        "coastline"
+      ]
+    },
+    {
+      "id": "general-s5k-641-004",
+      "text": "Santo Domingo's Los Tres Ojos park has three 'eyes' inside a cave. Counting the outdoor lake as well, how many lakes are there?",
+      "correctCompletion": "Four",
+      "sourceName": "Dominican Republic Film Commission: Los Tres Ojos",
+      "sourceUrl": "https://dgcine.gob.do/locaciones/en/location/los-tres-ojos/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "dominican",
+        "republic",
+        "caves",
+        "lagoons"
+      ]
+    },
+    {
+      "id": "general-s5k-656-001",
+      "text": "James Cook named Queensland's Glass House Mountains after structures he'd seen back home in Yorkshire. What kind of structures did the peaks remind him of?",
+      "correctCompletion": "Glassmaking furnaces",
+      "sourceName": "Australian DCCEEW: Glass House Mountains National Landscape",
+      "sourceUrl": "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/glass-house-mountains",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "queensland",
+        "naming",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-656-002",
+      "text": "As you walk along Chesil Beach in Dorset, toward which end do the pebbles generally get bigger?",
+      "correctCompletion": "Toward Portland",
+      "sourceName": "Dorset Coast Forum: Chiswell Sea Defence booklet",
+      "sourceUrl": "https://www.dorsetcoast.com/wp-content/uploads/2023/09/4573-Dorset-Coast-Forum-Chiswell-Sea-Defence-Booklet-Updates_2021_V3_FINAL.pdf#page=2",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "dorset",
+        "beaches",
+        "sediment"
+      ]
+    },
+    {
+      "id": "general-s5k-670-002",
+      "text": "The U.S. National Park Service distinguishes a natural bridge from other rock arches by what goes underneath it. What is it?",
+      "correctCompletion": "A stream channel",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/articles/arch-archtypes.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "arches",
+        "geology",
+        "streams"
+      ]
+    },
+    {
+      "id": "general-s5k-680-001",
+      "text": "An attempt to drill for fresh water on Alcatraz came up empty. How was fresh water usually brought to the island?",
+      "correctCompletion": "By boat",
+      "sourceName": "National Park Service Alcatraz Island Cultural Landscape Inventory",
+      "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2186800?filename=GOGA_Alcatraz_Island_CLI.pdf#page=117",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "alcatraz",
+        "fresh-water",
+        "logistics"
+      ]
+    },
+    {
+      "id": "general-s5k-682-001",
+      "text": "Martin Waldseemüller helped put the name ‘America’ on the map, then took it off his 1516 Carta Marina. Which continent did that later map connect North America to?",
+      "correctCompletion": "Asia",
+      "sourceName": "Library of Congress, Exploring the Early Americas",
+      "sourceUrl": "https://www.loc.gov/exhibits/exploring-the-early-americas/interactives/waldseemuller-maps/cartamarina1516/index.html",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "waldseemuller",
+        "early",
+        "maps"
+      ]
+    },
+    {
+      "id": "general-s5k-717-001",
+      "text": "A helicopter surveyor verifying the existence of Canada's newly mapped Landsat Island was swiped at by what unexpected resident?",
+      "correctCompletion": "A polar bear",
+      "sourceName": "NASA Landsat Project Science Support",
+      "sourceUrl": "https://science.nasa.gov/missions/landsat/landsat-island/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "landsat",
+        "island",
+        "polar",
+        "bear"
+      ]
+    },
+    {
+      "id": "general-s5k-769-003",
+      "text": "The currents of Japan’s Naruto Strait can spin up whirlpools roughly how wide at their strongest?",
+      "correctCompletion": "About 20 metres",
+      "sourceName": "Japan National Tourism Organization",
+      "sourceUrl": "https://www.japan.travel/en/spot/847/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "naruto",
+        "strait",
+        "japan",
+        "tides",
+        "whirlpools"
+      ]
+    },
+    {
+      "id": "general-s5k-791-002",
+      "text": "A satellite survey ranked the waters of what Venezuelan lake as Earth’s hottest lightning hotspot, averaging 233 flashes per square kilometre a year in its busiest grid cell?",
+      "correctCompletion": "Lake Maracaibo",
+      "sourceName": "Bulletin of the American Meteorological Society, Albrecht et al., NASA Earthdata copy",
+      "sourceUrl": "https://www.earthdata.nasa.gov/s3fs-public/2025-02/WhereAretheLightningHotspotsonEarth.pdf#page=5",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "maracaibo",
+        "venezuela",
+        "lightning",
+        "trmm"
+      ]
+    },
+    {
+      "id": "general-s5k-801-002",
+      "text": "A very long Māori name for a hill at Taumata recalls Tamatea playing something there for his beloved. What instrument does the name refer to?",
+      "correctCompletion": "A flute",
+      "sourceName": "Toitū Te Whenua Land Information New Zealand",
+      "sourceUrl": "https://www.linz.govt.nz/sites/default/files/2022-11/319295-LINZ-Maori%20Oral%20History%20Atlas-PGS.pdf#page=90",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "taumata",
+        "tamatea",
+        "maori",
+        "geographic-names"
+      ]
+    },
+    {
+      "id": "general-s5k-828-002",
+      "text": "Near the Giant’s Causeway, legend says Finn McCool left one large piece of footwear behind. What is the unusually shaped rock called?",
+      "correctCompletion": "The Giant’s Boot",
+      "sourceName": "National Trust",
+      "sourceUrl": "https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway/history-of-giants-causeway",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "giants-causeway",
+        "finn-mccool",
+        "boot",
+        "folklore"
+      ]
+    },
+    {
+      "id": "gobi-desert-asia",
+      "text": "The Gobi Desert lies in northern China and southern ____.",
+      "correctCompletion": "Mongolia",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "deserts",
+        "asia"
+      ]
+    },
+    {
+      "id": "great-barrier-reef-australia",
+      "text": "The Great Barrier Reef lies off the northeastern coast of ____.",
+      "correctCompletion": "Australia",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "reefs",
+        "australia"
+      ]
+    },
+    {
+      "id": "greenland-largest-island",
+      "text": "The world's largest island that is not generally classified as a continent is ____.",
+      "correctCompletion": "Greenland",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "islands",
+        "arctic"
+      ]
+    },
+    {
+      "id": "himalayas-everest",
+      "text": "Mount Everest lies in the ____ mountain range.",
+      "correctCompletion": "Himalayas",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "mountains",
+        "asia"
+      ]
+    },
+    {
+      "id": "kilimanjaro-tanzania",
+      "text": "Mount Kilimanjaro is located in ____.",
+      "correctCompletion": "Tanzania",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "mountains",
+        "africa"
+      ]
+    },
+    {
+      "id": "lake-baikal-deepest",
+      "text": "The world's deepest freshwater lake is Lake ____.",
+      "correctCompletion": "Baikal",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "lakes",
+        "russia"
+      ]
+    },
+    {
+      "id": "lake-tanganyika-africa",
+      "text": "Lake Tanganyika is one of the world's deepest lakes and lies in ____ Africa.",
+      "correctCompletion": "East",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "lakes",
+        "africa"
+      ]
+    },
+    {
+      "id": "lake-titicaca-andes",
+      "text": "Lake Titicaca lies in the Andes between Peru and ____.",
+      "correctCompletion": "Bolivia",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "lakes",
+        "south-america"
+      ]
+    },
+    {
+      "id": "madagascar-island-indian-ocean",
+      "text": "The large island country of Madagascar lies off southeastern Africa in the ____ Ocean.",
+      "correctCompletion": "Indian",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "islands",
+        "africa"
+      ]
+    },
+    {
+      "id": "panama-canal-oceans",
+      "text": "The Panama Canal links the Atlantic and ____ oceans.",
+      "correctCompletion": "Pacific",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "canals",
+        "transport"
+      ]
+    },
+    {
+      "id": "sahara-largest-hot-desert",
+      "text": "The world's largest hot desert is the ____.",
+      "correctCompletion": "Sahara",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "deserts",
+        "africa"
+      ]
+    },
+    {
+      "id": "south-america-amazon-basin",
+      "text": "The world's largest tropical rainforest is in the ____ Basin.",
+      "correctCompletion": "Amazon",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "rainforest",
+        "south-america"
+      ]
+    },
+    {
+      "id": "strait-gibraltar-mediterranean",
+      "text": "The Strait of Gibraltar connects the Atlantic Ocean with the ____ Sea.",
+      "correctCompletion": "Mediterranean",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "straits",
+        "europe"
+      ]
+    },
+    {
+      "id": "danube-black-sea",
+      "text": "The Danube River empties into the ____ Sea.",
+      "correctCompletion": "Black",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "rivers",
+        "europe"
+      ]
+    },
+    {
+      "id": "delta-river-sediment",
+      "text": "As a river slows near its mouth and deposits sediment, it may build a ____.",
+      "correctCompletion": "delta",
+      "sourceName": "National Geographic Society — Delta",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/delta/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "landforms",
+        "rivers",
+        "sediment"
+      ]
+    },
+    {
+      "id": "general-s5k-011-005",
+      "text": "Harry Beck stripped real-world geography out of his original London Tube diagram except for one landmark. What did he keep?",
+      "correctCompletion": "The River Thames",
+      "sourceName": "Transport for London, Art on the Underground — Schools Teachers Pack",
+      "sourceUrl": "https://art.tfl.gov.uk/wp-content/uploads/2021/02/MW_SCHOOLS_TEACHERS_PACK_PART1_AW.pdf#page=10",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "london",
+        "transit",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-143-003",
+      "text": "In Bali, farming communities within the subak system cooperate through water temples to manage water for which crop?",
+      "correctCompletion": "Rice",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/1194",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "bali",
+        "water",
+        "temples",
+        "farming",
+        "indonesia"
+      ]
+    },
+    {
+      "id": "general-s5k-144-001",
+      "text": "What keeps the forests and islands near Iguazú Falls so humid, according to UNESCO, even apart from rainfall?",
+      "correctCompletion": "Constant spray from the falls",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/303",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "iguazu",
+        "waterfalls",
+        "geography",
+        "rainforest"
+      ]
+    },
+    {
+      "id": "general-s5k-167-002",
+      "text": "When engineers diverted water to study erosion at Niagara Falls in 1969, which section went dry?",
+      "correctCompletion": "The American Falls",
+      "sourceName": "International Joint Commission, Niagara watershed questions",
+      "sourceUrl": "https://www.ijc.org/en/nbc/watershed/faq/7",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "niagara",
+        "waterfalls",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-195-001",
+      "text": "Rain running off Montana’s Triple Divide Peak can reach the Pacific or the Gulf of Mexico; what Canadian bay can it also reach?",
+      "correctCompletion": "Hudson Bay",
+      "sourceName": "U.S. National Park Service, Triple Divide Peak",
+      "sourceUrl": "https://www.nps.gov/places/triple-divide-exhibit-geology-tour.htm",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "north-america",
+        "watersheds",
+        "geography"
+      ]
+    },
+    {
+      "id": "general-s5k-201-002",
+      "text": "How does a traditional Persian qanat keep water moving for long distances through its gently sloping tunnel without a pump?",
+      "correctCompletion": "Gravity",
+      "sourceName": "UNESCO World Heritage Centre, The Persian Garden nomination",
+      "sourceUrl": "https://whc.unesco.org/uploads/nominations/1372.pdf#page=42",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "iran",
+        "qanat",
+        "irrigation"
+      ]
+    },
+    {
+      "id": "general-s5k-208-003",
+      "text": "At Wyoming’s Parting of the Waters, what happens to a single creek that lets it feed two oceans?",
+      "correctCompletion": "It splits into Atlantic and Pacific branches",
+      "sourceName": "U.S. Geological Survey, The Parting of the Waters",
+      "sourceUrl": "https://www.usgs.gov/media/images/parting-waters",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "continental-divide",
+        "rivers",
+        "wyoming"
+      ]
+    },
+    {
+      "id": "general-s5k-213-005",
+      "text": "In the old water system of Lijiang, which use was reserved for the furthest-downstream section?",
+      "correctCompletion": "Washing clothes",
+      "sourceName": "UNESCO World Heritage Centre, NHK World Heritage 100 series: Old Town of Lijiang",
+      "sourceUrl": "https://whc.unesco.org/en/documents/6443",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "china",
+        "water-systems",
+        "old-towns"
+      ]
+    },
+    {
+      "id": "general-s5k-246-001",
+      "text": "When a sundial could no longer track each farmer’s turn at the water in a traditional UAE falaj irrigation system, what did they use to tell time at night?",
+      "correctCompletion": "The positions of stars",
+      "sourceName": "UNESCO, Al Aflaj nomination documentation",
+      "sourceUrl": "https://ich.unesco.org/doc/src/45751-EN.pdf#page=4",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "uae",
+        "irrigation",
+        "timekeeping"
+      ]
+    },
+    {
+      "id": "general-s5k-270-001",
+      "text": "Botswana’s Okavango Delta receives much of its annual floodwater during which local season, even though that season is typically dry?",
+      "correctCompletion": "Winter",
+      "sourceName": "UNESCO World Heritage Centre, Okavango Delta",
+      "sourceUrl": "https://whc.unesco.org/en/list/1432/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "botswana",
+        "okavango",
+        "floods"
+      ]
+    },
+    {
+      "id": "general-s5k-291-002",
+      "text": "Which way does the Severn Bore travel along the river?",
+      "correctCompletion": "Upstream",
+      "sourceName": "Gloucestershire County Council",
+      "sourceUrl": "https://www.gloucestershire.gov.uk/media/g4em3gxg/4-2a-severn-bore-factsheet.pdf",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "severn",
+        "tides",
+        "tidal",
+        "bore",
+        "river"
+      ]
+    },
+    {
+      "id": "general-s5k-351-003",
+      "text": "At Reversing Falls in New Brunswick, what pushes the Saint John River mouth to flow the other way?",
+      "correctCompletion": "Tides in the Bay of Fundy",
+      "sourceName": "City of Saint John",
+      "sourceUrl": "https://saintjohn.ca/en/saint-john-new-brunswick/visiting-saint-john",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "reversing",
+        "falls",
+        "tides",
+        "new",
+        "brunswick",
+        "river"
+      ]
+    },
+    {
+      "id": "general-s5k-369-001",
+      "text": "Which pair of Great Lakes is so openly connected at the Straits of Mackinac that water scientists often treat it as one lake?",
+      "correctCompletion": "Michigan and Huron",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://pubs.usgs.gov/circ/2007/1311/pdf/circ1311_web.pdf#page=8",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "great",
+        "lakes",
+        "straits",
+        "lake",
+        "hydrology"
+      ]
+    },
+    {
+      "id": "general-s5k-708-001",
+      "text": "For a short time in March 1848, remarkably little water went over Niagara Falls. What temporarily plugged the upstream river?",
+      "correctCompletion": "An ice jam",
+      "sourceName": "Niagara Parks Tour Study Guide",
+      "sourceUrl": "https://staging.niagaraparks.com/media/2023/01/2022-23_NP_Study-Guide_EN_FINAL_Pages.pdf#page=7",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "niagara",
+        "winter",
+        "waterfall"
+      ]
+    },
+    {
+      "id": "general-s5k-731-002",
+      "text": "Medano Creek sends little waves down its shallow channel. What natural dams repeatedly form and break to release the pulses?",
+      "correctCompletion": "Dams made of sand",
+      "sourceName": "Great Sand Dunes National Park and Preserve",
+      "sourceUrl": "https://www.nps.gov/grsa/learn/nature/hydrology.htm",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "medano",
+        "creek",
+        "surge",
+        "flow"
+      ]
+    },
+    {
+      "id": "general-s5k-788-004",
+      "text": "Half of Minnesota’s Devil’s Kettle waterfall seems to vanish into a hole. Where do flow measurements indicate that water ends up?",
+      "correctCompletion": "Back in the same river",
+      "sourceName": "Minnesota Department of Natural Resources",
+      "sourceUrl": "https://www.dnr.state.mn.us/mcvmagazine/issues/2017/mar-apr/devils-kettle-mystery.html",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "devils-kettle",
+        "brule-waterfall",
+        "hydrology"
+      ]
+    },
+    {
+      "id": "general-s5k-798-003",
+      "text": "During Hurricane Isaac, measurements showed part of the Mississippi River flowing backward. What pushed water back upriver?",
+      "correctCompletion": "A storm surge",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://water.usgs.gov/alerts/2012/item_2012-08-29_11%3A25%3A09.html",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "mississippi",
+        "hurricane-isaac",
+        "river-reversal"
+      ]
+    },
+    {
+      "id": "grand-canyon-colorado-river",
+      "text": "About 5–6 million years ago, the ____ River began carving downward through the Grand Canyon.",
+      "correctCompletion": "Colorado",
+      "sourceName": "National Park Service — Grand Canyon Geology",
+      "sourceUrl": "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "rivers",
+        "landforms",
+        "United States"
+      ]
+    },
+    {
+      "id": "mekong-southeast-asia",
+      "text": "The Mekong River flows through mainland ____ Asia.",
+      "correctCompletion": "Southeast",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "rivers",
+        "asia"
+      ]
+    },
+    {
+      "id": "mississippi-gulf-mexico",
+      "text": "The Mississippi River system drains into the Gulf of ____.",
+      "correctCompletion": "Mexico",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "rivers",
+        "north-america"
+      ]
+    },
+    {
+      "id": "nile-flow-direction",
+      "text": "The Nile River flows from ____ to north.",
+      "correctCompletion": "south",
+      "sourceName": "National Geographic Kids — Ancient Egypt",
+      "sourceUrl": "https://kids.nationalgeographic.com/history/article/ancient-egypt",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "Egypt",
+        "Nile",
+        "rivers"
+      ]
+    },
+    {
+      "id": "nile-mediterranean",
+      "text": "The Nile River empties into the ____ Sea.",
+      "correctCompletion": "Mediterranean",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "rivers",
+        "africa"
+      ]
+    },
+    {
+      "id": "suez-canal-seas",
+      "text": "The Suez Canal links the Mediterranean Sea with the ____ Sea.",
+      "correctCompletion": "Red",
+      "sourceName": "National Geographic Kids — Egypt",
+      "sourceUrl": "https://kids.nationalgeographic.com/geography/countries/article/egypt",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "Egypt",
+        "canals",
+        "seas"
+      ]
+    },
+    {
+      "id": "volga-caspian-sea",
+      "text": "The Volga River empties into the ____ Sea.",
+      "correctCompletion": "Caspian",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "medium",
+      "tags": [
+        "rivers",
+        "europe"
+      ]
+    },
+    {
+      "id": "whanganui-river-legal-personhood",
+      "text": "The 2017 Te Awa Tupua legislation recognized which New Zealand river as a legal person?",
+      "correctCompletion": "Whanganui River",
+      "sourceName": "Whanganui District Council — Te Awa Tupua",
+      "sourceUrl": "https://www.whanganui.govt.nz/Community-and-Places/About-Whanganui/Our-District/Te-Awa-Tupua-Whanganui-River-Settlement",
+      "category": "geography",
+      "difficulty": "hard",
+      "tags": [
+        "new-zealand",
+        "rivers",
+        "law"
+      ]
+    },
+    {
+      "id": "yangtze-china",
+      "text": "The Yangtze is the longest river located entirely within ____.",
+      "correctCompletion": "China",
+      "sourceName": "National Geographic Education",
+      "sourceUrl": "https://education.nationalgeographic.org/",
+      "category": "geography",
+      "difficulty": "easy",
+      "tags": [
+        "rivers",
+        "asia"
+      ]
+    }
+  ]
+}

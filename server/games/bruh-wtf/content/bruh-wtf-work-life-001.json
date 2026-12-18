@@ -1,0 +1,667 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-work-life-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-basket-announcement",
+      "prompt": "What urgent announcement would {{player1}} make over a supermarket PA if the only emergency were a runaway shopping basket?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "target-one",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-b002-r08-printer-impossible-kpi",
+      "prompt": "What impossible quarterly target would {{player1}} assign the office printer before approving its bonus?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "target-one",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-b003-10-what-fake-achievement-would-player1-proudly-pu",
+      "prompt": "What fake achievement would {{player1}} proudly put on a resume?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-001-019",
+      "prompt": "{{player1}} puts a scented candle on their work desk. By lunch, their coworkers think they're at the wrong address. Name the scent.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-002-009",
+      "prompt": "On the first day as manager, {{player1}} receives a resignation letter from someone who doesn't work there. Give us its first sentence.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-002-025",
+      "prompt": "{{player1}} spots their old office chair riding past on a parade float. What did the float builders turn it into?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-003-021",
+      "prompt": "{{player1}} does a whole interview pretending the chair isn't slowly sinking. What question finally makes that impossible?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-004-004",
+      "prompt": "It's {{player1}}'s job to decide which queue gets a second checkout. What does one customer do that makes the choice easy?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-005-002",
+      "prompt": "{{player1}} forgets which table they're serving and puts one dessert between two rival birthday parties. What does the server say to keep it?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-005-005",
+      "prompt": "{{player1}} has one day to train the person replacing them at the front desk. What perfectly normal task do they teach completely wrong?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-007-002",
+      "prompt": "{{player1}} finally gets a window office. What's the first thing they hang up to stop people outside from waving?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-008-023",
+      "prompt": "{{player1}} lends their voice to a talking elevator. What do they slip into the recording just before “Doors closing”?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-009-016",
+      "prompt": "The office offers free snacks only during meetings. What meeting does {{player1}} schedule at 4:59 every day?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-009-017",
+      "prompt": "{{player1}} gets offered a job and a sandwich in the same breath. What should they say to accept just the sandwich?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-012-011",
+      "prompt": "A phantom page keeps printing from {{player1}}'s unplugged printer. What's at the bottom that finally makes them sign it?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-012-025",
+      "prompt": "{{player1}} writes “see me after class” on a perfect exam. What do they actually want to ask the student?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-013-007",
+      "prompt": "Finish {{player1}}'s worst possible rehearsal note to the clown: “The kids laughed, but next time leave the ___ at home.”",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-014-016",
+      "prompt": "A ladder in the warehouse is marked “DOWN ONLY.” {{player1}} insists on climbing it anyway. Write what a coworker says from below.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-016-011",
+      "prompt": "Finish the memo {{player1}} sends after they book themselves into their own meeting as a guest: “Since I wasn't technically invited…”",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-017-008",
+      "prompt": "The dog trainer says to reward eye contact. {{player1}} uses the advice at a job interview. Name the reward they slide across the desk.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-018-008",
+      "prompt": "{{player1}} starts a speech with the wrong name and commits. Give us the first sentence that makes the name sound deliberately chosen.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-019-012",
+      "prompt": "All the seats at the seminar are taken, so {{player1}} unfolds an ironing board. Give us the speaker's line that makes it seem like part of the demo.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-020-012",
+      "prompt": "A kid hands {{player1}} a toy microphone and says “Say it in your work voice.” Give the line they wish a real coworker could hear.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-021-015",
+      "prompt": "The repair manual has one handwritten step after “plug it in.” Give {{player1}} the line that reveals the previous owner gave up.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-022-016",
+      "prompt": "At the work picnic, {{player1}} fills out the name tag with someone else's name. Write the first request that makes them regret it.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-023-003",
+      "prompt": "At an interview for a window-washing job, {{player1}} can only see their own reflection. Give their answer to “How's the view?”",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-024-010",
+      "prompt": "At the office, everyone mistakes {{player1}}'s lunch pickup name for the title of a big project. Give the title they’re too embarrassed to correct.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-024-022",
+      "prompt": "The coat on the office chair is better dressed than {{player1}}. Write the compliment their boss gives before realizing the chair is empty.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-025-002",
+      "prompt": "On the job, {{player1}} gets handed a label maker instead of a name badge. Read the one label their manager instantly peels off.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-025-013",
+      "prompt": "{{player1}} pitches a gym machine that never needs wiping down. What does it exercise?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-025-021",
+      "prompt": "A magician promises to make {{player1}} disappear from the staff photo. Write the line that gets them to ask for a second favor.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-026-003",
+      "prompt": "The kitchen's new “wash hands” sign is followed by one extremely personal reminder for {{player1}}. Write the reminder.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-028-005",
+      "prompt": "The recorder squeaks every time {{player1}} says “teamwork.” Write the replacement phrase they use in a meeting without anyone laughing.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-028-016",
+      "prompt": "At the office potluck, the manager asks {{player1}} to show their calculations before serving the dip. Give the footnote under their formula.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-030-005",
+      "prompt": "In the empty office, {{player1}} sees a company award where the desk lamp used to be. Write the inscription that explains why they can't turn it on.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-034-001",
+      "prompt": "The lecturer asks for a volunteer to define patience. {{player1}} raises their hand after the room has emptied. Give their definition.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-034-004",
+      "prompt": "“Enter through the gift shop.” Give the line {{player1}} whispers after following this instruction at a job interview.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-034-019",
+      "prompt": "Somebody rewrites {{player1}}'s calendar invitation as a dare but keeps all the office wording. Give the new subject line.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-035-005",
+      "prompt": "“Contents under pressure.” That's written on the envelope containing {{player1}}'s performance review. Give its first line.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-035-017",
+      "prompt": "A work lunch ends with {{player1}} and the boss staring at the last mint. Write the line that settles custody without eating it.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-035-020",
+      "prompt": "A pigeon walks straight into {{player1}}'s meeting and gets the seat nearest the screen. Give the comment it would write in the minutes.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-036-009",
+      "prompt": "A team-building day gives {{player1}} a puzzle with all the corner pieces glued together. Write the coach's pep talk in one sentence.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-036-023",
+      "prompt": "At the office, the sign reads “{{player1}} is in,” but it's on a drawer. Give their greeting when a visitor pulls it open.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-037-005",
+      "prompt": "One chef shouts “Behind!” {{player1}} turns around, shouts “Ahead!” and gets applauded. Give the line the head chef says to evaluate this new system.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-037-006",
+      "prompt": "“You're in the wrong classroom,” says the teacher. {{player1}} looks up from conducting an exam. Give the one question they've already asked the class.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-038-008",
+      "prompt": "The tiny bell above the shop door is replaced by {{player1}} saying “ding.” Give the sentence the manager writes on their reference letter.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-006-014",
+      "prompt": "{{player1}} gets through a video meeting in a suit jacket and pajama bottoms. What does {{player2}} ask them to fetch on camera?",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-007-013",
+      "prompt": "{{player1}} lets {{player2}} borrow their blazer for a speech. What's in the pocket that derails the opening line?",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-008-017",
+      "prompt": "{{player1}} brings a friend to return a squeaky pair of shoes. {{player2}} gets hired on the spot after doing what with the shoes?",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-025-006",
+      "prompt": "{{player2}} walks into {{player1}}’s video meeting with a dustpan. What do they ask everyone on the call to help find?",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-026-019",
+      "prompt": "“Name one weakness.” {{player1}} shows a picture of {{player2}}'s scarf instead of answering. Give the single sentence they use to explain.",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-033-009",
+      "prompt": "During {{player2}}'s meeting, {{player1}} volunteers to rescue their forgotten presentation. Give a replacement title that hides the fact they're winging it.",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-034-012",
+      "prompt": "“Do this on company time.” Finish the unexpected note {{player1}} finds attached to their birthday gift from {{player2}}.",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-dot-038-011",
+      "prompt": "“Every applicant needs two references.” {{player1}} sends a text to {{player2}} asking them to pretend to be both. Give the second identity in the text.",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    },
+    {
+      "id": "bruh-b003-r15-neighborhood-office-forms",
+      "prompt": "{{player1}}, {{player2}}, {{player3}}, and {{player4}} open a government office for the neighborhood’s least serious problem. What does the first form ask?",
+      "requiredPlayers": 4,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-work-life-001"
+    }
+  ]
+}

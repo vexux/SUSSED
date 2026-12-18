@@ -6,13 +6,16 @@ review decisions for these candidates yet, and the plan makes no factual,
 source-support, or rights determination. The existing five-question pilot is
 excluded from the count.
 
+General rows point to [published packs](../content/general/). The Anime
+rows use [archived examples](legacy-anime/) outside the playable bank.
+
 | Legacy game | Content pack | Question ID | Why include it in the experiment |
 |---|---|---|---|
-| `fact-or-cap` | `general-facts-batch-2026-10` | `saturn-ring-material` | Short entity/attribute completion; source is a specific NASA facts page. |
-| `fact-or-cap` | `general-facts-batch-2026-10` | `ocean-average-salinity` | Numeric quantity and unit; test that the claim statement preserves the unit/context. |
-| `fact-or-cap` | `general-facts-batch-2026-10` | `apollo-11-moonwalkers` | Partial personal name with punctuation; requires a literal rather than full-name entity completion unless exact resolution is justified. |
-| `fact-or-cap` | `wildlife` | `wombat-cubes` | Separate older pack; answer is a descriptive phrase and source is a research publication attribution. |
-| `fact-or-cap` | `wildlife` | `octopus-hearts` | Compound assertion with two answer clauses; likely requires editorial decomposition or exclusion. |
+| `fact-or-cap` | `general-space-astronomy-002` | `saturn-ring-material` | Short entity/attribute completion; source is a specific NASA facts page. |
+| `fact-or-cap` | `general-earth-environment-004` | `ocean-average-salinity` | Numeric quantity and unit; test that the claim statement preserves the unit/context. |
+| `fact-or-cap` | `general-space-astronomy-002` | `apollo-11-moonwalkers` | Partial personal name with punctuation; requires a literal rather than full-name entity completion unless exact resolution is justified. |
+| `fact-or-cap` | `general-life-sciences-007` | `wombat-cubes` | Descriptive answer with a research publication as the source. |
+| `fact-or-cap` | `general-life-sciences-009` | `octopus-hearts` | Compound assertion with two answer clauses; likely requires editorial decomposition or exclusion. |
 | `fact-or-cap-anime` | `anime-facts-batch-2026-10` | `spy-family-anya-ability` | Fictional character ability; tests source locator and claim wording review. |
 | `fact-or-cap-anime` | `anime-facts-batch-2026-10` | `attack-on-titan-wall-maria` | Franchise/setting relationship and partial entity completion. |
 | `fact-or-cap-anime` | `anime-facts-batch-2026-10` | `cells-at-work-red-cell-oxygen` | Fictionalized science content; requires separating real-world biological claim from story framing. |

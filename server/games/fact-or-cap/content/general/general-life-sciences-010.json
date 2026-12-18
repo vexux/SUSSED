@@ -1,0 +1,1348 @@
+{
+  "contentPackId": "general-life-sciences-010",
+  "questions": [
+    {
+      "id": "general-s5k-546-002",
+      "text": "What tends to happen to the number of spines on common holly leaves as you move up the tree?",
+      "correctCompletion": "It decreases",
+      "sourceName": "Royal Botanic Gardens, Kew: Holly",
+      "sourceUrl": "https://www.kew.org/plants/holly",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "holly",
+        "botany",
+        "leaves"
+      ]
+    },
+    {
+      "id": "general-s5k-546-003",
+      "text": "When a tiny insect snaps one of a wild tomato plant’s defensive hairs, what can come out?",
+      "correctCompletion": "A sticky liquid",
+      "sourceName": "University of Amsterdam: Tomato plants’ sticky self-defence",
+      "sourceUrl": "https://iop.uva.nl/news/2025/tomato-plants-sticky-self-defence-minefields",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "botany",
+        "tomato",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-549-005",
+      "text": "Which way do the tips of Cavendish bananas bend as the bunch grows?",
+      "correctCompletion": "Up, against gravity",
+      "sourceName": "Journal of Sustainable Science and Food Systems: Phenology of Musa acuminata cv. Cavendish",
+      "sourceUrl": "https://jurcon.ums.edu.my/ojums/index.php/JSFFS/article/download/7453/4584/29803#page=5",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fruit",
+        "plants",
+        "gravity"
+      ]
+    },
+    {
+      "id": "general-s5k-550-003",
+      "text": "The orchid Ophrys exaltata offers no nectar. Whose scent does it mimic to attract male bees?",
+      "correctCompletion": "Female bees",
+      "sourceName": "Mant et al., Journal of Chemical Ecology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16222807/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "orchid",
+        "pollination",
+        "deception"
+      ]
+    },
+    {
+      "id": "general-s5k-553-002",
+      "text": "An Australian trigger plant can flick part of its flower at an insect that probes it. What is it trying to put on the visitor?",
+      "correctCompletion": "Pollen",
+      "sourceName": "Australian Native Plants Society: Stylidium laricifolium",
+      "sourceUrl": "https://anpsa.org.au/plant_profiles/stylidium-laricifolium/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "flowers",
+        "pollination",
+        "australia"
+      ]
+    },
+    {
+      "id": "general-s5k-562-004",
+      "text": "The smelly, plum-like objects that fall from a female ginkgo tree are often called fruit. Botanically, what's the object beneath the fleshy layer?",
+      "correctCompletion": "A seed",
+      "sourceName": "Royal Botanic Gardens, Kew: Ginkgo biloba",
+      "sourceUrl": "https://www.kew.org/read-and-watch/ginkgo-biloba-maidenhair-tree-kew-gardens",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "ginkgo",
+        "botany",
+        "trees"
+      ]
+    },
+    {
+      "id": "general-s5k-570-003",
+      "text": "To see whether plants might naturally reach islands, Charles Darwin tested whether seeds stayed alive in what?",
+      "correctCompletion": "Ice-cold seawater",
+      "sourceName": "Cambridge University Library: Darwin Correspondence Project",
+      "sourceUrl": "https://www.darwinproject.ac.uk/sites/default/files/learning_resources/Experiments%20Activity%202a.pdf#page=4",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "darwin",
+        "botany",
+        "seed",
+        "dispersal",
+        "letters"
+      ]
+    },
+    {
+      "id": "general-s5k-588-001",
+      "text": "The metallic-blue marble berry can keep its color long after drying. What gives its skin that blue?",
+      "correctCompletion": "Stacked cellulose structures",
+      "sourceName": "Cambridge University Botanic Garden: The fruit with a tale in the twist",
+      "sourceUrl": "https://www.botanic.cam.ac.uk/the-fruit-with-a-tale-in-the-twist/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "fruit",
+        "structural",
+        "color",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-592-003",
+      "text": "To reconstruct spring temperatures in medieval Kyoto, researchers used written records of the dates when which trees reached full bloom?",
+      "correctCompletion": "Cherry trees",
+      "sourceName": "Aono and Saito, International Journal of Biometeorology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19851790/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "kyoto",
+        "flowering",
+        "climate",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-625-003",
+      "text": "The dead-horse arum smells like a carcass to attract flies. What other property of a fresh carcass can its flower spike mimic?",
+      "correctCompletion": "Warmth",
+      "sourceName": "Angioy et al., Royal Society: Function of the heater",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15101405/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "arum",
+        "thermogenesis",
+        "pollination"
+      ]
+    },
+    {
+      "id": "general-s5k-632-002",
+      "text": "When the baobabs in one Madagascar study started growing fresh leaves before the rainy season, where did they get nearly all the water for that growth?",
+      "correctCompletion": "Water stored in their trunks",
+      "sourceName": "Chapotin et al., New Phytologist: Baobab trees use stored water to flush new leaves",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2005.01618.x",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "baobab",
+        "water",
+        "trees",
+        "madagascar"
+      ]
+    },
+    {
+      "id": "general-s5k-632-003",
+      "text": "The leaves of a giant Amazonian waterlily can spread wide without tearing under their own weight. What's built into the underside to help support them?",
+      "correctCompletion": "A crisscross network of ribs",
+      "sourceName": "University of Oxford: Mechanical secrets of giant Amazonian waterlilies",
+      "sourceUrl": "https://www.ox.ac.uk/news/2022-02-10-unlocking-mechanical-secrets-giant-amazonian-waterlilies",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "waterlily",
+        "amazon",
+        "plant",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "general-s5k-634-002",
+      "text": "Young sunflowers can follow the Sun across the sky. Once they mature, which direction do the heads usually face in the study that tracked them?",
+      "correctCompletion": "East",
+      "sourceName": "Atamian et al., Science: Circadian regulation of sunflower heliotropism",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27493185/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "sunflowers",
+        "plant",
+        "movement"
+      ]
+    },
+    {
+      "id": "general-s5k-634-003",
+      "text": "A seed excavated from the old Masada fortress sprouted after roughly two thousand years. Which fruit tree grew from it?",
+      "correctCompletion": "A date palm",
+      "sourceName": "Sallon et al., Science: Germination, genetics, and growth of an ancient date seed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18556553/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "date",
+        "seeds",
+        "masada",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-654-003",
+      "text": "On a Great Basin bristlecone pine, how long can a set of needles remain?",
+      "correctCompletion": "About forty years",
+      "sourceName": "National Park Service: Great Basin Trees and Shrubs",
+      "sourceUrl": "https://home.nps.gov/grba/learn/nature/treesandshrubs.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bristlecone",
+        "trees",
+        "needles",
+        "longevity"
+      ]
+    },
+    {
+      "id": "general-s5k-658-001",
+      "text": "The threads sticking out of an ear of corn are part of its pollination system. How many potential kernels does a single silk connect to?",
+      "correctCompletion": "One",
+      "sourceName": "Purdue University Extension: Corn Growth and Development",
+      "sourceUrl": "https://www.agry.purdue.edu/ext/pubs/AGRY-97-07_v1-1.pdf#page=27",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "corn",
+        "pollination",
+        "food",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-659-001",
+      "text": "New Zealand's pōhutukawa is nicknamed the Christmas tree. What part of the tree normally supplies the bright red color around Christmas?",
+      "correctCompletion": "Its flowers",
+      "sourceName": "New Zealand Department of Conservation: Pōhutukawa",
+      "sourceUrl": "https://www.doc.govt.nz/nature/native-plants/pohutukawa/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "new",
+        "zealand",
+        "tree",
+        "flowers"
+      ]
+    },
+    {
+      "id": "general-s5k-672-002",
+      "text": "Each dot on the outside of a strawberry contains a seed. Botanically, what are those dots?",
+      "correctCompletion": "Tiny fruits",
+      "sourceName": "University of Minnesota Extension",
+      "sourceUrl": "https://extension.umn.edu/about/our-stories/news/yard-and-garden-news/july-garden-checklist",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "strawberry",
+        "botany",
+        "achenes"
+      ]
+    },
+    {
+      "id": "general-s5k-679-001",
+      "text": "On a chilly morning, the inside of a sacred lotus flower can stay above 30°C. Where is the heat coming from?",
+      "correctCompletion": "The flower generates it",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/plants/sacred-lotus",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "lotus",
+        "flowers",
+        "thermogenesis"
+      ]
+    },
+    {
+      "id": "general-s5k-690-001",
+      "text": "A filaree seed drills into the soil using a coiled bristle. What makes that bristle repeatedly twist and untwist?",
+      "correctCompletion": "Changes in humidity",
+      "sourceName": "Evangelista, Hotton and Dumais in Journal of Experimental Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21270299/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "filaree",
+        "seed",
+        "dispersal"
+      ]
+    },
+    {
+      "id": "general-s5k-718-003",
+      "text": "What we roast as a coffee ‘bean’ is actually which part of the coffee fruit?",
+      "correctCompletion": "The seed",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/plants/arabica-coffee",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "coffee",
+        "cherry",
+        "arabica"
+      ]
+    },
+    {
+      "id": "general-s5k-721-002",
+      "text": "How can a cork oak supply bark for bottle stoppers over several harvests?",
+      "correctCompletion": "Its bark grows back",
+      "sourceName": "Royal Botanic Gardens, Kew Plants of the World Online",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A296785-1/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cork",
+        "oak",
+        "bark"
+      ]
+    },
+    {
+      "id": "general-s5k-726-003",
+      "text": "The English word ‘tulip’ traces back through Persian and Turkish to a word for what headwear?",
+      "correctCompletion": "A turban",
+      "sourceName": "The Metropolitan Museum of Art, Wild Tulip",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/375808?pg=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "tulip",
+        "etymology",
+        "headwear"
+      ]
+    },
+    {
+      "id": "general-s5k-736-002",
+      "text": "Which part of the Seychelles palm known as the coco de mer is the largest of its kind in the plant world?",
+      "correctCompletion": "The seed",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/read-and-watch/double-coconut-largest-seed-in-the-world",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "coco",
+        "de",
+        "mer",
+        "seychelles"
+      ]
+    },
+    {
+      "id": "general-s5k-747-002",
+      "text": "Stinging nettles can be turned into fabric. Which part of the plant supplies its strong textile fibers?",
+      "correctCompletion": "The stems",
+      "sourceName": "Royal Botanic Gardens, Kew species profile",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A260630-2/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "nettle",
+        "plant",
+        "fibers",
+        "textile"
+      ]
+    },
+    {
+      "id": "general-s5k-757-003",
+      "text": "On many anthuriums, what is the large colorful sheet behind the flower spike, botanically speaking?",
+      "correctCompletion": "A modified leaf",
+      "sourceName": "Royal Botanic Gardens, Kew, Plants of the World Online",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30000216-2/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "anthurium",
+        "spathe",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-772-003",
+      "text": "An open pistachio shell might look like it was cracked in the factory. When does a typical shell actually split?",
+      "correctCompletion": "While the nut is growing",
+      "sourceName": "USDA Agricultural Research Service, Polat et al.",
+      "sourceUrl": "https://www.ars.usda.gov/ARSUserFiles/30200525/226%20physical_properties_of_pistashios.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pistachio",
+        "shells",
+        "nuts",
+        "harvest"
+      ]
+    },
+    {
+      "id": "general-s5k-774-003",
+      "text": "Red watermelon and ripe tomatoes both get much of their color from what pigment, found in far smaller amounts in yellow watermelon?",
+      "correctCompletion": "Lycopene",
+      "sourceName": "USDA Agricultural Research Service",
+      "sourceUrl": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=158174",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "watermelon",
+        "lycopene",
+        "pigments",
+        "fruit"
+      ]
+    },
+    {
+      "id": "general-s5k-782-002",
+      "text": "As fog droplets collect on a bunny-ears cactus, which way do they travel along the spines?",
+      "correctCompletion": "Toward the stems",
+      "sourceName": "Nature Communications, Ju et al.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535335/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "cactus",
+        "fog",
+        "spines",
+        "droplets"
+      ]
+    },
+    {
+      "id": "general-s5k-795-001",
+      "text": "When an insect brushes the edge of an Australian catapult sundew, what does the plant’s outer tentacle do before the sticky part takes over?",
+      "correctCompletion": "Flings the insect onto the leaf",
+      "sourceName": "PLOS ONE, Poppinga et al.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3458893/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "sundew",
+        "catapult",
+        "carnivorous-plants",
+        "trap"
+      ]
+    },
+    {
+      "id": "guard-cells-stomata",
+      "text": "The specialized plant cells that open and close stomata are ____ cells.",
+      "correctCompletion": "guard",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "plants",
+        "leaves"
+      ]
+    },
+    {
+      "id": "mimosa-leaves-fold-touch",
+      "text": "The sensitive plant Mimosa pudica folds its leaflets when touched, a response called ____.",
+      "correctCompletion": "thigmonasty",
+      "sourceName": "Royal Botanic Gardens Kew — Sensitive Plant",
+      "sourceUrl": "https://www.kew.org/read-and-watch/sensitive-plant",
+      "category": "plants",
+      "difficulty": "hard",
+      "tags": [
+        "plant-movement",
+        "behavior"
+      ]
+    },
+    {
+      "id": "orchid-bee-pollination",
+      "text": "Some orchids mimic female insects in appearance or scent to attract males that transfer their ____.",
+      "correctCompletion": "pollen",
+      "sourceName": "Royal Botanic Gardens Kew — Orchids and Pollination",
+      "sourceUrl": "https://www.kew.org/read-and-watch/orchids-and-pollination",
+      "category": "plants",
+      "difficulty": "hard",
+      "tags": [
+        "orchids",
+        "pollination"
+      ]
+    },
+    {
+      "id": "pitcher-plant-drowning-pool",
+      "text": "Many pitcher plants trap prey in a deep cavity filled with digestive ____.",
+      "correctCompletion": "fluid",
+      "sourceName": "Royal Botanic Gardens Kew — Carnivorous Plants",
+      "sourceUrl": "https://www.kew.org/read-and-watch/carnivorous-plants",
+      "category": "plants",
+      "difficulty": "medium",
+      "tags": [
+        "carnivorous-plants",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "plant-chloroplast-photosynthesis",
+      "text": "In plants, photosynthesis takes place in organelles called ____.",
+      "correctCompletion": "chloroplasts",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "plants",
+        "photosynthesis"
+      ]
+    },
+    {
+      "id": "plant-phloem-sugars",
+      "text": "The plant vascular tissue that transports sugars from sources to sinks is ____.",
+      "correctCompletion": "phloem",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "plants",
+        "transport"
+      ]
+    },
+    {
+      "id": "plant-xylem-water",
+      "text": "The plant vascular tissue that transports water and minerals mainly upward is ____.",
+      "correctCompletion": "xylem",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "plants",
+        "transport"
+      ]
+    },
+    {
+      "id": "rafflesia-largest-flower",
+      "text": "Rafflesia arnoldii has the largest known individual ____ in the world.",
+      "correctCompletion": "flower",
+      "sourceName": "Kew Science ? Plants of the World Online: Rafflesia arnoldii",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316069-1/general-information",
+      "category": "plants",
+      "difficulty": "easy",
+      "tags": [
+        "rafflesia",
+        "flowers"
+      ]
+    },
+    {
+      "id": "stomata-leaf-gas-exchange",
+      "text": "Tiny pores that regulate gas exchange in leaves are called ____.",
+      "correctCompletion": "stomata",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "plants",
+        "leaves"
+      ]
+    },
+    {
+      "id": "sundew-sticky-tentacles",
+      "text": "Sundews catch insects with leaves covered in fine ____ tipped with sticky mucus.",
+      "correctCompletion": "tentacles",
+      "sourceName": "Royal Botanic Gardens, Kew ? Carnivorous plants explained: Venus flytraps, pitcher plants & more",
+      "sourceUrl": "https://www.kew.org/read-and-watch/carnivorous-plants",
+      "category": "plants",
+      "difficulty": "medium",
+      "tags": [
+        "carnivorous-plants",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "sunflower-young-tracking",
+      "text": "Young sunflower heads track the Sun across the sky through a movement called ____.",
+      "correctCompletion": "heliotropism",
+      "sourceName": "University of California Berkeley — Sunflowers",
+      "sourceUrl": "https://news.berkeley.edu/2016/08/05/sunflowers-track-the-sun/",
+      "category": "plants",
+      "difficulty": "hard",
+      "tags": [
+        "sunflowers",
+        "plant-movement"
+      ]
+    },
+    {
+      "id": "venus-flytrap-digestive-enzymes",
+      "text": "After trapping suitable prey, a Venus flytrap releases digestive ____.",
+      "correctCompletion": "enzymes",
+      "sourceName": "North Carolina State Extension — Venus Flytrap",
+      "sourceUrl": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+      "category": "plants",
+      "difficulty": "medium",
+      "tags": [
+        "carnivorous-plants",
+        "digestion"
+      ]
+    },
+    {
+      "id": "venus-flytrap-trigger-count",
+      "text": "A Venus flytrap closes when two trigger hairs are touched, or one is touched twice, within a short space of ____.",
+      "correctCompletion": "time",
+      "sourceName": "Royal Botanic Gardens, Kew ? Carnivorous plants explained: Venus flytraps, pitcher plants & more",
+      "sourceUrl": "https://www.kew.org/read-and-watch/carnivorous-plants",
+      "category": "plants",
+      "difficulty": "medium",
+      "tags": [
+        "carnivorous-plants",
+        "behavior"
+      ]
+    },
+    {
+      "id": "amphibians-permeable-skin",
+      "text": "Many amphibians have moist, permeable skin that can contribute to gas exchange and water ____.",
+      "correctCompletion": "balance",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "amphibians",
+        "physiology"
+      ]
+    },
+    {
+      "id": "axolotl-neoteny",
+      "text": "Axolotls can reproduce while retaining larval features, a condition called ____.",
+      "correctCompletion": "neoteny",
+      "sourceName": "Smithsonian's National Zoo — Axolotl",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/axolotl",
+      "category": "biology",
+      "difficulty": "hard",
+      "tags": [
+        "axolotl",
+        "development"
+      ]
+    },
+    {
+      "id": "axolotl-regrowth",
+      "text": "An axolotl can regrow a lost...",
+      "correctCompletion": "limb",
+      "sourceName": "Smithsonian's National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/axolotl",
+      "category": "wildlife",
+      "difficulty": "easy",
+      "tags": [
+        "amphibians",
+        "biology"
+      ]
+    },
+    {
+      "id": "caecilian-milk-like-fluid",
+      "text": "Some caecilian mothers also feed their young a milk-like ____.",
+      "correctCompletion": "fluid",
+      "sourceName": "Smithsonian National Zoo — 7 Spooktacular Animal Facts",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/7-spooktacular-animal-facts-halloween",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "amphibians",
+        "parenting"
+      ]
+    },
+    {
+      "id": "caecilian-skin-feeding",
+      "text": "Some egg-laying caecilian young feed by peeling off and eating fatty pieces of their motherâ€™s ____.",
+      "correctCompletion": "skin",
+      "sourceName": "Smithsonian National Zoo â€” 7 Spooktacular Animal Facts",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/7-spooktacular-animal-facts-halloween",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "amphibians",
+        "parenting"
+      ]
+    },
+    {
+      "id": "crocodile-heart-valve",
+      "text": "Crocodilians have a special heart structure that allows blood flow to be redirected through a connection called the foramen of ____.",
+      "correctCompletion": "Panizza",
+      "sourceName": "Smithsonian National Zoo — Reptile Discovery Center",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/reptile-discovery-center",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "crocodiles",
+        "physiology"
+      ]
+    },
+    {
+      "id": "crocodile-stone-swallowing",
+      "text": "Some crocodilians swallow stones, known as gastroliths, which may help with digestion or ____.",
+      "correctCompletion": "buoyancy",
+      "sourceName": "Smithsonian National Zoo — Reptile Discovery Center",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/reptile-discovery-center",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "crocodiles",
+        "behavior"
+      ]
+    },
+    {
+      "id": "cuban-crocodile-land-speed",
+      "text": "Cuban crocodiles are unusually agile on land partly because they have long, sturdy legs and reduced webbing between their ____.",
+      "correctCompletion": "toes",
+      "sourceName": "Smithsonian National Zoo — 8 Fascinating Facts About the Cuban Crocodile",
+      "sourceUrl": "https://www.nationalzoo.si.edu/animals/news/8-fascinating-facts-about-cuban-crocodile-rare-caribbean-predator",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "crocodiles",
+        "locomotion"
+      ]
+    },
+    {
+      "id": "frog-eye-swallow",
+      "text": "Some frogs pull their eyes downward to help push food toward the ____ while swallowing.",
+      "correctCompletion": "throat",
+      "sourceName": "Scientific American — Why Frogs Close Their Eyes When Swallowing",
+      "sourceUrl": "https://www.scientificamerican.com/article/why-frogs-close-their-eyes-when-swallowing/",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "frogs",
+        "feeding"
+      ]
+    },
+    {
+      "id": "general-s5k-033-003",
+      "text": "Which animal makes a two-part call whose researchers transcribe the notes as ‘co’ and ‘quí’?",
+      "correctCompletion": "A Puerto Rican tree frog",
+      "sourceName": "Brain, Behavior and Evolution research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/7370724/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "coqui",
+        "frog-call",
+        "puerto-rico"
+      ]
+    },
+    {
+      "id": "general-s5k-034-005",
+      "text": "A rattlesnake adds a rattle segment when it sheds. Why can’t you reliably age it by counting the segments?",
+      "correctCompletion": "Older segments can break off",
+      "sourceName": "Los Angeles Zoo",
+      "sourceUrl": "https://lazoo.org/explore-your-zoo/our-animals/reptiles/rattlesnake",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "rattlesnake",
+        "rattle",
+        "age"
+      ]
+    },
+    {
+      "id": "general-s5k-062-008",
+      "text": "A Gila monster can go a long time between meals. Where does it keep a reserve of body fat to help it through?",
+      "correctCompletion": "In its tail",
+      "sourceName": "Nevada Department of Wildlife",
+      "sourceUrl": "https://www.ndow.org/species/gila-monster/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "gila-monster",
+        "fat-storage",
+        "lizard"
+      ]
+    },
+    {
+      "id": "general-s5k-075-005",
+      "text": "What does a giant leaf-tailed gecko do with the fringes along its sides when it rests against a surface?",
+      "correctCompletion": "Flattens them to hide its outline",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/giant-leaf-tailed-gecko",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "giant-leaf-tailed-gecko",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "general-s5k-077-004",
+      "text": "When a basilisk lizard dashes across water, what forms around its foot as it slaps down?",
+      "correctCompletion": "An air pocket",
+      "sourceName": "PNAS locomotion research article",
+      "sourceUrl": "https://www.pnas.org/doi/full/10.1073/pnas.0405736101",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "basilisk",
+        "water-running",
+        "foot"
+      ]
+    },
+    {
+      "id": "general-s5k-078-003",
+      "text": "How does Australia's thorny devil get water from damp sand to its mouth without putting its face in the sand?",
+      "correctCompletion": "Grooves in its skin",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://australian.museum/publications/surviving-australia/red-centre/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lizards",
+        "australia",
+        "water",
+        "desert"
+      ]
+    },
+    {
+      "id": "general-s5k-099-001",
+      "text": "What can some horned lizards squirt from around their eyes when a predator threatens them?",
+      "correctCompletion": "Blood",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/lizard",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lizards",
+        "desert",
+        "defense",
+        "animals"
+      ]
+    },
+    {
+      "id": "general-s5k-108-003",
+      "text": "Where does a sleeping glassfrog tuck away most of its red blood cells to become harder to see?",
+      "correctCompletion": "In its liver",
+      "sourceName": "Taboada et al., Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36548427/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "glassfrog",
+        "transparency",
+        "amphibians",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "general-s5k-111-003",
+      "text": "Galápagos marine iguanas get rid of salt they swallow while grazing at sea. Where does that excess salt come out?",
+      "correctCompletion": "Through the nostrils",
+      "sourceName": "Galápagos Conservancy",
+      "sourceUrl": "https://www.galapagos.org/about_galapagos/biodiversity/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "galapagos",
+        "iguana",
+        "salt",
+        "marine"
+      ]
+    },
+    {
+      "id": "general-s5k-115-002",
+      "text": "What extra feature can you see on top of a young tuatara's head before skin grows over it?",
+      "correctCompletion": "A third eye",
+      "sourceName": "New Zealand Department of Conservation",
+      "sourceUrl": "https://blog.doc.govt.nz/2020/08/29/tuatara-tales-from-sealife-kelly-tarltons/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "new-zealand",
+        "reptiles",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-118-002",
+      "text": "A chameleon can watch two things with its eyes pointed separately. What can it do with both eyes when it spots an insect to eat?",
+      "correctCompletion": "Focus both on the insect",
+      "sourceName": "San Diego Zoo Wildlife Alliance",
+      "sourceUrl": "https://animals.sandiegozoo.org/animals/chameleon?qt-animals_page_content_tabs=3",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "chameleon",
+        "reptiles",
+        "eyes",
+        "hunting"
+      ]
+    },
+    {
+      "id": "general-s5k-119-004",
+      "text": "When a wood frog starts freezing for winter, what familiar sugar does its liver release in large quantities to protect cells?",
+      "correctCompletion": "Glucose",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/dena/learn/nature/amphibians.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "frogs",
+        "freezing",
+        "winter",
+        "sugar"
+      ]
+    },
+    {
+      "id": "general-s5k-130-004",
+      "text": "What bones unfold to hold open the gliding skin of a flying lizard in the genus Draco?",
+      "correctCompletion": "Its elongated ribs",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/fantastic-flyers-animals-that-fly-in-surprising-ways.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "draco",
+        "gliding",
+        "lizards",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-130-005",
+      "text": "Wallace's flying frog has no wings. What does it spread to glide from one tree to another?",
+      "correctCompletion": "Its webbed feet",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/fantastic-flyers-animals-that-fly-in-surprising-ways.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "wallace",
+        "frog",
+        "animal",
+        "gliding",
+        "southeast",
+        "asia"
+      ]
+    },
+    {
+      "id": "general-s5k-139-003",
+      "text": "A female Suriname toad carries developing eggs in pockets in the skin of which part of her body?",
+      "correctCompletion": "Her back",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/exhibitions/frogs-a-chorus-of-colors/frog-fun-facts",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pipa",
+        "toad",
+        "amphibians",
+        "parental-care"
+      ]
+    },
+    {
+      "id": "general-s5k-181-001",
+      "text": "A tuatara’s single row of lower teeth fits between how many rows of upper teeth when it closes its mouth?",
+      "correctCompletion": "Two",
+      "sourceName": "New Zealand Department of Conservation, Tuatara Recovery Plan",
+      "sourceUrl": "https://www.doc.govt.nz/globalassets/documents/science-and-technical/tsrp09b.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "tuatara",
+        "jaws",
+        "new-zealand"
+      ]
+    },
+    {
+      "id": "general-s5k-267-003",
+      "text": "What makes a chameleon’s tongue shoot out more like a spring releasing than a muscle simply contracting?",
+      "correctCompletion": "Stored energy in elastic tissue",
+      "sourceName": "Anderson, Scientific Reports, Off like a shot",
+      "sourceUrl": "https://www.nature.com/articles/srep18625",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "chameleons",
+        "feeding",
+        "biomechanics"
+      ]
+    },
+    {
+      "id": "general-s5k-279-001",
+      "text": "What covers a snake’s eyes in place of eyelids it could blink?",
+      "correctCompletion": "Transparent scales",
+      "sourceName": "Natural History Museum, Snakes: Super senses, stretchy jaws and deadly venom",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/snakes-senses-stretchy-jaws-deadly-venom.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "snakes",
+        "eyes",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "general-s5k-286-003",
+      "text": "Which of a turtle’s bones are widened and built into the roof of its shell?",
+      "correctCompletion": "Its ribs",
+      "sourceName": "Smithsonian Institution",
+      "sourceUrl": "https://www.si.edu/object/discovery-turtle-shells-appeared-40-million-years-earlier-previously-believed%3Aposts_e4536a2fbd120d8913de15d444f69ca1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "turtle",
+        "animal",
+        "anatomy",
+        "shell"
+      ]
+    },
+    {
+      "id": "general-s5k-302-001",
+      "text": "In a lab, hatchling loggerheads changed their swimming direction when researchers mimicked what invisible feature of different ocean regions?",
+      "correctCompletion": "Earth’s magnetic field",
+      "sourceName": "Lohmann et al., Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11598298/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "loggerhead",
+        "turtle",
+        "navigation",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "general-s5k-334-003",
+      "text": "How does an oriental fire-bellied toad show a predator its bright warning colours when attacked?",
+      "correctCompletion": "It flips onto its back",
+      "sourceName": "Smithsonian’s National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/oriental-fire-bellied-toad",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fire",
+        "bellied",
+        "toad",
+        "warning",
+        "colours",
+        "defense"
+      ]
+    },
+    {
+      "id": "general-s5k-350-001",
+      "text": "A gecko’s toes cling firmly when flattened. What small movement releases the grip so it can take another step?",
+      "correctCompletion": "It curls its toes",
+      "sourceName": "Smithsonian’s National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/yellow-headed-day-gecko",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "geckos",
+        "climbing",
+        "toe",
+        "adhesion"
+      ]
+    },
+    {
+      "id": "general-s5k-366-001",
+      "text": "What kind of radiation can some snakes sense with specialised pits on their heads, even in darkness?",
+      "correctCompletion": "Infrared radiation",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/snakes-senses-stretchy-jaws-deadly-venom.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "snakes",
+        "heat",
+        "senses",
+        "pit",
+        "organs"
+      ]
+    },
+    {
+      "id": "general-s5k-409-001",
+      "text": "What kind of reptile pollinates the Mauritian shrub Roussea simplex when it climbs up for nectar?",
+      "correctCompletion": "A gecko",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A793128-1/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mauritius",
+        "gecko",
+        "pollination"
+      ]
+    },
+    {
+      "id": "general-s5k-521-002",
+      "text": "How does a lizard’s detached tail keep drawing a predator’s attention after the rest of the lizard has run off?",
+      "correctCompletion": "It keeps wriggling",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/tont/learn/nature/lizards.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lizards",
+        "tail-loss",
+        "defense"
+      ]
+    },
+    {
+      "id": "general-s5k-551-004",
+      "text": "What lets an alligator feel tiny water disturbances around its mouth?",
+      "correctCompletion": "Sensors in its jaw skin",
+      "sourceName": "Leitch and Catania: Journal of Experimental Biology",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4074209/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "reptiles",
+        "senses",
+        "water"
+      ]
+    },
+    {
+      "id": "general-s5k-558-002",
+      "text": "A male southern Darwin's frog carries its developing young in which multipurpose part of its body?",
+      "correctCompletion": "Its voice sac",
+      "sourceName": "Parque Tantauco: Darwin's frogs decline in Tantauco",
+      "sourceUrl": "https://www.parquetantauco.cl/wp-content/uploads/2024/04/Darwins-frogs-decline-in-Tantauco.pdf#page=2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "frogs",
+        "parenting",
+        "chile"
+      ]
+    },
+    {
+      "id": "general-s5k-565-001",
+      "text": "A wandering salamander can quickly fill and empty its toe tips to change how they grip a branch. What moves in and out of the tips?",
+      "correctCompletion": "Blood",
+      "sourceName": "Washington State University: Blood-powered toes",
+      "sourceUrl": "https://news.wsu.edu/press-release/2025/01/29/blood-powered-toes-give-salamanders-an-arboreal-edge/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "salamanders",
+        "toes",
+        "redwoods"
+      ]
+    },
+    {
+      "id": "general-s5k-614-001",
+      "text": "When researchers filmed gliding geckos landing headfirst on tree trunks, what body part did the lizards brace against the bark to keep from flipping backward?",
+      "correctCompletion": "Their tail",
+      "sourceName": "Siddall et al., Communications Biology",
+      "sourceUrl": "https://www.nature.com/articles/s42003-021-02378-6",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "geckos",
+        "gliding",
+        "biomechanics"
+      ]
+    },
+    {
+      "id": "general-s5k-621-002",
+      "text": "When a painted turtle winters under ice without oxygen, lactic acid builds up. Which hard part of its body helps soak up and buffer the acid?",
+      "correctCompletion": "Its shell",
+      "sourceName": "Jackson, Journal of Experimental Biology: Hibernating without oxygen",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12231634/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "turtle",
+        "hibernation",
+        "physiology"
+      ]
+    },
+    {
+      "id": "general-s5k-642-001",
+      "text": "Under ultraviolet light, some chameleons show blue dots where a hidden body material fluoresces through thin skin. What is producing the light?",
+      "correctCompletion": "Bone",
+      "sourceName": "Bavarian State Collection of Zoology: Luminescent Lizards",
+      "sourceUrl": "https://zsm.snsb.de/leuchtende-echsen-knochenbasierte-fluoreszenz-bei-chamaeleons/?lang=en",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "chameleons",
+        "ultraviolet",
+        "fluorescence"
+      ]
+    },
+    {
+      "id": "general-s5k-654-002",
+      "text": "When a snake starts eating a clutch of red-eyed treefrog eggs hanging above water, what can the neighboring embryos do without waiting for their normal schedule?",
+      "correctCompletion": "Hatch early",
+      "sourceName": "Warkentin, Animal Behaviour: Predator-induced early hatching in red-eyed treefrogs",
+      "sourceUrl": "https://repository.si.edu/bitstream/handle/10088/3987/Warkentin_2005.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "treefrogs",
+        "embryos",
+        "survival"
+      ]
+    },
+    {
+      "id": "general-s5k-657-001",
+      "text": "Some spadefoot toad tadpoles switch from a general diet to a distinctive meat-eating form. What small prey can trigger that change when they eat it?",
+      "correctCompletion": "Shrimp",
+      "sourceName": "Pfennig et al., Evolution: Diet-induced morphs in spadefoot tadpoles",
+      "sourceUrl": "https://www.davidpfenniglab.com/wp-content/uploads/2019/10/2000_Evolution.pdf#page=2",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "spadefoot",
+        "tadpoles",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-689-003",
+      "text": "In an Everglades study, what was unusual about the body condition of alligators living near nesting colonies of wading birds?",
+      "correctCompletion": "They were in better condition than those farther away",
+      "sourceName": "Nell and colleagues in PLOS ONE",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26934602/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "alligators",
+        "wading-birds",
+        "ecology"
+      ]
+    },
+    {
+      "id": "general-s5k-691-003",
+      "text": "What does a paradise flying snake do with its ribs to change its shape for gliding?",
+      "correctCompletion": "Spreads them outward",
+      "sourceName": "Holden and colleagues in The Journal of Experimental Biology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24477611/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "gliding",
+        "snake",
+        "ribs"
+      ]
+    },
+    {
+      "id": "general-s5k-759-002",
+      "text": "The extinct southern gastric-brooding frog incubated its eggs somewhere most animals would digest them. Where?",
+      "correctCompletion": "In its stomach",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/news/2023/october/climate-change-threatens-thousands-of-amphibians-extinction.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "gastric",
+        "brooding",
+        "frog"
+      ]
+    },
+    {
+      "id": "general-s5k-803-001",
+      "text": "Instead of seeking damp shade, a waxy monkey frog can sleep on a sunny perch. What does it rub onto its body to help keep from drying out?",
+      "correctCompletion": "Wax from its own skin",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/exhibitions/frogs-a-chorus-of-colors/featured-frog-species/wax-on-wax-off",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "waxy-monkey-frog",
+        "wax",
+        "glands",
+        "moisture"
+      ]
+    },
+    {
+      "id": "general-s5k-804-002",
+      "text": "X-ray films showed a sandfish lizard moving underground in dry sand. Instead of paddling with its feet, how did it propel itself?",
+      "correctCompletion": "By wriggling its whole body",
+      "sourceName": "Science, Maladen et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19608917/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "sandfish",
+        "sand",
+        "swimming",
+        "x-ray"
+      ]
+    },
+    {
+      "id": "general-s5k-844-002",
+      "text": "The cutting ridges of a Komodo dragon’s teeth have an orange coating. What metal builds up along those edges?",
+      "correctCompletion": "Iron",
+      "sourceName": "Nature Ecology & Evolution, LeBlanc et al.",
+      "sourceUrl": "https://www.nature.com/articles/s41559-024-02477-7",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "komodo",
+        "dragon",
+        "teeth",
+        "orange",
+        "iron"
+      ]
+    },
+    {
+      "id": "leatherback-turtle-shell",
+      "text": "The sea turtle species that lacks a hard, bony shell is the ____.",
+      "correctCompletion": "leatherback",
+      "sourceName": "National Geographic — Sea Turtle Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/reptiles/facts/sea-turtles",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "reptiles",
+        "sea-turtles",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "reptiles-ectothermy",
+      "text": "Most reptiles rely heavily on external heat sources to regulate body temperature, a strategy called ____.",
+      "correctCompletion": "ectothermy",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "reptiles",
+        "physiology"
+      ]
+    },
+    {
+      "id": "turtle-breathing",
+      "text": "Some freshwater turtles can absorb oxygen through...",
+      "correctCompletion": "specialized tissues in their cloaca",
+      "sourceName": "Australian Museum",
+      "sourceUrl": "https://australian.museum/learn/animals/reptiles/short-necked-turtle/",
+      "category": "wildlife",
+      "difficulty": "hard",
+      "tags": [
+        "reptiles",
+        "biology"
+      ]
+    },
+    {
+      "id": "wood-frog-freezing",
+      "text": "Wood frogs can survive winter with much of the water in their bodies frozen, entering a state of suspended ____.",
+      "correctCompletion": "animation",
+      "sourceName": "National Park Service — Wood Frog",
+      "sourceUrl": "https://www.nps.gov/articles/000/wood-frog.htm",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "frogs",
+        "survival"
+      ]
+    }
+  ]
+}

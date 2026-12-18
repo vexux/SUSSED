@@ -5,7 +5,7 @@
     {
       "candidate": {
         "gameId": "fact-or-cap",
-        "contentPackId": "general-facts-batch-2026-10",
+        "contentPackId": "general-space-astronomy-002",
         "questionId": "saturn-ring-material"
       },
       "observations": [
@@ -39,7 +39,7 @@
     {
       "candidate": {
         "gameId": "fact-or-cap",
-        "contentPackId": "wildlife",
+        "contentPackId": "general-life-sciences-009",
         "questionId": "octopus-hearts"
       },
       "observations": [

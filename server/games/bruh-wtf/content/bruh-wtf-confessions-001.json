@@ -1,0 +1,295 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-confessions-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b003-15-if-player1-had-to-reveal-one-deeply-unserious",
+      "prompt": "If {{player1}} had to reveal one deeply unserious secret to unlock a door, what would they admit?",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-002-020",
+      "prompt": "A stranger's headphones accidentally pick up {{player1}}'s thoughts at the shoe shop. What thought comes through?",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-006-001",
+      "prompt": "{{player1}} gets caught practicing an argument in the bathroom mirror. What line makes the person outside the door answer back?",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-006-013",
+      "prompt": "Someone asks {{player1}} to sign the wedding guestbook as a witness. What are they actually willing to swear they saw?",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-010-014",
+      "prompt": "{{player1}} finds a shop that buys back bad decisions. Which one gets valued at less than a coin?",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-012-001",
+      "prompt": "{{player1}} insists they didn't eat the cake. Finish the receipt they hand over as an alibi: “One fork, one napkin, and…”",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-014-002",
+      "prompt": "{{player1}} orders a birthday cake for themself under a fake name. Write the baker's note proving they've figured out the lie.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-014-010",
+      "prompt": "“Please state your reason for missing the wedding.” {{player1}} is actually in the wedding photo. Give us the reason they write anyway.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-015-019",
+      "prompt": "{{player1}} gives a visitor a house tour without opening one particular door. Write their one-line explanation of what's “under renovation.”",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-018-020",
+      "prompt": "{{player1}} receives the anonymous compliment “Nice save.” They didn't play a sport. Type the incident they're hoping nobody saw.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-020-021",
+      "prompt": "Outside an exam room, {{player1}} sees “You must leave your phone and your confidence at the door.” Write the note they tape to their confidence.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-021-008",
+      "prompt": "The bartender can make a drink that tastes like {{player1}}'s greatest lie. Write its name as it would appear on the menu.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-026-009",
+      "prompt": "At a barbecue, {{player1}} makes a fake phone call to avoid seconds. Give the line they accidentally say before the phone rings for real.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-029-001",
+      "prompt": "After a family photo, {{player1}} hands the photographer a second memory card marked “Real reactions.” Give the first photo a filename.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-030-008",
+      "prompt": "“Two truths and a lie” goes sideways at lunch when {{player1}} tells two incredibly similar truths. Write one of the pair.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-030-020",
+      "prompt": "{{player1}} has one coin left and a written apology that needs a spin in the washer. What did they write it on?",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-031-007",
+      "prompt": "An elementary school time capsule predicts one thing {{player1}} would still be terrible at. Type the exact eight-year-old assessment.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-035-002",
+      "prompt": "A lost-and-found box contains {{player1}}'s old nervous habit, now made of plastic. Describe the shape it's taken.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-037-001",
+      "prompt": "The videographer says “Pretend you're alone.” {{player1}} is in front of 200 relatives. Give the first line they say that the family can't unhear.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-038-004",
+      "prompt": "After receiving a noise complaint, {{player1}} asks to hear the evidence. Type the recording's one most incriminating noise.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-039-017",
+      "prompt": "“Back in a minute,” texts {{player1}}. They are visible through the window, standing still. Give the second message explaining the delay.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-005-015",
+      "prompt": "{{player1}} accidentally says “love you” to {{player2}}'s grandma at the end of a call. How does she sign off?",
+      "requiredPlayers": 2,
+      "category": "confessions",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-dot-008-013",
+      "prompt": "{{player1}} promises {{player2}} they didn't read the diary. What completely new habit gives away that they did?",
+      "requiredPlayers": 2,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    },
+    {
+      "id": "bruh-b003-43-player1-player2-and-player3-are-stuck-in-an-el",
+      "prompt": "{{player1}}, {{player2}}, and {{player3}} are stuck in an elevator with one microphone. What scandalous but harmless confession derails the conversation?",
+      "requiredPlayers": 3,
+      "category": "confessions",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-confessions-001"
+    }
+  ]
+}

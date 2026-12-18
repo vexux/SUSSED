@@ -1,0 +1,1396 @@
+{
+  "contentPackId": "general-history-civilizations-004",
+  "questions": [
+    {
+      "id": "general-s5k-615-003",
+      "text": "In 1888, women and girls at Bryant & May went on strike over pay and dangerous work. What everyday product were they making?",
+      "correctCompletion": "Matches",
+      "sourceName": "London Museum: The match girls’ strike of 1888",
+      "sourceUrl": "https://www.londonmuseum.org.uk/collections/london-stories/match-girls-strike-1888/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "london",
+        "labor",
+        "history",
+        "factories"
+      ]
+    },
+    {
+      "id": "general-s5k-617-003",
+      "text": "Inca wooden goblets called keros were used to serve chicha. What crop was that drink traditionally made from?",
+      "correctCompletion": "Maize",
+      "sourceName": "Metropolitan Museum of Art: Inca kero",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/316839",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "inca",
+        "vessels",
+        "chicha",
+        "peru"
+      ]
+    },
+    {
+      "id": "general-s5k-619-003",
+      "text": "An Arctic dog sled in the British Museum has wooden parts tied with baleen rather than metal fasteners. From what animal does baleen come?",
+      "correctCompletion": "A whale",
+      "sourceName": "British Museum: Arctic exhibition object guide",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2020-08/R24_Arctic_LPG.pdf#page=7",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "arctic",
+        "sleds",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-621-003",
+      "text": "How did Australia’s stump-jump plough deal with hidden rocks and tree stumps?",
+      "correctCompletion": "It rode over obstructions",
+      "sourceName": "National Archives of Australia: Commonwealth records about South Australia",
+      "sourceUrl": "https://www.naa.gov.au/sites/default/files/2020-02/research-guide-government-records-south-australia.pdf#page=148",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "australia",
+        "farming",
+        "technology",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-622-002",
+      "text": "A nineteenth-century dentist called James Morrison adapted a foot pedal mechanism for a dental drill. What kind of machine supplied the idea?",
+      "correctCompletion": "A sewing machine",
+      "sourceName": "Science Museum Group: Harrington's clockwork dental drill",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co102130",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "dentistry",
+        "history",
+        "machinery"
+      ]
+    },
+    {
+      "id": "general-s5k-623-001",
+      "text": "In Britain's 1959 postcode trial, the first three characters were NOR. Which city was the postal service testing it in?",
+      "correctCompletion": "Norwich",
+      "sourceName": "British Postal Museum & Archive: Postcodes information sheet",
+      "sourceUrl": "https://www.gbps.org.uk/information/downloads/postal-museum/BPMA_Info_Sheet_Postcodes_web.pdf#page=2",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "postcodes",
+        "british",
+        "mail",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-624-002",
+      "text": "In a modern listening study, the sound of an Aztec skull whistle was often perceived as coming partly from what natural source?",
+      "correctCompletion": "A human scream",
+      "sourceName": "University of Zurich: Death Whistle",
+      "sourceUrl": "https://www.news.uzh.ch/en/articles/media/2024/Totenkopfpfeife.html",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "aztec",
+        "sound",
+        "archaeology",
+        "perception"
+      ]
+    },
+    {
+      "id": "general-s5k-630-001",
+      "text": "The Gothic arches above Portland’s Cathedral Park gave it its name. What structure are they part of?",
+      "correctCompletion": "A bridge",
+      "sourceName": "Portland Parks & Recreation: Cathedral Park Master Plan",
+      "sourceUrl": "https://www.portland.gov/parks/documents/cathedral-park-master-plan/download#page=3",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "portland",
+        "architecture",
+        "park"
+      ]
+    },
+    {
+      "id": "general-s5k-635-002",
+      "text": "In early 1800s Philadelphia, what did a metal plaque showing four clasped hands tell passersby about the house it was attached to?",
+      "correctCompletion": "It was insured against fire",
+      "sourceName": "Smithsonian: Philadelphia Contributionship Fire Mark",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_1341554",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "philadelphia",
+        "insurance",
+        "city",
+        "objects"
+      ]
+    },
+    {
+      "id": "general-s5k-636-002",
+      "text": "Before becoming part of National Gallery Singapore, what occupied the circular room under the former Supreme Court's dome?",
+      "correctCompletion": "A law library",
+      "sourceName": "National Gallery Singapore: Our Architecture & History",
+      "sourceUrl": "https://www.nationalgallery.sg/sg/en/architecture-and-history.html",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "singapore",
+        "architecture",
+        "libraries"
+      ]
+    },
+    {
+      "id": "general-s5k-638-001",
+      "text": "What let Nadar photograph deep inside the dark Catacombs of Paris?",
+      "correctCompletion": "Electric lights",
+      "sourceName": "Catacombes de Paris: Nadar, Inventing Paris",
+      "sourceUrl": "https://www.catacombes.paris.fr/en/discover/exhibition/nadar-inventing-paris-depths-sky",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "paris",
+        "photography",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-639-002",
+      "text": "An Inuit kayak displayed in Oslo has a wooden frame underneath. What waterproof covering was stretched over it?",
+      "correctCompletion": "Seal skin",
+      "sourceName": "University of Oslo Historical Museum: Arctic Experts objects",
+      "sourceUrl": "https://www.historiskmuseum.no/english/exhibitions/exhibitions-archive/arctic-experts/objects-on-display/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "inuit",
+        "kayaks",
+        "arctic",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-645-001",
+      "text": "Before publishing the Green Book to guide Black travelers to businesses that would serve them, what job did Victor Hugo Green hold?",
+      "correctCompletion": "Postal worker",
+      "sourceName": "Library of Congress: The Negro Motorist Green-Book",
+      "sourceUrl": "https://www.loc.gov/item/2016298176/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "travel",
+        "history",
+        "green",
+        "book"
+      ]
+    },
+    {
+      "id": "general-s5k-647-001",
+      "text": "The researchers who found the famous early-human fossil Lucy named her after a song they played at camp. Which group recorded it?",
+      "correctCompletion": "The Beatles",
+      "sourceName": "Arizona State University Institute of Human Origins: Lucy's Story",
+      "sourceUrl": "https://iho.asu.edu/aboutLucy",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "lucy",
+        "fossils",
+        "naming",
+        "music"
+      ]
+    },
+    {
+      "id": "general-s5k-648-003",
+      "text": "The young Charles Darwin didn't have the beard seen in his famous portraits. According to the National Portrait Gallery, what problem was he trying to ease by growing it?",
+      "correctCompletion": "Facial eczema",
+      "sourceName": "National Portrait Gallery: Charles Darwin, Julia Margaret Cameron",
+      "sourceUrl": "https://www.npg.org.uk/collections/search/portrait/mw157576/Charles-Darwin",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "darwin",
+        "portrait",
+        "facial",
+        "hair"
+      ]
+    },
+    {
+      "id": "general-s5k-649-002",
+      "text": "Before it was carved into Cape Town's Zeitz Museum of Contemporary Art Africa, what had the cluster of tall concrete cylinders been built to store?",
+      "correctCompletion": "Grain",
+      "sourceName": "Mace: Zeitz Museum of Contemporary Art Africa project",
+      "sourceUrl": "https://www.macegroup.com/projects/zeitz-museum-of-contemporary-art-africa-mocaa/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "cape",
+        "town",
+        "architecture",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-653-001",
+      "text": "Tea houses in the Patagonian town of Gaiman preserve the traditions of immigrants from which part of Britain?",
+      "correctCompletion": "Wales",
+      "sourceName": "Visit Argentina: Gaiman",
+      "sourceUrl": "https://argentina.travel/en/activities/gaiman",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "patagonia",
+        "migration",
+        "tea"
+      ]
+    },
+    {
+      "id": "general-s5k-653-002",
+      "text": "The historic churches of Chile’s Chiloé archipelago were built by communities of farmers, fishers and sailors. What material did those builders use for the structures?",
+      "correctCompletion": "Wood",
+      "sourceName": "UNESCO World Heritage Centre: Churches of Chiloé",
+      "sourceUrl": "https://whc.unesco.org/en/list/971",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "chile",
+        "churches",
+        "architecture",
+        "heritage"
+      ]
+    },
+    {
+      "id": "general-s5k-663-002",
+      "text": "An oak cradle preserved at Herculaneum has curved feet. What movement did that let a Roman caregiver give it?",
+      "correctCompletion": "Rocking",
+      "sourceName": "Italian Ministry of Culture General Catalogue",
+      "sourceUrl": "https://catalogo.cultura.gov.it/detail/ArchaeologicalProperty/1500903605",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "herculaneum",
+        "roman",
+        "furniture"
+      ]
+    },
+    {
+      "id": "general-s5k-666-004",
+      "text": "Researchers looking at Roman Samian tableware from Britain found some broken pieces had been stitched back together. What held the cracks closed?",
+      "correctCompletion": "Lead staples",
+      "sourceName": "British Museum scientific research team",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2020-05/10304%20Scientific%20Newsletter%206%20PRINT.pdf#page=8",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "roman",
+        "pottery",
+        "repair"
+      ]
+    },
+    {
+      "id": "general-s5k-668-002",
+      "text": "Before colored-dot test cards, a nineteenth-century color-vision test used by railways asked people to match colors on pieces of what?",
+      "correctCompletion": "Wool",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co153184",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "railway",
+        "color-vision",
+        "test"
+      ]
+    },
+    {
+      "id": "general-s5k-669-002",
+      "text": "When the French national library took in the Curies' lab notebooks, what kind of copy did it make so the originals wouldn't have to be brought out for consultation?",
+      "correctCompletion": "Microfilm",
+      "sourceName": "Bibliothèque nationale de France",
+      "sourceUrl": "https://www.bnf.fr/fr/un-heritage-qui-rayonne-les-carnets-de-marie-curie",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "curie",
+        "library",
+        "notebooks"
+      ]
+    },
+    {
+      "id": "general-s5k-671-003",
+      "text": "Roman-era dice players could use small round boxes to make one part of a turn harder to rig. What did they do with the boxes?",
+      "correctCompletion": "Threw dice from them",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/547964",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "roman",
+        "games",
+        "dice"
+      ]
+    },
+    {
+      "id": "general-s5k-678-001",
+      "text": "Before printing American Armed Services Editions for World War II, designers measured what part of military uniforms to decide how big the books should be?",
+      "correctCompletion": "The pockets",
+      "sourceName": "Library of Congress Armed Services Editions Collection",
+      "sourceUrl": "https://guides.loc.gov/armed-services-editions-collection/about-the-collection",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "wartime",
+        "paperbacks",
+        "uniforms"
+      ]
+    },
+    {
+      "id": "general-s5k-686-004",
+      "text": "A tally stick recording a debt was notched and then split in two. How could matching the halves expose a later alteration?",
+      "correctCompletion": "The added notches wouldn't match",
+      "sourceName": "Bank of England Museum",
+      "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/museum/the-future-of-money-large-print-guide.pdf#page=12",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "tally",
+        "stick",
+        "forgery",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-688-003",
+      "text": "At the 2026 Royal Maundy service the special silver coins in each white purse totalled 77 pence. What did 77 represent?",
+      "correctCompletion": "The king's age",
+      "sourceName": "The Royal Family, Royal Maundy 2026",
+      "sourceUrl": "https://www.royal.uk/royal-maundy-2026",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "royal",
+        "maundy",
+        "coins",
+        "custom"
+      ]
+    },
+    {
+      "id": "general-s5k-690-003",
+      "text": "About how tall was the ancient ring of discarded shells on Georgia’s Sapelo Island at its highest point?",
+      "correctCompletion": "Twelve feet",
+      "sourceName": "National Park Service historic registration documentation",
+      "sourceUrl": "https://npgallery.nps.gov/GetAsset/0392f2d8-2d11-44d7-ae17-e544ba6cb0ff#page=27",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "sapelo",
+        "shell",
+        "ring",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "general-s5k-696-003",
+      "text": "A hollow bronze rattle found in Ireland could make noise because it carried a bit of fired clay or what other simple object inside?",
+      "correctCompletion": "A pebble",
+      "sourceName": "British Museum, The World of Stonehenge",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-02/The_world_of_Stonehenge_The_British_Musuem_large_print_guide.pdf#page=126",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "bronze",
+        "age",
+        "ireland",
+        "rattles"
+      ]
+    },
+    {
+      "id": "general-s5k-698-002",
+      "text": "In Wilhelm Röntgen's 1895 X-ray of his wife's hand, what could be seen wrapped around one finger as clearly as the bones?",
+      "correctCompletion": "Her wedding ring",
+      "sourceName": "Nobel Prize educational archive",
+      "sourceUrl": "https://educationalgames-staging.nobelprize.org/educational/physics/x-rays/history.php",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "rontgen",
+        "x-ray",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-700-003",
+      "text": "Muscatine, Iowa made mother-of-pearl buttons from shells gathered where?",
+      "correctCompletion": "The Mississippi River",
+      "sourceName": "Smithsonian, Iowa Button Industry Collection",
+      "sourceUrl": "https://sova.si.edu/record/nmah.ac.0504",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "muscatine",
+        "pearl",
+        "buttons"
+      ]
+    },
+    {
+      "id": "general-s5k-708-002",
+      "text": "Ice Age structures at Mezhyrich, Ukraine, were made from piles of bones. Which large animal supplied the main building material?",
+      "correctCompletion": "Mammoths",
+      "sourceName": "Maier and colleagues' archaeological chronology study",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12639289/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "mezhyrich",
+        "paleolithic",
+        "houses"
+      ]
+    },
+    {
+      "id": "general-s5k-711-003",
+      "text": "Some carved rock-crystal treasures of the Fatimid world later became reliquaries in Europe. What did they hold in that second role?",
+      "correctCompletion": "Religious relics",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/454900",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "fatimid",
+        "rock-crystal",
+        "reuse"
+      ]
+    },
+    {
+      "id": "general-s5k-714-002",
+      "text": "To reduce the risk of starvation during the Klondike Gold Rush, Canadian officials sent prospectors away unless they carried how much time's worth of supplies?",
+      "correctCompletion": "A year's worth",
+      "sourceName": "U.S. National Park Service, Ton of Goods",
+      "sourceUrl": "https://www.nps.gov/klgo/learn/historyculture/tonofgoods.htm",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "klondike",
+        "gold-rush",
+        "supplies"
+      ]
+    },
+    {
+      "id": "general-s5k-716-003",
+      "text": "Most Roman oil lamps were terracotta or bronze. What unusually translucent material was used for a blue-green lamp in the Met?",
+      "correctCompletion": "Glass",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/239871",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "roman",
+        "lamp",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-717-003",
+      "text": "The Steamboat Arabia sank in the Missouri River, but when excavators found it much later, what was growing on the land over the wreck?",
+      "correctCompletion": "Corn",
+      "sourceName": "Arabia Steamboat Museum",
+      "sourceUrl": "https://www.1856.com/about-the-museum",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "steamboat",
+        "arabia",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "general-s5k-719-003",
+      "text": "How many seats sit by the section of Greensboro's historic Woolworth lunch counter preserved at the Smithsonian, matching the number of students at the first sit-in?",
+      "correctCompletion": "Four",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_1160694",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "greensboro",
+        "civil-rights",
+        "woolworth"
+      ]
+    },
+    {
+      "id": "general-s5k-724-003",
+      "text": "A Roman diploma in the Met granted citizenship to a veteran. Instead of paper, what were the two sealed tablets made from?",
+      "correctCompletion": "Bronze",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/251376",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "roman",
+        "diploma",
+        "citizenship"
+      ]
+    },
+    {
+      "id": "general-s5k-728-001",
+      "text": "During the balloon craze, Benjamin Franklin bought a little toy balloon in Paris. What was its envelope made from, long before rubber party balloons?",
+      "correctCompletion": "Scraped animal membrane",
+      "sourceName": "Smithsonian National Air and Space Museum",
+      "sourceUrl": "https://airandspace.si.edu/collection-objects/ascent-great-montgolfier-balloon/nasm_A19680126000",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "benjamin",
+        "franklin",
+        "toy",
+        "balloon"
+      ]
+    },
+    {
+      "id": "general-s5k-729-001",
+      "text": "An 1835 New York newspaper hoax claimed humans lived on the Moon with wings like what animal's?",
+      "correctCompletion": "A bat's",
+      "sourceName": "Library of Congress, contemporary Great Moon Hoax lithograph",
+      "sourceUrl": "https://www.loc.gov/item/2003665049/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "great",
+        "moon",
+        "hoax",
+        "newspapers"
+      ]
+    },
+    {
+      "id": "general-s5k-741-002",
+      "text": "On a Qing dynasty silk rank badge in the Met, which long-legged bird marks the highest level of civil official?",
+      "correctCompletion": "A crane",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/60511",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "qing",
+        "rank",
+        "badge",
+        "cranes"
+      ]
+    },
+    {
+      "id": "general-s5k-745-001",
+      "text": "The 1787 Fugio cent shows a sundial and offers a surprisingly blunt instruction. What does the coin tell its holder to mind?",
+      "correctCompletion": "Your business",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1096638",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "fugio",
+        "cent",
+        "coin",
+        "motto"
+      ]
+    },
+    {
+      "id": "general-s5k-749-003",
+      "text": "Yellowstone's historic yellow tour buses and Glacier's red buses came from the same maker. What slower conveyance did the buses replace in Yellowstone?",
+      "correctCompletion": "Stagecoaches",
+      "sourceName": "U.S. National Park Service, Yellowstone Travel Through Time",
+      "sourceUrl": "https://home.nps.gov/subjects/yellowstonetravelexhibit/buses.htm",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "yellowstone",
+        "historic",
+        "buses"
+      ]
+    },
+    {
+      "id": "general-s5k-751-003",
+      "text": "A Roman glass beaker from Syria bears a Greek toast: ‘Drink so that you might’ do what?",
+      "correctCompletion": "Live",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/248928",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "roman",
+        "glass",
+        "toast",
+        "inscription"
+      ]
+    },
+    {
+      "id": "general-s5k-756-001",
+      "text": "The widest part of the Liberty Bell's famous crack wasn't simply where it split open. What were nineteenth-century metalworkers trying to do when they widened it?",
+      "correctCompletion": "Stop it spreading",
+      "sourceName": "Independence National Historical Park",
+      "sourceUrl": "https://www.nps.gov/inde/learn/historyculture/stories-libertybell.htm?ui=2",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "liberty",
+        "bell",
+        "crack",
+        "repair"
+      ]
+    },
+    {
+      "id": "general-s5k-771-003",
+      "text": "At Las Médulas in Spain, Roman engineers used water to break apart the mountainside in pursuit of what?",
+      "correctCompletion": "Gold",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/0803/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "las-medulas",
+        "roman-spain",
+        "mining",
+        "gold"
+      ]
+    },
+    {
+      "id": "general-s5k-772-001",
+      "text": "In 1942 the U.S. Mint moved the mint mark above Monticello’s dome to flag a change to its five-cent coin. What familiar metal had been removed?",
+      "correctCompletion": "Nickel",
+      "sourceName": "United States Mint",
+      "sourceUrl": "https://www.usmint.gov/learn/collecting-basics/mint-marks",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "nickel",
+        "coin",
+        "us-mint",
+        "monticello"
+      ]
+    },
+    {
+      "id": "general-s5k-776-001",
+      "text": "Before the Statue of Liberty got its current gold-covered flame, the older torch was refitted with about 250 plates of what material?",
+      "correctCompletion": "Coloured glass",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/elis/learn/historyculture/history-of-the-statue-of-liberty.htm",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "statue-of-liberty",
+        "torch",
+        "glass",
+        "restoration"
+      ]
+    },
+    {
+      "id": "general-s5k-778-003",
+      "text": "Ford is associated with the saying that buyers could have any color as long as it was black. What color is the Henry Ford museum’s 1909 Model T touring car?",
+      "correctCompletion": "Red",
+      "sourceName": "The Henry Ford, Bob Casey oral history transcript",
+      "sourceUrl": "https://www.thehenryford.org/docs/thehenryfordlibraries/innovator-transcripts/transcript_henry-forda6834484d30d6b61be8bff000073bae4.pdf#page=21",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "ford",
+        "model-t",
+        "car",
+        "paint",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-783-003",
+      "text": "When a Vicksburg newspaper ran out of its usual stock in 1863, what did it print its news on the back of?",
+      "correctCompletion": "Wallpaper",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/exhibits/civil-war-in-america/december-1862-october-1863.html",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "vicksburg",
+        "newspapers",
+        "wallpaper",
+        "printing"
+      ]
+    },
+    {
+      "id": "general-s5k-785-001",
+      "text": "Denis Papin's 1681 book advertised an early pressure cooker as a machine for softening what surprisingly hard thing?",
+      "correctCompletion": "Bones",
+      "sourceName": "Library of Congress, Papin 1681 title page",
+      "sourceUrl": "https://www.loc.gov/pictures/item/2006690467/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "papin",
+        "digester",
+        "bones",
+        "pressure-cooker"
+      ]
+    },
+    {
+      "id": "general-s5k-786-001",
+      "text": "During Eisenhower’s presidency, Oval Office visitors were sent away with what hobby kits so they could make art to hang in the White House?",
+      "correctCompletion": "Paint-by-number kits",
+      "sourceName": "National Archives, Eisenhower Presidential Library",
+      "sourceUrl": "https://www.archives.gov/news/articles/paint-by-number",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "eisenhower",
+        "white-house",
+        "hobbies",
+        "art"
+      ]
+    },
+    {
+      "id": "general-s5k-789-002",
+      "text": "What single-lane sport did a renovation during the Nixon administration make room for in a basement area next to the White House?",
+      "correctCompletion": "Bowling",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2198698?filename=NPS_1999-Comprehensive_Design_Plan_and_Final_Environmental_Impact_Statement%2C_The_White_House_%26_President%27s_Park.pdf#page=175",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "white-house",
+        "nixon",
+        "bowling",
+        "basement"
+      ]
+    },
+    {
+      "id": "general-s5k-793-003",
+      "text": "Death Valley borax wagons carried up to 1,200 gallons of an extra supply in the same run. What liquid accounted for that load?",
+      "correctCompletion": "Drinking water",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/deva/learn/historyculture/perils-of-opportunity-mines-and-the-miners.htm",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "death-valley",
+        "borax",
+        "twenty-mule-team",
+        "water"
+      ]
+    },
+    {
+      "id": "general-s5k-798-004",
+      "text": "In 1690 William III ordered his Hyde Park route lit so carriages could use it safely. About how many oil lamps went along it?",
+      "correctCompletion": "300",
+      "sourceName": "The Royal Parks",
+      "sourceUrl": "https://www.royalparks.org.uk/read-watch-listen/rotten-row",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "hyde-park",
+        "rotten-row",
+        "lamps",
+        "william-iii"
+      ]
+    },
+    {
+      "id": "general-s5k-800-002",
+      "text": "Benjamin Franklin set up two bells in his study and connected the apparatus to a lightning rod. What were the bells meant to warn him about?",
+      "correctCompletion": "An approaching storm",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/explore/exhibitions/electric-dr-franklin/online/electrical-years-2",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "franklin",
+        "weather",
+        "bells",
+        "lightning",
+        "rod"
+      ]
+    },
+    {
+      "id": "general-s5k-804-001",
+      "text": "The Lincoln Memorial has 36 columns. What did that number represent when the memorial was designed?",
+      "correctCompletion": "States in the Union when Lincoln died",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/linc/learn/historyculture/exterior-features.htm",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "lincoln",
+        "memorial",
+        "columns",
+        "states",
+        "washington"
+      ]
+    },
+    {
+      "id": "general-s5k-804-003",
+      "text": "Researchers dated Norse-cut wood at L’Anse aux Meadows to 1021 by counting rings from an unusual spike in radiocarbon. What caused the spike?",
+      "correctCompletion": "A burst of cosmic rays",
+      "sourceName": "Nature, Kuitems et al.",
+      "sourceUrl": "https://www.nature.com/articles/s41586-021-03972-8",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "anse-aux-meadows",
+        "norse",
+        "radiocarbon",
+        "solar-event"
+      ]
+    },
+    {
+      "id": "general-s5k-806-002",
+      "text": "Benjamin Franklin made colonial paper money harder to copy by taking impressions of what everyday objects from plants?",
+      "correctCompletion": "Leaves",
+      "sourceName": "Smithsonian Institution, National Numismatic Collection curator interview",
+      "sourceUrl": "https://www.si.edu/sidedoor/money",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "benjamin-franklin",
+        "colonial-currency",
+        "nature-printing"
+      ]
+    },
+    {
+      "id": "general-s5k-807-003",
+      "text": "When trains brought standardized time to Bristol, the Exchange kept its old reading as well as London time. How did one clock show both at once?",
+      "correctCompletion": "It had two minute hands",
+      "sourceName": "Historic England",
+      "sourceUrl": "https://historicengland.org.uk/images-books/photos/item/DP644473",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "bristol",
+        "exchange",
+        "clock",
+        "railway",
+        "time"
+      ]
+    },
+    {
+      "id": "general-s5k-810-001",
+      "text": "A Sumerian clay tablet lists beer, bread and oil as rations for messengers. What pungent vegetable rounds out the list?",
+      "correctCompletion": "Onions",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/327069",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "cuneiform",
+        "rations",
+        "onions",
+        "sumer"
+      ]
+    },
+    {
+      "id": "general-s5k-812-002",
+      "text": "The Mijikenda Kaya Forests were preserved around sacred sites and old fortified villages. In what country are these coastal forests?",
+      "correctCompletion": "Kenya",
+      "sourceName": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/1231",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "kaya",
+        "forests",
+        "mijikenda",
+        "kenya",
+        "heritage"
+      ]
+    },
+    {
+      "id": "general-s5k-813-003",
+      "text": "New Yorkers threw stock-market tape from their windows in 1886 to celebrate the dedication of what landmark?",
+      "correctCompletion": "The Statue of Liberty",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://blogs.loc.gov/inside_adams/2022/11/ticker-tapes-parades/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "ticker-tape",
+        "parade",
+        "statue-of-liberty",
+        "new-york"
+      ]
+    },
+    {
+      "id": "general-s5k-816-002",
+      "text": "The Statue of Liberty was dedicated in 1886. In what year was Emma Lazarus’s poem “The New Colossus” added to its base?",
+      "correctCompletion": "1903",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://wwws.loc.gov/exhibits/haventohome/haven-century.html",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "emma-lazarus",
+        "statue-of-liberty",
+        "poem",
+        "plaque"
+      ]
+    },
+    {
+      "id": "general-s5k-817-002",
+      "text": "Before U.S. postage stamps came with perforations between them, what did clerks commonly use to separate stamps from a sheet?",
+      "correctCompletion": "Scissors",
+      "sourceName": "Smithsonian National Postal Museum",
+      "sourceUrl": "https://postalmuseum.si.edu/us-postal-stamps/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "postage-stamps",
+        "perforations",
+        "postal",
+        "clerks"
+      ]
+    },
+    {
+      "id": "general-s5k-818-003",
+      "text": "When the Jefferson Memorial opened in 1943, the statue looked finished but wasn’t bronze yet. What temporary material was the original statue made of?",
+      "correctCompletion": "Plaster",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://home.nps.gov/thje/learn/historyculture/memorialconstruction.htm",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "jefferson",
+        "memorial",
+        "statue",
+        "plaster",
+        "bronze"
+      ]
+    },
+    {
+      "id": "general-s5k-824-001",
+      "text": "Edward Johnson wired 80 bulbs for a Christmas tree in 1882. Instead of today’s rainbow strings, what three colors did he use?",
+      "correctCompletion": "Red, white and blue",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-invented-electric-christmas-lights/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "christmas",
+        "tree",
+        "electric-light",
+        "edward-johnson"
+      ]
+    },
+    {
+      "id": "general-s5k-825-004",
+      "text": "Antarctic conservators opened the remains of an old tin at Cape Adare. What wrapped cake was still inside roughly a century after the explorers left it?",
+      "correctCompletion": "Fruitcake",
+      "sourceName": "Antarctic Heritage Trust",
+      "sourceUrl": "https://nzaht.org/century-old-fruitcake/",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "cape-adare",
+        "fruitcake",
+        "antarctic",
+        "conservators"
+      ]
+    },
+    {
+      "id": "general-s5k-826-001",
+      "text": "The Library of Congress holds the paperwork for America’s purchase of Alaska. After the draft was issued, what form did the Russian minister actually receive the $7.2 million in?",
+      "correctCompletion": "Gold coins",
+      "sourceName": "Library of Congress, National Archives item",
+      "sourceUrl": "https://www.loc.gov/item/2021671100/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "alaska",
+        "purchase",
+        "payment",
+        "gold-riggs"
+      ]
+    },
+    {
+      "id": "general-s5k-828-004",
+      "text": "Most European watches before 1675 had just one hand. Which hand that now marks fractions of an hour was usually missing?",
+      "correctCompletion": "A minute hand",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/European_Clocks_and_Watches_in_the_Metropolitan_Museum_of_Art.pdf#page=26",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "watchmaking",
+        "minute-hand",
+        "early-watches",
+        "horology"
+      ]
+    },
+    {
+      "id": "general-s5k-830-001",
+      "text": "Mary Titcomb sent library books to rural readers in Maryland in 1905, before her library had a motor vehicle. What pulled the mobile library?",
+      "correctCompletion": "Horses",
+      "sourceName": "Library of Congress, National Library Service",
+      "sourceUrl": "https://www.loc.gov/nls/wp-content/uploads/2019/03/TBT-Jan-Feb-2019-for-onlinefull.pdf#page=101",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "mary-titcomb",
+        "bookmobile",
+        "maryland",
+        "wagon"
+      ]
+    },
+    {
+      "id": "general-s5k-839-003",
+      "text": "On the 1915 transcontinental phone line, Bell repeated his old invitation for Watson to come see him. In San Francisco, how long did Watson joke that would now take?",
+      "correctCompletion": "A week",
+      "sourceName": "Library of Congress, Alexander Graham Bell Family Papers",
+      "sourceUrl": "https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/collection-highlights/",
+      "category": "history-civilizations",
+      "difficulty": "medium",
+      "tags": [
+        "bell",
+        "watson",
+        "transcontinental",
+        "phone",
+        "1915"
+      ]
+    },
+    {
+      "id": "general-s5k-844-001",
+      "text": "P. T. Barnum sent a line of elephants over the Brooklyn Bridge to show people it was sturdy. How many elephants followed the route?",
+      "correctCompletion": "Twenty-one",
+      "sourceName": "New York City Law Department",
+      "sourceUrl": "https://www.nyc.gov/assets/law/downloads/pdf/2009-annual-report.pdf#page=18",
+      "category": "history-civilizations",
+      "difficulty": "easy",
+      "tags": [
+        "brooklyn",
+        "bridge",
+        "barnum",
+        "elephants",
+        "jumbo"
+      ]
+    },
+    {
+      "id": "haitian-revolution-independence",
+      "text": "Haiti declared independence from France in ____.",
+      "correctCompletion": "1804",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "haiti",
+        "revolution"
+      ]
+    },
+    {
+      "id": "hammurabi-law-code",
+      "text": "The famous ancient Babylonian law collection is associated with King ____.",
+      "correctCompletion": "Hammurabi",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "mesopotamia",
+        "law"
+      ]
+    },
+    {
+      "id": "hieroglyphs-ancient-egypt",
+      "text": "Ancient Egyptian picture-based writing is commonly called Egyptian ____.",
+      "correctCompletion": "hieroglyphs",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "writing"
+      ]
+    },
+    {
+      "id": "india-independence-1947",
+      "text": "India became independent from British rule in ____.",
+      "correctCompletion": "1947",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "india",
+        "independence"
+      ]
+    },
+    {
+      "id": "industrial-revolution-textiles",
+      "text": "Early British industrialization was strongly transformed by mechanization in the ____ industry.",
+      "correctCompletion": "textile",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "industrial-revolution",
+        "technology"
+      ]
+    },
+    {
+      "id": "magna-carta-1215",
+      "text": "The Magna Carta was sealed by King John of England in ____.",
+      "correctCompletion": "1215",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "england",
+        "law"
+      ]
+    },
+    {
+      "id": "meiji-restoration-japan",
+      "text": "The political transformation that restored imperial rule in Japan began in ____.",
+      "correctCompletion": "1868",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "japan",
+        "modern-history"
+      ]
+    },
+    {
+      "id": "printing-gutenberg-bible",
+      "text": "One of the most famous early major books printed by Gutenberg's press was the ____ Bible.",
+      "correctCompletion": "42-line",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "hard",
+      "tags": [
+        "printing",
+        "books"
+      ]
+    },
+    {
+      "id": "printing-press-gutenberg",
+      "text": "The European movable-type printing press is closely associated with Johannes ____.",
+      "correctCompletion": "Gutenberg",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "technology",
+        "printing"
+      ]
+    },
+    {
+      "id": "reformation-95-theses",
+      "text": "Martin Luther is traditionally associated with the Ninety-five ____ of 1517.",
+      "correctCompletion": "Theses",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "reformation",
+        "religion"
+      ]
+    },
+    {
+      "id": "renaissance-italy-origin",
+      "text": "The Renaissance is generally considered to have begun in the Italian ____.",
+      "correctCompletion": "city-states",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "renaissance",
+        "europe"
+      ]
+    },
+    {
+      "id": "roman-empire-western-fall",
+      "text": "The conventional date for the fall of the Western Roman Empire is ____ CE.",
+      "correctCompletion": "476",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "rome",
+        "chronology"
+      ]
+    },
+    {
+      "id": "roman-republic-senate",
+      "text": "The Roman Republic's political institutions included a powerful ____.",
+      "correctCompletion": "Senate",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "rome",
+        "politics"
+      ]
+    },
+    {
+      "id": "silk-road-network",
+      "text": "The Silk Road refers to a network of historic trade routes linking East Asia with Central Asia and the ____.",
+      "correctCompletion": "Mediterranean",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "trade",
+        "asia"
+      ]
+    },
+    {
+      "id": "spanish-armada-1588",
+      "text": "The Spanish Armada's attempted invasion of England took place in ____.",
+      "correctCompletion": "1588",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "england",
+        "spain",
+        "naval-history"
+      ]
+    },
+    {
+      "id": "steam-engine-watt-improvements",
+      "text": "James Watt is famous for major improvements to the ____ engine.",
+      "correctCompletion": "steam",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "industrial-revolution",
+        "invention"
+      ]
+    },
+    {
+      "id": "suez-canal-opening",
+      "text": "The Suez Canal opened to navigation in ____.",
+      "correctCompletion": "1869",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "engineering",
+        "egypt"
+      ]
+    },
+    {
+      "id": "timbuktu-learning",
+      "text": "The historic West African city famous as a center of Islamic scholarship and manuscript culture is ____.",
+      "correctCompletion": "Timbuktu",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "africa",
+        "scholarship"
+      ]
+    },
+    {
+      "id": "titanic-sank-1912",
+      "text": "The RMS Titanic sank in the North Atlantic in ____.",
+      "correctCompletion": "1912",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "maritime",
+        "history"
+      ]
+    },
+    {
+      "id": "united-nations-founded",
+      "text": "The United Nations officially came into existence in ____.",
+      "correctCompletion": "1945",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "international-relations",
+        "history"
+      ]
+    },
+    {
+      "id": "universal-declaration-human-rights",
+      "text": "The Universal Declaration of Human Rights was adopted by the UN in ____.",
+      "correctCompletion": "1948",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "human-rights",
+        "un"
+      ]
+    },
+    {
+      "id": "viking-sunstone-evidence",
+      "text": "A proposed Viking navigation aid called a sunstone may have helped locate the Sun under cloudy skies using light ____.",
+      "correctCompletion": "polarization",
+      "sourceName": "National Museum of Denmark — The Sunstone",
+      "sourceUrl": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-sunstone/",
+      "category": "history",
+      "difficulty": "hard",
+      "tags": [
+        "vikings",
+        "navigation"
+      ]
+    },
+    {
+      "id": "world-war-one-armistice",
+      "text": "The armistice that ended fighting on the Western Front in World War I took effect in ____.",
+      "correctCompletion": "1918",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "world-war-one",
+        "chronology"
+      ]
+    },
+    {
+      "id": "wright-brothers-flight",
+      "text": "The Wright brothers' first powered, controlled airplane flight took place in ____.",
+      "correctCompletion": "1903",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "easy",
+      "tags": [
+        "aviation",
+        "history"
+      ]
+    },
+    {
+      "id": "writing-cuneiform-mesopotamia",
+      "text": "One of the earliest known writing systems, cuneiform, developed in ancient ____.",
+      "correctCompletion": "Mesopotamia",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/classroom-materials/",
+      "category": "history",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "ancient-history"
+      ]
+    }
+  ]
+}

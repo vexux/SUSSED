@@ -1,0 +1,898 @@
+{
+  "contentPackId": "anime-0-c-003",
+  "questions": [
+    {
+      "id": "anime-s5k-029-003",
+      "text": "The Carole & Tuesday staff kept rewatching a documentary while discussing DJ Ertegun. Which real DJ was the documentary about?",
+      "correctCompletion": "Steve Aoki",
+      "sourceName": "Otaku News: Carole & Tuesday directors Shinichiro Watanabe and Motonobu Hori interview",
+      "sourceUrl": "https://www.otakunews.com/uk/Article/6716/an-interview-with-anime-directors-shinichiro-watanabe-and-motonobu-hori",
+      "category": "carole-and-tuesday",
+      "difficulty": "medium",
+      "tags": [
+        "production-research",
+        "real-world-music"
+      ]
+    },
+    {
+      "id": "anime-s5k-165-004",
+      "text": "The real singer for Carole in Carole & Tuesday read some of the story before going into the studio. What did she only find out on her first day of recording?",
+      "correctCompletion": "What Carole looked like",
+      "sourceName": "The Dot and Line: Q&A with the singing voices of Carole & Tuesday",
+      "sourceUrl": "https://dotandline.net/q-tuesday-speak-up/",
+      "category": "carole-and-tuesday",
+      "difficulty": "medium",
+      "tags": [
+        "voice",
+        "music",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-041",
+      "text": "When a Cells at Work! episode portrays food poisoning, what sushi-associated parasite did the white blood cell’s voice actor say he learned about from it?",
+      "correctCompletion": "Anisakis",
+      "sourceName": "Animate Times: Tomoaki Maeno on the Cells at Work!! Special, Part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1599064091&p=2",
+      "category": "cells-at-work",
+      "difficulty": "hard",
+      "tags": [
+        "episode-incident",
+        "science-in-fiction"
+      ]
+    },
+    {
+      "id": "anime-s5k-251-001",
+      "text": "The rookie red blood cells in Cells at Work! Code Black expect a cheerful workplace, but their first shift is brutal. What gave them the wrong idea?",
+      "correctCompletion": "An upbeat orientation video",
+      "sourceName": "Aniplex Cells at Work! Code Black official episode guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/saibou-black/story/",
+      "category": "cells-at-work",
+      "difficulty": "easy",
+      "tags": [
+        "workplace-comedy",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-b009-centuria-slave-ship",
+      "text": "Which J. M. W. Turner painting inspired the starting image for Centuria’s first chapter?",
+      "correctCompletion": "The Slave Ship",
+      "sourceName": "MANGA Plus by SHUEISHA - Centuria creator interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1766/",
+      "category": "centuria",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-261-002",
+      "text": "When Chain Chronicle’s future director got the offer, he was already gaming with one of its eventual scriptwriters. What kind of game were they playing?",
+      "correctCompletion": "A tabletop RPG",
+      "sourceName": "Full Frontal: Masashi Kudo interview",
+      "sourceUrl": "https://fullfrontal.moe/interview-masashi-kudo/",
+      "category": "chain-chronicle",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "games"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-009",
+      "text": "The Chainsaw Man movie kept every line of Reze’s Russian song but squeezed it into a shorter scene. What did the composer leave her voice actor to work out on her own?",
+      "correctCompletion": "When to breathe",
+      "sourceName": "MANTANWEB: Chainsaw Man Reze Arc soundtrack staff panel",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20260131dog00m200008000a.html",
+      "category": "chainsaw-man",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "voice-performance"
+      ]
+    },
+    {
+      "id": "anime-s5k-013-003",
+      "text": "The Chainsaw Man composer asked Sony to make a music tool that could generate chainsaw noises. It was based on a tool that generated sounds for what instrument?",
+      "correctCompletion": "Drums",
+      "sourceName": "Sony Computer Science Laboratories Paris: Chainsaw Man soundtrack interview",
+      "sourceUrl": "https://cslmusicteam.sony.fr/news/interview-chainsawgan-sonycsl/",
+      "category": "chainsaw-man",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "technology-reuse"
+      ]
+    },
+    {
+      "id": "anime-s5k-034-006",
+      "text": "The Chainsaw Man: Reze Arc team wanted the movie’s title sequence to start with Denji’s ordinary morning. What everyday trip were they specifically asked to show?",
+      "correctCompletion": "His commute to work",
+      "sourceName": "Audio-Technica Always Listening: Opening director Yuki Kamiya interview",
+      "sourceUrl": "https://www.audio-technica.co.jp/always-listening/articles/kamiya-yuki-interview/",
+      "category": "chainsaw-man",
+      "difficulty": "medium",
+      "tags": [
+        "opening-brief",
+        "mundane-ritual"
+      ]
+    },
+    {
+      "id": "anime-s5k-108-002",
+      "text": "Before storyboarding the Chainsaw Man: Reze Arc opening, its title director went on a viewing marathon. Roughly how many movies did he watch in under two months?",
+      "correctCompletion": "About 150",
+      "sourceName": "Audio-Technica Always Listening: Yuki Kamiya on directing anime openings",
+      "sourceUrl": "https://www.audio-technica.co.jp/always-listening/articles/kamiya-yuki-interview/",
+      "category": "chainsaw-man",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "film",
+        "research",
+        "opening"
+      ]
+    },
+    {
+      "id": "anime-s5k-269-004",
+      "text": "Before Kensuke Ushio scored Chainsaw Man, a fan suggested one of his older tracks would suit the series. Where did Ushio find that prediction?",
+      "correctCompletion": "In a YouTube comment",
+      "sourceName": "Crunchyroll: Behind the Scenes of the Chainsaw Man Soundtrack with Kensuke Ushio",
+      "sourceUrl": "https://www.crunchyroll.com/id/news/interviews/2023/3/12/interview-behind-the-scenes-of-the-chainsaw-man-soundtrack-with-kensuke-ushio",
+      "category": "chainsaw-man",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "music",
+        "fandom"
+      ]
+    },
+    {
+      "id": "anime-s5k-054-003",
+      "text": "A mysterious shadow goes by the initial ‘G’ in an anime-original Chibi Maruko-chan story. What’s actually lurking in the house?",
+      "correctCompletion": "A cockroach",
+      "sourceName": "Anime News Network: Creating Over 1500 Episodes with Chibi Maruko-chan Director Jun Takagi",
+      "sourceUrl": "https://my.worldacg.com/interview/2026-01-19/creating-over-1500-episodes-with-chibi-maruko-chan-director-jun-takagi/.224843",
+      "category": "chibi-maruko-chan",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "household",
+        "pests"
+      ]
+    },
+    {
+      "id": "anime-b006-chihayafuru-100-poems",
+      "text": "The card game at the heart of Chihayafuru draws on a collection of how many classical poems?",
+      "correctCompletion": "100",
+      "sourceName": "Nippon TV official Chihayafuru series page",
+      "sourceUrl": "https://www.ntv.co.jp/english/pc/2011/08/chihayafuru.html",
+      "category": "chihayafuru",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "chihayafuru"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-012",
+      "text": "The producers of Chihayafuru discussed entering a real competitive karuta tournament. Who would have made up the team?",
+      "correctCompletion": "the anime’s production staff",
+      "sourceName": "Anime Diet: Madhouse / Team Chihayafuru Press Conference",
+      "sourceUrl": "https://animediet.net/conventions/madhouseteam-chihayafuru-press-conference",
+      "category": "chihayafuru",
+      "difficulty": "medium",
+      "tags": [
+        "abandoned-plan",
+        "sports-research"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-015",
+      "text": "In the competitive karuta rules explained by Chihayafuru’s broadcaster, the opening poem has no card to grab. What part of that poem is read twice?",
+      "correctCompletion": "the second half",
+      "sourceName": "Nippon TV: Chihayafuru Guide to Competitive Karuta",
+      "sourceUrl": "https://www.ntv.co.jp/chihayafuru1/word.html",
+      "category": "chihayafuru",
+      "difficulty": "hard",
+      "tags": [
+        "game-rule",
+        "misdirection"
+      ]
+    },
+    {
+      "id": "anime-s5k-103-002",
+      "text": "The Chihayafuru animators had to make quick card grabs line up with the exact sound the poem reader was saying. Who did the show have record the poems?",
+      "correctCompletion": "Real competitive karuta readers",
+      "sourceName": "MADHOUSE: Morio Asaka and Kunihiko Hamada, part 5",
+      "sourceUrl": "https://madhouse.co.jp/50/interview_03_05.html",
+      "category": "chihayafuru",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "karuta",
+        "sound"
+      ]
+    },
+    {
+      "id": "anime-s5k-032-002",
+      "text": "In Children of the Sea, animators kept reshaping a marking on a whale’s belly to match the hand-drawn sketches. What did the marking resemble?",
+      "correctCompletion": "A human figure",
+      "sourceName": "CGWORLD: Children of the Sea, Studio 4°C marine life production interview",
+      "sourceUrl": "https://cgworld.jp/feature/201906-kaiju-no-kodomo01.html",
+      "category": "children-of-the-sea",
+      "difficulty": "medium",
+      "tags": [
+        "animal-design",
+        "hand-drawn-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-152-001",
+      "text": "Which Disney film did the Children of the Sea team look back to for hand-drawn reference while creating its underwater world?",
+      "correctCompletion": "Pinocchio",
+      "sourceName": "Animation Scoop: Interview with the makers of Children of the Sea",
+      "sourceUrl": "https://www.animationscoop.com/2019-a-sea-odyssey-an-interview-with-the-makers-of-children-of-the-sea/",
+      "category": "children-of-the-sea",
+      "difficulty": "medium",
+      "tags": [
+        "animation-references",
+        "ocean",
+        "disney"
+      ]
+    },
+    {
+      "id": "anime-s5k-152-002",
+      "text": "In Children of the Sea, the animators used extra lines to suggest something as vast as a universe inside which tiny part of a character?",
+      "correctCompletion": "The eyes",
+      "sourceName": "Japan Media Arts Festival: Children of the Sea staff talk",
+      "sourceUrl": "https://mediag.bunka.go.jp/article/article-17043/",
+      "category": "children-of-the-sea",
+      "difficulty": "medium",
+      "tags": [
+        "drawing",
+        "character-design",
+        "detail"
+      ]
+    },
+    {
+      "id": "anime-s5k-152-003",
+      "text": "In Children of the Sea, two brothers grow up in the ocean instead of with human parents. Which real marine mammals raised them?",
+      "correctCompletion": "Dugongs",
+      "sourceName": "STUDIO4°C: Children of the Sea",
+      "sourceUrl": "https://studio4c.co.jp/works/en/pages/50.html",
+      "category": "children-of-the-sea",
+      "difficulty": "easy",
+      "tags": [
+        "ocean",
+        "animals",
+        "family"
+      ]
+    },
+    {
+      "id": "anime-s5k-197-001",
+      "text": "In Chi’s Sweet Adventure, Dad tries to film a graceful cat to enter Chi in a beauty contest. What sort of contest does Mom find instead?",
+      "correctCompletion": "A funny cat video contest",
+      "sourceName": "TV Tokyo: Chi’s Sweet Adventure episode guide (3)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/chissweet/episodes/index_3.html",
+      "category": "chis-sweet-home",
+      "difficulty": "easy",
+      "tags": [
+        "cats",
+        "contests"
+      ]
+    },
+    {
+      "id": "anime-s5k-197-002",
+      "text": "Every shady patch in the park is taken by bigger cats in Chi’s Sweet Adventure. What sort of moving shade do the kittens try following?",
+      "correctCompletion": "A person’s shadow",
+      "sourceName": "TV Tokyo: Chi’s Sweet Adventure episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/chissweet/episodes/",
+      "category": "chis-sweet-home",
+      "difficulty": "easy",
+      "tags": [
+        "cats",
+        "summer"
+      ]
+    },
+    {
+      "id": "anime-s5k-201-001",
+      "text": "For a live-action special of Chi’s Sweet Adventure, the cartoon kitten was an official guest at Japan Expo. In what city did Chi visit the convention?",
+      "correctCompletion": "Paris",
+      "sourceName": "TV Tokyo: Chi’s Sweet Adventure episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/chissweet/episodes/",
+      "category": "chis-sweet-home",
+      "difficulty": "easy",
+      "tags": [
+        "conventions",
+        "travel"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-024",
+      "text": "For CITY THE ANIMATION, the director worried that even the show’s art style couldn’t make one group look cute. Then he heard their voices. Who won him over?",
+      "correctCompletion": "middle-aged men",
+      "sourceName": "Animate Times: CITY THE ANIMATION Director Taichi Ishidate on the Show’s Look",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1755044912",
+      "category": "city-the-animation",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "voice-performance"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-026",
+      "text": "For CITY THE ANIMATION, what did the director let vary each week to suit the stories in that episode?",
+      "correctCompletion": "the running time",
+      "sourceName": "CITY THE ANIMATION official production notes #11",
+      "sourceUrl": "https://city-the-animation.com/special/production-note/11/",
+      "category": "city-the-animation",
+      "difficulty": "medium",
+      "tags": [
+        "episode-format",
+        "editing"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-029",
+      "text": "Some CITY THE ANIMATION conversations happen in parallel. How many columns did one of the show’s unusually laid-out scripts have?",
+      "correctCompletion": "Five",
+      "sourceName": "MANTANWEB: CITY THE ANIMATION cast interview",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250704dog00m200087000c.html",
+      "category": "city-the-animation",
+      "difficulty": "hard",
+      "tags": [
+        "script-format",
+        "voice-recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-032",
+      "text": "The CITY THE ANIMATION team matched line thickness so the hand-drawn scenery would be almost indistinguishable from what?",
+      "correctCompletion": "The animated foreground cels",
+      "sourceName": "CITY THE ANIMATION official production notes #5",
+      "sourceUrl": "https://city-the-animation.com/special/production-note/05/",
+      "category": "city-the-animation",
+      "difficulty": "hard",
+      "tags": [
+        "background-art",
+        "linework"
+      ]
+    },
+    {
+      "id": "anime-s5k-034-001",
+      "text": "When asking for an opening song all ages could sing, the City the Animation team gave the songwriter an older anime as a benchmark. Which one?",
+      "correctCompletion": "KochiKame",
+      "sourceName": "Anime Atelier: CITY THE ANIMATION opening songwriter Riho Furui interview",
+      "sourceUrl": "https://www.anime-atelier.com/interview-riho-furui-city-the-animation-opening/",
+      "category": "city-the-animation",
+      "difficulty": "medium",
+      "tags": [
+        "song-brief",
+        "generational-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-080-001",
+      "text": "Tsurubishi starts frequenting a pub in CITY THE ANIMATION just so he can eventually walk in and order ____.",
+      "correctCompletion": "the usual",
+      "sourceName": "Apple TV: CITY THE ANIMATION season 1 episode guide",
+      "sourceUrl": "https://tv.apple.com/us/show/city-the-animation/umc.cmc.2q1yd247sp1q3a7i8umgb2t4e",
+      "category": "city-the-animation",
+      "difficulty": "easy",
+      "tags": [
+        "comedy",
+        "food",
+        "character"
+      ]
+    },
+    {
+      "id": "anime-s5k-080-002",
+      "text": "CITY THE ANIMATION holds a tournament where you aren’t supposed to show you’re rattled by surprises. What board game are the players trying to concentrate on?",
+      "correctCompletion": "Shogi",
+      "sourceName": "CITY THE ANIMATION official site: Episode 11",
+      "sourceUrl": "https://city-the-animation.com/story/11/",
+      "category": "city-the-animation",
+      "difficulty": "medium",
+      "tags": [
+        "fictional-rules",
+        "board-games",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-127-005",
+      "text": "In CITY THE ANIMATION, the barber Kuratake starts selling things that weren’t originally for sale. How did he get them in the first place?",
+      "correctCompletion": "They were given as gifts",
+      "sourceName": "CITY THE ANIMATION official episode 7 page",
+      "sourceUrl": "https://city-the-animation.com/story/07/",
+      "category": "city-the-animation",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "daily-life",
+        "deals"
+      ]
+    },
+    {
+      "id": "anime-s5k-225-001",
+      "text": "When CITY THE ANIMATION kicks off its million-yen race, what are the Three Crows carrying in their hands instead of a sports drink?",
+      "correctCompletion": "Fine sake",
+      "sourceName": "Prime Video, CITY THE ANIMATION episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0S1DSDV3YPNM8W8GZQK8FJTZ9H?tr=in",
+      "category": "city-the-animation",
+      "difficulty": "medium",
+      "tags": [
+        "race",
+        "three-crows"
+      ]
+    },
+    {
+      "id": "anime-s5k-225-002",
+      "text": "In the first episode of CITY THE ANIMATION, Nagumo watches crispy fried noodles land somewhere they definitely don’t belong. Where do they end up?",
+      "correctCompletion": "In a customer’s bag",
+      "sourceName": "Prime Video, CITY THE ANIMATION episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0S1DSDV3YPNM8W8GZQK8FJTZ9H?tr=in",
+      "category": "city-the-animation",
+      "difficulty": "medium",
+      "tags": [
+        "yakisoba",
+        "restaurant"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-019",
+      "text": "Code Geass: Lelouch of the Re;surrection used a story idea left over from the TV series. What part of the TV show had that idea originally been considered for?",
+      "correctCompletion": "the final scene",
+      "sourceName": "Animate Times: Goro Taniguchi on Code Geass: Lelouch of the Re;surrection, Part 1",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1549418776",
+      "category": "code-geass",
+      "difficulty": "medium",
+      "tags": [
+        "unused-ending",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-030-001",
+      "text": "In its early days, the Code Geass crew worked partly in another studio and partly in a vacant ____.",
+      "correctCompletion": "convenience store",
+      "sourceName": "Full Frontal: Code Geass director Gorō Taniguchi interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "category": "code-geass",
+      "difficulty": "medium",
+      "tags": [
+        "make-do-workspace",
+        "television-production"
+      ]
+    },
+    {
+      "id": "anime-s5k-185-001",
+      "text": "Asked about a Gundam comparison, the Code Geass director pointed to a different franchise for his hero-versus-childhood-friend setup. Which live-action series did he name?",
+      "correctCompletion": "Kamen Rider",
+      "sourceName": "Full Frontal: Code Geass director Gorō Taniguchi interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "category": "code-geass",
+      "difficulty": "medium",
+      "tags": [
+        "story-inspiration",
+        "tokusatsu"
+      ]
+    },
+    {
+      "id": "anime-s5k-265-002",
+      "text": "Code Geass already had CLAMP on board when it lost its first bid for a TV slot. To what kind of slot did the producers take it for a second try?",
+      "correctCompletion": "A late-night slot",
+      "sourceName": "Full Frontal: Gorō Taniguchi long interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "category": "code-geass",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "television"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-018",
+      "text": "Yoko Kanno wrote music for individual members of the Cowboy Bebop crew. Ed ended up singing the piece meant for ____.",
+      "correctCompletion": "the crew’s dog",
+      "sourceName": "Forbes: Yoko Kanno on Escaflowne, Cowboy Bebop and Letting Her Imagination Run Free",
+      "sourceUrl": "https://www.forbes.com/sites/olliebarder/2023/07/06/yoko-kanno-on-her-music-for-escaflowne-cowboy-bebop-and-letting-her-imagination-run-free/",
+      "category": "cowboy-bebop",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "musical-reassignment"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-035",
+      "text": "In the Cowboy Bebop dub, Wendee Lee compared a short pause marked in the script to what kind of symbol on sheet music?",
+      "correctCompletion": "A rest",
+      "sourceName": "Slashfilm: Cowboy Bebop English dub oral history",
+      "sourceUrl": "https://www.slashfilm.com/1451531/oral-history-cowboy-bebop-english-dub-best-anime-dub-ever/",
+      "category": "cowboy-bebop",
+      "difficulty": "medium",
+      "tags": [
+        "english-dub",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-048",
+      "text": "Sometimes Yoko Kanno brought in music that Cowboy Bebop hadn’t asked her to write. What did the director create after hearing some of it?",
+      "correctCompletion": "New scenes",
+      "sourceName": "Ani-Gamers: Shinichiro Watanabe at Otakon 2013",
+      "sourceUrl": "https://anigamers.com/posts/shinichiro-watanabe-space-dandy-otakon-2013-press-conference/",
+      "category": "cowboy-bebop",
+      "difficulty": "medium",
+      "tags": [
+        "story-development",
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-004",
+      "text": "A scrapped Cowboy Bebop episode featured a villain with a dance routine so over the top it felt like parody. What dance was it?",
+      "correctCompletion": "flamenco",
+      "sourceName": "Anime Corner: Shinichiro Watanabe on his creative process and flamenco",
+      "sourceUrl": "https://animecorner.me/interview-shinichiro-watanabe-on-creation-process-flamenco-idea-lazarus-more/",
+      "category": "cowboy-bebop",
+      "difficulty": "hard",
+      "tags": [
+        "discarded-idea",
+        "dance"
+      ]
+    },
+    {
+      "id": "anime-s5k-029-002",
+      "text": "Cowboy Bebop singer Steve Conte was fighting the flu before recording “Words That We Couldn’t Say.” What two ingredients went into his tea?",
+      "correctCompletion": "garlic and hot pepper",
+      "sourceName": "The Dot and Line: Cowboy Bebop vocalist Steve Conte interview",
+      "sourceUrl": "https://dotandline.net/cowboy-bebop-steve-conte-interview-878447420d43/",
+      "category": "cowboy-bebop",
+      "difficulty": "hard",
+      "tags": [
+        "recording-day",
+        "improvised-remedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-124-001",
+      "text": "What cheap meal in the Cowboy Bebop movie did character designer Toshihiro Kawamoto single out as something the anime crew ate a lot, too?",
+      "correctCompletion": "Cup noodles",
+      "sourceName": "ComicBook interview with Cowboy Bebop staff at NYCC 2018",
+      "sourceUrl": "https://comicbook.com/anime/news/cowboy-bebop-staff-interview-nycc-2018/",
+      "category": "cowboy-bebop",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-124-002",
+      "text": "Cowboy Bebop writer Keiko Nobumoto heard a song called “Space Cowboy” and decided those two words could go together. Who recorded the track she named?",
+      "correctCompletion": "Jamiroquai",
+      "sourceName": "Anime News Network: Interview with the Crew of Cowboy Bebop, 20 Years Later",
+      "sourceUrl": "https://my.worldacg.com/feature/2018-10-17/interview-the-crew-of-cowboy-bebop-20-years-later/.138275",
+      "category": "cowboy-bebop",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-124-003",
+      "text": "Yoko Kanno composed Cowboy Bebop without knowing her own personality had helped inspire one member of its crew. Which one?",
+      "correctCompletion": "Ed",
+      "sourceName": "Ollie Barder’s Yoko Kanno interview (republished by THE ISNN)",
+      "sourceUrl": "https://theisnn.com/yoko-kanno-on-her-music-for-escaflowne-cowboy-bebop-and-letting-her-imagination-run-free/",
+      "category": "cowboy-bebop",
+      "difficulty": "easy",
+      "tags": [
+        "characters",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-010-011",
+      "text": "In Crayon Shin-chan, a rival gang challenges the Saitama Crimson Scorpions in the park. What do they compete with instead of their fists?",
+      "correctCompletion": "their packed lunches",
+      "sourceName": "TV Asahi: Crayon Shin-chan, Lunch Art Showdown",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0253/index.html",
+      "category": "crayon-shin-chan",
+      "difficulty": "easy",
+      "tags": [
+        "comedy-reversal",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-015-006",
+      "text": "After the original voice of Crayon Shin-chan’s pig hero Buriburizaemon died, what did the character do for 16 years before Hiroshi Kamiya took over?",
+      "correctCompletion": "Went without speaking",
+      "sourceName": "Animate Times: Hiroshi Kamiya interview on Crayon Shin-chan",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1599636434",
+      "category": "crayon-shin-chan",
+      "difficulty": "medium",
+      "tags": [
+        "casting",
+        "continuity"
+      ]
+    },
+    {
+      "id": "anime-s5k-016-006",
+      "text": "A meteorite wrecks Shin-chan’s house. To raise money for repairs, he pretends his pig hero Buriburizaemon is a ____.",
+      "correctCompletion": "space alien",
+      "sourceName": "TV Asahi: Crayon Shin-chan episode guide, Making a Fortune with a Space Pig",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/contents/story/0044/",
+      "category": "crayon-shin-chan",
+      "difficulty": "medium",
+      "tags": [
+        "odd-job",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-020-004",
+      "text": "The writers of Funimation’s Shin Chan didn’t always settle a joke before sending the script to the booth. What did they give the director and actor to choose from?",
+      "correctCompletion": "Several punchlines for the same line",
+      "sourceName": "DVDTalk: Inside Shin Chan’s Massive Head, interview with Funimation dub writers",
+      "sourceUrl": "https://www.dvdtalk.com/interviews/inside_shin_cha.html",
+      "category": "crayon-shin-chan",
+      "difficulty": "medium",
+      "tags": [
+        "dub-workflow",
+        "comedy-options"
+      ]
+    },
+    {
+      "id": "anime-s5k-020-007",
+      "text": "Funimation’s Shin Chan dub gave Shin’s martial arts teacher an entire storyline with nothing on screen to back it up. He believed he was at the center of _____.",
+      "correctCompletion": "A galactic struggle",
+      "sourceName": "Laura Moran and Jared Hedges: Shin Chan dub writers’ public Q&A",
+      "sourceUrl": "https://www.reddit.com/r/ShinChan/comments/1ssldjb/ama_we_are_laura_moran_and_jared_hedges/",
+      "category": "crayon-shin-chan",
+      "difficulty": "medium",
+      "tags": [
+        "dub-original",
+        "unreliable-character"
+      ]
+    },
+    {
+      "id": "anime-s5k-028-001",
+      "text": "The sound crew of Crayon Shin-chan’s Golden Spy movie hired musicians to make fart noises. Which brass instrument did the director say they used?",
+      "correctCompletion": "a trombone",
+      "sourceName": "WEB Anime Style: Crayon Shin-chan director Soichi Masui interview",
+      "sourceUrl": "https://www.style.fm/as/02_topics/tokuhou/tokuhou_013.shtml",
+      "category": "crayon-shin-chan",
+      "difficulty": "hard",
+      "tags": [
+        "foley",
+        "toilet-humor"
+      ]
+    },
+    {
+      "id": "anime-s5k-058-002",
+      "text": "In Crayon Shin-chan: The Tornado Legend of Ninja, Hiroshi has to piece together his baby’s name from barely readable fragments. What happened to the sheet he’d written it on?",
+      "correctCompletion": "It got soaked in rain",
+      "sourceName": "Crayon Shin-chan official site: Mononoke Ninja Chinpūden",
+      "sourceUrl": "https://www.shinchan-app.jp/anime/detail/movie-030/",
+      "category": "crayon-shin-chan",
+      "difficulty": "medium",
+      "tags": [
+        "family",
+        "names",
+        "paper"
+      ]
+    },
+    {
+      "id": "anime-s5k-058-004",
+      "text": "Himawari wants designer baby clothes in Crayon Shin-chan. Misae gets out the sewing machine and tries to make them out of designer ____.",
+      "correctCompletion": "towels",
+      "sourceName": "TV Asahi: Crayon Shin-chan, Handmade Baby Clothes",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0257/index.html",
+      "category": "crayon-shin-chan",
+      "difficulty": "medium",
+      "tags": [
+        "fashion",
+        "parenting",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-058-008",
+      "text": "Crayon Shin-chan tags along while his dad scouts a spot for a company outing. A local expert singles out the kid as a rival in what activity?",
+      "correctCompletion": "Mushroom picking",
+      "sourceName": "TV Asahi: Crayon Shin-chan, Let’s Go Mushroom Picking",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0236/index.html",
+      "category": "crayon-shin-chan",
+      "difficulty": "medium",
+      "tags": [
+        "outings",
+        "rivalry",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-199-003",
+      "text": "Shin-chan covers himself in his mom’s face cream. What comes to life after the cream dries?",
+      "correctCompletion": "A shell shaped like him",
+      "sourceName": "TV Asahi: Crayon Shin-chan summer special",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0028/index.html",
+      "category": "crayon-shin-chan",
+      "difficulty": "easy",
+      "tags": [
+        "comedy",
+        "lookalikes"
+      ]
+    },
+    {
+      "id": "anime-s5k-200-002",
+      "text": "Miss Matsuzaka hopes to meet someone at a singles mixer in Crayon Shin-chan. What activity are all the singles doing there?",
+      "correctCompletion": "Fishing",
+      "sourceName": "TV Asahi: Crayon Shin-chan April 30, 2022 episode guide",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0162/index.html",
+      "category": "crayon-shin-chan",
+      "difficulty": "easy",
+      "tags": [
+        "dating",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-201-002",
+      "text": "A trainee on her final exam in Crayon Shin-chan gets stuck with Shin-chan’s entire family to look after. What job is she trying to qualify for?",
+      "correctCompletion": "Tour bus guide",
+      "sourceName": "TV Asahi: Crayon Shin-chan April 30, 2022 episode guide",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0162/index.html",
+      "category": "crayon-shin-chan",
+      "difficulty": "easy",
+      "tags": [
+        "jobs",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-216-003",
+      "text": "After watching Misae cut Himawari’s hair, Shin-chan decides to try giving someone else a haircut. Who does he practice on while they’re napping?",
+      "correctCompletion": "His dad",
+      "sourceName": "TV Asahi, Crayon Shin-chan story archive",
+      "sourceUrl": "https://www.tv-asahi.co.jp/shinchan/story/0212/index.html",
+      "category": "crayon-shin-chan",
+      "difficulty": "medium",
+      "tags": [
+        "haircut",
+        "hiroshi"
+      ]
+    },
+    {
+      "id": "anime-s5k-040-006",
+      "text": "When the anime CUE! needed a digital model of a recording studio, they copied a real place. Which studio did they use as reference?",
+      "correctCompletion": "The one they were recording in",
+      "sourceName": "MANTANWEB: CUE! director Shin Katagai and sound director Kazuzou Hamano interview",
+      "sourceUrl": "https://mantan-web.jp/article/20220210dog00m200050000c.html",
+      "category": "cue",
+      "difficulty": "medium",
+      "tags": [
+        "self-reference",
+        "workplace-animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-006",
+      "text": "A Polish rap track in Cyberpunk: Edgerunners came from a former CD Projekt Red employee. What was his job at the game studio?",
+      "correctCompletion": "lawyer",
+      "sourceName": "DBLTAP: CD Projekt Red on the Making of Cyberpunk: Edgerunners",
+      "sourceUrl": "https://www.dbltap.com/features/interview-studio-trigger-cd-projekt-red-cyberpunk-edgerunners",
+      "category": "cyberpunk-edgerunners",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "unexpected-contributor"
+      ]
+    },
+    {
+      "id": "anime-s5k-006-011",
+      "text": "Studio Trigger gave the director of Cyberpunk: Edgerunners a private room he could lock. What was he doing in there?",
+      "correctCompletion": "playing an unreleased build of Cyberpunk 2077",
+      "sourceName": "The-O Network: How Cyberpunk Edgerunners Designed the Anime Around the Game",
+      "sourceUrl": "https://www.t-ono.net/anime-news/ax-2022-how-cyberpunk-edgerunners-designed-the-anime-around-the-game.html",
+      "category": "cyberpunk-edgerunners",
+      "difficulty": "medium",
+      "tags": [
+        "early-access",
+        "studio-anecdote"
+      ]
+    },
+    {
+      "id": "anime-s5k-106-004",
+      "text": "Night City is full of futuristic tech in Cyberpunk: Edgerunners 2. What deliberately old-fashioned piece of equipment gives Roman’s point-of-view shots their look?",
+      "correctCompletion": "His old-school camera",
+      "sourceName": "CD PROJEKT RED: Back to Night City, Edgerunners 2 transcript",
+      "sourceUrl": "https://www.cdprojektred.com/en/blog/200/back-to-night-city-cyberpunk-edgerunners-2-transcript-included",
+      "category": "cyberpunk-edgerunners",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "camera",
+        "visual-style"
+      ]
+    },
+    {
+      "id": "anime-s5k-261-003",
+      "text": "For the Cyberpunk: Edgerunners prequel music video, Ilya Kuvshinov tried simplifying the androids. What detail did CD Projekt Red ask him to draw back in?",
+      "correctCompletion": "Their tubes",
+      "sourceName": "Full Frontal: Ilya Kuvshinov interview",
+      "sourceUrl": "https://fullfrontal.moe/ilya-kuvshinov/",
+      "category": "cyberpunk-edgerunners",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "design",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-261-004",
+      "text": "The director of the Cyberpunk: Edgerunners prequel music video cut several of his own job titles from the credits. What did he think would look strange?",
+      "correctCompletion": "His name beside almost everything",
+      "sourceName": "Full Frontal: Ilya Kuvshinov interview",
+      "sourceUrl": "https://fullfrontal.moe/ilya-kuvshinov/",
+      "category": "cyberpunk-edgerunners",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "music",
+        "credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-056-001",
+      "text": "Chang Changku couldn't make a new restaurant work in the original Cyborg 009 comics. What successful business does he finally run in 009 Re:Cyborg?",
+      "correctCompletion": "A global restaurant chain",
+      "sourceName": "Production I.G: Interview with Kenji Kamiyama, 009 Re:Cyborg Part 1",
+      "sourceUrl": "https://www.production-ig.com/contents/works_sp/91_/s08_/001176.html",
+      "category": "cyborg-009",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "career",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-056-006",
+      "text": "In 009 Re:Cyborg, Joe can’t go back to being a famous race-car driver because the public would notice he never ages. What role is he stuck playing instead?",
+      "correctCompletion": "An eternal high-school student",
+      "sourceName": "Production I.G: Interview with Kenji Kamiyama, 009 Re:Cyborg Part 2",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/91_/s08_/001177.html",
+      "category": "cyborg-009",
+      "difficulty": "medium",
+      "tags": [
+        "aging",
+        "secret-identity",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-268-002",
+      "text": "To give the CG film 009 Re:Cyborg a hand-drawn feel, how many distinct images did the director aim to show each second instead of 24?",
+      "correctCompletion": "Eight",
+      "sourceName": "Production I.G: Interview with Kenji Kamiyama (4)",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/91_/s08_/001182.html",
+      "category": "cyborg-009",
+      "difficulty": "hard",
+      "tags": [
+        "production",
+        "animation"
+      ]
+    }
+  ]
+}

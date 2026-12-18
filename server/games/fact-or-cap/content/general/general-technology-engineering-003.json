@@ -1,0 +1,1179 @@
+{
+  "contentPackId": "general-technology-engineering-003",
+  "questions": [
+    {
+      "id": "radar-radio-reflection",
+      "text": "Radar detects objects by transmitting radio waves and analyzing their ____.",
+      "correctCompletion": "reflections",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "sensors",
+        "radio"
+      ]
+    },
+    {
+      "id": "sonar-underwater-acoustics",
+      "text": "Underwater ranging and detection commonly use sound waves in a system called ____.",
+      "correctCompletion": "sonar",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "sensors",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "trojan-room-camera-coffee-pot",
+      "text": "Researchers in Cambridge's Trojan Room pointed an early computer camera at a ____.",
+      "correctCompletion": "coffee pot",
+      "sourceName": "University of Cambridge Computer Laboratory — The Trojan Room Coffee Pot Timeline",
+      "sourceUrl": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "webcam",
+        "technology-history"
+      ]
+    },
+    {
+      "id": "usb-universal-serial-bus",
+      "text": "The acronym USB stands for Universal Serial ____.",
+      "correctCompletion": "Bus",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "hardware",
+        "standards"
+      ]
+    },
+    {
+      "id": "wifi-ieee-802-11",
+      "text": "Wi-Fi networking is based on the IEEE 802.11 family of ____ standards.",
+      "correctCompletion": "wireless",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "wifi"
+      ]
+    },
+    {
+      "id": "algorithm-finite-steps",
+      "text": "A specified sequence of steps for solving a problem is an ____.",
+      "correctCompletion": "algorithm",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "api-software-interface",
+      "text": "A defined interface through which software components communicate is an application programming ____.",
+      "correctCompletion": "interface",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "software",
+        "apis"
+      ]
+    },
+    {
+      "id": "binary-base-two",
+      "text": "The number system used internally by digital computers that has only 0 and 1 is ____.",
+      "correctCompletion": "binary",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "number-systems"
+      ]
+    },
+    {
+      "id": "cache-faster-access",
+      "text": "A small, fast storage layer that keeps frequently used data close to a processor is a ____.",
+      "correctCompletion": "cache",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "performance"
+      ]
+    },
+    {
+      "id": "compiler-source-translation",
+      "text": "A program that translates source code into another form, often machine code, is a ____.",
+      "correctCompletion": "compiler",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "tools"
+      ]
+    },
+    {
+      "id": "cpu-instructions",
+      "text": "The computer component that executes program instructions is the central processing ____.",
+      "correctCompletion": "unit",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "hardware"
+      ]
+    },
+    {
+      "id": "css-web-style",
+      "text": "The stylesheet language used to describe the presentation of web documents is ____.",
+      "correctCompletion": "CSS",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "web",
+        "standards"
+      ]
+    },
+    {
+      "id": "dns-domain-name",
+      "text": "The Domain Name System translates domain names into records such as IP ____.",
+      "correctCompletion": "addresses",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "dns"
+      ]
+    },
+    {
+      "id": "general-s5k-001-006",
+      "text": "The original computer mouse prototype wasn’t molded in plastic. What material formed its boxy outer body?",
+      "correctCompletion": "Wood",
+      "sourceName": "SRI — The Computer Mouse and Interactive Computing",
+      "sourceUrl": "https://www.sri.com/hoi/computer-mouse-and-interactive-computing/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "computers",
+        "prototypes",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-007-011",
+      "text": "IBM compares the bulk of its early RAMAC disk system to two of what large kitchen appliance?",
+      "correctCompletion": "Refrigerators",
+      "sourceName": "IBM — RAMAC",
+      "sourceUrl": "https://www.ibm.com/history/ramac",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ibm",
+        "storage",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "general-s5k-041-002",
+      "text": "The earliest Pong prototype had a laundromat-style coin box. What kitchen item did Atari use to collect coins in the version with a front plate?",
+      "correctCompletion": "A bread pan",
+      "sourceName": "Computer History Museum Al Alcorn oral history",
+      "sourceUrl": "https://archive.computerhistory.org/resources/access/text/2012/09/102658257-05-01-acc.pdf#page=14",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "pong",
+        "al-alcorn",
+        "arcade"
+      ]
+    },
+    {
+      "id": "general-s5k-041-003",
+      "text": "The Apollo Guidance Computer stored some code in ‘core rope memory.’ How were the wires arranged to encode the information?",
+      "correctCompletion": "Woven through or around magnetic rings",
+      "sourceName": "Making Core Memory research paper, University of Washington author copy",
+      "sourceUrl": "https://faculty.washington.edu/dkrosner/files/CHI-2018-Core-Memory.pdf#page=3",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "apollo",
+        "guidance-computer",
+        "core-rope"
+      ]
+    },
+    {
+      "id": "general-s5k-042-001",
+      "text": "What did a supermarket cashier in Ohio scan at the first checkout to use the new UPC barcode in 1974?",
+      "correctCompletion": "A pack of chewing gum",
+      "sourceName": "GS1 historical timeline",
+      "sourceUrl": "https://support.gs1.org/support/solutions/articles/43000734073-gs1-historical-timeline",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "upc",
+        "first-scan",
+        "wrigley"
+      ]
+    },
+    {
+      "id": "general-s5k-042-002",
+      "text": "What are the three large squares near the corners of a QR code for?",
+      "correctCompletion": "Helping a camera locate and orient it",
+      "sourceName": "DENSO WAVE development history",
+      "sourceUrl": "https://www.denso-wave.com/en/technology/vol1.html?mdrv=www.qr-code-generator.com",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "qr-code",
+        "finder-pattern",
+        "denso"
+      ]
+    },
+    {
+      "id": "general-s5k-043-004",
+      "text": "On Casio’s original fingertip calculator watch, what was the electronics’ job when your finger hit two buttons at once?",
+      "correctCompletion": "Guess which key you meant",
+      "sourceName": "Casio corporate watch history",
+      "sourceUrl": "https://www.casio.com/in/watches/50th/Heritage/1980s/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "casio",
+        "c-80",
+        "calculator-watch"
+      ]
+    },
+    {
+      "id": "general-s5k-050-004",
+      "text": "An Etch A Sketch doesn’t use ink. What metallic powder does the stylus scrape away from the screen to make a line?",
+      "correctCompletion": "Aluminium powder",
+      "sourceName": "The Strong National Museum of Play",
+      "sourceUrl": "https://www.museumofplay.org/toys/etch-a-sketch/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "etch-a-sketch",
+        "aluminium",
+        "static"
+      ]
+    },
+    {
+      "id": "general-s5k-066-001",
+      "text": "A Jacquard loom reads a chain of punched cards. What piece of the finished fabric does each row of holes control?",
+      "correctCompletion": "One row of the pattern",
+      "sourceName": "National Museums Scotland",
+      "sourceUrl": "https://www.nms.ac.uk/discover-catalogue/the-jacquard-loom-innovation-in-textiles-and-computing",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "jacquard",
+        "punched-cards",
+        "weaving"
+      ]
+    },
+    {
+      "id": "general-s5k-073-004",
+      "text": "Lord Kelvin built a mechanical computer that combined ten astronomical components. What natural rise and fall did it plot?",
+      "correctCompletion": "Ocean tides",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co53901/william-thomsons-tide-predicting-machine-1872",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "kelvin",
+        "tide-predictor",
+        "analogue-computer"
+      ]
+    },
+    {
+      "id": "general-s5k-163-001",
+      "text": "How did Hollerith’s 1890 U.S. Census tabulator register a hole in a punched card?",
+      "correctCompletion": "A pin completed an electrical circuit",
+      "sourceName": "U.S. Census Bureau, About the 1890 Decennial Census",
+      "sourceUrl": "https://www.census.gov/programs-surveys/decennial-census/decade/1890/about-1890.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "census",
+        "data",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-177-001",
+      "text": "Before electronic calculators, a Burroughs Style 9 could add numbers and print them; what did the operator turn to run it?",
+      "correctCompletion": "A hand crank",
+      "sourceName": "Smithsonian National Museum of American History, Burroughs Style 9 Adding Machine",
+      "sourceUrl": "https://access.si.edu/object/nmah_690660",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "calculators",
+        "office-machine",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-188-001",
+      "text": "Before it was modified to run stored programs, how did programmers change what the room-sized ENIAC computed?",
+      "correctCompletion": "By changing plugs and switches",
+      "sourceName": "The Computer Museum, TCM Report, Winter 1983",
+      "sourceUrl": "https://tcm.computerhistory.org/reports/TCMReportWinter1983.pdf#page=8",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "eniac",
+        "early-computers"
+      ]
+    },
+    {
+      "id": "general-s5k-196-002",
+      "text": "The hand-cranked Curta pocket calculator was nicknamed after what kitchen tool?",
+      "correctCompletion": "A pepper grinder",
+      "sourceName": "Smithsonian National Air and Space Museum, Curta Mechanical Calculator",
+      "sourceUrl": "https://www.si.edu/object/curta-mechanical-calculator%3Anasm_A20070038000",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "calculators",
+        "industrial-design",
+        "nicknames"
+      ]
+    },
+    {
+      "id": "general-s5k-199-003",
+      "text": "What was Tim Berners-Lee warning his CERN colleagues not to do to the computer running the first Web server?",
+      "correctCompletion": "Turn the computer off",
+      "sourceName": "CERN, A short history of the Web",
+      "sourceUrl": "https://home.web.cern.ch/fr/science/computing/birth-web/short-history-web/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "web-history",
+        "cern",
+        "computing"
+      ]
+    },
+    {
+      "id": "general-s5k-200-001",
+      "text": "What did users point at the screen to select and erase parts of drawings in Ivan Sutherland’s original Sketchpad program?",
+      "correctCompletion": "A light pen",
+      "sourceName": "Ivan Sutherland, Sketchpad dissertation, Computer History Museum archive",
+      "sourceUrl": "https://archive.computerhistory.org/resources/access/text/2017/03/102726907-05-01-acc.pdf#page=84",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "computer-graphics",
+        "sketchpad",
+        "interfaces"
+      ]
+    },
+    {
+      "id": "general-s5k-213-001",
+      "text": "What did the print head in Hewlett-Packard’s early Redeye calculator printer use to mark special paper without depositing ink?",
+      "correctCompletion": "Heat",
+      "sourceName": "Smithsonian National Museum of American History, HP 82240A Redeye B Printer",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1276236",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "printers",
+        "calculators",
+        "electronics"
+      ]
+    },
+    {
+      "id": "general-s5k-229-001",
+      "text": "In Ray Tomlinson’s early network email addresses, what came after the @ sign?",
+      "correctCompletion": "The destination computer’s name",
+      "sourceName": "Computer History Museum, Email Innovation Timeline",
+      "sourceUrl": "https://archive.computerhistory.org/resources/access/text/2022/08/102806104-05-01-acc.pdf#page=28",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "email",
+        "arpanet",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "general-s5k-236-001",
+      "text": "The 1981 Osborne I was sold as portable. About how much did it weigh?",
+      "correctCompletion": "About 24 pounds",
+      "sourceName": "Computer History Museum, Osborne Computer Corporation",
+      "sourceUrl": "https://www.computerhistory.org/brochures/osborne-computer-corporation/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "portable-computers",
+        "design-history",
+        "weight"
+      ]
+    },
+    {
+      "id": "general-s5k-246-003",
+      "text": "Why did Charles Babbage want his calculating engine to make printing impressions automatically instead of having people set the numbers in type?",
+      "correctCompletion": "To avoid copying and typesetting errors",
+      "sourceName": "Computer History Museum, Babbage Engine: A Brief History",
+      "sourceUrl": "https://www.computerhistory.org/babbage/history",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "babbage",
+        "computing",
+        "printing"
+      ]
+    },
+    {
+      "id": "general-s5k-260-001",
+      "text": "What wearable device put transistors to commercial use in 1953, before the first commercial transistor radio?",
+      "correctCompletion": "Hearing aids",
+      "sourceName": "Smithsonian National Museum of American History, Regency Model TR-1 Transistor Radio",
+      "sourceUrl": "https://www.si.edu/object/regency-model-tr-1-transistor-radio%3Anmah_713528",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "transistors",
+        "electronics",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-269-003",
+      "text": "On the original Magnavox Odyssey, what did players stick onto the TV to supply the colorful background the console couldn’t draw?",
+      "correctCompletion": "A plastic screen overlay",
+      "sourceName": "Smithsonian, Ralph Baer and the invention of the video game",
+      "sourceUrl": "https://repository.si.edu/server/api/core/bitstreams/47e80915-5cce-4ff6-afed-cf5356ecfbc6/content#page=5",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "video-games",
+        "console-history",
+        "displays"
+      ]
+    },
+    {
+      "id": "general-s5k-273-001",
+      "text": "What word for technical faults was already in use when a real moth turned up inside Harvard’s Mark II computer in 1947?",
+      "correctCompletion": "Bug",
+      "sourceName": "Smithsonian National Museum of American History, Log Book With Computer Bug",
+      "sourceUrl": "https://www.si.edu/object/log-book-computer-bug%3Anmah_334663",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "computer-history",
+        "debugging",
+        "mark-ii"
+      ]
+    },
+    {
+      "id": "general-s5k-302-003",
+      "text": "Before supermarket barcodes settled on stripes, Woodland and Silver patented a design that looked like what?",
+      "correctCompletion": "A bull’s-eye",
+      "sourceName": "Woodland and Silver, U.S. Patent 2,612,994",
+      "sourceUrl": "https://patents.google.com/patent/US2612994A/en",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "barcode",
+        "design",
+        "patents",
+        "retail",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-337-003",
+      "text": "The first lab demonstration of xerographic copying reproduced the date and what other bit of information?",
+      "correctCompletion": "The place where it happened",
+      "sourceName": "Smithsonian Libraries",
+      "sourceUrl": "https://www.si.edu/object/xerography-firstsite-senior-curator-michelle-cotton-assistant-curator-nicole-yip%3Asiris_sil_1066740",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "xerography",
+        "copier",
+        "chester",
+        "carlson",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-348-001",
+      "text": "A very early Canadian computer trackball was built around a ball borrowed from what game?",
+      "correctCompletion": "Five-pin bowling",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://www.computerhistory.org/revolution/input-output/14/350",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "trackball",
+        "computer",
+        "history",
+        "canada",
+        "bowling"
+      ]
+    },
+    {
+      "id": "general-s5k-406-001",
+      "text": "The 1949 EDSAC computer kept data circulating as pulses through tubes filled with what liquid metal?",
+      "correctCompletion": "Mercury",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "edsac",
+        "computer-memory",
+        "mercury"
+      ]
+    },
+    {
+      "id": "general-s5k-484-001",
+      "text": "Norman Woodland’s idea for a barcode began by stretching the symbols of what older communication code into lines?",
+      "correctCompletion": "Morse code",
+      "sourceName": "IBM History",
+      "sourceUrl": "https://www.ibm.com/history/upc",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "barcodes",
+        "morse-code",
+        "retail"
+      ]
+    },
+    {
+      "id": "general-s5k-546-005",
+      "text": "Before it became a music format, the Compact Cassette debuted alongside a Philips device billed as a pocket what?",
+      "correctCompletion": "Recorder",
+      "sourceName": "Philips Museum: Providing the soundtrack to people's lives",
+      "sourceUrl": "https://www.philips.nl/en-NL/philips-museum/news-and-stories/soundtrack-to-peoples-lives",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "consumer",
+        "electronics",
+        "cassettes"
+      ]
+    },
+    {
+      "id": "general-s5k-549-004",
+      "text": "In IBM’s pioneering RAMAC disk drive, what kept the read-write head separated from the spinning surface?",
+      "correctCompletion": "Pressurized air",
+      "sourceName": "ASME: IBM 350 RAMAC Disk File",
+      "sourceUrl": "https://www.asme.org/about-asme/engineering-history/landmarks/90-ibm-350-ramac-disk-file",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "storage",
+        "invention"
+      ]
+    },
+    {
+      "id": "general-s5k-612-001",
+      "text": "IBM's early voice-recognition machine, Shoebox, understood sixteen spoken words. Ten were the digits. What kind of words made up the rest of its vocabulary?",
+      "correctCompletion": "Arithmetic commands",
+      "sourceName": "IBM: Speech recognition history",
+      "sourceUrl": "https://www.ibm.com/history/voice-recognition",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "computing",
+        "ibm",
+        "voice",
+        "recognition"
+      ]
+    },
+    {
+      "id": "general-s5k-642-002",
+      "text": "On the Smithsonian’s Hammond Multiplex typewriter, black key labels show standard characters. What sort of characters are identified by the red labels?",
+      "correctCompletion": "Mathematical symbols",
+      "sourceName": "Smithsonian National Museum of American History: Hammond Multiplex Portable Typewriter",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_850020",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "typewriter",
+        "mathematics",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-652-002",
+      "text": "The original Nintendo Game Boy had a greenish display, not a color screen. How many shades could it distinguish?",
+      "correctCompletion": "Four",
+      "sourceName": "Mimms Museum of Technology and Art: Designing Under Constraints",
+      "sourceUrl": "https://museum.cbmo.net/2026-11-21_atari-2600-game-boy-constraints-lesson-plan.html",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "nintendo",
+        "display",
+        "gaming",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-659-002",
+      "text": "How wide were IBM’s original flexible disks for loading mainframe instructions?",
+      "correctCompletion": "Eight inches",
+      "sourceName": "Computer History Museum: 1971 Floppy Disk Loads Mainframe Computer Data",
+      "sourceUrl": "https://www.computerhistory.org/storageengine/floppy-disk-loads-mainframe-computer-data/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ibm",
+        "storage",
+        "floppy",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-734-002",
+      "text": "In Philips's development account, what everyday object did an engineer set on the table as a guide to the size of a compact disc's center hole?",
+      "correctCompletion": "A Dutch coin",
+      "sourceName": "Philips corporate research history",
+      "sourceUrl": "https://www.philips.com/c-dam/corporate/research/technologies/cd/The-Emergence-of-the-Compact-Disc_v2.pdf#page=7",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "compact",
+        "disc",
+        "center",
+        "hole"
+      ]
+    },
+    {
+      "id": "general-s5k-845-002",
+      "text": "Before drawing the early Macintosh’s tiny icons on a computer, Susan Kare was told to sketch them on what kind of paper?",
+      "correctCompletion": "Graph paper",
+      "sourceName": "Smithsonian Lemelson Center",
+      "sourceUrl": "https://invention.si.edu/invention-stories/susan-kare-iconic-designer",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "susan-kare",
+        "macintosh",
+        "icons",
+        "graph-paper"
+      ]
+    },
+    {
+      "id": "git-version-control",
+      "text": "The distributed version-control system commonly used for software collaboration is ____.",
+      "correctCompletion": "Git",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "software",
+        "development"
+      ]
+    },
+    {
+      "id": "gpu-parallel-processing",
+      "text": "A graphics processing unit is especially effective at highly parallel workloads such as graphics and matrix ____.",
+      "correctCompletion": "operations",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "computing",
+        "hardware"
+      ]
+    },
+    {
+      "id": "hdd-magnetic-platters",
+      "text": "A traditional hard disk drive stores data on rotating magnetic ____.",
+      "correctCompletion": "platters",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "computing",
+        "storage"
+      ]
+    },
+    {
+      "id": "hexadecimal-base-sixteen",
+      "text": "The base-16 number system used often in computing is called ____.",
+      "correctCompletion": "hexadecimal",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "computing",
+        "number-systems"
+      ]
+    },
+    {
+      "id": "html-web-markup",
+      "text": "The standard markup language for structuring web pages is ____.",
+      "correctCompletion": "HTML",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "web",
+        "standards"
+      ]
+    },
+    {
+      "id": "https-encrypted-transport",
+      "text": "HTTPS protects web traffic using HTTP over a transport layer secured by ____.",
+      "correctCompletion": "TLS",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "networking",
+        "security"
+      ]
+    },
+    {
+      "id": "interpreter-executes-code",
+      "text": "A program that executes instructions directly or through runtime interpretation is an ____.",
+      "correctCompletion": "interpreter",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "programming",
+        "tools"
+      ]
+    },
+    {
+      "id": "ip-address-network",
+      "text": "A numeric label used to identify an interface on an IP network is an IP ____.",
+      "correctCompletion": "address",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "networking",
+        "internet"
+      ]
+    },
+    {
+      "id": "javascript-browser-language",
+      "text": "The programming language widely used to add interactive behavior to web pages is ____.",
+      "correctCompletion": "JavaScript",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "web",
+        "programming"
+      ]
+    },
+    {
+      "id": "open-source-source-code",
+      "text": "Software whose license allows users to inspect, modify, and redistribute its source code is called ____ source.",
+      "correctCompletion": "open",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "software",
+        "licensing"
+      ]
+    },
+    {
+      "id": "ram-volatile-memory",
+      "text": "Main memory that typically loses its contents when power is removed is ____.",
+      "correctCompletion": "RAM",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "memory"
+      ]
+    },
+    {
+      "id": "rom-nonvolatile",
+      "text": "Memory designed to retain stored data without power is commonly described as ____ memory.",
+      "correctCompletion": "nonvolatile",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "computing",
+        "memory"
+      ]
+    },
+    {
+      "id": "sql-relational-query",
+      "text": "The language commonly used to query and manage relational databases is ____.",
+      "correctCompletion": "SQL",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "databases",
+        "programming"
+      ]
+    },
+    {
+      "id": "ssd-flash-memory",
+      "text": "A solid-state drive stores data using semiconductor ____ memory.",
+      "correctCompletion": "flash",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "computing",
+        "storage"
+      ]
+    },
+    {
+      "id": "3d-printing-additive",
+      "text": "Manufacturing that builds an object layer by layer is called ____ manufacturing.",
+      "correctCompletion": "additive",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "medium",
+      "tags": [
+        "manufacturing",
+        "3d-printing"
+      ]
+    },
+    {
+      "id": "electric-motor-electrical-motion",
+      "text": "An electric motor converts electrical energy into mechanical ____.",
+      "correctCompletion": "motion",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "easy",
+      "tags": [
+        "engineering",
+        "motors"
+      ]
+    },
+    {
+      "id": "feedback-control-output",
+      "text": "In a feedback control system, the measured output is compared with a desired ____.",
+      "correctCompletion": "setpoint",
+      "sourceName": "Computer History Museum",
+      "sourceUrl": "https://computerhistory.org/",
+      "category": "technology",
+      "difficulty": "hard",
+      "tags": [
+        "control-systems",
+        "engineering"
+      ]
+    },
+    {
+      "id": "general-s5k-002-009",
+      "text": "Turn over a Swatch Sistem51 and you can see through the part that swings around as you move your wrist. What job is that transparent part doing?",
+      "correctCompletion": "Winding the watch",
+      "sourceName": "Swatch — Sistem51 Automatic Watches",
+      "sourceUrl": "https://www.swatch.com/en-cz/sistem-51.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "watches",
+        "mechanics",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-007-004",
+      "text": "Mary Anderson got the idea for the windshield wiper after seeing a driver struggle to clear snow from a window. What was he driving?",
+      "correctCompletion": "A streetcar",
+      "sourceName": "National Inventors Hall of Fame — Mary Anderson",
+      "sourceUrl": "https://www.invent.org/inductees/mary-anderson",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "transport",
+        "patents",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-008-007",
+      "text": "The Great Clock at Big Ben can be fine-tuned with an ordinary British coin. What did engineers traditionally add to its pendulum to speed it up slightly?",
+      "correctCompletion": "An old penny",
+      "sourceName": "UK Parliament — Great Clock Facts",
+      "sourceUrl": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/great-clock-facts/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "big-ben",
+        "clocks",
+        "precision"
+      ]
+    },
+    {
+      "id": "general-s5k-012-007",
+      "text": "A Plimsoll line painted on a merchant ship measures how deep the hull can safely sit. What common mistake is the line meant to prevent?",
+      "correctCompletion": "Loading too much cargo",
+      "sourceName": "Royal Museums Greenwich — Samuel Plimsoll and Ship Safety",
+      "sourceUrl": "https://www.rmg.co.uk/stories/maritime-history/samuel-plimsoll-ship-safety",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "ships",
+        "load-line",
+        "maritime-history"
+      ]
+    },
+    {
+      "id": "general-s5k-016-002",
+      "text": "What are the ‘mules’ that run alongside ships in the Panama Canal’s original locks?",
+      "correctCompletion": "Locomotives",
+      "sourceName": "Panama Canal Authority",
+      "sourceUrl": "https://pancanal.com/en/panama-canal-upgrades-locomotive-fleet/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "panama-canal",
+        "locomotives",
+        "mules"
+      ]
+    },
+    {
+      "id": "general-s5k-016-009",
+      "text": "In a vintage San Francisco cable car, what did the hand brake press directly against the rails to slow it?",
+      "correctCompletion": "Wooden blocks",
+      "sourceName": "San Francisco Cable Car Museum archive",
+      "sourceUrl": "https://www.cablecarmuseum.org/road-track.html",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "san-francisco",
+        "cable-car",
+        "track-brake"
+      ]
+    },
+    {
+      "id": "general-s5k-027-001",
+      "text": "In an E. Dent clock, the timekeeper rolls down a zigzag track that tips at the end. What rolls down the track?",
+      "correctCompletion": "A ball",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8558099/rolling-ball-clock-by-e-dent-and-co",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "dent",
+        "congreve",
+        "rolling-ball-clock"
+      ]
+    },
+    {
+      "id": "general-s5k-027-003",
+      "text": "A moving sidewalk tested at the Chicago World’s Fair grounds in 1892 had a three-mile-per-hour lane next to a faster one. How fast was the other lane?",
+      "correctCompletion": "Six miles per hour",
+      "sourceName": "Scientific American, January 1892",
+      "sourceUrl": "https://nnty.fun/downloads/books/survivorlibrary/library-scientific-american-%28series-2%29/scientific-american-1892-01-16-v66-n03.pdf#page=1",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "moving-sidewalk",
+        "chicago-worlds-fair",
+        "1892"
+      ]
+    },
+    {
+      "id": "general-s5k-027-005",
+      "text": "On the original Boston Public Garden Swan Boat, what did the giant swan hide behind the passenger benches?",
+      "correctCompletion": "A pedal-driven paddle wheel",
+      "sourceName": "Swan Boats family archive",
+      "sourceUrl": "https://swanboats.com/history/",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "boston-public-garden",
+        "swan-boat",
+        "pedals"
+      ]
+    },
+    {
+      "id": "general-s5k-033-002",
+      "text": "A traditional Hawaiian fishpond uses a slatted gate called a mākāhā. What stops a fish that entered through it from leaving later?",
+      "correctCompletion": "The fish grows too large",
+      "sourceName": "Hawai‘i Division of Aquatic Resources",
+      "sourceUrl": "https://dlnr.hawaii.gov/dar/files/2018/08/Getting_Involved_Guidebook.pdf#page=123",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "hawaii",
+        "fishpond",
+        "makaha"
+      ]
+    },
+    {
+      "id": "general-s5k-035-007",
+      "text": "Karl Drais’s 1817 ‘running machine’ had two wheels but no pedals. How did the rider move it?",
+      "correctCompletion": "Pushed off the ground with their feet",
+      "sourceName": "Powerhouse Museum",
+      "sourceUrl": "https://collection.powerhouse.com.au/object/207233",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "draisine",
+        "hobby-horse",
+        "cycling"
+      ]
+    },
+    {
+      "id": "general-s5k-037-004",
+      "text": "Seattle’s old Queen Anne streetcar climbed a 20 percent grade. What moved underground to help the car up and hold it back on the way down?",
+      "correctCompletion": "A 16-ton counterweight",
+      "sourceName": "City of Seattle Historic Preservation",
+      "sourceUrl": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/relateddocuments/desrpttreathouse.pdf#page=5",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "seattle",
+        "queen-anne",
+        "streetcar",
+        "counterbalance"
+      ]
+    },
+    {
+      "id": "general-s5k-037-005",
+      "text": "The Sydney ferry Freshwater can leave for the return trip without turning around. Which part of the ship does it have at both ends?",
+      "correctCompletion": "A wheelhouse",
+      "sourceName": "New South Wales Office of Transport Safety Investigations",
+      "sourceUrl": "https://www.otsi.nsw.gov.au/sites/default/files/2022-06/ferry_safety_investigation_report_circular_quay_collision_freshwater_20180104.pdf#page=17",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "freshwater",
+        "manly-ferry",
+        "double-ended"
+      ]
+    },
+    {
+      "id": "general-s5k-045-004",
+      "text": "The Cutty Sark was ahead in its 1872 tea race when a storm forced its crew to make a replacement part at sea. What had they lost?",
+      "correctCompletion": "The rudder",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-15131",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "cutty-sark",
+        "thermopylae",
+        "tea-race"
+      ]
+    },
+    {
+      "id": "general-s5k-054-002",
+      "text": "What moves inside a Table Mountain cable car in Cape Town so passengers get a panoramic view without changing places?",
+      "correctCompletion": "The floor rotates",
+      "sourceName": "Table Mountain Aerial Cableway Company",
+      "sourceUrl": "https://cms.tablemountain.net/uploads/documents/TMACC-Annual-Report-2025.pdf#page=9",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "table-mountain",
+        "cableway",
+        "rotating-floor"
+      ]
+    },
+    {
+      "id": "general-s5k-058-003",
+      "text": "Abraham Lincoln patented a system with inflatable air chambers attached to a boat. What was it meant to let the crew do without unloading cargo?",
+      "correctCompletion": "Pass through shallow water",
+      "sourceName": "Abraham Lincoln original patent, Library of Congress",
+      "sourceUrl": "https://tile.loc.gov/storage-services/service/rbc/lprbscsm/scsm1026/scsm1026.pdf#page=1",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "abraham-lincoln",
+        "steamboat",
+        "patent"
+      ]
+    },
+    {
+      "id": "general-s5k-058-004",
+      "text": "A tide mill fills a pond at high tide so it can use the stored water later. What shuts the pond’s traditional flap gate when the tide goes out?",
+      "correctCompletion": "Water pushing against it from inside",
+      "sourceName": "Tide Mill Institute historic mechanism archive",
+      "sourceUrl": "https://www.tidemillinstitute.org/gates-for-the-tide-mill-pond/",
+      "category": "technology-engineering",
+      "difficulty": "medium",
+      "tags": [
+        "tide-mill",
+        "flap-gate",
+        "water-power"
+      ]
+    },
+    {
+      "id": "general-s5k-061-003",
+      "text": "Venice’s MOSE flood barriers normally lie full of water on the seabed. What is pumped in to displace the water and make them rise?",
+      "correctCompletion": "Compressed air",
+      "sourceName": "OECD territorial review of Venice",
+      "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2010/06/oecd-territorial-reviews-venice-italy-2010_g1ghc653/9789264083523-en.pdf#page=88",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "venice",
+        "mose",
+        "flood-barrier",
+        "buoyancy"
+      ]
+    },
+    {
+      "id": "general-s5k-066-002",
+      "text": "Unlike the high-wheeled penny-farthing, the 1885 Rover Safety Bicycle sent pedal power through a chain to which wheel?",
+      "correctCompletion": "The rear wheel",
+      "sourceName": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885",
+      "category": "technology-engineering",
+      "difficulty": "easy",
+      "tags": [
+        "rover",
+        "safety-bicycle",
+        "chain-drive"
+      ]
+    }
+  ]
+}

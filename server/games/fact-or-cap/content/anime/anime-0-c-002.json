@@ -1,0 +1,1116 @@
+{
+  "contentPackId": "anime-0-c-002",
+  "questions": [
+    {
+      "id": "anime-s5k-117-006",
+      "text": "On Ben-To, a title can read like a whole grocery label: a dish’s name followed by a number. What does that number measure?",
+      "correctCompletion": "The dish’s calories",
+      "sourceName": "Apple TV licensed Ben-To series and episode guide",
+      "sourceUrl": "https://tv.apple.com/jp/show/ben-to/umc.cmc.4uy7yt5fwij3hejrgusho7hxs?l=en",
+      "category": "ben-to",
+      "difficulty": "easy",
+      "tags": [
+        "titles",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-072-003",
+      "text": "An animator on the sci-fi film Birth says he’s never made it to the end of the movie he helped animate. What keeps happening when he tries to watch it?",
+      "correctCompletion": "He gets sleepy",
+      "sourceName": "Full Frontal: Interview with Shinsaku Kôzuma",
+      "sourceUrl": "https://fullfrontal.moe/shinsaku-kozuma/",
+      "category": "birth",
+      "difficulty": "medium",
+      "tags": [
+        "animator",
+        "interview",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-009-002",
+      "text": "Black Butler’s animation team didn’t just use 3D for big objects like cars. What surprisingly dainty piece of tableware did they have to match to hand-drawn characters?",
+      "correctCompletion": "Teacups",
+      "sourceName": "MANTANWEB: Black Butler Public School Arc staff interview on visual detail",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20250404dog00m200077000c.html",
+      "category": "black-butler",
+      "difficulty": "medium",
+      "tags": [
+        "cg-props",
+        "period-detail"
+      ]
+    },
+    {
+      "id": "anime-s5k-239-003",
+      "text": "In Black Butler’s Public School Arc, what does the student judged most gentlemanly in the cricket tournament get invited to?",
+      "correctCompletion": "A midnight tea party",
+      "sourceName": "Aniplex Black Butler Public School Arc official episode guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/kuroshitsuji-2024/story/",
+      "category": "black-butler",
+      "difficulty": "medium",
+      "tags": [
+        "sport",
+        "school-life"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-044",
+      "text": "When preparing to voice Asta in Black Clover, what did Gakuto Kajiwara save until last, after repeatedly reading and practicing the script?",
+      "correctCompletion": "Watching the video",
+      "sourceName": "Animation Scoop: Black Clover interview with director and Asta’s actor",
+      "sourceUrl": "https://www.animationscoop.com/interview-ayataka-tanemura-and-gakuto-kajiwara-the-desire-to-be-the-wizard-king-in-black-clover/",
+      "category": "black-clover",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "rehearsal"
+      ]
+    },
+    {
+      "id": "anime-s5k-157-001",
+      "text": "The Black Bulls eat a meal that restores their magic in Black Clover. What kind of animals do the cooking?",
+      "correctCompletion": "Sheep",
+      "sourceName": "TV Tokyo: Black Clover episode 137",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/24644_202008041825.html",
+      "category": "black-clover",
+      "difficulty": "easy",
+      "tags": [
+        "magic",
+        "cooking",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-157-002",
+      "text": "In Black Clover, the Black Bulls think their headquarters is haunted. What can the building’s real owner make the whole mansion do?",
+      "correctCompletion": "Change shape and move",
+      "sourceName": "TV Tokyo: Black Clover episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/bclover_1st/episodes/index_9.html",
+      "category": "black-clover",
+      "difficulty": "medium",
+      "tags": [
+        "magic",
+        "buildings",
+        "ghosts"
+      ]
+    },
+    {
+      "id": "anime-s5k-157-003",
+      "text": "In Black Clover’s Petit Clover special, what does Charmy take a bite of right before dreaming she’s surrounded by tiny versions of the other characters?",
+      "correctCompletion": "A poisonous mushroom",
+      "sourceName": "TV Tokyo: Black Clover episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/bclover_1st/episodes/index_9.html",
+      "category": "black-clover",
+      "difficulty": "medium",
+      "tags": [
+        "dreams",
+        "food",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-202-001",
+      "text": "Finral wants to break his habit of flirting with every woman he meets in Black Clover. What does he go to with Asta as a training exercise?",
+      "correctCompletion": "A singles mixer",
+      "sourceName": "TV Tokyo: Black Clover episode guide (4)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/bclover_1st/episodes/index_4.html",
+      "category": "black-clover",
+      "difficulty": "medium",
+      "tags": [
+        "romance",
+        "training"
+      ]
+    },
+    {
+      "id": "anime-s5k-210-002",
+      "text": "The high priest in Black Clover plans to calm an angry sea creature with Kiato’s dance. What is Kiato’s sister supposed to contribute?",
+      "correctCompletion": "A song",
+      "sourceName": "TV Tokyo: Black Clover episode guide (4)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/bclover_1st/episodes/index_4.html",
+      "category": "black-clover",
+      "difficulty": "easy",
+      "tags": [
+        "sea",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-b009-bleach-character-stock",
+      "text": "When beginning a new Bleach story arc, how does Tite Kubo test which characters fit the story?",
+      "correctCompletion": "he draws a group from the characters he keeps in mind and sees who fits",
+      "sourceName": "VIZ - Interview with Tite Kubo",
+      "sourceUrl": "https://www.viz.com/blog/posts/interview-tite-kubo-318",
+      "category": "bleach",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-process"
+      ]
+    },
+    {
+      "id": "anime-b009-bleach-earliest-influence",
+      "text": "Which manga did Tite Kubo call his earliest influence, praising its yokai designs?",
+      "correctCompletion": "GeGeGe no Kitaro",
+      "sourceName": "VIZ - Interview with Tite Kubo",
+      "sourceUrl": "https://www.viz.com/blog/posts/interview-tite-kubo-318",
+      "category": "bleach",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-b009-bleach-soundhound",
+      "text": "What phone app did Tite Kubo use while cruising around the city to identify songs he heard?",
+      "correctCompletion": "SoundHound",
+      "sourceName": "VIZ - Interview with Tite Kubo",
+      "sourceUrl": "https://www.viz.com/blog/posts/interview-tite-kubo-318",
+      "category": "bleach",
+      "difficulty": "easy",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-anecdote"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-002",
+      "text": "For a Bleach promo, the crew struggled to draw Rukia hiding in a closet from the right angle. How did they work it out?",
+      "correctCompletion": "staged and photographed the pose",
+      "sourceName": "Animate Times: Bleach Thousand-Year Blood War Directors Tomohisa Taguchi and Hikaru Murata",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1730445461",
+      "category": "bleach",
+      "difficulty": "medium",
+      "tags": [
+        "physical-reference",
+        "visual-layout"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-005",
+      "text": "Instead of making isolated rooms for Bleach: Thousand-Year Blood War, the staff built the Wahrwelt setting more like what kind of video game?",
+      "correctCompletion": "an open-world game",
+      "sourceName": "Animate Times: Bleach Thousand-Year Blood War Directors Tomohisa Taguchi and Hikaru Murata",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1730445461",
+      "category": "bleach",
+      "difficulty": "medium",
+      "tags": [
+        "environment-design",
+        "virtual-camera"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-010",
+      "text": "Yhwach’s actor kept getting tangled up in the way his Bleach dialogue was written. What workaround did he announce in his most imposing voice?",
+      "correctCompletion": "Rewrite it in hiragana",
+      "sourceName": "VIZ: Tite Kubo and Masakazu Morita interview",
+      "sourceUrl": "https://www.viz.com/blog/posts/tite-kubo-x-masakazu-morita-interview",
+      "category": "bleach",
+      "difficulty": "medium",
+      "tags": [
+        "voice-workaround",
+        "japanese-writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-102-006",
+      "text": "While returning as Ichigo for Bleach: Thousand-Year Blood War, his actor went back to school to stretch his range. What kind of voice work was he studying?",
+      "correctCompletion": "Narration",
+      "sourceName": "VIZ: Tite Kubo and Masakazu Morita interview",
+      "sourceUrl": "https://www.viz.com/blog/posts/tite-kubo-x-masakazu-morita-interview",
+      "category": "bleach",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "voice-acting",
+        "training"
+      ]
+    },
+    {
+      "id": "anime-s5k-220-001",
+      "text": "The women and men of Soul Society get into an argument at a New Year’s party in Bleach. What card game do they play to settle it?",
+      "correctCompletion": "Karuta",
+      "sourceName": "TV Tokyo, Bleach episode 303 synopsis",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/bleach_2012/episodes/episodes26/index.html",
+      "category": "bleach",
+      "difficulty": "medium",
+      "tags": [
+        "new-year",
+        "card-games"
+      ]
+    },
+    {
+      "id": "anime-s5k-220-002",
+      "text": "In Bleach, Yuzu washes Kon in his stuffed-lion body and adds flowers. What else does she put on him that makes him furious?",
+      "correctCompletion": "A doll’s dress",
+      "sourceName": "TV Tokyo, Bleach episode 15 synopsis",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/bleach_2012/episodes/episodes02/index.html",
+      "category": "bleach",
+      "difficulty": "medium",
+      "tags": [
+        "kon",
+        "wardrobe"
+      ]
+    },
+    {
+      "id": "anime-s5k-261-001",
+      "text": "Bleach character designer Masashi Kudo finally got to run a production himself on one short piece of the original series. What did he take charge of?",
+      "correctCompletion": "The final ending sequence",
+      "sourceName": "Full Frontal: Masashi Kudo interview",
+      "sourceUrl": "https://fullfrontal.moe/interview-masashi-kudo/",
+      "category": "bleach",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-170-001",
+      "text": "According to producer Yutaka Omatsu, he and the director first heard about the vampire anime Blood+ when they were summoned to what kind of restaurant?",
+      "correctCompletion": "A barbecue restaurant",
+      "sourceName": "Production I.G: Blood+ producer Yutaka Omatsu interview",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000223.html",
+      "category": "blood-plus",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-170-002",
+      "text": "The director of the third Blood+ opening wanted one particular color to jump out in each scene. Which French film by Jean-Pierre Jeunet gave him the idea?",
+      "correctCompletion": "Amélie",
+      "sourceName": "Production I.G: Making of the third Blood+ opening, part 2",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000548.html",
+      "category": "blood-plus",
+      "difficulty": "medium",
+      "tags": [
+        "opening",
+        "color",
+        "cinema"
+      ]
+    },
+    {
+      "id": "anime-s5k-170-003",
+      "text": "For the third Blood+ opening, an artist wanted two different textures from the same transparent animation cel. What did he do?",
+      "correctCompletion": "Drew on both sides",
+      "sourceName": "Production I.G: Making of the third Blood+ opening, part 2",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000548.html",
+      "category": "blood-plus",
+      "difficulty": "easy",
+      "tags": [
+        "backgrounds",
+        "animation",
+        "texture"
+      ]
+    },
+    {
+      "id": "anime-s5k-171-001",
+      "text": "The Blood+ team wanted a fresh look and went outside the studio for a character designer. Where did they scout freelance illustrators?",
+      "correctCompletion": "They searched the web",
+      "sourceName": "Production I.G: Blood+ producer Yutaka Omatsu interview",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000223.html",
+      "category": "blood-plus",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-171-002",
+      "text": "When the vampire fighter Saya moved from the 1960s-set film to the modern-day Blood+ anime, the producer went against his boss’s suggestion and gave her what haircut?",
+      "correctCompletion": "Short hair",
+      "sourceName": "Production I.G: Blood+ producer Yutaka Omatsu interview",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000223.html",
+      "category": "blood-plus",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "hair",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-212-001",
+      "text": "For the third Blood+ opening, the color designer brought in a book on Austrian architect Hundertwasser. Which part of a bathroom did she want his patterns to inspire?",
+      "correctCompletion": "The tiles",
+      "sourceName": "Production I.G interview with the third Blood+ opening crew",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000548.html",
+      "category": "blood-plus",
+      "difficulty": "medium",
+      "tags": [
+        "architecture",
+        "color-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-235-001",
+      "text": "The Blood+ crew scouted real Okinawa locations. What kind of place in Koza made such an impression on the producer that he recreated a similar one in the anime?",
+      "correctCompletion": "A Filipino pub",
+      "sourceName": "Production I.G interview with producer Yutaka Omatsu",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/20_/s08_/000223.html",
+      "category": "blood-plus",
+      "difficulty": "medium",
+      "tags": [
+        "location-scouting",
+        "real-world-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-055-004",
+      "text": "Blood: The Last Vampire received some funding because its digital techniques were thought to be useful to the animation industry. Who helped pay for the vampire film?",
+      "correctCompletion": "The Japanese government",
+      "sourceName": "Anime News Network: Interview with Production I.G. about Blood: The Last Vampire",
+      "sourceUrl": "https://my.worldacg.com/feature/2000-08-01",
+      "category": "blood-the-last-vampire",
+      "difficulty": "medium",
+      "tags": [
+        "funding",
+        "digital-film",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-051-008",
+      "text": "The Blue Box team wanted the high-school sports to feel authentic. What kind of advisers did they consider bringing in, then decide would make the students look too polished?",
+      "correctCompletion": "Professional athletes",
+      "sourceName": "Anime News Network: Creating Realism in a Sports-Romance Anime, Blue Box director and writer interview",
+      "sourceUrl": "https://my.worldacg.com/interview/2025-01-08/creating-realism-in-a-sports-romance-anime-an-with-blue-box-director-yuichiro-yano-and-series-/.219159",
+      "category": "blue-box",
+      "difficulty": "medium",
+      "tags": [
+        "sports",
+        "research",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-043",
+      "text": "While recording Blue Giant, the professional saxophonist playing teenage Dai got an unusual request from the music director. What was it?",
+      "correctCompletion": "play a little worse",
+      "sourceName": "Blue Giant Official Movie Site: Production Notes",
+      "sourceUrl": "https://bluegiant-movie.jp/productionnote.html",
+      "category": "blue-giant",
+      "difficulty": "easy",
+      "tags": [
+        "performance-direction",
+        "jazz"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-046",
+      "text": "To make the drumming in Blue Giant sound like a beginner’s, what detail of the real drummer’s technique did the team focus on?",
+      "correctCompletion": "how he held the drumsticks",
+      "sourceName": "Blue Giant Official Movie Site: Production Notes",
+      "sourceUrl": "https://bluegiant-movie.jp/productionnote.html",
+      "category": "blue-giant",
+      "difficulty": "easy",
+      "tags": [
+        "recording-detail",
+        "jazz"
+      ]
+    },
+    {
+      "id": "anime-s5k-090-001",
+      "text": "A saxophonist couldn’t improvise the same solo twice for Blue Giant. What did the crew turn the first take into so another player could repeat it while moving for the camera?",
+      "correctCompletion": "Sheet music",
+      "sourceName": "Animation World Network: Blue Giant: The Challenge of Animating Vibrant Jazz Soloists",
+      "sourceUrl": "https://www.awn.com/animationworld/blue-giant-challenge-animating-vibrant-jazz-soloists",
+      "category": "blue-giant",
+      "difficulty": "medium",
+      "tags": [
+        "jazz",
+        "production",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-090-002",
+      "text": "To help Blue Giant’s hand-drawn and 3D musicians match, the artists copied a shading technique from the manga. How did they draw the shadows?",
+      "correctCompletion": "with horizontal and vertical lines",
+      "sourceName": "Animation World Network: Blue Giant: The Challenge of Animating Vibrant Jazz Soloists",
+      "sourceUrl": "https://www.awn.com/animationworld/blue-giant-challenge-animating-vibrant-jazz-soloists",
+      "category": "blue-giant",
+      "difficulty": "medium",
+      "tags": [
+        "visual-style",
+        "manga",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-125-003",
+      "text": "The director of Blue Giant started out as a casual jazz listener. Before making the film got too busy, what instrument did he take lessons on?",
+      "correctCompletion": "Saxophone",
+      "sourceName": "Anime Corner interview with Blue Giant director Yuzuru Tachikawa",
+      "sourceUrl": "https://animecorner.me/interview-director-yuzuru-tachikawa-talks-blue-giant/",
+      "category": "blue-giant",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "research"
+      ]
+    },
+    {
+      "id": "anime-s5k-125-004",
+      "text": "The Blue Giant director initially thought the manga would work better on TV. What did its creator want viewers to experience at real jazz-club volume?",
+      "correctCompletion": "The band’s live performances",
+      "sourceName": "Blue Giant official film production notes",
+      "sourceUrl": "https://bluegiant-movie.jp/productionnote.html",
+      "category": "blue-giant",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-147-003",
+      "text": "The director of Blue Giant rarely worked on the script directly with the manga’s creator. Who from the manga team was his closest writing partner?",
+      "correctCompletion": "Its former editor",
+      "sourceName": "Anime Corner: Interview with Yuzuru Tachikawa",
+      "sourceUrl": "https://animecorner.me/interview-director-yuzuru-tachikawa-talks-blue-giant/",
+      "category": "blue-giant",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "writing",
+        "manga"
+      ]
+    },
+    {
+      "id": "anime-s5k-209-002",
+      "text": "The saxophonists the Blue Giant director saw in concert played with relaxed posture. What did he ask the motion-capture performer to do differently for Dai?",
+      "correctCompletion": "Move much more boldly",
+      "sourceName": "Animate Times: Blue Giant director Yuzuru Tachikawa interview (2)",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1676943858&p=2",
+      "category": "blue-giant",
+      "difficulty": "easy",
+      "tags": [
+        "motion-capture",
+        "jazz"
+      ]
+    },
+    {
+      "id": "anime-b006-blue-lock-chapter-two",
+      "text": "Blue Lock’s first and second manga chapters each had how many pages?",
+      "correctCompletion": "80 pages",
+      "sourceName": "Anime Corner interview with Blue Lock staff",
+      "sourceUrl": "https://animecorner.me/interview-blue-locks-kazuki-ura-ryoya-arisawa-and-megumu-tsuchiya-on-production-experiences-and-season-2/",
+      "category": "blue-lock",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "blue-lock"
+      ]
+    },
+    {
+      "id": "anime-b009-bluelock-frames",
+      "text": "About how many frames did Blue Lock chief animation director Tomoko Mori say one particularly demanding cut took?",
+      "correctCompletion": "about 2,000 frames",
+      "sourceName": "Anime Trending - Blue Lock chief animation directors interview",
+      "sourceUrl": "https://anitrendz.net/news/2024/05/27/interview-blue-lock-chief-animation-directors-tomoko-mori-and-kenji-tanabe-discuss-their-work-and-production-challenges/",
+      "category": "blue-lock",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "animation-process"
+      ]
+    },
+    {
+      "id": "anime-b009-bluelock-life-hp",
+      "text": "When a Blue Lock cut showed an emotionally draining moment, what game resources did chief animation director Tomoko Mori compare it to depleting?",
+      "correctCompletion": "a character’s life and HP",
+      "sourceName": "Anime Trending - Blue Lock chief animation directors interview",
+      "sourceUrl": "https://anitrendz.net/news/2024/05/27/interview-blue-lock-chief-animation-directors-tomoko-mori-and-kenji-tanabe-discuss-their-work-and-production-challenges/",
+      "category": "blue-lock",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "production-anecdote"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-043",
+      "text": "Blue Lock’s anime team built detailed CG models of what surprisingly specific body part to make its action look right?",
+      "correctCompletion": "Feet",
+      "sourceName": "Anime News Network: How Blue Lock Anime Brings the Action to Life",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-07-26/how-blue-lock-anime-brings-the-action-to-life/.213204",
+      "category": "blue-lock",
+      "difficulty": "medium",
+      "tags": [
+        "cg-modeling",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-062-001",
+      "text": "Blue Lock's Isagi actor apologized to Barou's actor in advance because his next line called the veteran a ____.",
+      "correctCompletion": "donkey",
+      "sourceName": "Anime Corner: Interview with Kazuki Ura, Ryoya Arisawa and Megumu Tsuchiya",
+      "sourceUrl": "https://animecorner.me/interview-blue-locks-kazuki-ura-ryoya-arisawa-and-megumu-tsuchiya-on-production-experiences-and-season-2/",
+      "category": "blue-lock",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "recording",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-b009-blueperiod-art-sports",
+      "text": "Blue Period creator Tsubasa Yamaguchi framed learning art through what familiar manga genre’s point of view?",
+      "correctCompletion": "a sportsmanship perspective",
+      "sourceName": "Anime Corner - Interview with Blue Period creator Tsubasa Yamaguchi",
+      "sourceUrl": "https://animecorner.me/interview-tsubasa-yamaguchi-author-of-blue-period/",
+      "category": "blue-period",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-b009-blueperiod-store-observation",
+      "text": "Which two manga genres did Yamaguchi observe prominently displayed at her bookstore when planning Blue Period?",
+      "correctCompletion": "fantasy and sports",
+      "sourceName": "Anime Corner - Interview with Blue Period creator Tsubasa Yamaguchi",
+      "sourceUrl": "https://animecorner.me/interview-tsubasa-yamaguchi-author-of-blue-period/",
+      "category": "blue-period",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-032",
+      "text": "Michiru needs proof she used to be human in BNA. What stolen item does she go to Rabbit Town to get back?",
+      "correctCompletion": "her student ID",
+      "sourceName": "Netflix: BNA Episode Guide",
+      "sourceUrl": "https://www.netflix.com/in/title/81220429",
+      "category": "bna",
+      "difficulty": "easy",
+      "tags": [
+        "lost-object",
+        "identity"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-035",
+      "text": "In BNA, Michiru joins a baseball team even though it isn’t her favorite sport. Which sport would she rather be playing?",
+      "correctCompletion": "basketball",
+      "sourceName": "Netflix: BNA Episode Guide",
+      "sourceUrl": "https://www.netflix.com/in/title/81220429",
+      "category": "bna",
+      "difficulty": "easy",
+      "tags": [
+        "sports-switch",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-003-038",
+      "text": "Michiru meets an albatross beastman in BNA when he makes a dramatic entrance. Where does he crash-land?",
+      "correctCompletion": "in her house",
+      "sourceName": "Netflix: BNA Episode Guide",
+      "sourceUrl": "https://www.netflix.com/in/title/81220429",
+      "category": "bna",
+      "difficulty": "medium",
+      "tags": [
+        "unexpected-arrival",
+        "animal-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-007-004",
+      "text": "Michiru’s face in BNA ended up with one big marking instead of two rings. How did the character designer stumble onto that version?",
+      "correctCompletion": "He drew it from memory",
+      "sourceName": "scrmbl: Character designer Yusuke Yoshigaki on BNA",
+      "sourceUrl": "https://scrmbl.com/post/yusuke-yoshigaki-bna-interview",
+      "category": "bna",
+      "difficulty": "medium",
+      "tags": [
+        "happy-accident",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-101-001",
+      "text": "Michiru in BNA: Brand New Animal is a Japanese tanuki. What animal did the creators consider making her instead, because audiences overseas would recognize it more easily?",
+      "correctCompletion": "A raccoon",
+      "sourceName": "scrmbl: Yoh Yoshinari on BNA: Brand New Animal",
+      "sourceUrl": "https://scrmbl.com/post/yoh-yoshinari-bna-interview",
+      "category": "bna",
+      "difficulty": "easy",
+      "tags": [
+        "characters",
+        "production",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-101-002",
+      "text": "In BNA: Brand New Animal, power in Anima-City is split between the administration, a religion and a big business. What industry is that business in?",
+      "correctCompletion": "Pharmaceuticals",
+      "sourceName": "scrmbl: Yoh Yoshinari on BNA: Brand New Animal",
+      "sourceUrl": "https://scrmbl.com/post/yoh-yoshinari-bna-interview",
+      "category": "bna",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "sci-fi",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-043-002",
+      "text": "When Bobobo-bo Bo-bobo moved to a morning TV slot, the team tried to draw in more viewers by turning which playground game into a fortune-telling segment?",
+      "correctCompletion": "rock-paper-scissors",
+      "sourceName": "Animate Times: Bobobo-bo Bo-bobo production staff interview, part two",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1791347982&p=2",
+      "category": "bobobo-bo-bo-bobo",
+      "difficulty": "hard",
+      "tags": [
+        "broadcast-gimmick",
+        "playground-game"
+      ]
+    },
+    {
+      "id": "anime-s5k-043-006",
+      "text": "One Bobobo-bo Bo-bobo staffer kept getting assigned the musical jokes. What did she record herself doing and hand the actors on CDs?",
+      "correctCompletion": "Singing the joke songs",
+      "sourceName": "Animate Times: Bobobo-bo Bo-bobo production staff interview, part two",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1791347982&p=2",
+      "category": "bobobo-bo-bo-bobo",
+      "difficulty": "medium",
+      "tags": [
+        "guide-recording",
+        "musical-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-200-003",
+      "text": "The ruler in Bobobo-bo Bo-bobo sends out squads to give everyone on Earth the same look. What does he want the entire planet to look like?",
+      "correctCompletion": "Completely bald",
+      "sourceName": "Toei Animation: Bobobo-bo Bo-bobo series overview",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/bo-bobo/",
+      "category": "bobobo-bo-bo-bobo",
+      "difficulty": "easy",
+      "tags": [
+        "hair",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-036",
+      "text": "In one Bocchi the Rock! gag, Bocchi breaks up into tiny particles that leave her bandmates struggling. What does she turn into?",
+      "correctCompletion": "spores",
+      "sourceName": "Animate Times: Bocchi the Rock! Kessoku Band Album Interview With Ikumi Hasegawa",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1672128816",
+      "category": "bocchi-the-rock",
+      "difficulty": "medium",
+      "tags": [
+        "surreal-gag",
+        "visual-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-106-005",
+      "text": "Before Bocchi’s voice cracked into an electric-sounding scream in Bocchi the Rock!, how did her actor describe the sound she’d tried first?",
+      "correctCompletion": "A giant monster’s roar",
+      "sourceName": "Anime News Network: Bocchi the Rock! staff on growth and change",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-07-12/bocchi-the-rock-staff-reflect-on-growth-and-change/.213092",
+      "category": "bocchi-the-rock",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "production",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-210-003",
+      "text": "Friends and family cancel one by one before Kessoku Band’s first gig as a four-piece in Bocchi the Rock! What’s keeping them away?",
+      "correctCompletion": "A typhoon",
+      "sourceName": "Bocchi the Rock! official episode 8",
+      "sourceUrl": "https://bocchi.rocks/tv/story/?id=08",
+      "category": "bocchi-the-rock",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "weather"
+      ]
+    },
+    {
+      "id": "anime-s5k-228-001",
+      "text": "A Bocchi the Rock! tie-in in Shimokitazawa came together after Hitori’s voice actor casually mentioned her favorite burger on the official radio show. What was in it?",
+      "correctCompletion": "Spam",
+      "sourceName": "Aniplex interview on the Bocchi the Rock! project",
+      "sourceUrl": "https://www.aniplex.co.jp/company/story/04/",
+      "category": "bocchi-the-rock",
+      "difficulty": "medium",
+      "tags": [
+        "radio",
+        "food-promo"
+      ]
+    },
+    {
+      "id": "anime-s5k-228-002",
+      "text": "In Bocchi the Rock!, Hitori leaves her summer calendar open in case the band invites her out. Where do they take her when they realize she’s been waiting all summer?",
+      "correctCompletion": "Enoshima",
+      "sourceName": "Aniplex, Bocchi the Rock! official episode guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/bocchi/story/",
+      "category": "bocchi-the-rock",
+      "difficulty": "medium",
+      "tags": [
+        "summer-break",
+        "day-trip"
+      ]
+    },
+    {
+      "id": "anime-s5k-271-003",
+      "text": "In Bocchi the Rock!, Kessoku Band needs money to play its next gig. Where does Nijika suggest the musicians pick up shifts?",
+      "correctCompletion": "At their live music club",
+      "sourceName": "Crunchyroll: Bocchi the Rock! See You Tomorrow",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G2XUNXENE/see-you-tomorrow",
+      "category": "bocchi-the-rock",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "music",
+        "work"
+      ]
+    },
+    {
+      "id": "anime-s5k-234-002",
+      "text": "In Break of Dawn, a crashed spacecraft has hidden in plain sight for decades. What ordinary place has it been disguised as all that time?",
+      "correctCompletion": "A housing complex",
+      "sourceName": "GAGA, Break of Dawn international sales synopsis",
+      "sourceUrl": "https://www.gaga.co.jp/intls/break-of-dawn/",
+      "category": "break-of-dawn",
+      "difficulty": "medium",
+      "tags": [
+        "spaceship",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-191-002",
+      "text": "Bubble’s director had something built so he could move it around on a computer while planning how high the parkour jumps should be. What was it?",
+      "correctCompletion": "A 3D model of the city",
+      "sourceName": "Full Frontal: Tetsurô Araki interview",
+      "sourceUrl": "https://fullfrontal.moe/tetsuro-araki/",
+      "category": "bubble",
+      "difficulty": "medium",
+      "tags": [
+        "parkour",
+        "storyboards"
+      ]
+    },
+    {
+      "id": "anime-s5k-192-001",
+      "text": "The director of Bubble initially pitched a monster story. When his producer pushed back, he swapped in a futuristic spin on what fairy tale?",
+      "correctCompletion": "The Little Mermaid",
+      "sourceName": "Full Frontal: Tetsurô Araki interview",
+      "sourceUrl": "https://fullfrontal.moe/tetsuro-araki/",
+      "category": "bubble",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "fairy-tales"
+      ]
+    },
+    {
+      "id": "anime-s5k-107-001",
+      "text": "In Buddy Daddies, Kazuki is fed up with cooking for two picky eaters. What do Miri and Rei demand instead of dinner, just before he walks out?",
+      "correctCompletion": "French toast",
+      "sourceName": "Buddy Daddies official site: Episode 7",
+      "sourceUrl": "https://buddy-animeproject.com/story/?id=07",
+      "category": "buddy-daddies",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-107-002",
+      "text": "Miri lives with two hitmen in Buddy Daddies. What does her preschool assign her to research and report back to the class about?",
+      "correctCompletion": "Her dad’s job",
+      "sourceName": "Buddy Daddies official site: Episode 5",
+      "sourceUrl": "https://buddy-animeproject.com/story/?id=05",
+      "category": "buddy-daddies",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-107-003",
+      "text": "In Buddy Daddies, Kazuki and Rei put their underworld skills to work on the paperwork for something ordinary. Where are they trying to get Miri a place?",
+      "correctCompletion": "Daycare",
+      "sourceName": "Buddy Daddies official site: Episode 4",
+      "sourceUrl": "https://buddy-animeproject.com/story/?id=04",
+      "category": "buddy-daddies",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "childcare"
+      ]
+    },
+    {
+      "id": "anime-s5k-049-003",
+      "text": "In the future of BULLET/BULLET, floppy disks are still useful, but you don’t save files on them. What do people use them as?",
+      "correctCompletion": "Keys",
+      "sourceName": "Anime News Network: Car Chases, Analog Technology, and Social Commentary, interview with Sunghoo Park",
+      "sourceUrl": "https://my.worldacg.com/interview/2025-07-16/car-chases-analog-technology-and-social-commentary-an-with-bullet-bullet-director-sunghoo-park/.226561",
+      "category": "bullet-bullet",
+      "difficulty": "medium",
+      "tags": [
+        "props",
+        "retro-technology",
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-012",
+      "text": "When Bungo Stray Dogs creator Kafka Asagiri gets writer’s block, which superhero movie does he put on?",
+      "correctCompletion": "The Avengers",
+      "sourceName": "Anime Trending: Bungo Stray Dogs Creator Kafka Asagiri Shares Creative Philosophy and Insights",
+      "sourceUrl": "https://anitrendz.net/news/2023/10/17/interview-bungo-stray-dogs-creator-kafka-asagiri-shares-creative-philosophy-and-insights/",
+      "category": "bungo-stray-dogs",
+      "difficulty": "medium",
+      "tags": [
+        "writing-ritual",
+        "film-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-004-043",
+      "text": "When the Bungo Stray Dogs composer received a request for a cue with singing, what did he sometimes deliver instead?",
+      "correctCompletion": "an instrumental",
+      "sourceName": "Animate Times: Taku Iwasaki on Bungo Stray Dogs Music",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1775634920",
+      "category": "bungo-stray-dogs",
+      "difficulty": "medium",
+      "tags": [
+        "composer-choice",
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "anime-s5k-021-001",
+      "text": "At the Bungo Stray Dogs anniversary exhibit, visitors saw drafts written by Atsushi’s real-life namesake, plus a painting he once owned. What animal was in the painting?",
+      "correctCompletion": "A tiger",
+      "sourceName": "Nippon.com: Firsthand coverage of the Bungo Stray Dogs anniversary exhibit",
+      "sourceUrl": "https://www.nippon.com/en/articles/-/19809",
+      "category": "bungo-stray-dogs",
+      "difficulty": "medium",
+      "tags": [
+        "exhibition",
+        "real-life-parallel"
+      ]
+    },
+    {
+      "id": "anime-s5k-119-004",
+      "text": "Kafka Asagiri compared Bungo Stray Dogs’ Dazai to a food with nothing in the middle, because even his actor doesn’t know what’s at his core. What food?",
+      "correctCompletion": "A doughnut",
+      "sourceName": "Anime Expo 2023 Kafka Asagiri panel, reported by Anime Corner",
+      "sourceUrl": "https://animecorner.me/bungo-stray-dogs-author-kafka-asagiri-attends-anime-expo-2023-explains-why-dazai-is-a-donut/",
+      "category": "bungo-stray-dogs",
+      "difficulty": "easy",
+      "tags": [
+        "character-writing",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-119-005",
+      "text": "The title behind Bungo Stray Dogs’ Dark Era arc borrows an idea from Picasso. Which color was in the name of the period that inspired it?",
+      "correctCompletion": "Blue",
+      "sourceName": "Anime Expo 2023 Kafka Asagiri panel, reported by Anime Corner",
+      "sourceUrl": "https://animecorner.me/bungo-stray-dogs-author-kafka-asagiri-attends-anime-expo-2023-explains-why-dazai-is-a-donut/",
+      "category": "bungo-stray-dogs",
+      "difficulty": "medium",
+      "tags": [
+        "painting",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-257-003",
+      "text": "In one Bungo Stray Dogs WAN! episode, rivals Atsushi and Akutagawa compete for Dazai’s attention. Where is Dazai in charge of them?",
+      "correctCompletion": "A preschool",
+      "sourceName": "Crunchyroll Bungo Stray Dogs WAN! licensed episode guide",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G14U43ZXX/bungo-stray-dogs-preschool",
+      "category": "bungo-stray-dogs",
+      "difficulty": "easy",
+      "tags": [
+        "anime-spin-off",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-074-003",
+      "text": "In Campfire Cooking in Another World, the wind goddess offers Mukohda a magic boost in exchange for a weekly delivery of ____.",
+      "correctCompletion": "sweets",
+      "sourceName": "Apple TV: Campfire Cooking in Another World season 1 episode guide",
+      "sourceUrl": "https://tv.apple.com/in/show/campfire-cooking-in-another-world-with-my-absurd-skill/umc.cmc.u0b79g0lrvo94seyg9z6uabm",
+      "category": "campfire-cooking-in-another-world",
+      "difficulty": "easy",
+      "tags": [
+        "fantasy",
+        "bargains",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-021-005",
+      "text": "The Candy Caries crew carefully controlled reflections on their glass stop-motion set. Why would the director sometimes leave a hint of reflection in a shot?",
+      "correctCompletion": "to keep it from looking computer-generated",
+      "sourceName": "Sculptors Lab: Candy Caries director interview, filming and production",
+      "sourceUrl": "https://sculptors.jp/topics/31214",
+      "category": "candy-caries",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "visible-imperfection"
+      ]
+    },
+    {
+      "id": "anime-s5k-021-007",
+      "text": "Candy Caries is a stop-motion anime about a child and a cavity. In a giveaway, one winner got a ten-year supply of ____.",
+      "correctCompletion": "toothbrushes",
+      "sourceName": "ORICON News: Candy Caries cast and director at the dental health event",
+      "sourceUrl": "https://www.oricon.co.jp/news/2459089/full/",
+      "category": "candy-caries",
+      "difficulty": "medium",
+      "tags": [
+        "promotion",
+        "themed-giveaway"
+      ]
+    },
+    {
+      "id": "anime-s5k-193-003",
+      "text": "In Captain Tsubasa’s 2018 anime, how does Tsubasa send a written challenge from a hill to a goalkeeper’s home?",
+      "correctCompletion": "He writes it on a ball and kicks it there",
+      "sourceName": "TV Tokyo: Captain Tsubasa (2018) episode guide, page 6",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/captaintsubasa2018/episodes/index_6.html",
+      "category": "captain-tsubasa",
+      "difficulty": "easy",
+      "tags": [
+        "football",
+        "rivals"
+      ]
+    },
+    {
+      "id": "anime-s5k-197-003",
+      "text": "In Captain Tsubasa, Wakabayashi expects to face star striker Tsubasa head-on in their big school match. What position does Tsubasa actually start in?",
+      "correctCompletion": "Center-back",
+      "sourceName": "TV Tokyo: Captain Tsubasa (2018) episode guide, page 5",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/captaintsubasa2018/episodes/index_5.html",
+      "category": "captain-tsubasa",
+      "difficulty": "easy",
+      "tags": [
+        "football",
+        "strategy"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-001",
+      "text": "The director of Cardcaptor Sakura: The Sealed Card is afraid of heights. Which ride did he have to try over and over while scouting amusement parks?",
+      "correctCompletion": "a Ferris wheel",
+      "sourceName": "Animate Times: Cardcaptor Sakura – The Sealed Card 25th-Anniversary Screening",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1752555679",
+      "category": "cardcaptor-sakura",
+      "difficulty": "easy",
+      "tags": [
+        "location-research",
+        "production-mishap"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-004",
+      "text": "For Cardcaptor Sakura: The Sealed Card, animators moved tiny figures through a model of which fairground attraction to plan their shots?",
+      "correctCompletion": "a house of mirrors",
+      "sourceName": "Animate Times: Cardcaptor Sakura – The Sealed Card 25th-Anniversary Screening",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1752555679",
+      "category": "cardcaptor-sakura",
+      "difficulty": "medium",
+      "tags": [
+        "physical-model",
+        "staging"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-007",
+      "text": "Before Sakura Tange returned to the studio for Cardcaptor Sakura: Clear Card, she got to try out Sakura’s voice in front of fans. What was the occasion?",
+      "correctCompletion": "Sakura’s birthday celebration",
+      "sourceName": "Animate Times: Cardcaptor Sakura: Clear Card Interview With Sakura Tange and Aya Hisakawa",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1515116402",
+      "category": "cardcaptor-sakura",
+      "difficulty": "medium",
+      "tags": [
+        "live-voice-event",
+        "return-to-role"
+      ]
+    },
+    {
+      "id": "anime-s5k-044-002",
+      "text": "Sakura’s house turns into a miniature rainforest in Cardcaptor Sakura. One magic card is helping the Wood card, but what has covered up its name?",
+      "correctCompletion": "An ink stain",
+      "sourceName": "Apple TV: Cardcaptor Sakura ‘Sakura’s Exhausting Sunday’",
+      "sourceUrl": "https://tv.apple.com/us/episode/sakuras-exhausting-sunday/umc.cmc.1w0kh4qwkajx3pzgddnkyto3s?showId=umc.cmc.55qy45fdofrfuiugk7lkt184e",
+      "category": "cardcaptor-sakura",
+      "difficulty": "medium",
+      "tags": [
+        "magic-mystery",
+        "unreadable-clue"
+      ]
+    },
+    {
+      "id": "anime-s5k-044-006",
+      "text": "When Sakura falls into Alice in Wonderland in Cardcaptor Sakura, which royal role does Kero play?",
+      "correctCompletion": "the evil queen",
+      "sourceName": "Apple TV: Cardcaptor Sakura ‘Sakura in Wonderland’",
+      "sourceUrl": "https://tv.apple.com/us/episode/sakura-in-wonderland/umc.cmc.44kkgocyp4vee6ri95xax8wma?showId=umc.cmc.55qy45fdofrfuiugk7lkt184e",
+      "category": "cardcaptor-sakura",
+      "difficulty": "medium",
+      "tags": [
+        "book-world",
+        "unlikely-casting"
+      ]
+    },
+    {
+      "id": "anime-s5k-103-001",
+      "text": "Kero’s actor recorded in a different booth for Cardcaptor Sakura: Clear Card. What did Sakura’s actor start wearing even in scenes without Kero, so her voice would stay consistent?",
+      "correctCompletion": "Headphones",
+      "sourceName": "Animate Times: Sakura Tange and Aya Hisakawa on Cardcaptor Sakura: Clear Card",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1515116402",
+      "category": "cardcaptor-sakura",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "voice-acting",
+        "recording"
+      ]
+    }
+  ]
+}

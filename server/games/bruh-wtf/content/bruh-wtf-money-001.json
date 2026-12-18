@@ -1,0 +1,871 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-money-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b001-dragon-expense",
+      "prompt": "A tiny dragon hires {{player1}} to audit its treasure. What expense does it insist is a business necessity?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "target-one",
+        "tone-absurd",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-b003-23-what-would-player1-do-to-look-rich-for-exactly",
+      "prompt": "What would {{player1}} do to look rich for exactly twelve minutes?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-b003-r06-rent-the-free-thing",
+      "prompt": "What would {{player1}} try to charge people to rent, even though it is normally free?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-001-016",
+      "prompt": "Every coin {{player1}} spends comes back with a sticky note. What does the note on the latest coin say that makes them keep it?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-004-020",
+      "prompt": "{{player1}} walks out of a fortune teller's tent with an invoice dated next year. What one expense do they cancel right now?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-005-014",
+      "prompt": "At a fancy dinner, {{player1}} gets a second menu with lower prices. What do they have to give up to order from it?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-005-018",
+      "prompt": "{{player1}} talks their way out of paying for a broken vase. What did they promise to do every Tuesday instead?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-006-017",
+      "prompt": "{{player1}} agrees to watch a lemonade stand for a minute. When the kid gets back, what have they been accepting instead of money?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-007-003",
+      "prompt": "{{player1}} is told to put a coin in every place they want to revisit. Which place is now knee-deep in coins?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-007-008",
+      "prompt": "{{player1}} advertises a one-person boat for sale but won't get out of it. What's the condition of taking it home?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-008-018",
+      "prompt": "A magician pulls {{player1}}’s wallet out of a sealed envelope. What do they ask the magician to make disappear from inside the wallet?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-009-024",
+      "prompt": "{{player1}} hands over a receipt for the broken window. It lists one thing besides glass. What do they insist is part of the repair?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-010-005",
+      "prompt": "{{player1}} posts a “Free to a good home” sign. What gets handed straight back with a tip to keep it?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-010-019",
+      "prompt": "{{player1}} tosses a coin to settle who pays for coffee. It lands upright. What third option do they announce?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-011-002",
+      "prompt": "{{player1}} finds a delivery driver eating the food in the lobby. What does the driver offer as a five-star replacement?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-011-021",
+      "prompt": "{{player1}} is looking for a lost dog and puts up a sign offering no money. What's the substitute reward that works by lunchtime?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-012-018",
+      "prompt": "{{player1}} tries to split the bill by how much fun everyone had. What does the quietest person say to earn a refund?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-012-022",
+      "prompt": "At the coin laundry, {{player1}} is a coin short. Name the thing that gets the machine to start anyway.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-013-012",
+      "prompt": "The shop window says “Everything must go.” {{player1}} points at something that isn't for sale. Give the clerk's line that makes them walk out without it.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-013-023",
+      "prompt": "Only one person sent {{player1}} a birthday card: the landlord. Finish the inscription after “Many happy returns, except…”",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-014-009",
+      "prompt": "At the lemonade stand, {{player1}} posts a five-minute sign that draws a much bigger crowd than the lemonade. Write the sign.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-015-018",
+      "prompt": "There's a stool on top of a table in the pub, and {{player1}} is charging for it. Write the one very honest perk on the booking slip.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-015-024",
+      "prompt": "{{player1}} is selling a raincoat that leaks. Write the tag boasting about the one thing it actually keeps out.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-016-010",
+      "prompt": "A tiny man at a tollbooth refuses {{player1}}'s cash. Type the one-line receipt after they finally pay with something they had in the glove box.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-016-024",
+      "prompt": "“All expenses paid” gets {{player1}} onto the boat. Finish the captain's next sentence: “Of course, you'll still owe us for…”",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-017-018",
+      "prompt": "An auctioneer asks {{player1}} to describe their beloved mug without using “sentimental.” Give us the line that gets the auctioneer to keep it.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-017-024",
+      "prompt": "The jeweler offers {{player1}} one free repair. They didn't bring jewelry. Name the everyday thing they put on the velvet mat.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-018-019",
+      "prompt": "The checkout clerk asks {{player1}} if they want a bag for one grape. Give the only reason they'd say yes.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-019-004",
+      "prompt": "Write the review {{player1}} leaves after paying for a “private” room with a curtain the length of a tea towel.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-019-010",
+      "prompt": "The pawn shop offers {{player1}} more for the box than for what’s inside. What does the clerk say to seal the deal?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-020-010",
+      "prompt": "“Manual sold separately.” Write the first instruction {{player1}} gets after paying more for the manual than the thing itself.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-021-012",
+      "prompt": "A pelican steals a fish right off {{player1}}'s plate. The waiter clears the plate and says the pelican has a tab. Write its latest charge.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-021-018",
+      "prompt": "“Sorry, no refunds on smiles.” Give {{player1}} the comeback after paying for a photo where the only person smiling is the photographer.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-024-017",
+      "prompt": "Finish {{player1}}'s review of the all-you-can-eat buffet: “They never said I'd have to finish the…”",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-024-025",
+      "prompt": "{{player1}} spots a vending machine selling tiny umbrellas that won’t open. What alternative use does the sales pitch promise?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-025-007",
+      "prompt": "“Worn once.” Write the next line of {{player1}}'s listing for a pair of shoes with the laces tied to each other.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-025-020",
+      "prompt": "The terminal asks {{player1}} to insert their card “confidently.” Give the sentence they practice while the queue waits.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-026-006",
+      "prompt": "The checkout asks “Do you need a receipt?” {{player1}} asks for a witness instead. Give the single claim they need corroborated.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-027-007",
+      "prompt": "In the candlelit restaurant, {{player1}} notices a price tag on the candle. Write the server's defense after it shows up on the bill.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-027-011",
+      "prompt": "A return form asks {{player1}} why the trampoline was “not as pictured.” Write the answer without mentioning bouncing or size.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-027-018",
+      "prompt": "The first pitch at {{player1}}'s bake sale earns a refund from someone who didn't buy anything. Give the reason they demand it anyway.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-029-019",
+      "prompt": "The promised mansion turns out to be a child's dollhouse. Give the first sentence of {{player1}}'s property tour without revealing the scale.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-030-012",
+      "prompt": "After an unexpected windfall, {{player1}} buys one thing for the whole street. Write the instruction on its donation plaque.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-030-013",
+      "prompt": "The kid sells a drawing to {{player1}} for “one compliment, upfront.” Write the compliment that makes them throw in the frame.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-031-012",
+      "prompt": "The owner says they'll refund {{player1}}'s umbrella if it wasn't used. Write the one kind of evidence the inspector finds that isn't wet.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-031-015",
+      "prompt": "“Will that be all?” asks the stationery clerk. {{player1}} puts one pen back to keep the bill under a million. Name the other item they buy.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-031-025",
+      "prompt": "A dance studio bills {{player1}} for exactly one step. Give the name on the receipt that makes them proud enough to frame it.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-033-010",
+      "prompt": "A trumpet starts playing whenever {{player1}} tells the truth. Give the sentence they say to a sales rep that turns the whole shop to look.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-034-020",
+      "prompt": "At the ticket window, {{player1}} is offered a child ticket for their inflatable kayak. Write the polite correction they give for its actual age.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-036-011",
+      "prompt": "The return desk has “Over 30 days? Prove it was just a phase.” Write the one sentence that gets {{player1}}'s return approved.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-036-021",
+      "prompt": "At an auction, {{player1}} has to demonstrate a mystery gadget under a blanket. What’s the first sound the bidders hear?",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-037-008",
+      "prompt": "The charity shop channels all proceeds to {{player1}}'s bad habit. Write the charity's mission statement without naming the habit.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-038-017",
+      "prompt": "The raffle organizer announces that {{player1}} has won an apology instead of a prize. Give the opening sentence the organizer reads.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-038-025",
+      "prompt": "The lemonade stand uses a tip jar labeled “If you're impressed by the ice.” Give the message {{player1}} adds after a customer tips exactly one ice cube.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-039-016",
+      "prompt": "At the bakery, {{player1}} asks for yesterday's prices. Give the clerk's condition for ringing it up, without asking them to travel in time.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-040-004",
+      "prompt": "The jackpot machine tells {{player1}} “Good try,” and pays out one completely useless coupon. Write the offer it prints.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-040-006",
+      "prompt": "At picture day, {{player1}} brings a fake smile so convincing the photographer asks to borrow it. Give the terms they offer for renting it.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-001-007",
+      "prompt": "On a packed bus, {{player1}} sells the seat they saved for {{player2}}. What did they accept instead of cash?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-002-008",
+      "prompt": "{{player1}} promises {{player2}} a five-star meal without buying anything. What's the fanciest bit of table service?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-002-011",
+      "prompt": "When {{player1}} stands on a chair to fix the lights, {{player2}} starts selling tickets. What do the tickets promise?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-003-019",
+      "prompt": "{{player1}} sells {{player2}} a mystery envelope for a coin. What's inside that makes the buyer demand another envelope, not a refund?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-005-003",
+      "prompt": "{{player1}} and {{player2}} bid on the same used armchair. One knows why the seller won't sit in it. What's the reason?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-surreal",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-006-008",
+      "prompt": "At dinner, {{player1}} asks {{player2}} to sign a napkin. What exactly did they just agree to split?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-007-011",
+      "prompt": "{{player1}} leaves {{player2}} in charge of their spot in line and comes back to a velvet rope. What’s the new entry fee?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-011-013",
+      "prompt": "{{player1}} bids at a silent auction to end a conversation with {{player2}}. What do they accidentally win?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-013-010",
+      "prompt": "{{player1}} talks {{player2}} into swapping their raffle win. The prize isn't cash or a trip. Write the sales line that sealed this terrible trade.",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-015-006",
+      "prompt": "The flowers in {{player1}}’s vase lean away from {{player2}}. How does the listing turn that into a selling point?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-016-007",
+      "prompt": "{{player1}} asks {{player2}} to take over the yard sale. In the first five minutes someone pays to stop one display. Name the demonstration.",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-018-006",
+      "prompt": "{{player1}} gives {{player2}} a gift bag full of receipts instead of a present. Write the dedication on the one receipt worth framing.",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-019-011",
+      "prompt": "“Your deposit covers most of it.” Finish the landlord's text to {{player1}} and {{player2}}: “Except for the ceiling. Specifically, the…”",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-033-024",
+      "prompt": "At the pottery exhibition, {{player1}} puts a “Sold” sticker on {{player2}}'s ugliest contribution. Write the buyer's note explaining the purchase.",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-wholesome",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    },
+    {
+      "id": "bruh-dot-036-024",
+      "prompt": "“Price negotiable.” {{player1}} posts a listing for the empty spot beside {{player2}} on the couch. Give the line that explains the asking price.",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-money-001"
+    }
+  ]
+}

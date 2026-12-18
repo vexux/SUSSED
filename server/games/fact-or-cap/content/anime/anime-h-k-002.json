@@ -1,0 +1,1277 @@
+{
+  "contentPackId": "anime-h-k-002",
+  "questions": [
+    {
+      "id": "anime-b006-jojo-distinct-silhouettes",
+      "text": "Hirohiko Araki said he selected characters for a JoJo exhibition visual based on their what?",
+      "correctCompletion": "silhouettes",
+      "sourceName": "JoJo’s Bizarre Encyclopedia interview transcript with Hirohiko Araki (JOJOnicle)",
+      "sourceUrl": "https://jojowiki.com/Interview:JOJOnicle_(December_2019)",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "jojos-bizarre-adventure"
+      ]
+    },
+    {
+      "id": "anime-b006-jojo-killer-queen-josuke",
+      "text": "Araki worried Killer Queen was so powerful that a loss by which character might not surprise readers?",
+      "correctCompletion": "Josuke",
+      "sourceName": "ItsPrime Media article quoting Araki’s Anime News Network interview",
+      "sourceUrl": "https://www.itsprime.media/2024/8/3/jojos-bizarre-adventure-creator-reveals-his-favorite-and-least-favorite-stand-to-draw/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "jojos-bizarre-adventure"
+      ]
+    },
+    {
+      "id": "anime-b006-jojo-scientific-study",
+      "text": "The JoJo animation producers described their approach as first trying to scientifically analyze what?",
+      "correctCompletion": "the essence of JoJo",
+      "sourceName": "SCREENα interview transcript",
+      "sourceUrl": "https://jojowiki.com/Interview%3ASCREEN%CE%B1_%28July_2025%29",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-006",
+        "jojos-bizarre-adventure"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-016",
+      "text": "At Tonio’s Italian restaurant in JoJo’s Bizarre Adventure, the first thing Okuyasu tastes is so good he cries. What is it?",
+      "correctCompletion": "a glass of water",
+      "sourceName": "JoJo Official Portal: Diamond Is Unbreakable Story Guide",
+      "sourceUrl": "https://jojo-portal.com/anime/du/story/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "food-gag",
+        "episode-incident"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-038",
+      "text": "The director of Diamond Is Unbreakable mapped the routes through Morioh. Besides where everyone lived, what did he calculate about their trips?",
+      "correctCompletion": "How long they would take",
+      "sourceName": "JoJo’s Bizarre Adventure official production notes: Re-creating JoJo",
+      "sourceUrl": "https://jojo-portal.com/special/production-note/en/02/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "worldbuilding",
+        "geography"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-041",
+      "text": "For a brief Porsche appearance in Stardust Crusaders, the storyboard artist chose a model nicknamed ‘Yellow Bird.’ What about the scene made him suspect it fit?",
+      "correctCompletion": "A bird was the enemy",
+      "sourceName": "JoJo’s Bizarre Adventure official production notes: Re-creating JoJo",
+      "sourceUrl": "https://jojo-portal.com/special/production-note/en/02/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "hard",
+      "tags": [
+        "prop-design",
+        "visual-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-006-017",
+      "text": "In the Italian dub of JoJo’s Bizarre Adventure, Joseph borrows Gandalf’s warning to flee. What animal is causing the panic?",
+      "correctCompletion": "a squirrel",
+      "sourceName": "AnimeClick: Italian JoJo dub director and dialogue adapter on season one",
+      "sourceUrl": "https://www.animeclick.it/news/106335-le-bizzarre-avventure-di-jojo-parliamo-del-doppiaggio-con-mose-singh-e-davide-campari",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "hard",
+      "tags": [
+        "dubbing-localization",
+        "pop-culture"
+      ]
+    },
+    {
+      "id": "anime-s5k-018-001",
+      "text": "To turn a few manga panels into a full dance in JoJo’s Bizarre Adventure: Golden Wind, the director spent a month watching videos of ____.",
+      "correctCompletion": "Michael Jackson",
+      "sourceName": "JoJo official production notes: Music, openings, and voice recording",
+      "sourceUrl": "https://jojo-portal.com/special/production-note/en/04/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "dance-reference",
+        "manga-expansion"
+      ]
+    },
+    {
+      "id": "anime-s5k-018-004",
+      "text": "In JoJo’s Bizarre Adventure: Stardust Crusaders, DIO can stop time. What part of the broadcast did the team let him freeze outside the story?",
+      "correctCompletion": "the opening credits",
+      "sourceName": "JoJo official production notes: Music, openings, and voice recording",
+      "sourceUrl": "https://jojo-portal.com/special/production-note/en/04/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "easy",
+      "tags": [
+        "opening-sequence",
+        "fourth-wall"
+      ]
+    },
+    {
+      "id": "anime-s5k-029-004",
+      "text": "On a submarine in JoJo’s Bizarre Adventure: Stardust Crusaders, something in the cabin transforms and attacks Joseph. What did it look like a moment earlier?",
+      "correctCompletion": "a coffee cup",
+      "sourceName": "JoJo Portal: Stardust Crusaders ‘High Priestess, Part 1’ and ‘Hol Horse and Boingo, Part 2’ recaps",
+      "sourceUrl": "https://jojo-portal.com/en/anime/sc/story/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "mundane-object",
+        "supernatural-ambush"
+      ]
+    },
+    {
+      "id": "anime-s5k-029-006",
+      "text": "In JoJo’s Bizarre Adventure: Stardust Crusaders, Hol Horse follows a prediction by poking Polnareff in the face in a very specific spot. Where?",
+      "correctCompletion": "His nostrils",
+      "sourceName": "JoJo Portal: Stardust Crusaders ‘High Priestess, Part 1’ and ‘Hol Horse and Boingo, Part 2’ recaps",
+      "sourceUrl": "https://jojo-portal.com/en/anime/sc/story/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "absurd-prophecy",
+        "close-quarters-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-029-007",
+      "text": "In JoJo’s Bizarre Adventure: Stardust Crusaders, Jotaro gambles a soul on a sports video game. Which sport does he choose, even though it’s his opponent’s best game?",
+      "correctCompletion": "Baseball",
+      "sourceName": "JoJo Portal: Stardust Crusaders ‘D’Arby the Player, Part 2’ recap",
+      "sourceUrl": "https://jojo-portal.com/en/anime/sc/story/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "video-game-duel",
+        "competitive-bluff"
+      ]
+    },
+    {
+      "id": "anime-s5k-034-004",
+      "text": "While briefing the team on JoJo’s first TV opening, the director wanted to be able to shout the series’ name somewhere off-screen for fun. Where?",
+      "correctCompletion": "At karaoke",
+      "sourceName": "Anime! Anime!: JoJo’s Bizarre Adventure director Naokatsu Tsuda interview",
+      "sourceUrl": "https://animeanime.jp/article/2013/05/14/14037.html",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "opening-song",
+        "participatory-brief"
+      ]
+    },
+    {
+      "id": "anime-s5k-036-007",
+      "text": "At his first recording session for JoJo’s Bizarre Adventure: Stardust Crusaders, Kakyoin’s actor was told to practice a particular licking noise. What fruit is it associated with?",
+      "correctCompletion": "A cherry",
+      "sourceName": "JoJo Portal: Animation Series Production Notes, part 4",
+      "sourceUrl": "https://jojo-portal.com/special/production-note/en/04/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "voice-practice",
+        "food-sound"
+      ]
+    },
+    {
+      "id": "anime-s5k-041-003",
+      "text": "In JoJo’s Bizarre Adventure: Stone Ocean, a strange rainbow appears around town. What animals do its victims turn into?",
+      "correctCompletion": "snails",
+      "sourceName": "JoJo Portal: Stone Ocean ‘Heavy Forecast (1)’ episode recap",
+      "sourceUrl": "https://jojo-portal.com/en/anime/so/story/30/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "easy",
+      "tags": [
+        "weather-trigger",
+        "transformation"
+      ]
+    },
+    {
+      "id": "anime-s5k-041-007",
+      "text": "In JoJo’s Bizarre Adventure: Stone Ocean, an inmate turns Jolyne and F.F.’s casual game in the prison yard into a cash bet. What are they playing?",
+      "correctCompletion": "A game of catch",
+      "sourceName": "JoJo Portal: Stone Ocean ‘Debt Collector Mary Lynn Manson’",
+      "sourceUrl": "https://jojo-portal.com/en/anime/so/story/09/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "playground-wager",
+        "prison-recreation"
+      ]
+    },
+    {
+      "id": "anime-s5k-264-003",
+      "text": "On the Stone Ocean radio show, Jolyne’s voice actor answered listeners’ problems by matching them with what kind of supernatural help from JoJo’s Bizarre Adventure?",
+      "correctCompletion": "A Stand",
+      "sourceName": "JoJo Portal: Stone Ocean Ora Ora Radio S segment guide",
+      "sourceUrl": "https://jojo-portal.com/special/oraoradio_s/about/",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "easy",
+      "tags": [
+        "promotion",
+        "comedy",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-267-002",
+      "text": "Away from the booth, the Japanese actors for Josuke and Okuyasu got to know each other at the same kind of restaurant their characters visit in JoJo’s Bizarre Adventure. What kind?",
+      "correctCompletion": "An Italian restaurant",
+      "sourceName": "JoJo Portal: The Animation 10th anniversary cast comments",
+      "sourceUrl": "https://jojo-portal.com/special/jojoanime10th/10thanniversary.html",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "voice-acting",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-267-003",
+      "text": "Long before she voiced Jolyne, Fairouz Ai watched the premiere of JoJo’s Bizarre Adventure: Phantom Blood. What did she recall happening to her hands that day?",
+      "correctCompletion": "They were shaking",
+      "sourceName": "JoJo Portal: The Animation 10th anniversary cast comments",
+      "sourceUrl": "https://jojo-portal.com/special/jojoanime10th/10thanniversary.html",
+      "category": "jojos-bizarre-adventure",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "voice-acting",
+        "television"
+      ]
+    },
+    {
+      "id": "bizarre-jojo-ff-plankton",
+      "text": "In JoJo's Bizarre Adventure: Stone Ocean, Foo Fighters is a collective of intelligent ____ rather than an ordinary human being.",
+      "correctCompletion": "plankton",
+      "sourceName": "JoJo's Bizarre Adventure: Stone Ocean — Official Character Profile: F.F.",
+      "sourceUrl": "https://jojo-portal.com/anime/so/character/03/",
+      "category": "anime-canon",
+      "difficulty": "extremely-hard",
+      "tags": [
+        "jojos-bizarre-adventure",
+        "stone-ocean",
+        "foo-fighters",
+        "biology",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "bizarre-jojo-lang-fingers",
+      "text": "Lang Rangler's Stand causes his fingers to deform into ____-like structures.",
+      "correctCompletion": "suction cup",
+      "sourceName": "JoJo's Bizarre Adventure: Stone Ocean — Official Character Profile: Lang Rangler",
+      "sourceUrl": "https://jojo-portal.com/en/anime/so/character/13/",
+      "category": "anime-canon",
+      "difficulty": "hard",
+      "tags": [
+        "jojos-bizarre-adventure",
+        "stone-ocean",
+        "lang-rangler",
+        "stand-ability",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "anime-s5k-002-010",
+      "text": "Panda’s voice actor in Jujutsu Kaisen started out going for cute. The sound director asked him to sound more like ____.",
+      "correctCompletion": "a dad",
+      "sourceName": "Animate Times: Jujutsu Kaisen Interview With Tomokazu Seki and Yoshitsugu Matsuoka",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1611898603",
+      "category": "jujutsu-kaisen",
+      "difficulty": "medium",
+      "tags": [
+        "voice-direction",
+        "unexpected-note"
+      ]
+    },
+    {
+      "id": "anime-s5k-054-004",
+      "text": "Gojo’s English dub actor improvised an insult in the middle of a Jujutsu Kaisen take. What practical recording problem was he fixing?",
+      "correctCompletion": "His line would finish too early",
+      "sourceName": "The Direct: Interview with the Jujutsu Kaisen Season 3 English Cast",
+      "sourceUrl": "https://thedirect.com/article/jujutsu-kaisen-season-3-english-cast-is-hoping-for-a-demon-slayer-style-finale",
+      "category": "jujutsu-kaisen",
+      "difficulty": "medium",
+      "tags": [
+        "dubbing",
+        "timing",
+        "improvisation"
+      ]
+    },
+    {
+      "id": "anime-s5k-108-003",
+      "text": "Yuki Kamiya got detailed requests for one opening in season two of Jujutsu Kaisen. Which arc’s opening was he free to design as he pleased?",
+      "correctCompletion": "the Shibuya Incident",
+      "sourceName": "Audio-Technica Always Listening: Yuki Kamiya on directing anime openings",
+      "sourceUrl": "https://www.audio-technica.co.jp/always-listening/articles/kamiya-yuki-interview/",
+      "category": "jujutsu-kaisen",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "opening",
+        "direction"
+      ]
+    },
+    {
+      "id": "bizarre-jujutsu-inumaki-riceballs",
+      "text": "To avoid accidentally cursing people with his words, Toge Inumaki normally speaks only in onigiri ____.",
+      "correctCompletion": "fillings",
+      "sourceName": "Jujutsu Kaisen — Official Character Profiles",
+      "sourceUrl": "https://jujutsukaisen.jp/character/index_1st.php",
+      "category": "anime-canon",
+      "difficulty": "hard",
+      "tags": [
+        "jujutsu-kaisen",
+        "toge-inumaki",
+        "speech",
+        "deep-cut"
+      ]
+    },
+    {
+      "id": "anime-b005-k-on-misunderstanding",
+      "text": "Yui misunderstands light music as something easy to play, like a _____.",
+      "correctCompletion": "whistle",
+      "sourceName": "Kyoto Animation — K-ON!",
+      "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/k-on/",
+      "category": "occupation",
+      "difficulty": "medium",
+      "tags": [
+        "k-on",
+        "batch-005"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-010",
+      "text": "In an early idea for the K-On! movie, the girls visit America. What did the director picture happening all around them as they strolled along?",
+      "correctCompletion": "explosions",
+      "sourceName": "K-On! The Movie interview with Naoko Yamada and Reiko Yoshida",
+      "sourceUrl": "https://ultimatemegax.wordpress.com/2014/12/03/k-on-movie-interview-director-naoko-yamada-and-scriptwriter-reiko-yoshida/",
+      "category": "k-on",
+      "difficulty": "easy",
+      "tags": [
+        "discarded-idea",
+        "genre-contrast"
+      ]
+    },
+    {
+      "id": "anime-s5k-011-011",
+      "text": "The producer of the K-On! movie wanted one surprise left for theaters, so the trailers showed faces but deliberately didn’t show the girls doing what?",
+      "correctCompletion": "Performing music",
+      "sourceName": "K-On! The Movie interview with producer Yoshihisa Nakayama",
+      "sourceUrl": "https://ultimatemegax.wordpress.com/2014/12/03/k-on-movie-interview-producer-yoshihisa-nakayama/",
+      "category": "k-on",
+      "difficulty": "medium",
+      "tags": [
+        "trailer-misdirection",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-113-001",
+      "text": "The crew of K-On!! got strangely competitive over one shot in the school gym. What did they all want a chance to put on screen?",
+      "correctCompletion": "A girl with twin tails",
+      "sourceName": "TBS official K-On!! season two staff notes",
+      "sourceUrl": "https://www.tbs.co.jp/anime/k-on/k-on_tv/special/comments2.html",
+      "category": "k-on",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-113-002",
+      "text": "K-On! animator Hiroyuki Takahashi got especially excited about drawing one little relic of ’80s music culture. What was it?",
+      "correctCompletion": "Cassette tapes",
+      "sourceName": "Animestyle interview with Tatsuya Ishihara and Naoko Yamada, part two (translated)",
+      "sourceUrl": "https://ultimatemegax.wordpress.com/2016/01/26/animestyle-007-sound-euphonium-interview-director-tatsuya-ishihara-series-director-naoko-yamada-part-2/",
+      "category": "k-on",
+      "difficulty": "medium",
+      "tags": [
+        "props",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-155-004",
+      "text": "In an in-character sketch at a K-On!! concert, the teacher thinks the girls are discussing rock music. What are they actually debating?",
+      "correctCompletion": "How to write the word ‘rock’",
+      "sourceName": "TBS: K-On!! Come With Me live event report",
+      "sourceUrl": "https://www.tbs.co.jp/anime/k-on/k-on_tv/special/event110220.html",
+      "category": "k-on",
+      "difficulty": "medium",
+      "tags": [
+        "live-event",
+        "comedy",
+        "writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-166-001",
+      "text": "K-On!!’s cinematography director dared fans to spot the scene in episode 25 where a member of the music club was secretly 3D animated. Which animal is it?",
+      "correctCompletion": "The club’s pet turtle",
+      "sourceName": "TBS: K-On!! second-season staff comments",
+      "sourceUrl": "https://www.tbs.co.jp/anime/k-on/k-on_tv/special/comments2.html",
+      "category": "k-on",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "pets",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-166-002",
+      "text": "In K-On!!, Yui gets a tiny part in her class’s Romeo and Juliet. What does she play?",
+      "correctCompletion": "A tree",
+      "sourceName": "TBS: K-On!! second-season staff comments",
+      "sourceUrl": "https://www.tbs.co.jp/anime/k-on/k-on_tv/special/comments2.html",
+      "category": "k-on",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "theater",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-166-003",
+      "text": "K-On!!’s shy bassist Mio trains for the school play by taking a part-time job. What kind of costume does the job make her wear?",
+      "correctCompletion": "A maid outfit",
+      "sourceName": "TBS: K-On!! second-season staff comments",
+      "sourceUrl": "https://www.tbs.co.jp/anime/k-on/k-on_tv/special/comments2.html",
+      "category": "k-on",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "work",
+        "clothing"
+      ]
+    },
+    {
+      "id": "anime-s5k-228-003",
+      "text": "Ritsu suddenly complains about not being visible enough in K-On!! after checking the club’s activity report. What part of the report sets her off?",
+      "correctCompletion": "The photos",
+      "sourceName": "TBS, K-On!! episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story203.html",
+      "category": "k-on",
+      "difficulty": "medium",
+      "tags": [
+        "ritsu",
+        "club-report"
+      ]
+    },
+    {
+      "id": "anime-s5k-258-001",
+      "text": "Which live-action movie set aboard a train did Tetsurō Araki confirm as an influence on Kabaneri of the Iron Fortress?",
+      "correctCompletion": "Snowpiercer",
+      "sourceName": "Full Frontal interview with director Tetsurō Araki and WIT staff",
+      "sourceUrl": "https://fullfrontal.moe/wit-studios-creative-process-encounter-with-tetsuro-araki/",
+      "category": "kabaneri-of-the-iron-fortress",
+      "difficulty": "medium",
+      "tags": [
+        "live-action-influence",
+        "trains"
+      ]
+    },
+    {
+      "id": "anime-b009-kagurabachi-print-bleed",
+      "text": "What printing problem worried the editor when Hokazono proposed an all-black character?",
+      "correctCompletion": "the ink might bleed and turn scenes completely black",
+      "sourceName": "MANGA Plus by SHUEISHA - Kagurabachi editor interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1290/",
+      "category": "kagurabachi",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "production-oddity"
+      ]
+    },
+    {
+      "id": "anime-b009-kagurabachi-sojo-duo",
+      "text": "Before the editor and creator reworked Sojo, what role had the character originally been designed to fill?",
+      "correctCompletion": "one half of a duo",
+      "sourceName": "MANGA Plus by SHUEISHA - Kagurabachi editor interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1290/",
+      "category": "kagurabachi",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "draft-history"
+      ]
+    },
+    {
+      "id": "anime-b009-kagurabachi-water-bill",
+      "text": "What household bill tends to rise when Kagurabachi creator Takeru Hokazono gets stuck while writing?",
+      "correctCompletion": "his water bill, because he takes showers",
+      "sourceName": "MANGA Plus by SHUEISHA - Kagurabachi editor interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1290/",
+      "category": "kagurabachi",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-anecdote"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-003",
+      "text": "Aka Akasaka made a strict request for Kaguya-sama: Love Is War: unless a character was on his short list, the audience wasn’t allowed to hear their ____.",
+      "correctCompletion": "inner thoughts",
+      "sourceName": "Animate Times: Kaguya-sama Creator Aka Akasaka on His Requests for the TV Anime",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1546670233",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "writing-rule"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-006",
+      "text": "The creator of Kaguya-sama was eager to see Chika’s ramen episode animated. In the manga, he’d even shaded every patron’s ____ by hand with screentone.",
+      "correctCompletion": "face",
+      "sourceName": "Animate Times: Kaguya-sama Creator Aka Akasaka on His Requests for the TV Anime",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1546670233",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "manga-craft",
+        "episode-adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-005-009",
+      "text": "What living arrangement from his own life inspired Aka Akasaka’s take on Shirogane and Ishigami’s friendship in Kaguya-sama?",
+      "correctCompletion": "sharing a home with roommates",
+      "sourceName": "Animate Times: Kaguya-sama Creator Aka Akasaka on His Requests for the TV Anime",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1546670233",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "creator-life",
+        "character-relationships"
+      ]
+    },
+    {
+      "id": "anime-s5k-222-001",
+      "text": "In Kaguya-sama: Love Is War, Chika makes a bear with ease while Shirogane keeps ruining the supplies. What keeps bursting in his hands?",
+      "correctCompletion": "Balloons",
+      "sourceName": "Aniplex, Kaguya-sama: Love Is War – Ultra Romantic story guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/kaguya3/story/",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "school-festival",
+        "shirogane"
+      ]
+    },
+    {
+      "id": "anime-s5k-225-003",
+      "text": "In Kaguya-sama: Love Is War, Kaguya plans to pretend she just saw Shirogane’s message. Which messaging feature could give her away?",
+      "correctCompletion": "Read receipts",
+      "sourceName": "Aniplex, Kaguya-sama: Love Is War – Ultra Romantic story guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/kaguya3/story/",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "smartphone",
+        "hayasaka"
+      ]
+    },
+    {
+      "id": "anime-s5k-069-002",
+      "text": "To explain the round, storybook look he wanted for the sci-fi anime Kaiba, Masaaki Yuasa pointed to the black-and-white cartoons of which Disney character?",
+      "correctCompletion": "Mickey Mouse",
+      "sourceName": "WEB Anime Style: Masaaki Yuasa public interview on Kaiba, Part 1",
+      "sourceUrl": "https://www.style.fm/as/13_special/mini_interview/kaiba_event1.shtml",
+      "category": "kaiba",
+      "difficulty": "easy",
+      "tags": [
+        "visual-inspiration",
+        "animation",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-173-001",
+      "text": "In the sci-fi anime Kaiba, people can survive the death of their bodies because something about them is stored as data. What do people also trade and steal?",
+      "correctCompletion": "Memories",
+      "sourceName": "Japan Media Arts Festival: Kaiba award entry",
+      "sourceUrl": "https://www.bunka.go.jp/j-mediaarts-festival/en/award/single/kaiba/index-2.html",
+      "category": "kaiba",
+      "difficulty": "easy",
+      "tags": [
+        "science",
+        "fiction",
+        "memory"
+      ]
+    },
+    {
+      "id": "anime-b009-kaijugirl-cute-cool",
+      "text": "What contrast does Aoki say she deliberately draws between Kuroe and Harugon?",
+      "correctCompletion": "Kuroe as cute and Harugon as cool",
+      "sourceName": "Anime Corner - Interview with Kaiju Girl Caramelise creator Spica Aoki",
+      "sourceUrl": "https://animecorner.me/interview-kaiju-girl-caramelise-creator-spica-aoki-on-the-mangas-unique-setting/",
+      "category": "kaiju-girl-caramelise",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "visual-character-design"
+      ]
+    },
+    {
+      "id": "anime-b009-kaijugirl-restaurant",
+      "text": "Where was Spica Aoki sitting when the idea for Kaiju Girl Caramelise came together?",
+      "correctCompletion": "at a restaurant beside Tokyo’s Sumida River",
+      "sourceName": "Anime Corner - Interview with Kaiju Girl Caramelise creator Spica Aoki",
+      "sourceUrl": "https://animecorner.me/interview-kaiju-girl-caramelise-creator-spica-aoki-on-the-mangas-unique-setting/",
+      "category": "kaiju-girl-caramelise",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "creator-inspiration"
+      ]
+    },
+    {
+      "id": "anime-b009-kaiju8-tron-muscles",
+      "text": "What 1980s film inspired the look of light shining through Kaiju No. 8’s muscles?",
+      "correctCompletion": "Tron",
+      "sourceName": "MANGA Plus by SHUEISHA - Kaiju No. 8 editor interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1272/",
+      "category": "kaiju-no-8",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "visual-inspiration"
+      ]
+    },
+    {
+      "id": "anime-b009-kaiju8-two-directions",
+      "text": "Which two possible directions for Kafka did the Kaiju No. 8 editor say they considered at serialization’s start?",
+      "correctCompletion": "hiding his identity while living normally, or pursuing his dream after becoming a monster",
+      "sourceName": "MANGA Plus by SHUEISHA - Kaiju No. 8 editor interview",
+      "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1272/",
+      "category": "kaiju-no-8",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-009",
+        "abandoned-concept"
+      ]
+    },
+    {
+      "id": "anime-s5k-040-002",
+      "text": "During some tough Kaiju No. 8 recording sessions, what snack did one actor bring by the bunch and eat during breaks?",
+      "correctCompletion": "bananas",
+      "sourceName": "TV Tokyo Plus: Kaiju No. 8 cast discussion on recording and auditions",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/plus/entertainment/entry/202507/17161.html",
+      "category": "kaiju-no-8",
+      "difficulty": "medium",
+      "tags": [
+        "voice-session",
+        "snack-ritual"
+      ]
+    },
+    {
+      "id": "anime-s5k-054-001",
+      "text": "Hoshina makes a hand signal in Kaiju No. 8 that prompted a new joke in the Hindi dub. What sport did the gesture remind his actor of?",
+      "correctCompletion": "Cricket",
+      "sourceName": "Anime News Network: The Hindi Dub Cast of Kaiju No. 8 Take You Inside the Studio",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-06-21/the-hindi-dub-cast-of-kaiju-no-8-take-you-inside-the-studio/.211695",
+      "category": "kaiju-no-8",
+      "difficulty": "medium",
+      "tags": [
+        "dubbing",
+        "sports",
+        "improvisation"
+      ]
+    },
+    {
+      "id": "anime-s5k-054-006",
+      "text": "After shouting in a Kaiju No. 8 fight scene, Kikoru’s Hindi voice actor switched to a much quieter line. What did someone in the studio think she was doing?",
+      "correctCompletion": "Asking how the take went",
+      "sourceName": "Anime News Network: The Hindi Dub Cast of Kaiju No. 8 Take You Inside the Studio",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-06-21/the-hindi-dub-cast-of-kaiju-no-8-take-you-inside-the-studio/.211695",
+      "category": "kaiju-no-8",
+      "difficulty": "medium",
+      "tags": [
+        "dubbing",
+        "misunderstanding",
+        "performance"
+      ]
+    },
+    {
+      "id": "anime-s5k-118-003",
+      "text": "Kaiju No. 8’s Kafka sounds convincingly nasal in one scene. What did his voice actor put on in the recording booth to make it sound real?",
+      "correctCompletion": "A nose plug",
+      "sourceName": "TV LIFE interview with Masaya Fukunishi, Asami Seto and Wataru Kato",
+      "sourceUrl": "https://www.tvlife.jp/pickup/690689",
+      "category": "kaiju-no-8",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-118-004",
+      "text": "While recording Kaiju No. 8, Reno’s actor filled his script margins with details the manga hadn’t revealed yet. What was he inventing?",
+      "correctCompletion": "Reno’s backstory",
+      "sourceName": "TV LIFE interview with Masaya Fukunishi, Asami Seto and Wataru Kato",
+      "sourceUrl": "https://www.tvlife.jp/pickup/690689",
+      "category": "kaiju-no-8",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "script"
+      ]
+    },
+    {
+      "id": "anime-s5k-118-005",
+      "text": "Besides designing creatures for Kaiju No. 8, what did Mahiro Maeda give some monsters that they lacked in the original manga?",
+      "correctCompletion": "names",
+      "sourceName": "Real Sound film interview with Kaiju No. 8 producer Naoki Takei",
+      "sourceUrl": "https://realsound.jp/movie/2024/04/post-1629985_2.html",
+      "category": "kaiju-no-8",
+      "difficulty": "medium",
+      "tags": [
+        "creature-design",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-243-001",
+      "text": "After watching his song play over the Kaiju No. 8 ending for the first time, Ryan Tedder joked that something he already had finally made sense. What was it?",
+      "correctCompletion": "His Japanese-language tattoos",
+      "sourceName": "Kaiju No. 8 official interview with OneRepublic’s Ryan Tedder",
+      "sourceUrl": "https://www.kaiju-no8.net/news/detail_250726_02.html",
+      "category": "kaiju-no-8",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "musician-interview"
+      ]
+    },
+    {
+      "id": "anime-s5k-058-001",
+      "text": "In Kaiketsu Zorori, a ship gets stranded in space, and the rescue team needs a specialist to get its own ship running. What is that specialist an expert in?",
+      "correctCompletion": "Farting",
+      "sourceName": "Kaiketsu Zorori official site: Fly, Gandaboo!",
+      "sourceUrl": "https://www.zorori.jp/story/023.php",
+      "category": "kaiketsu-zorori",
+      "difficulty": "medium",
+      "tags": [
+        "space",
+        "silly-expertise",
+        "rescue"
+      ]
+    },
+    {
+      "id": "anime-s5k-058-005",
+      "text": "Magic makes the doorknobs run off in Kaiketsu Zorori. To put things right, where do the investigators have to dispose of the gadget that caused it?",
+      "correctCompletion": "A magic recycling bin",
+      "sourceName": "Kaiketsu Zorori official site: The Town Where the Doorknobs Disappeared",
+      "sourceUrl": "https://www.zorori.jp/story/021.php",
+      "category": "kaiketsu-zorori",
+      "difficulty": "medium",
+      "tags": [
+        "magic",
+        "household",
+        "recycling"
+      ]
+    },
+    {
+      "id": "anime-s5k-058-007",
+      "text": "In Kaiketsu Zorori, nobody has managed to collect all the stamps on a railway rally. What is supposed to be completed once someone collects the full set?",
+      "correctCompletion": "An enormous dessert",
+      "sourceName": "Kaiketsu Zorori official site: A Strange Stamp Rally",
+      "sourceUrl": "https://www.zorori.jp/story/029.php",
+      "category": "kaiketsu-zorori",
+      "difficulty": "medium",
+      "tags": [
+        "trains",
+        "food",
+        "competition"
+      ]
+    },
+    {
+      "id": "anime-b007-kakegurui-midari-roulette",
+      "text": "In Kakegurui, Midari finds risk so thrilling that she is willing to play ____ on herself.",
+      "correctCompletion": "Russian roulette",
+      "sourceName": "Kakegurui — Official Character Profiles",
+      "sourceUrl": "https://kakegurui-anime.com/1st/character/",
+      "category": "kakegurui",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-007",
+        "kakegurui",
+        "risk-taking"
+      ]
+    },
+    {
+      "id": "anime-s5k-043-004",
+      "text": "The creator of Kakushigoto let the anime team make changes but didn’t want them to go too far with the gags. What did he name as the sort of thing that shouldn’t show up?",
+      "correctCompletion": "Aliens",
+      "sourceName": "Animate Times: Kakushigoto director Yuta Murano interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1588839933",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "grounded-comedy",
+        "adaptation-boundary"
+      ]
+    },
+    {
+      "id": "anime-s5k-043-007",
+      "text": "When the director of Kakushigoto asked how the manga would end so he could plan the anime finale, what did the creator offer to do?",
+      "correctCompletion": "end the manga at the same point",
+      "sourceName": "Animate Times: Kakushigoto director Yuta Murano interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1588839933",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "coordinated-finale",
+        "source-and-adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-272-004",
+      "text": "In Kakushigoto, a manga artist brings a witness to the zoo so nobody can accuse him of doing his daughter’s homework. What kind of assignment is she working on?",
+      "correctCompletion": "An art assignment",
+      "sourceName": "Crunchyroll: Kakushigoto, Normale Namae / Komawari Sketch",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G0DUN4XXX/normale-namae--komawari-sketch",
+      "category": "kakushigoto",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "family",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-274-001",
+      "text": "In Kakushigoto, a father secretly engineers little vacation memories for his daughter during a school trip. What insect does he plant for her to find?",
+      "correctCompletion": "A rhinoceros beetle",
+      "sourceName": "Kakushigoto official anime episode synopses",
+      "sourceUrl": "https://kakushigoto-anime.com/tv/story/",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "family",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-274-002",
+      "text": "In Kakushigoto, an assistant spots a different name on something his boss dropped on the studio floor. What makes him suspect the manga artist uses a pen name?",
+      "correctCompletion": "A hair salon membership card",
+      "sourceName": "Kakushigoto official anime episode synopses",
+      "sourceUrl": "https://kakushigoto-anime.com/tv/story/",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "comedy",
+        "work"
+      ]
+    },
+    {
+      "id": "anime-s5k-055-003",
+      "text": "Kaleido Star’s final-episode preview was made of freshly drawn shots. How much of that footage actually appeared in the finale?",
+      "correctCompletion": "None of it",
+      "sourceName": "GONZO: Kaleido Star, associate producer’s April production report",
+      "sourceUrl": "https://www.gonzo.co.jp/archives/kaleido-star/report/report0404.html",
+      "category": "kaleido-star",
+      "difficulty": "medium",
+      "tags": [
+        "broadcast",
+        "preview",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-055-005",
+      "text": "In Kaleido Star, the circus boss thinks Jonathan understands people well enough to do publicity for the troupe. What kind of animal is this prospective publicist?",
+      "correctCompletion": "A seal",
+      "sourceName": "GONZO: Kaleido Star, Jonathan character profile",
+      "sourceUrl": "https://www.gonzo.co.jp/archives/kaleido-star/kaleido/jone.html",
+      "category": "kaleido-star",
+      "difficulty": "medium",
+      "tags": [
+        "animals",
+        "circus",
+        "publicity"
+      ]
+    },
+    {
+      "id": "anime-s5k-065-001",
+      "text": "In Kekkaishi, Yoshimori sends magical spirits out on an errand for him. What legendary treat does he want them to buy?",
+      "correctCompletion": "A chocolate cake",
+      "sourceName": "Apple TV: Kekkaishi, ‘Shikigami Chocolate Battle’",
+      "sourceUrl": "https://tv.apple.com/us/episode/shikigami-chocolate-battle/umc.cmc.40jxgg3h8d2k7mq57ss4w76wm?showId=umc.cmc.3porv6kk32zy60u62h2t9vm6q",
+      "category": "kekkaishi",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "fantasy",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-210-004",
+      "text": "In Kemono Friends 2, Kyururu’s group just wants help figuring out where to go next. What unexpected contest do they enter to get the information?",
+      "correctCompletion": "A footrace",
+      "sourceName": "TV Tokyo: Kemono Friends 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/kemono-friends2/episodes/",
+      "category": "kemono-friends",
+      "difficulty": "easy",
+      "tags": [
+        "animals",
+        "contests"
+      ]
+    },
+    {
+      "id": "anime-b007-kill-la-kill-mankanshoku-doctor",
+      "text": "In KILL la KILL, Mako's father is an underground doctor whose profile jokes that he has reportedly ____ more people than he has saved.",
+      "correctCompletion": "killed",
+      "sourceName": "KILL la KILL — Official Mankanshoku Family Profile",
+      "sourceUrl": "https://www.kill-la-kill.jp/character/10.html",
+      "category": "kill-la-kill",
+      "difficulty": "hard",
+      "tags": [
+        "balanced-surprise",
+        "batch-007",
+        "kill-la-kill",
+        "dark-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-248-002",
+      "text": "The student council characters from Kill la Kill got a tie-in phone widget that could show their transformed looks. What day-to-day phone reading did it display?",
+      "correctCompletion": "Remaining battery charge",
+      "sourceName": "Aniplex official Kill la Kill accessory app announcement",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/kill-la-kill/news/detail/?id=29268",
+      "category": "kill-la-kill",
+      "difficulty": "medium",
+      "tags": [
+        "marketing",
+        "mobile-technology"
+      ]
+    },
+    {
+      "id": "anime-s5k-253-001",
+      "text": "On Honnouji Academy’s No-Late Day in Kill la Kill, Ryuko has to brave the school’s obstacle course without her living uniform. Where is Senketsu?",
+      "correctCompletion": "In the wash",
+      "sourceName": "Crunchyroll Kill la Kill licensed episode guide",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G60975JG6/dawn-of-a-miserable-morning",
+      "category": "kill-la-kill",
+      "difficulty": "easy",
+      "tags": [
+        "school-comedy",
+        "costume"
+      ]
+    },
+    {
+      "id": "anime-s5k-033-004",
+      "text": "Before settling on Kimba for the English version of Kimba the White Lion, the American adapter nearly called the lion ____.",
+      "correctCompletion": "Simba",
+      "sourceName": "Animation World Network: Early US anime adapter Fred Ladd interview",
+      "sourceUrl": "https://www.awn.com/animationworld/fred-ladd-interview",
+      "category": "kimba-the-white-lion",
+      "difficulty": "hard",
+      "tags": [
+        "localization-edit",
+        "almost-name"
+      ]
+    },
+    {
+      "id": "anime-s5k-236-003",
+      "text": "In Kimi to Boku, Yuki mostly reads in manga club. When asked to draw a manga himself, how does he get the others to share the work?",
+      "correctCompletion": "They take turns drawing it like a relay",
+      "sourceName": "TV Tokyo Kimi to Boku official episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/kimiboku/episodes/episodes01/",
+      "category": "kimi-to-boku",
+      "difficulty": "medium",
+      "tags": [
+        "school-life",
+        "manga-making"
+      ]
+    },
+    {
+      "id": "anime-s5k-118-006",
+      "text": "When the Kingdom anime needed to turn a manga army’s drum beat into actual sound, who recorded the reference rhythm?",
+      "correctCompletion": "The manga creator",
+      "sourceName": "Official Kingdom season-three staff roundtable",
+      "sourceUrl": "https://kingdom-anime.com/special/interview03.php",
+      "category": "kingdom",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "sound"
+      ]
+    },
+    {
+      "id": "anime-s5k-055-007",
+      "text": "In the 2017 Kino’s Journey, a floating country will give travelers a ride in exchange for work. What job does its leader first offer Shizu?",
+      "correctCompletion": "Spying on the citizens",
+      "sourceName": "Kino’s Journey official site: Land of the Ship",
+      "sourceUrl": "https://www.kinonotabi-anime.com/story/ep04/",
+      "category": "kinos-journey",
+      "difficulty": "medium",
+      "tags": [
+        "fictional-rules",
+        "travel",
+        "jobs"
+      ]
+    },
+    {
+      "id": "anime-s5k-127-003",
+      "text": "In the 2017 Kino’s Journey, the ground shakes while Kino is resting in a hammock. What enormous thing is coming toward her?",
+      "correctCompletion": "An entire moving country",
+      "sourceName": "Kino’s Journey (2017) official episode 3 synopsis",
+      "sourceUrl": "https://www.kinonotabi-anime.com/story/ep03/",
+      "category": "kinos-journey",
+      "difficulty": "medium",
+      "tags": [
+        "worldbuilding",
+        "travel",
+        "places"
+      ]
+    },
+    {
+      "id": "anime-s5k-127-004",
+      "text": "In the 2017 Kino’s Journey, Kino gives a herd space while crossing an open grassland. What animals suddenly charge anyway?",
+      "correctCompletion": "Sheep",
+      "sourceName": "Kino’s Journey (2017) official episode 12 synopsis",
+      "sourceUrl": "https://www.kinonotabi-anime.com/story/ep12/",
+      "category": "kinos-journey",
+      "difficulty": "easy",
+      "tags": [
+        "animals",
+        "travel",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-186-001",
+      "text": "In Komi Can’t Communicate, Komi joins a snowball fight in the park. What’s odd about the team she plays for, given that she’s in high school?",
+      "correctCompletion": "Her teammates are elementary school kids",
+      "sourceName": "TV Tokyo: Komi Can't Communicate episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/",
+      "category": "komi-cant-communicate",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "winter"
+      ]
+    },
+    {
+      "id": "anime-s5k-186-002",
+      "text": "When Komi plays hanafuda at her grandmother’s house in Komi Can’t Communicate, what normally handed-out gift becomes the stakes?",
+      "correctCompletion": "New Year’s money",
+      "sourceName": "TV Tokyo: Komi Can't Communicate episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/",
+      "category": "komi-cant-communicate",
+      "difficulty": "medium",
+      "tags": [
+        "cards",
+        "holidays"
+      ]
+    },
+    {
+      "id": "anime-s5k-187-001",
+      "text": "In Komi Can’t Communicate, Komi drops her good pencil during finals and her spare won’t write. To come to her rescue, what does Tadano deliberately do?",
+      "correctCompletion": "Drops his own pen",
+      "sourceName": "TV Tokyo: Komi Can't Communicate episodes (2)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/index_2.html",
+      "category": "komi-cant-communicate",
+      "difficulty": "medium",
+      "tags": [
+        "exams",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-187-002",
+      "text": "In Komi Can’t Communicate, a plan by Komi and Najimi leaves Tadano in costume at the school festival. What is he dressed as when his sister spots him?",
+      "correctCompletion": "A maid",
+      "sourceName": "TV Tokyo: Komi Can't Communicate episodes (2)",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/index_2.html",
+      "category": "komi-cant-communicate",
+      "difficulty": "easy",
+      "tags": [
+        "school-festival",
+        "costume"
+      ]
+    },
+    {
+      "id": "anime-b007-konosuba-darkness-delusions",
+      "text": "In KonoSuba, despite her cool knightly image, Darkness lists ____ as her special skill.",
+      "correctCompletion": "delusions",
+      "sourceName": "KonoSuba Season 3 — Official Character Profiles",
+      "sourceUrl": "https://konosuba.com/3rd/character/",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "balanced-surprise",
+        "batch-007",
+        "konosuba",
+        "character-quirk"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-037",
+      "text": "In KonoSuba, some monsters charge at hard objects for fun. When they target the stagecoach carrying Darkness, what game are they playing?",
+      "correctCompletion": "chicken",
+      "sourceName": "KonoSuba Official Anime Site: Season 2 Story Guide",
+      "sourceUrl": "https://konosuba.com/2nd/story/",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "monster-behavior",
+        "comic-rule"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-040",
+      "text": "When Aqua tries to clean up the hot springs in KonoSuba, her own worshippers chase her away. What do they call their goddess?",
+      "correctCompletion": "a witch",
+      "sourceName": "KonoSuba Official Anime Site: Season 2 Story Guide",
+      "sourceUrl": "https://konosuba.com/2nd/story/",
+      "category": "konosuba",
+      "difficulty": "easy",
+      "tags": [
+        "mistaken-identity",
+        "comic-backfire"
+      ]
+    },
+    {
+      "id": "anime-s5k-001-043",
+      "text": "In KonoSuba’s Bonus Stage, a stranger asks Kazuma for help finding Kazuma. What does Kazuma ask for in exchange for telling his own legend?",
+      "correctCompletion": "a free dinner",
+      "sourceName": "KonoSuba Official Anime Site: Season 3 Bonus Stage Story Guide",
+      "sourceUrl": "https://konosuba.com/3rd/ova/story/",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "mistaken-identity",
+        "comic-bargain"
+      ]
+    },
+    {
+      "id": "anime-s5k-006-003",
+      "text": "In KonoSuba, the guild needs Megumin’s explosive magic to deal with something headed straight for town. What’s coming?",
+      "correctCompletion": "a typhoon",
+      "sourceName": "KADOKAWA: KonoSuba 3 Bonus Stage episode guide",
+      "sourceUrl": "https://kadokawa-anime.com/titles/entry-232.html",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "weather",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-008-003",
+      "text": "A co-star made Aqua’s actor laugh so hard she couldn’t say her line. What did she ask the KonoSuba crew to skip before the next take?",
+      "correctCompletion": "Playing back the previous lines",
+      "sourceName": "Animate Times: KonoSuba Season 3 cast interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1715063680&p=5",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "recording-workaround",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-041-005",
+      "text": "Kazuma and Aqua sneak into Darkness’s wedding in KonoSuba and interrupt the vows. What are they dressed as?",
+      "correctCompletion": "Priests",
+      "sourceName": "KonoSuba official anime site: Season three, final episode recap",
+      "sourceUrl": "https://konosuba.com/3rd/story/?id=story11&mode=detail",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "wedding-ruse",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-046-004",
+      "text": "In KonoSuba, after a big payday and a string of fancy meals, Aqua buys what she believes is ____.",
+      "correctCompletion": "a dragon egg",
+      "sourceName": "KonoSuba official site: Season 3, Rest for This Up-and-Coming Adventurer!",
+      "sourceUrl": "https://konosuba.com/3rd/story/?id=story07&mode=detail",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "windfall",
+        "fantasy",
+        "shopping"
+      ]
+    },
+    {
+      "id": "anime-s5k-205-002",
+      "text": "Kazuma and Princess Iris swap bodies in KonoSuba. What seemingly ordinary piece of jewelry turns out to be the divine artifact that did it?",
+      "correctCompletion": "A necklace",
+      "sourceName": "KonoSuba season 3 official episode 6",
+      "sourceUrl": "https://konosuba.com/3rd/story/?id=story06&mode=detail",
+      "category": "konosuba",
+      "difficulty": "easy",
+      "tags": [
+        "magic",
+        "body-swap"
+      ]
+    },
+    {
+      "id": "anime-s5k-015-002",
+      "text": "The audition notes for the birdlike star of Kujima: Why Sing When You Can Warble? pointed to a talking object on a cooking show. What was it?",
+      "correctCompletion": "an oven",
+      "sourceName": "MANTANWEB: Yuria Kozuki interview on the voice of Kujima",
+      "sourceUrl": "https://mantan-web.jp/article/20260416dog00m200028000a.html",
+      "category": "kujima",
+      "difficulty": "hard",
+      "tags": [
+        "unexpected-reference",
+        "casting"
+      ]
+    },
+    {
+      "id": "anime-s5k-015-005",
+      "text": "Yuria Kozuki had to redo takes for Kujima: Why Sing When You Can Warble? after trying too hard to sound like the character had a beak. What was she doing with her mouth?",
+      "correctCompletion": "Pursing her lips",
+      "sourceName": "Kujima: Why Sing When You Can Warble? official cast comments",
+      "sourceUrl": "https://kujima-anime.com/news/107/",
+      "category": "kujima",
+      "difficulty": "medium",
+      "tags": [
+        "voice-direction",
+        "physical-performance"
+      ]
+    }
+  ]
+}

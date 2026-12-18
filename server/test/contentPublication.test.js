@@ -467,7 +467,7 @@ test("cleanup refuses candidates outside incoming and mismatched candidate bytes
 });
 
 function makePublishedAnimeManifest(data, { manifestOverrides = {} } = {}) {
-    const contentPackId = "anime-bizarre-batch-009";
+    const contentPackId = "anime-test-pack";
     const franchiseId = "fixture-anime-series";
     const pack = { contentPackId, questions: [question("anime-b009-fixture-one")] };
     const manifest = {
@@ -569,7 +569,7 @@ test("published Anime ledger reconciles merged franchise identity and pack filen
     const result = makeAnimeLedgerUpdate(
         ledger,
         { manifestVersion: 1, franchises: [], entries: [] },
-        { contentPackId: "anime-bizarre-batch-005", questions: [] },
+        { contentPackId: existingPacks[0].contentPackId, questions: [] },
         existingPacks
     );
 
@@ -581,13 +581,12 @@ test("published Anime ledger reconciles merged franchise identity and pack filen
     assert.equal(blueLock.length, 1);
     const { questionCount, packMemberships } = blueLock[0];
     assert.equal(questionCount, packMemberships.reduce((total, membership) => total + membership.questionIds.length, 0));
-    for (const [packId, questionId] of [
-        ["anime-bizarre-batch-006", "anime-b006-blue-lock-chapter-two"],
-        ["anime-bizarre-batch-009", "anime-b009-bluelock-frames"]
-    ]) {
+    for (const questionId of ["anime-b006-blue-lock-chapter-two", "anime-b009-bluelock-frames"]) {
+        const pack = existingPacks.find(({ questions }) => questions.some(({ id }) => id === questionId));
+        assert.ok(pack, `Missing Blue Lock question ${questionId}`);
         assert.ok(packMemberships.some(({ contentPackId, questionIds }) =>
-            contentPackId === packId && questionIds.includes(questionId)
-        ), `Missing Blue Lock membership ${packId}/${questionId}`);
+            contentPackId === pack.contentPackId && questionIds.includes(questionId)
+        ), `Missing Blue Lock membership ${pack.contentPackId}/${questionId}`);
     }
     assert.ok(existingPacks.every(({ fileName, contentPackId }) => path.basename(fileName, ".json") === contentPackId));
 });

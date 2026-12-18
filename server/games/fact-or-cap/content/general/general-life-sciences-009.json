@@ -1,0 +1,1332 @@
+{
+  "contentPackId": "general-life-sciences-009",
+  "questions": [
+    {
+      "id": "nudibranch-steal-stingers",
+      "text": "Some aeolid nudibranchs store stinging cells stolen from their prey in pouches called ____.",
+      "correctCompletion": "cnidosacs",
+      "sourceName": "Smithsonian Ocean - How Sea Slugs Steal the Defenses of Their Prey",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/how-sea-slugs-steal-defenses-their-prey",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "nudibranchs",
+        "defense"
+      ]
+    },
+    {
+      "id": "octopus-arms",
+      "text": "A common octopus has ____ arms.",
+      "correctCompletion": "eight",
+      "sourceName": "National Geographic — Common Octopus Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/invertebrates/facts/common-octopus",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "invertebrates",
+        "octopus",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "octopus-hard-body-part",
+      "text": "The beak is the only hard part of an octopus's ____.",
+      "correctCompletion": "body",
+      "sourceName": "National Geographic — Common Octopus Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/invertebrates/facts/common-octopus",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "invertebrates",
+        "octopus",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "octopus-hearts",
+      "text": "An octopus has three hearts, and its blood is...",
+      "correctCompletion": "blue",
+      "sourceName": "Encyclopaedia Britannica",
+      "sourceUrl": "https://www.britannica.com/animal/octopus-mollusk",
+      "category": "wildlife",
+      "difficulty": "easy",
+      "tags": [
+        "marine-life",
+        "biology"
+      ]
+    },
+    {
+      "id": "octopus-ink-defense",
+      "text": "When threatened, an octopus can release a cloud of ____ to help it escape.",
+      "correctCompletion": "ink",
+      "sourceName": "National Geographic — Common Octopus Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/invertebrates/facts/common-octopus",
+      "category": "wildlife/biology",
+      "difficulty": "easy",
+      "tags": [
+        "invertebrates",
+        "octopus",
+        "defense"
+      ]
+    },
+    {
+      "id": "parrotfish-sand-production",
+      "text": "Parrotfish produce much of their reef sand by grinding coral rock and excreting it as fine ____.",
+      "correctCompletion": "sand",
+      "sourceName": "NOAA Ocean Service — Parrotfish",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/parrotfish.html",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "fish",
+        "reef-ecology"
+      ]
+    },
+    {
+      "id": "parrotfish-sleep-mucus-cocoon",
+      "text": "Some parrotfish sleep inside a transparent mucus ____ that may help mask their scent.",
+      "correctCompletion": "cocoon",
+      "sourceName": "Smithsonian Ocean — Parrotfish",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/fish/parrotfish",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "fish",
+        "sleep"
+      ]
+    },
+    {
+      "id": "pufferfish-sand-circles",
+      "text": "Male white-spotted pufferfish create elaborate circular patterns in seafloor sand to attract ____.",
+      "correctCompletion": "mates",
+      "sourceName": "Smithsonian Ocean — Pufferfish",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/fish/pufferfish",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "fish",
+        "courtship"
+      ]
+    },
+    {
+      "id": "sea-cucumber-defense-organs",
+      "text": "Some sea cucumbers defend themselves by expelling sticky internal organs called Cuvierian ____.",
+      "correctCompletion": "tubules",
+      "sourceName": "Smithsonian Ocean — Sea Cucumbers",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sea-cucumbers",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "echinoderms",
+        "defense"
+      ]
+    },
+    {
+      "id": "sea-cucumber-evisceration",
+      "text": "The defense in which a sea cucumber expels internal organs is called ____.",
+      "correctCompletion": "evisceration",
+      "sourceName": "Smithsonian Ocean — Sea Cucumbers",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sea-cucumbers",
+      "category": "animals",
+      "difficulty": "hard",
+      "tags": [
+        "sea-cucumbers",
+        "defense"
+      ]
+    },
+    {
+      "id": "sea-star-eyespots",
+      "text": "Many sea stars have light-sensitive eyespots near the tips of their ____.",
+      "correctCompletion": "arms",
+      "sourceName": "Smithsonian Ocean — Sea Stars",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sea-stars",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "echinoderms",
+        "senses"
+      ]
+    },
+    {
+      "id": "sea-star-regrow-body",
+      "text": "Some sea stars can regenerate lost arms, and certain species can regenerate much of the ____ from an arm.",
+      "correctCompletion": "body",
+      "sourceName": "Smithsonian Ocean — Sea Stars",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sea-stars",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "echinoderms",
+        "regeneration"
+      ]
+    },
+    {
+      "id": "sea-urchin-teeth-lantern",
+      "text": "A sea urchin’s five-toothed feeding apparatus is called Aristotle’s ____.",
+      "correctCompletion": "lantern",
+      "sourceName": "Smithsonian Ocean — Sea Urchins",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sea-urchins",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "echinoderms",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "seahorse-independent-eyes",
+      "text": "A seahorse can move its two ____ independently of each other.",
+      "correctCompletion": "eyes",
+      "sourceName": "National Geographic — Seahorse Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/fish/facts/seahorses",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "fish",
+        "seahorses",
+        "senses"
+      ]
+    },
+    {
+      "id": "seahorse-male-pregnancy",
+      "text": "In seahorses, it is the ____ that carries the developing young in a brood pouch.",
+      "correctCompletion": "male",
+      "sourceName": "National Geographic — Seahorse Facts",
+      "sourceUrl": "https://www.nationalgeographic.com/animals/fish/facts/seahorses",
+      "category": "wildlife/biology",
+      "difficulty": "medium",
+      "tags": [
+        "fish",
+        "seahorses",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "seahorse-pregnancy",
+      "text": "A male seahorse carries developing young in...",
+      "correctCompletion": "a brood pouch",
+      "sourceName": "National Ocean Service",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/seahorse.html",
+      "category": "wildlife",
+      "difficulty": "easy",
+      "tags": [
+        "marine-life",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "shark-skin-dermal-denticles",
+      "text": "Shark skin is covered in tiny tooth-like scales called dermal ____.",
+      "correctCompletion": "denticles",
+      "sourceName": "Smithsonian Ocean — Sharks",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/sharks-rays/sharks",
+      "category": "animals",
+      "difficulty": "medium",
+      "tags": [
+        "sharks",
+        "skin"
+      ]
+    },
+    {
+      "id": "sharks-before-trees",
+      "text": "Sharks were swimming in the oceans before...",
+      "correctCompletion": "the first trees appeared on land",
+      "sourceName": "Smithsonian Ocean",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/sharks-rays/sharks",
+      "category": "wildlife",
+      "difficulty": "medium",
+      "tags": [
+        "marine-life",
+        "history"
+      ]
+    },
+    {
+      "id": "sponge-filter-feeding",
+      "text": "Many sponges feed by filtering tiny particles from passing ____.",
+      "correctCompletion": "water",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "sponges",
+        "feeding"
+      ]
+    },
+    {
+      "id": "sponge-water-filter",
+      "text": "Sponges move water through their bodies using beating cells called ____.",
+      "correctCompletion": "choanocytes",
+      "sourceName": "Smithsonian Ocean — Sponges",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/sponges",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "sponges",
+        "feeding"
+      ]
+    },
+    {
+      "id": "squid-largest-eye",
+      "text": "The giant squid has the largest eye in the animal kingdom; its diameter can reach ten inches, often compared to a dinner ____.",
+      "correctCompletion": "plate",
+      "sourceName": "Smithsonian Ocean - Largest Eye in the World, Giant Squid",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/largest-eye-world-giant-squid",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "squid",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "starfish-regeneration",
+      "text": "Some sea stars can regenerate lost ____.",
+      "correctCompletion": "arms",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "echinoderms",
+        "regeneration"
+      ]
+    },
+    {
+      "id": "tardigrade-tun-state",
+      "text": "In a dehydrated survival state, a tardigrade contracts into a compact form called a ____.",
+      "correctCompletion": "tun",
+      "sourceName": "Natural History Museum - Life in Earths Most Extreme Environments",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html",
+      "category": "biology",
+      "difficulty": "hard",
+      "tags": [
+        "tardigrades",
+        "survival"
+      ]
+    },
+    {
+      "id": "vampire-squid-oxygen-poor",
+      "text": "The vampire squid lives in oxygen-minimum zones and can tolerate very low dissolved ____.",
+      "correctCompletion": "oxygen",
+      "sourceName": "Monterey Bay Aquarium Research Institute — Vampire Squid",
+      "sourceUrl": "https://www.mbari.org/animal/vampire-squid/",
+      "category": "ocean",
+      "difficulty": "hard",
+      "tags": [
+        "deep-sea",
+        "survival"
+      ]
+    },
+    {
+      "id": "whale-blowhole",
+      "text": "Whales breathe air through one or more openings on top of the head called ____.",
+      "correctCompletion": "blowholes",
+      "sourceName": "Smithsonian National Zoo",
+      "sourceUrl": "https://nationalzoo.si.edu/animals",
+      "category": "animals",
+      "difficulty": "easy",
+      "tags": [
+        "whales",
+        "respiration"
+      ]
+    },
+    {
+      "id": "whale-falls-deep-sea",
+      "text": "When a whale carcass sinks and becomes a long-lasting deep-sea food source, it is called a whale ____.",
+      "correctCompletion": "fall",
+      "sourceName": "NOAA Ocean Exploration — Whale Falls",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/facts/whale-fall.html",
+      "category": "ocean",
+      "difficulty": "medium",
+      "tags": [
+        "deep-sea",
+        "food-web"
+      ]
+    },
+    {
+      "id": "bamboo-flowering-synchrony",
+      "text": "Some bamboo species flower in synchrony across large areas after long intervals, a phenomenon called gregarious ____.",
+      "correctCompletion": "flowering",
+      "sourceName": "Royal Botanic Gardens Kew — Bamboo",
+      "sourceUrl": "https://www.kew.org/read-and-watch/bamboo",
+      "category": "plants",
+      "difficulty": "hard",
+      "tags": [
+        "bamboo",
+        "plant-cycles"
+      ]
+    },
+    {
+      "id": "banana-berry",
+      "text": "Botanically speaking, a banana is a berry, but a strawberry is...",
+      "correctCompletion": "not a true berry",
+      "sourceName": "Encyclopaedia Britannica",
+      "sourceUrl": "https://www.britannica.com/story/are-strawberries-really-berries",
+      "category": "nature",
+      "difficulty": "medium",
+      "tags": [
+        "botany",
+        "food"
+      ]
+    },
+    {
+      "id": "corpse-flower-odor",
+      "text": "The corpse flower’s powerful smell resembles rotting ____ and attracts carrion-seeking pollinators.",
+      "correctCompletion": "flesh",
+      "sourceName": "Chicago Botanic Garden — Corpse Flower",
+      "sourceUrl": "https://www.chicagobotanic.org/plantinfo/corpse_flower",
+      "category": "plants",
+      "difficulty": "easy",
+      "tags": [
+        "corpse-flower",
+        "pollination"
+      ]
+    },
+    {
+      "id": "general-s5k-007-006",
+      "text": "Edmond Albius made it possible to produce vanilla more reliably outside its native range. What job did his method let farmers do by hand?",
+      "correctCompletion": "Pollinate the flowers",
+      "sourceName": "Royal Botanic Gardens, Kew — Pollinators of the Palm House Audio Tour Transcript",
+      "sourceUrl": "https://www.kew.org/sites/default/files/2023-06/15141_Pollinators%20of%20the%20Palm%20House_Audio%20tour%20transcript_V2_KB_AC.pdf#page=11",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "vanilla",
+        "orchids",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "general-s5k-007-007",
+      "text": "Cacao pods don’t only hang from twigs like many fruits. What large part of the tree can they grow directly from?",
+      "correctCompletion": "The trunk",
+      "sourceName": "Royal Botanic Gardens, Kew — Pollinators of the Palm House Audio Tour Transcript",
+      "sourceUrl": "https://www.kew.org/sites/default/files/2023-06/15141_Pollinators%20of%20the%20Palm%20House_Audio%20tour%20transcript_V2_KB_AC.pdf#page=13",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cacao",
+        "chocolate",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-015-001",
+      "text": "A ripe squirting cucumber sends its seeds flying in a jet of liquid. About how far can they land from the fruit?",
+      "correctCompletion": "10 metres",
+      "sourceName": "University of Oxford Department of Biology",
+      "sourceUrl": "https://www.biology.ox.ac.uk/article/the-explosive-secret-of-the-squirting-cucumber-revealed",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "squirting-cucumber",
+        "seed-dispersal",
+        "distance"
+      ]
+    },
+    {
+      "id": "general-s5k-015-002",
+      "text": "Cannonball tree flowers don’t make nectar. What do their bee visitors come for instead?",
+      "correctCompletion": "Pollen",
+      "sourceName": "Botanical Survey of India",
+      "sourceUrl": "https://bsi.gov.in/uploads/userfiles/file/ENVIS/ENVIS%20NEWSLETTER/ENVIS%20Newsletter%20Vol.%2020%281%29%202015.pdf#page=3",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cannonball-tree",
+        "flowering",
+        "pollination"
+      ]
+    },
+    {
+      "id": "general-s5k-015-003",
+      "text": "A young strangler fig can send its roots down a tree trunk without ever starting on the ground. Where did its seed germinate?",
+      "correctCompletion": "On a branch high in the canopy",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/read-and-watch/strangler-figs-killers-or-bodyguards",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "strangler-fig",
+        "roots",
+        "canopy"
+      ]
+    },
+    {
+      "id": "general-s5k-015-004",
+      "text": "What does an Amazonian giant water lily flower do to beetles that visit on its first night?",
+      "correctCompletion": "Closes around them until the next day",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/read-and-watch/tales-from-the-world-of-pollination",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "amazon-water-lily",
+        "beetles",
+        "pollination"
+      ]
+    },
+    {
+      "id": "general-s5k-015-008",
+      "text": "A squirting cucumber can point almost straight up while growing. What changes just before seed launch so it can fire farther?",
+      "correctCompletion": "The stem shifts the fruit’s angle",
+      "sourceName": "University of Oxford Department of Biology",
+      "sourceUrl": "https://www.biology.ox.ac.uk/article/the-explosive-secret-of-the-squirting-cucumber-revealed",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "squirting-cucumber",
+        "seed-dispersal",
+        "launch-angle"
+      ]
+    },
+    {
+      "id": "general-s5k-021-003",
+      "text": "The undersides of New Zealand’s silver fern fronds can help someone follow a bush track at night. How?",
+      "correctCompletion": "They reflect moonlight",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/ferns-new-zealand-and-pacific/significance-silver-fern",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "silver-fern",
+        "ponga",
+        "navigation"
+      ]
+    },
+    {
+      "id": "general-s5k-034-001",
+      "text": "The deep pleats down a saguaro cactus work a little like an accordion. What makes them open wider?",
+      "correctCompletion": "The cactus taking up rainwater",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/sagu/learn/nature/cacti-and-desert-succulents.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "saguaro",
+        "pleats",
+        "cactus"
+      ]
+    },
+    {
+      "id": "general-s5k-036-007",
+      "text": "A desert welwitschia can look like a pile of leafy ribbons. How many true leaves is that mature tangle actually made from?",
+      "correctCompletion": "Two",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A383591-1/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "welwitschia",
+        "namib",
+        "leaves"
+      ]
+    },
+    {
+      "id": "general-s5k-037-001",
+      "text": "A dusty lotus leaf can get cleaner the next time it rains. What do the water droplets do as they roll over it?",
+      "correctCompletion": "Pick up dirt from the leaf",
+      "sourceName": "Planta research article, University of Bonn repository",
+      "sourceUrl": "https://bonndoc.ulb.uni-bonn.de/xmlui/bitstream/handle/20.500.11811/14009/2026_Barthlott_Sacred-Lotus.pdf?isAllowed=y&sequence=1#page=3",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lotus-effect",
+        "self-cleaning",
+        "hydrophobic"
+      ]
+    },
+    {
+      "id": "general-s5k-037-002",
+      "text": "Eastern skunk cabbage can flower while snow still lies on the ground. What can the flower cluster do to stay warmer than the air?",
+      "correctCompletion": "Generate its own heat",
+      "sourceName": "University of Wisconsin–Madison Extension",
+      "sourceUrl": "https://hort.extension.wisc.edu/articles/skunk-cabbage-symplocarpus-foetidus/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "skunk-cabbage",
+        "thermogenesis",
+        "winter-flowers"
+      ]
+    },
+    {
+      "id": "general-s5k-063-002",
+      "text": "Giant sequoia cones release many of their seeds during a fire. What does rising hot air do to the cones to make them open?",
+      "correctCompletion": "Dries them out",
+      "sourceName": "U.S. Forest Service research review",
+      "sourceUrl": "https://research.fs.usda.gov/feis/species-reviews/seqgig",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "giant-sequoia",
+        "cones",
+        "wildfire"
+      ]
+    },
+    {
+      "id": "general-s5k-082-005",
+      "text": "In what sort of landscape was the Wollemi pine found growing wild in Australia in 1994?",
+      "correctCompletion": "In a remote gorge",
+      "sourceName": "Botanic Gardens of Sydney",
+      "sourceUrl": "https://www.botanicgardens.org.au/discover-and-learn/watch-listen-read/christmas-trees-royal-botanic-garden-sydney-meet-ancient",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "australia",
+        "plants",
+        "discoveries",
+        "trees"
+      ]
+    },
+    {
+      "id": "general-s5k-082-006",
+      "text": "Where does Southeast Asia's giant-flowered Rafflesia spend most of its life before its huge bloom gives it away?",
+      "correctCompletion": "Inside a host vine",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A316069-1/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "plants",
+        "parasitism",
+        "flowers",
+        "indonesia"
+      ]
+    },
+    {
+      "id": "general-s5k-090-001",
+      "text": "Why can a Great Basin bristlecone pine stay alive when most of its trunk looks dead and only a strip of bark remains alive?",
+      "correctCompletion": "Separate roots feed separate trunk sections",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/grba/planyourvisit/identifying-bristlecone-pines.htm",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "trees",
+        "longevity",
+        "botany",
+        "nevada"
+      ]
+    },
+    {
+      "id": "general-s5k-120-001",
+      "text": "A peanut plant flowers above ground. After pollination, which way does the stalk carrying the developing pod grow?",
+      "correctCompletion": "Down into the soil",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/plants/peanut",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "peanuts",
+        "plants",
+        "seeds",
+        "farming"
+      ]
+    },
+    {
+      "id": "general-s5k-123-004",
+      "text": "When a water flea brushes a bladderwort’s trigger hairs, how does the plant capture it?",
+      "correctCompletion": "It sucks it through a tiny door",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/read-and-watch/dive-into-aquatic-plant-life",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "carnivorous",
+        "plants",
+        "underwater",
+        "traps"
+      ]
+    },
+    {
+      "id": "general-s5k-124-004",
+      "text": "After a fire in Yellowstone, why do the tightly sealed cones of some lodgepole pines suddenly release seeds?",
+      "correctCompletion": "Heat melts the sealing resin",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/yell/learn/nature/ecological-consequences-of-fire.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "yellowstone",
+        "fire",
+        "conifers",
+        "seeds"
+      ]
+    },
+    {
+      "id": "general-s5k-127-004",
+      "text": "In Britain, the bee orchid can set seed even when no bee falls for its disguise. Where does its pollen go instead?",
+      "correctCompletion": "Onto its own flower",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/read-and-watch/orchid-pollination-tricks",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bee",
+        "orchid",
+        "british",
+        "plants",
+        "pollination"
+      ]
+    },
+    {
+      "id": "general-s5k-142-004",
+      "text": "What does the flower of a hammer orchid do to a male wasp that mistakes its hinged petal for a mate?",
+      "correctCompletion": "Flips it upside down",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/read-and-watch/orchid-pollination-tricks",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "orchids",
+        "wasps",
+        "pollination",
+        "flowers"
+      ]
+    },
+    {
+      "id": "general-s5k-143-005",
+      "text": "The giant Bolivian water lily opens with white flowers. What color are they on their second night before they sink?",
+      "correctCompletion": "Pink",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/kew-gardens/whats-in-the-gardens/waterlily-house",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bolivia",
+        "water",
+        "lilies",
+        "plants",
+        "flowers"
+      ]
+    },
+    {
+      "id": "general-s5k-145-003",
+      "text": "What triggers the false rose of Jericho to curl into a ball?",
+      "correctCompletion": "Losing water",
+      "sourceName": "Rafsanjani et al., Scientific Reports",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25623361/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "resurrection",
+        "plant",
+        "dry",
+        "desert",
+        "leaves"
+      ]
+    },
+    {
+      "id": "general-s5k-162-003",
+      "text": "In a field study, how far from its parent did the farthest seed land after a sandbox tree’s fruit burst?",
+      "correctCompletion": "About 45 metres",
+      "sourceName": "Swaine and Beer, New Phytologist, Explosive Seed Dispersal in Hura crepitans",
+      "sourceUrl": "https://doi.org/10.1111/j.1469-8137.1977.tb02174.x",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "seed-dispersal",
+        "botany",
+        "trees"
+      ]
+    },
+    {
+      "id": "general-s5k-164-002",
+      "text": "What liquid shifts out of certain cells to make the sensitive plant’s leaves fold when touched?",
+      "correctCompletion": "Water",
+      "sourceName": "Royal Botanic Gardens, Kew, Mimosa pudica",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A313242-2/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "plants",
+        "movement",
+        "cell-pressure"
+      ]
+    },
+    {
+      "id": "general-s5k-168-001",
+      "text": "What tiny flies help pollinate wild cacao flowers, making it possible for the tree to grow the pods used for chocolate?",
+      "correctCompletion": "Midges",
+      "sourceName": "Royal Botanic Gardens, Kew, Theobroma cacao",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A320783-2/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "chocolate",
+        "pollination",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-174-002",
+      "text": "What do the above-water stems of common reeds channel down to their roots like snorkels?",
+      "correctCompletion": "Oxygen",
+      "sourceName": "National Park Service, Management of the invasive common reed at Cape Cod National Seashore",
+      "sourceUrl": "https://home.nps.gov/caco/learn/nature/phragmites-control.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "reeds",
+        "wetlands",
+        "plant-physiology"
+      ]
+    },
+    {
+      "id": "general-s5k-211-001",
+      "text": "A Haleakalā silversword can grow for decades before sending up a tall stalk. How many times in its life does it flower?",
+      "correctCompletion": "Once",
+      "sourceName": "National Park Service, Haleakalā Silverswords",
+      "sourceUrl": "https://home.nps.gov/hale/learn/nature/silversword.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hawaii",
+        "botany",
+        "life-cycle"
+      ]
+    },
+    {
+      "id": "general-s5k-211-002",
+      "text": "Socotra’s bottle-trunked Dendrosicyos looks like a tree. Which plant family, also known for squashes, does it belong to?",
+      "correctCompletion": "The gourd family",
+      "sourceName": "Royal Botanic Gardens, Kew, Dendrosicyos socotranus",
+      "sourceUrl": "https://powo.science.kew.org/taxon/292552-1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "socotra",
+        "taxonomy",
+        "trees"
+      ]
+    },
+    {
+      "id": "general-s5k-213-004",
+      "text": "The purple-red flowers of New Zealand’s tree fuchsia can produce pollen in what unexpected color?",
+      "correctCompletion": "Bright blue",
+      "sourceName": "Te Ara, Shrubs and small trees of the forest",
+      "sourceUrl": "https://teara.govt.nz/en/shrubs-and-small-trees-of-the-forest/print",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "new-zealand",
+        "botany",
+        "pollen"
+      ]
+    },
+    {
+      "id": "general-s5k-242-002",
+      "text": "Where are a fig’s tiny flowers?",
+      "correctCompletion": "Inside",
+      "sourceName": "Natural History Museum, Coevolution explained with six examples",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/coevolution-explained-with-six-examples.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "figs",
+        "flowering",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-244-003",
+      "text": "Why did the dragon’s blood tree of Socotra get a name that sounds like it bleeds?",
+      "correctCompletion": "It produces a bright red resin",
+      "sourceName": "UNESCO World Heritage Centre, Socotra Archipelago nomination",
+      "sourceUrl": "https://whc.unesco.org/document/168956#page=1126",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "socotra",
+        "trees",
+        "dyes"
+      ]
+    },
+    {
+      "id": "general-s5k-247-001",
+      "text": "A Cavendish banana plant looks as if it has a trunk. What actually forms that upright column instead of wood?",
+      "correctCompletion": "Tightly packed leaf bases",
+      "sourceName": "Royal Botanic Gardens, Kew, Cavendish banana",
+      "sourceUrl": "https://www.kew.org/plants/cavendish-banana",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bananas",
+        "stems",
+        "plant-structure"
+      ]
+    },
+    {
+      "id": "general-s5k-255-002",
+      "text": "What happened to thale cress seeds planted in lunar soil brought back by Apollo astronauts?",
+      "correctCompletion": "They sprouted but showed stress",
+      "sourceName": "Paul et al., Communications Biology, Plants grown in Apollo lunar regolith present stress-associated transcriptomes",
+      "sourceUrl": "https://www.nature.com/articles/s42003-022-03334-8",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "botany",
+        "moon",
+        "experiments"
+      ]
+    },
+    {
+      "id": "general-s5k-256-001",
+      "text": "Where are some mangrove seedlings when they first start growing roots?",
+      "correctCompletion": "Still attached to the parent tree",
+      "sourceName": "NOAA National Ocean Service, Estuary Adaptations",
+      "sourceUrl": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est07_adaptations.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mangroves",
+        "plants",
+        "wetlands"
+      ]
+    },
+    {
+      "id": "general-s5k-257-003",
+      "text": "Why do some growers cover cauliflower heads with the plant’s own leaves while they grow?",
+      "correctCompletion": "To stop them turning green",
+      "sourceName": "Natural History Museum, Rainbow nature: life in bold black and white",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/rainbow-nature-life-in-bold-black-and-white.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "cauliflower",
+        "chlorophyll",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "general-s5k-265-003",
+      "text": "What happens to the rounded tip of a stinging nettle’s tiny hair when you brush it, exposing a needle-like point?",
+      "correctCompletion": "The tip breaks off",
+      "sourceName": "Royal Botanic Gardens, Kew, Urtica dioica",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A260630-2/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "nettles",
+        "plant-defenses",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-309-001",
+      "text": "The ‘living stones’ called Lithops look solid. What lets daylight into their thick leaves?",
+      "correctCompletion": "Translucent windows",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30004741-2/general-information",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "lithops",
+        "stone",
+        "plants",
+        "succulent",
+        "leaves"
+      ]
+    },
+    {
+      "id": "general-s5k-320-001",
+      "text": "What change in air humidity makes a mature, ordinary Monterey pine cone open to release seeds?",
+      "correctCompletion": "The air gets drier",
+      "sourceName": "Dawson, Vincent and Rocca, Nature",
+      "sourceUrl": "https://www.nature.com/articles/37745",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pinecones",
+        "moisture",
+        "seed",
+        "dispersal"
+      ]
+    },
+    {
+      "id": "general-s5k-327-001",
+      "text": "Nathaniel Ward’s miniature glasshouse for shipping plants began when a fern sprouted in a case he’d set up for what?",
+      "correctCompletion": "A moth cocoon",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/read-and-watch/the-wardian-case-a-history-of-plant-transportation",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "wardian",
+        "case",
+        "greenhouse",
+        "plant",
+        "transport"
+      ]
+    },
+    {
+      "id": "general-s5k-335-002",
+      "text": "Some flowers have nectar-guide patterns people can’t see unaided. What kind of light reveals those markings?",
+      "correctCompletion": "Ultraviolet light",
+      "sourceName": "Smithsonian Gardens",
+      "sourceUrl": "https://gardens.si.edu/learn/for-educators/pollination-investigation/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "flowers",
+        "nectar",
+        "guide",
+        "ultraviolet",
+        "pollination"
+      ]
+    },
+    {
+      "id": "general-s5k-336-001",
+      "text": "In a seed experiment started in 1879, why did William Beal bury uncorked bottles tilted with their mouths pointing down?",
+      "correctCompletion": "So water wouldn’t collect inside",
+      "sourceName": "Beal Botanical Garden, Michigan State University",
+      "sourceUrl": "https://bealbotanicalgarden.msu.edu/science/seed-experiment",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "seed",
+        "experiment",
+        "william",
+        "beal",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-353-001",
+      "text": "When a bunchberry dogwood flower snaps open in less than a millisecond, what does it catapult into the air?",
+      "correctCompletion": "Pollen",
+      "sourceName": "Edwards et al., Nature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15889081/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bunchberry",
+        "dogwood",
+        "plants",
+        "fast",
+        "movement"
+      ]
+    },
+    {
+      "id": "general-s5k-355-003",
+      "text": "A blooming titan arum smells of rotting flesh. What can its central spike do to help spread that smell?",
+      "correctCompletion": "Warm itself above the air temperature",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/research/botany/news/plant-press/departmental-titan-arum-blooms",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "titan",
+        "arum",
+        "thermogenesis",
+        "corpse",
+        "flower"
+      ]
+    },
+    {
+      "id": "general-s5k-360-001",
+      "text": "A drifting dandelion seed carries a kind of parachute. What doughnut-shaped feature forms in the air above it?",
+      "correctCompletion": "A ring of swirling air",
+      "sourceName": "Cummins et al., Nature",
+      "sourceUrl": "https://www.nature.com/articles/s41586-018-0604-2",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "dandelion",
+        "seeds",
+        "fluid",
+        "dynamics",
+        "dispersal"
+      ]
+    },
+    {
+      "id": "general-s5k-363-001",
+      "text": "A Russian thistle dries out and rolls away as a tumbleweed. What does that rolling help it scatter?",
+      "correctCompletion": "Its seeds",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://www.nps.gov/deva/learn/nature/non-native-plants.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "tumbleweed",
+        "russian",
+        "thistle",
+        "seed",
+        "dispersal"
+      ]
+    },
+    {
+      "id": "general-s5k-365-003",
+      "text": "The tiny floating plant Wolffiella has small leaflike fronds. What familiar plant part is entirely missing?",
+      "correctCompletion": "Roots",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A289057-2/general-information",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "wolffiella",
+        "duckweed",
+        "rootless",
+        "aquatic",
+        "plants"
+      ]
+    },
+    {
+      "id": "general-s5k-372-002",
+      "text": "On a mountain ‘flag tree’, which side keeps its branches despite the prevailing wind?",
+      "correctCompletion": "The sheltered side",
+      "sourceName": "U.S. National Park Service",
+      "sourceUrl": "https://home.nps.gov/romo/learn/nature/subalpine_ecosystem.htm",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "flag",
+        "trees",
+        "wind",
+        "tree",
+        "line",
+        "adaptations"
+      ]
+    },
+    {
+      "id": "general-s5k-403-002",
+      "text": "Trillium seeds come with an edible bonus. What kind of animal carries them away to get at that snack?",
+      "correctCompletion": "Ants",
+      "sourceName": "Michigan Natural Features Inventory, Michigan State University Extension",
+      "sourceUrl": "https://mnfi.anr.msu.edu/abstracts/botany/Trillium_sessile.pdf#page=3",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "trillium",
+        "ants",
+        "seed-dispersal"
+      ]
+    },
+    {
+      "id": "general-s5k-420-001",
+      "text": "What makes the lid of a slender pitcher plant spring down and flick sheltering insects into its trap?",
+      "correctCompletion": "The impact of raindrops",
+      "sourceName": "University of Cambridge",
+      "sourceUrl": "https://www.cam.ac.uk/research/news/pitcher-plant-uses-rain-drops-to-capture-prey",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pitcher-plants",
+        "rain",
+        "insects"
+      ]
+    },
+    {
+      "id": "general-s5k-421-002",
+      "text": "Coast redwoods can absorb water from fog without it ever reaching the roots. Through what part of the tree does it enter in this case?",
+      "correctCompletion": "The leaves",
+      "sourceName": "UC Davis, Plant Cell & Environment research article",
+      "sourceUrl": "https://mcelrone.ucdavis.edu/sites/g/files/dgvnsk851/files/2017-04/Earles_et_al-2015-Plant-_Cell_-_Environment.pdf",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "redwoods",
+        "fog",
+        "leaves"
+      ]
+    },
+    {
+      "id": "general-s5k-429-001",
+      "text": "What happens to the many tiny fruits on a pineapple plant that turns them into one pineapple?",
+      "correctCompletion": "They fuse together",
+      "sourceName": "University of Florida IFAS Extension",
+      "sourceUrl": "https://ask.ifas.ufl.edu/publication/mg055",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "pineapple",
+        "fruit",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-442-003",
+      "text": "If you want a new tree to bear the same named apple variety, what technique do growers normally use instead of sowing one of the apple’s seeds?",
+      "correctCompletion": "Grafting",
+      "sourceName": "University of Maine Cooperative Extension",
+      "sourceUrl": "https://extension.umaine.edu/fruit/growing-fruit-trees-in-maine/rootstocks-and-dwarf-fruit-trees/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "apples",
+        "horticulture",
+        "grafting"
+      ]
+    },
+    {
+      "id": "general-s5k-445-003",
+      "text": "What are the little white crystals that can appear on black mangrove leaves after the tree gets rid of excess minerals from seawater?",
+      "correctCompletion": "Salt",
+      "sourceName": "Florida Museum of Natural History",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/southflorida/habitats/mangroves/adaptations/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mangroves",
+        "salt",
+        "leaf-glands"
+      ]
+    },
+    {
+      "id": "general-s5k-448-002",
+      "text": "What temperature pattern helps get sugar maple sap flowing in early spring before the tree has leafed out?",
+      "correctCompletion": "Freezing nights and thawing days",
+      "sourceName": "Cornell Cooperative Extension",
+      "sourceUrl": "https://monroe.cce.cornell.edu/agriculture/seasonal-produce-highlights/maple-syruping-season-why-the-sap-flows",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "maple",
+        "syrup",
+        "sap",
+        "flow"
+      ]
+    },
+    {
+      "id": "general-s5k-451-002",
+      "text": "Pickleweed thrives beside salt lakes. Where does it stash much of the salt it takes up?",
+      "correctCompletion": "Inside cells, in vacuoles",
+      "sourceName": "Utah State University Extension",
+      "sourceUrl": "https://extension.usu.edu/utahmasternaturalist/files/course-materials/watershed-plants-pages.pdf#page=13",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "pickleweed",
+        "salt",
+        "plant-cells"
+      ]
+    },
+    {
+      "id": "general-s5k-452-002",
+      "text": "The white fuzz around alpine edelweiss flowers absorbs some of what kind of radiation, helping shield the tissue underneath?",
+      "correctCompletion": "Ultraviolet",
+      "sourceName": "Physical Review E research article",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15697629/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "edelweiss",
+        "alpine-plants",
+        "ultraviolet"
+      ]
+    },
+    {
+      "id": "general-s5k-460-003",
+      "text": "When an Impatiens seed pod springs open, what do the strips of its pod wall do as they fling the seeds away?",
+      "correctCompletion": "They curl into coils",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77126612-1/general-information",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "impatiens",
+        "seed-dispersal",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-466-001",
+      "text": "How does American beachgrass respond when shifting sand partly buries it, a habit that helps stabilize dunes?",
+      "correctCompletion": "It grows extra stems",
+      "sourceName": "National Park Service",
+      "sourceUrl": "https://www.nps.gov/gate/learn/nature/american-beach-grass.htm",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "beachgrass",
+        "coastal-dunes",
+        "plants"
+      ]
+    },
+    {
+      "id": "general-s5k-493-001",
+      "text": "Morning droplets at the very tips of grass blades can come from inside the plant rather than from dew. What pushes the water out?",
+      "correctCompletion": "Pressure generated by the roots",
+      "sourceName": "University of California Davis plant biology course",
+      "sourceUrl": "https://labs.plb.ucdavis.edu/courses/bis/1c/text/Chapter11nf.pdf#page=22",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "grass",
+        "guttation",
+        "root-pressure"
+      ]
+    },
+    {
+      "id": "general-s5k-495-002",
+      "text": "Those broad, flat pads on a prickly pear look a lot like leaves. What part of the cactus are they actually?",
+      "correctCompletion": "Stems",
+      "sourceName": "University of Michigan Matthaei Botanical Gardens",
+      "sourceUrl": "https://mbgna.umich.edu/leaves-under-lens",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "prickly-pear",
+        "cactus",
+        "botany"
+      ]
+    },
+    {
+      "id": "general-s5k-497-001",
+      "text": "What green pigment has to fade before the yellow pigments already present in many leaves become obvious in autumn?",
+      "correctCompletion": "Chlorophyll",
+      "sourceName": "University of Wisconsin–Madison Extension",
+      "sourceUrl": "https://hort.extension.wisc.edu/articles/leaf-color-change-autumn/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "autumn",
+        "leaves",
+        "pigments"
+      ]
+    },
+    {
+      "id": "general-s5k-519-002",
+      "text": "The knobs called ‘knees’ that poke above the water around a bald cypress grow from what part of the tree?",
+      "correctCompletion": "Its roots",
+      "sourceName": "Virginia Cooperative Extension",
+      "sourceUrl": "https://portsmouth.ext.vt.edu/content/dam/portsmouth_ext_vt_edu/files/Trees%20for%20wet%20and%20dry%20sites.pdf#page=2",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "bald-cypress",
+        "wetland",
+        "trees"
+      ]
+    },
+    {
+      "id": "general-s5k-528-001",
+      "text": "Why can a mature strangler fig have a hollow, cage-shaped trunk even while the fig itself is healthy?",
+      "correctCompletion": "Its original host tree rotted away",
+      "sourceName": "Royal Botanic Gardens, Kew",
+      "sourceUrl": "https://www.kew.org/plants/strangler-fig",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "strangler-fig",
+        "aerial-roots",
+        "forests"
+      ]
+    },
+    {
+      "id": "general-s5k-534-003",
+      "text": "After a resurrection fern has dried and curled on a tree branch, what simple change makes it revive and reopen?",
+      "correctCompletion": "Getting wet again",
+      "sourceName": "University of Florida IFAS Extension",
+      "sourceUrl": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/resurrection-fern/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "resurrection-ferns",
+        "desiccation"
+      ]
+    }
+  ]
+}

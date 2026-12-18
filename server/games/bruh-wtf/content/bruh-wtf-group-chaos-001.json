@@ -1,0 +1,643 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-group-chaos-001",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-b002-r04-group-chat-rent-invoice",
+      "prompt": "The group chat starts charging rent for one thing it refuses to stop discussing. What topic does {{player1}} put on the invoice?",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "target-one",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-009-014",
+      "prompt": "{{player1}} is the first person home after the party. What do they text the host that makes everyone realize they left at the right time?",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-013-001",
+      "prompt": "Pinned in the flat chat: {{player1}} has finally caught the mystery spoon thief. It's a human, not a pet. Write the new house rule.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-015-002",
+      "prompt": "The group has been waiting for {{player1}}'s instructions. The first message finally arrives with no verbs. Write it.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-016-009",
+      "prompt": "“I'm washing my hair” won't get {{player1}} out of this group dinner. Write the replacement excuse that makes the others come over to help.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-025-005",
+      "prompt": "Someone puts {{player1}} in charge of the fog machine. By the end of the wedding the guests can only see their own plates. Write the announcement.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-027-005",
+      "prompt": "The flatmates call a meeting after {{player1}} labels the laundry basket “Lost Property.” Write the first complaint in the minutes.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-028-023",
+      "prompt": "The picnic moves indoors after a single raindrop lands on {{player1}}'s napkin. Type the “evacuation” text they send the group.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-029-017",
+      "prompt": "A guest at {{player1}}'s dinner has put a coaster on their head. Give the toast that makes three more people do it.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-036-025",
+      "prompt": "Nearing the end of a birthday party, {{player1}} tears open one present that contains a second party invitation. Write the dress code on it.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-039-007",
+      "prompt": "The pajama party invitation reads “Wear whatever you sleep in.” {{player1}} arrives carrying a door. Give the host's first question.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-b001-gnome-treaty",
+      "prompt": "{{player1}} and {{player2}} negotiate peace between rival garden gnomes. What clause is non-negotiable?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "target-pair",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-b002-37-duo-pigeon-mayors",
+      "prompt": "{{player1}} and {{player2}} are co-mayors of a town run by pigeons. What law causes their first political scandal?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "target-pair",
+        "tone-chaotic",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-b003-r12-argument-referee",
+      "prompt": "What tiny disagreement between {{player1}} and {{player2}} would get so specific that it needs an official referee?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-011-003",
+      "prompt": "{{player1}} watches {{player2}} turn an entire game of charades into one long gesture. Name the easiest clue they somehow can't get across.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-011-015",
+      "prompt": "{{player1}} helps {{player2}} test a very bad hiding spot. What do they consume while waiting to be found that gives the spot away?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-011-025",
+      "prompt": "{{player1}} draws a line down the middle of the shared bathroom. {{player2}} honors it exactly. What's been cut in half by morning?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-014-018",
+      "prompt": "{{player1}} asks for a plus-one to a party nobody else wants to go to. Write the one promise that gets {{player2}} to come anyway.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-016-003",
+      "prompt": "{{player1}} and {{player2}} agree not to speak until the first domino falls. One secretly holds up a handwritten sign. Write it.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-020-022",
+      "prompt": "After {{player1}} misreads {{player2}}'s invitation, they arrive at a housewarming prepared for winter. Name the thing they volunteer to install.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-022-003",
+      "prompt": "Top bunk is {{player1}}'s. Bottom bunk is {{player2}}'s. Give the new bedtime rule after someone discovers a third bunk in the middle.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-024-008",
+      "prompt": "When {{player1}} changes the clock, {{player2}} eats breakfast twice. Give the reminder the clock sets for the third breakfast.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-026-025",
+      "prompt": "A balloon carries {{player1}}’s dinner chair away. What’s {{player2}}’s condition for sharing the last seat?",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-027-004",
+      "prompt": "A pigeon sits in {{player1}}'s regular bus seat and refuses to move. Give the one-sentence claim it makes when {{player2}} intervenes.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-027-023",
+      "prompt": "{{player1}} and {{player2}} put the wrong sticker on a parcel. Write the one instruction the recipient follows much too literally.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-030-004",
+      "prompt": "The birthday candle keeps lighting itself when {{player1}} talks. Give the line {{player2}} uses to persuade them to stay silent until the cake is cut.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-037-011",
+      "prompt": "The goat at the petting farm offers {{player1}} and {{player2}} its own five-minute tour. Write the first thing it says to the bigger tipper.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-b003-44-what-would-the-group-chat-name-be-for-player1",
+      "prompt": "What would the group chat name be for {{player1}}, {{player2}}, and {{player3}} after a truly preventable disaster?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-001-014",
+      "prompt": "Geese surround {{player1}}’s picnic. {{player2}} refuses to sacrifice the cake. What does {{player3}} throw to buy time?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-001-023",
+      "prompt": "{{player1}} sells the sofa to {{player2}}. As they lift it, {{player3}} yells, “That was supposed to stay buried!” What rolls out?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-002-014",
+      "prompt": "{{player1}} unfolds the deck chair, {{player2}} tries it first, and {{player3}} takes a photo. What pose survives the collapse?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-002-023",
+      "prompt": "{{player1}} asks for privacy. {{player2}} closes the blinds. {{player3}} starts a timer. What did they think was about to happen?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-003-010",
+      "prompt": "{{player1}} tests the inflatable mattress, {{player2}} holds the receipt, and {{player3}} opens the shop door. Where does the mattress go?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-003-022",
+      "prompt": "{{player1}} cuts the ribbon, {{player2}} starts filming, and {{player3}} immediately puts the ribbon back. What was about to open?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-004-015",
+      "prompt": "{{player1}} grabs the last umbrella. {{player2}} holds the door as {{player3}} heads straight for a puddle. What’s keeping those feet dry?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-004-021",
+      "prompt": "{{player1}} writes the invite, {{player2}} orders the cake, and {{player3}} hands the baker the invite by mistake. What’s written in icing?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-005-012",
+      "prompt": "{{player1}} makes tea, {{player2}} grabs the sugar, and {{player3}} reads the jar just in time. What is actually about to go in?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-006-007",
+      "prompt": "{{player1}} cooks dinner, {{player2}} says grace, and {{player3}} is still wearing a bike helmet. What happened at the last meal?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-006-019",
+      "prompt": "{{player1}} presses the trapdoor button, {{player2}} moves the rug, and {{player3}} stays seated. What comes up instead of dropping down?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-007-009",
+      "prompt": "{{player1}} fixes the stage lights, {{player2}} starts the song, and {{player3}} walks into the one working spotlight. What are they carrying?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-007-016",
+      "prompt": "{{player1}} runs a relay lap, {{player2}} refuses the handoff, and {{player3}} takes it. What is the baton made of?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-008-011",
+      "prompt": "{{player1}} brings the picnic blanket, {{player2}} weighs it down, and {{player3}} yells from underneath. What do they ask to be passed?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-008-020",
+      "prompt": "{{player1}} opens the wedding dance, {{player2}} cues the music, and {{player3}} steals the microphone to give one instruction. What is it?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-009-009",
+      "prompt": "{{player1}} puts on the mascot head. {{player2}} locks the changing room. {{player3}} is already announcing them as what?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-009-019",
+      "prompt": "{{player1}} makes the pancakes, {{player2}} stacks them, and {{player3}} treats the stack like a birthday cake. What do they stick on top?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-010-012",
+      "prompt": "{{player1}} styles the wig, {{player2}} carries it in, and {{player3}} walks out wearing it first. Who was it actually for?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-010-017",
+      "prompt": "{{player1}} fills the paddling pool, {{player2}} turns off the tap, and {{player3}} arrives in formal clothes. What do they lower into the pool?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-011-011",
+      "prompt": "{{player1}} hangs laundry, {{player2}} brings in the dry clothes, and {{player3}} stands guard under the line. What can't get wet again?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-011-017",
+      "prompt": "{{player1}} paints the mural, {{player2}} pulls away the tarp, and {{player3}} starts charging people to look at one corner. What's there?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-012-008",
+      "prompt": "{{player1}} offers a toast, {{player2}} raises a glass, and {{player3}} raises something that makes the room cheer louder. Name it.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-012-020",
+      "prompt": "{{player1}} flips the OPEN sign, {{player2}} unlocks the shop, and {{player3}} joins the line already holding a receipt. What did they pay for?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-013-016",
+      "prompt": "{{player1}} takes the menu, {{player2}} starts ordering, and {{player3}} silently pays to make them stop. What had they just asked for?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    },
+    {
+      "id": "bruh-dot-014-006",
+      "prompt": "{{player1}} sits at the piano, {{player2}} turns the pages, and {{player3}} keeps mouthing a correction. What words do they mouth?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-group-chaos-001"
+    }
+  ]
+}

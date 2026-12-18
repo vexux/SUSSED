@@ -1,0 +1,1444 @@
+{
+  "contentPackId": "general-culture-society-002",
+  "questions": [
+    {
+      "id": "general-s5k-067-001",
+      "text": "Why did the old bass wind instrument called a serpent curl back and forth instead of being built as a straight tube?",
+      "correctCompletion": "To keep the finger holes within reach",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Recent_Acquisitions_A_Selection_2012_2014.pdf#page=54",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "serpent",
+        "instrument",
+        "finger-holes"
+      ]
+    },
+    {
+      "id": "general-s5k-067-005",
+      "text": "In Seurat’s approach to colour, where were separate dots of paint meant to blend together?",
+      "correctCompletion": "In the viewer’s eye",
+      "sourceName": "National Gallery of Art teaching packet",
+      "sourceUrl": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/picturing_france.pdf#page=102",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "seurat",
+        "divisionism",
+        "pointillism"
+      ]
+    },
+    {
+      "id": "general-s5k-069-001",
+      "text": "San Francisco’s Wave Organ has pipes set at different heights along a jetty. What tidal condition makes it sound best?",
+      "correctCompletion": "High tide",
+      "sourceName": "Exploratorium",
+      "sourceUrl": "https://www.exploratorium.edu/visit/wave-organ",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "wave-organ",
+        "san-francisco",
+        "tides"
+      ]
+    },
+    {
+      "id": "general-s5k-069-003",
+      "text": "Three puppeteers share one puppet in Japanese Bunraku. Besides the puppet’s head, which hand does the lead puppeteer control?",
+      "correctCompletion": "The right hand",
+      "sourceName": "Japan Arts Council",
+      "sourceUrl": "https://www2.ntj.jac.go.jp/unesco/bunraku/en/performer/performer3.html",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "bunraku",
+        "puppetry",
+        "omo-zukai"
+      ]
+    },
+    {
+      "id": "general-s5k-069-004",
+      "text": "How does a traditional Punch and Judy performer give Mr Punch his distinctive squeaky voice?",
+      "correctCompletion": "With a reed held in the mouth",
+      "sourceName": "Victoria and Albert Museum",
+      "sourceUrl": "https://www.vam.ac.uk/articles/thats-the-way-to-do-it-a-history-of-punch-and-judy",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "punch-and-judy",
+        "swazzle",
+        "puppetry"
+      ]
+    },
+    {
+      "id": "general-s5k-073-002",
+      "text": "Why would a medieval girdle book be hung upside down from its owner’s belt?",
+      "correctCompletion": "It would be upright when lifted",
+      "sourceName": "Boston College Libraries exhibit",
+      "sourceUrl": "https://library.bc.edu/exhibits/2014/12/portable-reads/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "girdle-book",
+        "medieval",
+        "binding"
+      ]
+    },
+    {
+      "id": "general-s5k-073-003",
+      "text": "A fifteenth-century songbook called the Chansonnier Cordiforme looks like one heart when closed. What shape appears when you open it?",
+      "correctCompletion": "Two hearts joined at the centre",
+      "sourceName": "Digital Image Archive of Medieval Music",
+      "sourceUrl": "https://www.diamm.ac.uk/sources/2387/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "chansonnier-cordiforme",
+        "heart-shaped-book"
+      ]
+    },
+    {
+      "id": "general-s5k-074-005",
+      "text": "The Vasa shipwreck yielded wooden shoe forms known as lasts. Why might a shoemaker making a pair have used just one?",
+      "correctCompletion": "Both shoes could be the same shape",
+      "sourceName": "Vasa Museum",
+      "sourceUrl": "https://www.vasamuseet.se/en/explore/collections/find-in-focus/shoe-lasts",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "vasa",
+        "shoe-lasts",
+        "shoemaking"
+      ]
+    },
+    {
+      "id": "general-s5k-075-004",
+      "text": "A marbled sheet looks painted straight onto the paper. Where does the artist form the swirls before transferring them onto the sheet?",
+      "correctCompletion": "On the surface of a liquid bath",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/it/perspectives/marbled-paper",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "paper-marbling",
+        "colour",
+        "bath"
+      ]
+    },
+    {
+      "id": "general-s5k-076-004",
+      "text": "Which figure rings the bell on Prague’s Astronomical Clock to start the little procession of apostles?",
+      "correctCompletion": "A skeleton",
+      "sourceName": "Prague City Tourism",
+      "sourceUrl": "https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "prague",
+        "astronomical-clock",
+        "skeleton"
+      ]
+    },
+    {
+      "id": "general-s5k-077-002",
+      "text": "The eighteenth-century Jaquet-Droz automaton known as the Writer starts work much like a person at a desk. What does it do before writing?",
+      "correctCompletion": "Dips its pen in an inkwell",
+      "sourceName": "Museum of Modern Art exhibition catalogue",
+      "sourceUrl": "https://assets.moma.org/documents/moma_catalogue_2776_300292931.pdf#page=27",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jaquet-droz",
+        "writer",
+        "automaton"
+      ]
+    },
+    {
+      "id": "general-s5k-077-003",
+      "text": "A pair of old Delft vases at the Rijksmuseum each have a double row of spouts. What were those openings made to hold?",
+      "correctCompletion": "Flower stems",
+      "sourceName": "Rijksmuseum",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Pair-of-flower-vases-with-eight-spouts--a67e4a7a26c0aa475feda937dd6aded9",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "delftware",
+        "flower-vase",
+        "spouts"
+      ]
+    },
+    {
+      "id": "general-s5k-078-001",
+      "text": "A potter in Korea’s Goryeo period used red ocher clay for some of the inlay on a celadon vase. What color did that clay turn in the kiln?",
+      "correctCompletion": "Black",
+      "sourceName": "National Museum of Korea",
+      "sourceUrl": "https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=519688&schM=view",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "korea",
+        "ceramics",
+        "art"
+      ]
+    },
+    {
+      "id": "general-s5k-078-005",
+      "text": "What did Lewis Carroll's pocket-sized 'Wonderland' case sort into twelve compartments?",
+      "correctCompletion": "Postage stamps",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://tile.loc.gov/storage-services/service/gdc/scd0002/0014/00142142284/00142142284.pdf#page=36",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "books",
+        "victorians",
+        "mail"
+      ]
+    },
+    {
+      "id": "general-s5k-079-001",
+      "text": "What could a Maya ceramic vessel at the Met sound like when water was poured into it?",
+      "correctCompletion": "A bird",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/310542",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "maya",
+        "ceramics",
+        "sound",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-079-004",
+      "text": "What device did Carquillat use to weave a silk portrait of Joseph-Marie Jacquard?",
+      "correctCompletion": "A Jacquard loom",
+      "sourceName": "Cooper Hewitt, Smithsonian Design Museum",
+      "sourceUrl": "https://www.si.edu/object/woven-portrait%3Achndm_1962-56-39",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "textiles",
+        "portraits",
+        "france",
+        "machines"
+      ]
+    },
+    {
+      "id": "general-s5k-080-005",
+      "text": "What did Mary Delany cut and layer to build the intricate flowers in her eighteenth-century botanical collages?",
+      "correctCompletion": "Colored paper",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2023-10/Experience-the-unexpected-from-the-new-British-Museum-Touring-Exhibition.pdf#page=2",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "art",
+        "flowers",
+        "botany",
+        "collage"
+      ]
+    },
+    {
+      "id": "general-s5k-081-004",
+      "text": "On an Akan goldweight showing Sankofa, which way is the bird looking to symbolize learning from the past?",
+      "correctCompletion": "Back over its body",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2024-07/Hew-Locke-what-have-we-here.pdf#page=2",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ghana",
+        "sculpture",
+        "symbols",
+        "proverbs"
+      ]
+    },
+    {
+      "id": "general-s5k-082-003",
+      "text": "Colombia's golden Muisca Raft evokes the legend of El Dorado. What was the little gold raft actually found inside?",
+      "correctCompletion": "A ceramic vessel",
+      "sourceName": "Museo del Oro, Banco de la República",
+      "sourceUrl": "https://colecciones.banrepcultural.org/es/documento/vasija/63a069025d96b8790f26a78f",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "colombia",
+        "gold",
+        "archaeology",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-085-004",
+      "text": "Inside a hollow clay pig from ancient Mesopotamia, what makes it rattle when shaken?",
+      "correctCompletion": "Small balls of clay",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2024-05/Middle_East_Newsletter_Issue_8.pdf#page=21",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "iraq",
+        "archaeology",
+        "sound",
+        "toys"
+      ]
+    },
+    {
+      "id": "general-s5k-085-005",
+      "text": "A patchwork child's coat from Penjikent in Tajikistan has a shoulder pocket. What could go inside for protection?",
+      "correctCompletion": "A verse from the Qur'an",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2024-05/Middle_East_Newsletter_Issue_8.pdf#page=20",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tajikistan",
+        "clothing",
+        "textiles",
+        "beliefs"
+      ]
+    },
+    {
+      "id": "general-s5k-086-003",
+      "text": "What did Māori traditionally fly for fun, to send signals over distance and, in some cases, for divination?",
+      "correctCompletion": "Kites",
+      "sourceName": "Museum of New Zealand Te Papa Tongarewa",
+      "sourceUrl": "https://blog.tepapa.govt.nz/2022/06/27/stars-of-the-matariki-cluster-ururangi/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "maori",
+        "new-zealand",
+        "traditional",
+        "games"
+      ]
+    },
+    {
+      "id": "general-s5k-089-003",
+      "text": "What did Mi'kmaq artists cut and dye to decorate a box made around 1850 now catalogued by the Met?",
+      "correctCompletion": "Porcupine quills",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/896596",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "indigenous",
+        "art",
+        "quillwork",
+        "canada"
+      ]
+    },
+    {
+      "id": "general-s5k-090-002",
+      "text": "Why did London Underground stations introduce the red disc and blue bar around station names in 1908?",
+      "correctCompletion": "To stand out from advertisements",
+      "sourceName": "London Transport Museum",
+      "sourceUrl": "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/54",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "london",
+        "transit",
+        "graphic",
+        "design",
+        "signage"
+      ]
+    },
+    {
+      "id": "general-s5k-093-001",
+      "text": "In a seventeenth-century Dutch album by painter and bulb dealer Jakob Marrel, what flowers had names like 'Butter Man' and 'The Great Plumed One'?",
+      "correctCompletion": "Tulips",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/337769",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "netherlands",
+        "painting",
+        "flowers",
+        "trade"
+      ]
+    },
+    {
+      "id": "general-s5k-093-004",
+      "text": "On Yap, what could happen to a huge stone money disc during a transaction even if it never moved an inch?",
+      "correctCompletion": "It could change owners",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1069139",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "yap",
+        "pacific",
+        "money",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-094-004",
+      "text": "Brass bracelets called manillas circulated as currency in West Africa. What could metalworkers in Benin do with them to make art?",
+      "correctCompletion": "Melt them down for casting",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2019-09/Benin_art_Nov2015.pdf#page=4",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "benin",
+        "metalwork",
+        "trade",
+        "west-africa"
+      ]
+    },
+    {
+      "id": "general-s5k-095-003",
+      "text": "Which nursery rhyme did the wax recording hidden inside the Smithsonian's 1890 Edison talking doll recite?",
+      "correctCompletion": "Jack and Jill",
+      "sourceName": "Smithsonian Audiovisual Media Preservation Initiative",
+      "sourceUrl": "https://avpreservation.si.edu/object/nmah_1413900",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "toys",
+        "edison",
+        "audio",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-097-002",
+      "text": "Why did pieces get cut off the sides of Rembrandt's Night Watch when it moved to Amsterdam Town Hall in 1715?",
+      "correctCompletion": "To fit between two doors",
+      "sourceName": "Rijksmuseum",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Copy-of-The-Night-Watch--262d52558e31de3e998f1d79cadc035f",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "rembrandt",
+        "paintings",
+        "museum",
+        "restoration"
+      ]
+    },
+    {
+      "id": "general-s5k-097-003",
+      "text": "The walls in the Van Gogh Museum's version of The Bedroom look blue today. What color were they originally?",
+      "correctCompletion": "Purple",
+      "sourceName": "Van Gogh Museum",
+      "sourceUrl": "https://www.vangoghmuseum.nl/en/collection/s0047V1962",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "van-gogh",
+        "painting",
+        "colors",
+        "conservation"
+      ]
+    },
+    {
+      "id": "general-s5k-098-005",
+      "text": "How can you reveal the hidden edge illustrations on the Smithsonian Libraries' gilded copy of Little Beasts without opening to a particular page?",
+      "correctCompletion": "Fan the pages",
+      "sourceName": "Smithsonian Libraries",
+      "sourceUrl": "https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_1176048?print=yes",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "books",
+        "hidden",
+        "art",
+        "edge",
+        "painting"
+      ]
+    },
+    {
+      "id": "general-s5k-099-003",
+      "text": "A Renaissance wedding ring at the Met opens to reveal a tiny baby in one compartment. What is hidden in the other?",
+      "correctCompletion": "A tiny skeleton",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/es/perspectives/celebrating-life-and-death-with-rubies",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jewelry",
+        "renaissance",
+        "wedding",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-100-002",
+      "text": "An Ottoman traveling writer could put pens in the long tube of a divit. What was the little container attached to the outside for?",
+      "correctCompletion": "Ink",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/453201",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ottoman",
+        "writing",
+        "tools",
+        "metalwork"
+      ]
+    },
+    {
+      "id": "general-s5k-102-001",
+      "text": "The Royal Albert Hall tested objects nicknamed 'mushrooms' during a 1969 concert. What were they meant to improve?",
+      "correctCompletion": "The hall's acoustics",
+      "sourceName": "Royal Albert Hall Archives",
+      "sourceUrl": "https://catalogue.royalalberthall.com/Record.aspx?id=Ehabowvien_Rih&pos=6&src=CalmView.Performance",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "concerts",
+        "architecture",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-103-001",
+      "text": "A medieval Canterbury pilgrim badge shows a pair of accessories associated with Thomas Becket. What are they?",
+      "correctCompletion": "Gloves",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/474382",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "pilgrimage",
+        "canterbury",
+        "badges",
+        "medieval"
+      ]
+    },
+    {
+      "id": "general-s5k-104-002",
+      "text": "A ceremonial Māori cloak called a tōpuni at Auckland Museum is covered in strips with the hair still attached. What animal supplied them?",
+      "correctCompletion": "Dogs",
+      "sourceName": "Auckland War Memorial Museum",
+      "sourceUrl": "https://www.aucklandmuseum.com/discover/collections/record/620692?returnUrl=%2Fdiscover%2Fcollections%2Fsearch%3Ff%3Ddepartment%253AM%25C4%2581ori%26k%3DCollection%2Band",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maori",
+        "cloaks",
+        "clothing",
+        "museum"
+      ]
+    },
+    {
+      "id": "general-s5k-104-003",
+      "text": "What could the steel-and-cotton supports under some 1880s bustle skirts do like an accordion?",
+      "correctCompletion": "Fold down flat",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/82422",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "victorian",
+        "fashion",
+        "design",
+        "clothing"
+      ]
+    },
+    {
+      "id": "general-s5k-104-005",
+      "text": "Where did Charles II's gold five-guinea coins carry the Latin motto that means 'an ornament and a safeguard'?",
+      "correctCompletion": "Around the edge",
+      "sourceName": "Royal Mint Museum",
+      "sourceUrl": "https://www.royalmintmuseum.org.uk/journal/british-monarchs/charles-ii/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "coins",
+        "royal",
+        "mint",
+        "design",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-105-003",
+      "text": "According to the museum that houses Guernica, Picasso's use of gray echoes what kind of photographs people saw in the 1930s?",
+      "correctCompletion": "Newspaper photographs",
+      "sourceName": "Museo Reina Sofía",
+      "sourceUrl": "https://www.museoreinasofia.es/en/collections/artwork/guernica-0/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "picasso",
+        "art",
+        "photography",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-107-004",
+      "text": "A sixteenth-century German pomander at the Met has separate little compartments labeled cinnamon, nutmeg, rosemary and more. What was the jewelry designed to carry?",
+      "correctCompletion": "Fragrant ingredients",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/196980",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "perfume",
+        "jewelry",
+        "history",
+        "scents"
+      ]
+    },
+    {
+      "id": "general-s5k-108-004",
+      "text": "The huge circular performance galleries in Tate Modern called the Tanks once stored what for the old Bankside power station?",
+      "correctCompletion": "Oil",
+      "sourceName": "Tate Modern",
+      "sourceUrl": "https://privateevents.tate.org.uk/spaces/the-tanks/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "london",
+        "museums",
+        "industrial",
+        "reuse"
+      ]
+    },
+    {
+      "id": "general-s5k-110-001",
+      "text": "The Roman Lycurgus Cup looks green when lit from the front. What color does it become when light shines through the glass?",
+      "correctCompletion": "Red",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_2a_waddesdon.pdf#page=189",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "roman",
+        "glass",
+        "art",
+        "optics"
+      ]
+    },
+    {
+      "id": "general-s5k-112-003",
+      "text": "A Tibetan prayer wheel at the Met was assembled from a jade archer's ring and what accessory associated with smoking?",
+      "correctCompletion": "A cigarette holder",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/32640",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tibet",
+        "prayer",
+        "wheels",
+        "reuse",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-114-001",
+      "text": "When an early Kodak owner finished a roll, what did they send back to Eastman's company for processing?",
+      "correctCompletion": "The whole camera",
+      "sourceName": "Smithsonian National Portrait Gallery",
+      "sourceUrl": "https://npg.si.edu/exh/cb/c-b.pdf#page=6",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kodak",
+        "photography",
+        "films",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-114-005",
+      "text": "Which fire-linked animal appears repeatedly as a carved emblem of François I on the vaults at Château de Chambord?",
+      "correctCompletion": "A salamander",
+      "sourceName": "Château de Chambord",
+      "sourceUrl": "https://www.chambord.org/en/le-domaine/le-chateau-et-ses-abords/le-chateau/les-incontournables",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "france",
+        "history",
+        "architecture",
+        "symbols"
+      ]
+    },
+    {
+      "id": "general-s5k-116-001",
+      "text": "On a hurdy-gurdy, what does the hand crank turn to make the strings vibrate instead of a musician drawing a bow across them?",
+      "correctCompletion": "A wheel",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/902422",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "instruments",
+        "strings",
+        "crank"
+      ]
+    },
+    {
+      "id": "general-s5k-117-003",
+      "text": "A Kodak Vest Pocket Autographic camera came with a tiny stylus. What could you write on with it at the back of the camera?",
+      "correctCompletion": "The photographic negative",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/vest-pocket-autographic-kodak-camera%3Anmah_1168358",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kodak",
+        "camera",
+        "photography",
+        "captions"
+      ]
+    },
+    {
+      "id": "general-s5k-118-004",
+      "text": "What pricey kitchen spice did medieval manuscript painters use to get a yellow color that could stand in for gold leaf?",
+      "correctCompletion": "Saffron",
+      "sourceName": "Metropolitan Museum of Art, Cloisters garden scholarship",
+      "sourceUrl": "https://www.metmuseum.org/fr/perspectives/dyeing-for-color",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "illuminated",
+        "manuscripts",
+        "spice",
+        "pigments",
+        "art"
+      ]
+    },
+    {
+      "id": "general-s5k-119-001",
+      "text": "In the Victorian stage trick called Pepper's Ghost, what did the audience actually see when the ghost appeared?",
+      "correctCompletion": "A reflection",
+      "sourceName": "Science Museum and University of Westminster",
+      "sourceUrl": "https://blog.sciencemuseum.org.uk/victorian-christmas-chemistry/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "theatre",
+        "optics",
+        "illusions",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-121-004",
+      "text": "The serpent sounds like a low brass instrument. What material is the body of the Met's circa-1810 serpent actually made of beneath its leather cover?",
+      "correctCompletion": "Wood",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/504257",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "instruments",
+        "serpent",
+        "music",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-122-001",
+      "text": "The Maya ruler Pakal was buried with a jade mosaic mask. What green mineral made up the mask of the adjacent tomb's 'Red Queen'?",
+      "correctCompletion": "Malachite",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2018/golden-kingdoms/exhibition-galleries",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maya",
+        "mexico",
+        "jewels",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "general-s5k-122-002",
+      "text": "What gritty material did Māori artisans use to grind greenstone smooth for traditional ornaments?",
+      "correctCompletion": "Quartz sand",
+      "sourceName": "Te Ara, Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/kohatu-maori-use-of-stone/print",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maori",
+        "greenstone",
+        "jewelry",
+        "stonework"
+      ]
+    },
+    {
+      "id": "general-s5k-123-002",
+      "text": "On Salvador Dalí's Surrealist telephone sculpture in Tate's collection, what animal is perched across the handset?",
+      "correctCompletion": "A lobster",
+      "sourceName": "Tate",
+      "sourceUrl": "https://shop.tate.org.uk/salvador-dal%C3%AD-lobster-telephone/border2206.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "dali",
+        "art",
+        "sculpture",
+        "surrealism"
+      ]
+    },
+    {
+      "id": "general-s5k-125-003",
+      "text": "A Japanese lacquer writing box at the Met has a carriage wheel motif. What iridescent material accents the edges of the spokes?",
+      "correctCompletion": "Mother-of-pearl",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2006/mother-of-pearl/photo-gallery",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "japan",
+        "lacquer",
+        "art",
+        "shells"
+      ]
+    },
+    {
+      "id": "general-s5k-127-002",
+      "text": "At the Zollverein site in Essen, an escalator takes visitors into a building once used for washing what material?",
+      "correctCompletion": "Coal",
+      "sourceName": "Zollverein Foundation",
+      "sourceUrl": "https://www.zollverein.de/zollverein-unesco-world-heritage-site/zollverein-for-outdoor-fans/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "germany",
+        "mining",
+        "museums",
+        "industry"
+      ]
+    },
+    {
+      "id": "general-s5k-128-002",
+      "text": "In what language did Ennion sign his mold-blown cups, popular in the Roman Empire?",
+      "correctCompletion": "Greek",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/249469",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "roman",
+        "glass",
+        "artists",
+        "inscription"
+      ]
+    },
+    {
+      "id": "general-s5k-128-004",
+      "text": "In the Croatian singing tradition Ojkanje, what determines the length of a sung passage?",
+      "correctCompletion": "The lead singer's breath",
+      "sourceName": "UNESCO Intangible Cultural Heritage",
+      "sourceUrl": "https://ich.unesco.org/doc/src/17330-EN.pdf#page=46",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "croatia",
+        "singing",
+        "music",
+        "customs"
+      ]
+    },
+    {
+      "id": "general-s5k-128-005",
+      "text": "A tiny Māori flute called kōauau ponga ihu is made from a small gourd. What part of the player's face provides the airflow?",
+      "correctCompletion": "The nose",
+      "sourceName": "Te Ara, Encyclopedia of New Zealand",
+      "sourceUrl": "https://teara.govt.nz/en/music/42164/koauau-ponga-ihu",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "maori",
+        "musical",
+        "instruments",
+        "gourds"
+      ]
+    },
+    {
+      "id": "general-s5k-130-003",
+      "text": "In Yoruba adire eleko cloth, a paste made from what food plant marks the spots that resist the indigo dye?",
+      "correctCompletion": "Cassava",
+      "sourceName": "Metropolitan Museum of Art, The Essential Art of African Textiles",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Essential_Art_of_African_Textiles_Design_Without_End.pdf#page=51",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "yoruba",
+        "textiles",
+        "dye",
+        "art",
+        "nigeria"
+      ]
+    },
+    {
+      "id": "general-s5k-131-001",
+      "text": "A nearly transparent nineteenth-century Philippine handkerchief at the Met is woven from fibers of what tropical fruit plant?",
+      "correctCompletion": "Pineapple",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/155772",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "philippines",
+        "weaving",
+        "textiles",
+        "fibers"
+      ]
+    },
+    {
+      "id": "general-s5k-133-002",
+      "text": "A Benin ivory carver depicted four Portuguese gentlemen and attendants around a container in the Met. What went in it at the table?",
+      "correctCompletion": "Salt",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/309900",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "benin",
+        "edo",
+        "tableware",
+        "sculpture"
+      ]
+    },
+    {
+      "id": "general-s5k-135-004",
+      "text": "The crescent-shaped ulus made by Copper Inuit artisans and shown in the British Museum have copper blades. What material are their handles?",
+      "correctCompletion": "Bone",
+      "sourceName": "British Museum",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2020-08/R24_Arctic_LPG.pdf#page=15",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "inuit",
+        "two-material",
+        "tools",
+        "bone",
+        "copper"
+      ]
+    },
+    {
+      "id": "general-s5k-137-003",
+      "text": "In William Kendall’s 1917 lipstick case, how did the user extend the lipstick?",
+      "correctCompletion": "By sliding a small control",
+      "sourceName": "U.S. patent 1,236,846; Smithsonian",
+      "sourceUrl": "https://patents.google.com/patent/US1236846A/en",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "lipstick",
+        "design",
+        "patents",
+        "cosmetics"
+      ]
+    },
+    {
+      "id": "general-s5k-138-001",
+      "text": "An eighteenth-century French microscope at the Met has a wooden tube covered in green shagreen. What animal supplied that skin?",
+      "correctCompletion": "A stingray",
+      "sourceName": "Metropolitan Museum of Art, Wrightsman Galleries catalog",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Wrightsman_Galleries_for_French_Decorative_Arts_The_Metropolitan_Museum_of_Art.pdf#page=141",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "microscope",
+        "france",
+        "materials",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-138-004",
+      "text": "What character from Robert Burns's Tam o' Shanter appears as the figurehead of the tea clipper Cutty Sark?",
+      "correctCompletion": "The witch",
+      "sourceName": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/cutty-sark/top-things-to-do",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ships",
+        "poetry",
+        "scotland",
+        "figureheads"
+      ]
+    },
+    {
+      "id": "general-s5k-139-002",
+      "text": "What was the building that became Tate Liverpool originally used as in Albert Dock?",
+      "correctCompletion": "A warehouse",
+      "sourceName": "Tate Archive",
+      "sourceUrl": "https://archive.tate.org.uk/Record.aspx?id=TG+8&src=CalmView.Catalog",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tate",
+        "liverpool",
+        "museums",
+        "industrial",
+        "reuse"
+      ]
+    },
+    {
+      "id": "general-s5k-139-005",
+      "text": "On a tiny Qing-dynasty bottle in the Met, a painting is visible through the inside-painted walls. What are the walls made of?",
+      "correctCompletion": "Crystal",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/41619",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "qing",
+        "dynasty",
+        "bottle",
+        "art",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-141-003",
+      "text": "Yinka Shonibare's Big Boy uses wax-print cloth associated with West Africa. Where were early fabrics of this type manufactured for export there?",
+      "correctCompletion": "In Holland and Britain",
+      "sourceName": "Art Institute of Chicago, Museum Studies",
+      "sourceUrl": "https://www.artic.edu/files/64b94465-907f-4e3b-a4b8-7743198e039f/AIC_MuseumStudies_32-1_UPDF.pdf#page=44",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "shonibare",
+        "wax",
+        "print",
+        "africa",
+        "trade"
+      ]
+    },
+    {
+      "id": "general-s5k-144-004",
+      "text": "What material forms the canopy of Gifu's traditional wagasa umbrellas?",
+      "correctCompletion": "Local handmade washi paper",
+      "sourceName": "Gifu tourism authority",
+      "sourceUrl": "https://visitgifu.com/see-do/gifu-japanese-umbrella/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "gifu",
+        "japan",
+        "crafts",
+        "umbrellas"
+      ]
+    },
+    {
+      "id": "general-s5k-145-004",
+      "text": "In Japanese Noh theater, which way can an actor tilt the same wooden mask to make it look sadder?",
+      "correctCompletion": "Down",
+      "sourceName": "The-Noh masks guide, with Japan Creative Centre context",
+      "sourceUrl": "https://www.the-noh.com/en/world/mask.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "noh",
+        "masks",
+        "theatre",
+        "japan",
+        "emotion"
+      ]
+    },
+    {
+      "id": "general-s5k-148-001",
+      "text": "Instead of a sheet of paper or fabric, what joins the separate sticks of a brisé folding fan near their tips?",
+      "correctCompletion": "A ribbon or thread",
+      "sourceName": "The Metropolitan Museum of Art, Brisé fan",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/156726",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "fans",
+        "fashion",
+        "craft"
+      ]
+    },
+    {
+      "id": "general-s5k-149-003",
+      "text": "A German eagle-shaped clock at the Met has a tiny extra dial numbered one to four. What does it tell you?",
+      "correctCompletion": "Which quarter hour last sounded",
+      "sourceName": "The Metropolitan Museum of Art, Automaton clock in the form of an eagle",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/196403",
+      "category": "culture-society",
+      "difficulty": "hard",
+      "tags": [
+        "clocks",
+        "metalwork",
+        "museums"
+      ]
+    },
+    {
+      "id": "general-s5k-150-002",
+      "text": "A 1930s Aeolian harp was meant to sit under a partly open window, so what actually made its strings sound?",
+      "correctCompletion": "The wind",
+      "sourceName": "Smithsonian National Museum of American History, Aeolian Harp",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_608142",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "instruments",
+        "sound"
+      ]
+    },
+    {
+      "id": "general-s5k-152-002",
+      "text": "What part of a seabird traditionally supplied the material for some Māori tā moko tattoo chisels?",
+      "correctCompletion": "Its bones",
+      "sourceName": "Te Ara, Tā moko: Māori tattooing",
+      "sourceUrl": "https://teara.govt.nz/en/ta-moko-maori-tattooing",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maori",
+        "tattooing",
+        "material-culture"
+      ]
+    },
+    {
+      "id": "general-s5k-154-003",
+      "text": "On Broadway in The Wiz, the Tin Man’s oil can doubled as what kind of musical instrument when its raised dots were scraped?",
+      "correctCompletion": "A percussion instrument",
+      "sourceName": "Smithsonian NMAAHC, Costume oil can prop güira",
+      "sourceUrl": "https://nmaahc.si.edu/object/nmaahc_2007.3.7.4",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "musical-theater",
+        "stage-props",
+        "instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-155-002",
+      "text": "The Māori pūtōrino can sound like a trumpet when blown at the end; where do you blow to play it like a flute?",
+      "correctCompletion": "Into an opening in the side",
+      "sourceName": "Te Papa, Pūtōrino (bugle flute)",
+      "sourceUrl": "https://collections.tepapa.govt.nz/object/226862",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "maori",
+        "musical-instruments",
+        "performance"
+      ]
+    },
+    {
+      "id": "general-s5k-155-003",
+      "text": "Chemical analysis showed that most of the Library of Congress’s supposedly crystal Laurent flutes were actually what kind of glass?",
+      "correctCompletion": "Potash glass",
+      "sourceName": "Library of Congress, The Mystery of James Madison’s Crystal Flute",
+      "sourceUrl": "https://blogs.loc.gov/loc/2018/10/the-mystery-of-james-madisons-crystal-flute/",
+      "category": "culture-society",
+      "difficulty": "hard",
+      "tags": [
+        "flutes",
+        "glass",
+        "museum-science"
+      ]
+    },
+    {
+      "id": "general-s5k-160-001",
+      "text": "In Vanuatu’s traditional sand drawing, how many fingers does a person use to trace the design’s continuous line?",
+      "correctCompletion": "One",
+      "sourceName": "UNESCO, Vanuatu sand drawings",
+      "sourceUrl": "https://ich.unesco.org/en/RL/vanuatu-sand-drawings-00073?RL=00073",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "vanuatu",
+        "art",
+        "visual-storytelling"
+      ]
+    },
+    {
+      "id": "general-s5k-161-002",
+      "text": "In traditional water gilding, what could a craftsperson use as a polishing tool besides a smooth agate stone?",
+      "correctCompletion": "An animal tooth",
+      "sourceName": "The Metropolitan Museum of Art, Bernini: Sculpting in Clay",
+      "sourceUrl": "https://resources.metmuseum.org/resources/metpublications/pdf/Bernini_Sculpting_in_Clay.pdf#page=120",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "gilding",
+        "restoration",
+        "craft"
+      ]
+    },
+    {
+      "id": "general-s5k-163-002",
+      "text": "Why did Welsh quarry workers use a slab of slate instead of a notebook to keep production tallies?",
+      "correctCompletion": "Paper would get wet in rain",
+      "sourceName": "Museum Wales, Stock slate",
+      "sourceUrl": "https://museum.wales/collections/online/object/90cf6d6a-eaf2-34ea-806d-530411df213e/Stock-slate/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "wales",
+        "quarrying",
+        "work"
+      ]
+    },
+    {
+      "id": "general-s5k-165-002",
+      "text": "How did Roman glassworkers make a white figure stand out against the dark blue background of a cameo-glass vessel?",
+      "correctCompletion": "Carved away parts of a white layer",
+      "sourceName": "The Metropolitan Museum of Art, Roman Cameo Glass",
+      "sourceUrl": "https://www.metmuseum.org/essays/roman-cameo-glass",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "roman",
+        "art",
+        "glass",
+        "techniques"
+      ]
+    },
+    {
+      "id": "general-s5k-166-003",
+      "text": "How did a Tang dynasty potter create the marbled pattern on a pillow now at the Met?",
+      "correctCompletion": "By kneading different colored clays together",
+      "sourceName": "The Metropolitan Museum of Art, Pillow",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/64898",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "tang",
+        "pottery",
+        "pattern-making"
+      ]
+    },
+    {
+      "id": "general-s5k-168-002",
+      "text": "At some Batak funerals in Sumatra, what could stand in as a son for a man who died without male children?",
+      "correctCompletion": "A jointed wooden puppet",
+      "sourceName": "The Metropolitan Museum of Art, Containing the Divine: North Sumatra",
+      "sourceUrl": "https://www.metmuseum.org/pt/essays/containing-the-divine-north-sumatra",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "sumatra",
+        "funeral-traditions",
+        "puppetry"
+      ]
+    },
+    {
+      "id": "general-s5k-168-003",
+      "text": "At Indonesia’s Borobudur, what subject is depicted on the carved panels hidden behind the stonework at its base?",
+      "correctCompletion": "Karma and its consequences",
+      "sourceName": "UNESCO, The Restoration of Borobudur",
+      "sourceUrl": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_ffec47eb-2d1c-4634-b30b-e0d81b1d7f4e?_=143333eng.pdf#page=32",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "borobudur",
+        "java",
+        "buddhist-art"
+      ]
+    },
+    {
+      "id": "general-s5k-169-003",
+      "text": "A Lao khaen looks a little like bamboo panpipes, but what tiny metal part inside each pipe vibrates to make the sound?",
+      "correctCompletion": "A reed",
+      "sourceName": "UNESCO, Decision 12.COM 11.b.20, Khaen music of the Lao people",
+      "sourceUrl": "https://ich.unesco.org/en/Decisions/12.COM/11.b.20",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "laos",
+        "musical-instruments",
+        "bamboo"
+      ]
+    },
+    {
+      "id": "general-s5k-171-001",
+      "text": "What creative freedom do singers have with the words of the Korean folk song Arirang?",
+      "correctCompletion": "They can add their own lines",
+      "sourceName": "UNESCO, Arirang, lyrical folk song in the Republic of Korea",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arirang-lyrical-folk-song-in-the-republic-of-korea-00445",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "korea",
+        "singing",
+        "oral-tradition"
+      ]
+    },
+    {
+      "id": "general-s5k-172-003",
+      "text": "During Cameroon’s Ngondo ceremony, what does the priest carry when he dives from a canoe into the Wouri River?",
+      "correctCompletion": "A vase containing the community’s wishes",
+      "sourceName": "UNESCO, Ngondo, worship of water oracles and associated cultural traditions among the Sawa",
+      "sourceUrl": "https://ich.unesco.org/en/RL/ngondo-worship-of-water-oracles-and-associated-cultural-traditions-among-the-sawa-02140?RL=02140",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "cameroon",
+        "ritual",
+        "sawa"
+      ]
+    },
+    {
+      "id": "general-s5k-173-002",
+      "text": "Before Britain’s postboxes became famously red, what harder-to-spot color had prompted people to complain?",
+      "correctCompletion": "Green",
+      "sourceName": "The Postal Museum, Pop It In The Post",
+      "sourceUrl": "https://www.postalmuseum.org/wp-content/uploads/2017/02/Pop-It-In-The-Post-resource.pdf#page=17",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "postal-history",
+        "color",
+        "uk"
+      ]
+    },
+    {
+      "id": "general-s5k-174-001",
+      "text": "On a late Roman cage cup, what keeps the carved outer glass figures connected to the inner drinking vessel?",
+      "correctCompletion": "Slender glass bridges",
+      "sourceName": "The Metropolitan Museum of Art, Glass cage cup fragment",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/252559",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "roman",
+        "glass",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "general-s5k-178-002",
+      "text": "An Edo-period robe that looks plain from far away reveals tiny white ferns up close; what did artisans use to put the dye-blocking paste in those shapes?",
+      "correctCompletion": "Paper stencils",
+      "sourceName": "The Metropolitan Museum of Art, Robe (Kosode) with Ferns",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/61838",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "japan",
+        "textiles",
+        "fashion"
+      ]
+    },
+    {
+      "id": "general-s5k-178-003",
+      "text": "A traditional Kazakh dombra has a long neck and a pear-shaped body. How many strings does it use for a solo kuy?",
+      "correctCompletion": "Two",
+      "sourceName": "UNESCO, Kazakh traditional art of Dombra Kuy",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kazakh-traditional-art-of-dombra-kuy-00996?RL=00996",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kazakhstan",
+        "music",
+        "instruments"
+      ]
+    },
+    {
+      "id": "general-s5k-180-002",
+      "text": "Why did traditional Japanese geta clogs have wooden supports underneath that raised the wearer’s feet above the ground?",
+      "correctCompletion": "To keep the feet clean",
+      "sourceName": "Smithsonian National Museum of American History, Woman’s clog, geta, Japan, 1909",
+      "sourceUrl": "https://www.americanhistory.si.edu/ne/collections/object/nmah_876836",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "footwear",
+        "material-culture"
+      ]
+    },
+    {
+      "id": "general-s5k-180-003",
+      "text": "The long noses on masks used in Peru’s Huaconada dance evoke the beak of which Andean bird?",
+      "correctCompletion": "A condor",
+      "sourceName": "UNESCO, nomination decision draft for Huaconada ritual dance of Mito",
+      "sourceUrl": "https://ich.unesco.org/doc/src/ITH-10-5.COM-CONF.202-6-EN.pdf#page=45",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "peru",
+        "dance",
+        "masks"
+      ]
+    },
+    {
+      "id": "general-s5k-182-001",
+      "text": "Before rechargeable hand warmers, what burned inside an eighteenth-century Chinese enamel hand warmer to keep it hot?",
+      "correctCompletion": "Glowing charcoal",
+      "sourceName": "The Metropolitan Museum of Art, Hand Warmer",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/42070",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "china",
+        "hand-warmers",
+        "household-history"
+      ]
+    },
+    {
+      "id": "general-s5k-182-003",
+      "text": "What lightweight material forms the colorful decoration on the giant kites made for Guatemala’s Day of the Saints and the Dead?",
+      "correctCompletion": "Colored tissue paper",
+      "sourceName": "UNESCO, Technique of making the giant kites of Santiago Sacatepéquez and Sumpango",
+      "sourceUrl": "https://ich.unesco.org/en/RL/technique-of-making-the-giant-kites-of-santiago-sacatepequez-and-sumpango-guatemala-01991",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "guatemala",
+        "kite-making",
+        "festivals"
+      ]
+    },
+    {
+      "id": "general-s5k-183-002",
+      "text": "In the procession before Ethiopian Epiphany, what sacred object is the parish’s tabot understood to represent?",
+      "correctCompletion": "The Ark of the Covenant",
+      "sourceName": "UNESCO, Ethiopian Epiphany",
+      "sourceUrl": "https://ich.unesco.org/en/RL/timkat-ethiopian-epiphany-01491",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ethiopia",
+        "religious-traditions",
+        "festivals"
+      ]
+    },
+    {
+      "id": "general-s5k-193-002",
+      "text": "How long was the shorter side of the tiny 1863 postage stamp issued by the Colombian state of Bolívar, in fractions of an inch?",
+      "correctCompletion": "Three-eighths of an inch",
+      "sourceName": "Smithsonian National Postal Museum, Colombia",
+      "sourceUrl": "https://postalmuseum.si.edu/exhibition/international-philately-americas-south-america/colombia",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "colombia",
+        "stamps",
+        "scale"
+      ]
+    },
+    {
+      "id": "general-s5k-206-002",
+      "text": "A Roman-period instrument called a sistrum looked a little like a hoop on a handle. What small pieces rattled when its wires were shaken?",
+      "correctCompletion": "Metal disks",
+      "sourceName": "The Metropolitan Museum of Art, Sistrum",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/545681",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ancient-instruments",
+        "percussion",
+        "metalwork"
+      ]
+    }
+  ]
+}

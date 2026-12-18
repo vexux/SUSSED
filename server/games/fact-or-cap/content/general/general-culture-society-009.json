@@ -1,0 +1,1428 @@
+{
+  "contentPackId": "general-culture-society-009",
+  "questions": [
+    {
+      "id": "general-s5k-567-001",
+      "text": "In Denmark's legend about its flag, where did the Dannebrog come from during a battle in Tallinn?",
+      "correctCompletion": "It fell from the sky",
+      "sourceName": "Danish Ministry of Foreign Affairs: Danish national flag",
+      "sourceUrl": "https://um.dk/estland/en/denmark-and-estonia/national-symbols/danish-national-flag",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "flags",
+        "denmark",
+        "estonia",
+        "legend"
+      ]
+    },
+    {
+      "id": "general-s5k-600-001",
+      "text": "On Kazakhstan's flag, each small golden ray around the Sun is shaped like what farm product?",
+      "correctCompletion": "A grain kernel",
+      "sourceName": "President of Kazakhstan: National Flag of Kazakhstan",
+      "sourceUrl": "https://www.akorda.kz/en/state_symbols/kazakhstan_flag?lang=en",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "kazakhstan",
+        "flags",
+        "symbolism"
+      ]
+    },
+    {
+      "id": "general-s5k-602-003",
+      "text": "What outline frames the kangaroo on the 1913 stamp nicknamed the Roo and Map?",
+      "correctCompletion": "A map of Australia",
+      "sourceName": "Smithsonian National Postal Museum: Australia the Kangaroo",
+      "sourceUrl": "https://postalmuseum.si.edu/exhibition/the-sun-never-sets-on-the-stamps-of-the-british-empire/australia-the-kangaroo",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "australia",
+        "postage",
+        "stamps",
+        "symbols"
+      ]
+    },
+    {
+      "id": "general-s5k-608-001",
+      "text": "Who is peeking over Sacagawea’s shoulder on the U.S. golden dollar?",
+      "correctCompletion": "Her infant son",
+      "sourceName": "U.S. Mint: Sacagawea Golden Dollar",
+      "sourceUrl": "https://www.usmint.gov/content/usmint/us/en/learn/coins-and-medals/circulating-coins/sacagawea-golden-dollar.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "usa",
+        "coin",
+        "design",
+        "sacagawea"
+      ]
+    },
+    {
+      "id": "general-s5k-631-001",
+      "text": "Mexico City's Chapultepec metro station has which insect on its sign as a nod to the station name in Nahuatl?",
+      "correctCompletion": "A grasshopper",
+      "sourceName": "Mexico City government: Metro Chapultepec",
+      "sourceUrl": "https://mexicocity.cdmx.gob.mx/venues/metro-chapultepec/?lang=en",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "mexico",
+        "metro",
+        "design",
+        "language"
+      ]
+    },
+    {
+      "id": "general-s5k-635-001",
+      "text": "What goes inside the box that gives Britain's Trial of the Pyx its name?",
+      "correctCompletion": "Sample coins for testing",
+      "sourceName": "Royal Mint Museum: Trial Plates",
+      "sourceUrl": "https://production.royalmintmuseum.org.uk/stories/collect/stories-from-the-royal-mint-museum-trial-plates/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "minting",
+        "britain",
+        "quality",
+        "control"
+      ]
+    },
+    {
+      "id": "general-s5k-644-003",
+      "text": "The flag flying over Australia's Parliament House is roughly as big as the entire side of what familiar vehicle?",
+      "correctCompletion": "A double-decker bus",
+      "sourceName": "Parliamentary Education Office: Australia’s Parliament House",
+      "sourceUrl": "https://peo.gov.au/understand-our-parliament/parliament-house/australias-parliament-house",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "australia",
+        "parliament",
+        "flag",
+        "scale"
+      ]
+    },
+    {
+      "id": "general-s5k-655-002",
+      "text": "In Japan, streamers for Children’s Day are shaped like which fish, a symbol of strength because it swims against the current?",
+      "correctCompletion": "A carp",
+      "sourceName": "Museum of International Folk Art: Koinobori resource",
+      "sourceUrl": "https://www.moifa.dca.nm.gov/lesson-plans/koinobori-japanese-carp-windsocks-or-kites/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "japan",
+        "childrens",
+        "day",
+        "folklore"
+      ]
+    },
+    {
+      "id": "general-s5k-657-002",
+      "text": "Which animals outside the New York Public Library’s main building were nicknamed Patience and Fortitude during Mayor LaGuardia's era?",
+      "correctCompletion": "The marble lions",
+      "sourceName": "New York Public Library: Library Lions",
+      "sourceUrl": "https://shop.nypl.org/collections/library-lions",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "new",
+        "york",
+        "libraries",
+        "sculpture"
+      ]
+    },
+    {
+      "id": "general-s5k-693-003",
+      "text": "The original Star-Spangled Banner's stripes were sewn with wool bunting. What fabric was used for its white stars?",
+      "correctCompletion": "Cotton",
+      "sourceName": "Smithsonian Institution Star-Spangled Banner facts",
+      "sourceUrl": "https://www.si.edu/spotlight/flag-day/banner-facts",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "american",
+        "flag",
+        "star-spangled-banner"
+      ]
+    },
+    {
+      "id": "general-s5k-735-001",
+      "text": "The Merlion’s head comes from Singapore’s name. What part of the statue recalls the island’s origins as a fishing village?",
+      "correctCompletion": "Its fish body",
+      "sourceName": "Singapore Government SG101, The Merlion",
+      "sourceUrl": "https://www.sg101.gov.sg/resources/archives/identity-the-merlion/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "singapore",
+        "merlion",
+        "temasek"
+      ]
+    },
+    {
+      "id": "general-s5k-829-002",
+      "text": "On land the Swiss flag is usually square. What shape is the official Swiss maritime flag?",
+      "correctCompletion": "A rectangle",
+      "sourceName": "Swiss Maritime Navigation Office",
+      "sourceUrl": "https://www.schweizerischesseeschifffahrtsamt.eda.admin.ch/dam/en/sd-web/rAYQQ7qE-y3W/Allgemeine%2520Bestimmungen%2520ueber%2520die%2520schweizerischen%2520Jachten%2520zur%2520See%2520EN%25202025.pdf#page=1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "switzerland",
+        "flag",
+        "maritime",
+        "ensign",
+        "proportions"
+      ]
+    },
+    {
+      "id": "general-s5k-846-001",
+      "text": "Before its melody became part of the U.S. national anthem, ‘To Anacreon in Heaven’ served as the anthem of what kind of group in London?",
+      "correctCompletion": "A social club",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://guides.loc.gov/star-spangled-banner/frequently-asked-questions",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "star-spangled-banner",
+        "anacreontic",
+        "society",
+        "melody"
+      ]
+    },
+    {
+      "id": "scotland-unicorn",
+      "text": "Scotland's national animal is...",
+      "correctCompletion": "the unicorn",
+      "sourceName": "VisitScotland",
+      "sourceUrl": "https://www.visitscotland.com/blog/culture/scotlands-national-animal-unicorn",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "scotland",
+        "symbols"
+      ]
+    },
+    {
+      "id": "us-flag-stars-states",
+      "text": "Under federal law, the U.S. flag gains a star on the July 4 after a new ____ is admitted.",
+      "correctCompletion": "state",
+      "sourceName": "National Archives — Design for American Flag with 50 Stars",
+      "sourceUrl": "https://www.archives.gov/exhibits/designs_for_democracy/designs_for_a_new_century/articles/american_flag_with_50_stars_2.html",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "flags",
+        "national-symbols",
+        "United States"
+      ]
+    },
+    {
+      "id": "anagram-letter-rearrangement",
+      "text": "A word or phrase formed by rearranging the letters of another is an ____.",
+      "correctCompletion": "anagram",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "language",
+        "wordplay"
+      ]
+    },
+    {
+      "id": "braille-raised-dots",
+      "text": "The reading system Louis Braille developed is based on patterns of raised ____.",
+      "correctCompletion": "dots",
+      "sourceName": "Library of Congress — About Braille",
+      "sourceUrl": "https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "accessibility",
+        "writing-systems",
+        "communication"
+      ]
+    },
+    {
+      "id": "braille-reading-touch",
+      "text": "Braille is a tactile writing system read primarily through the sense of ____.",
+      "correctCompletion": "touch",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "accessibility",
+        "writing"
+      ]
+    },
+    {
+      "id": "esperanto-planned-language",
+      "text": "Esperanto is a deliberately constructed international ____ language.",
+      "correctCompletion": "auxiliary",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "language",
+        "linguistics"
+      ]
+    },
+    {
+      "id": "general-s5k-008-008",
+      "text": "In the Library of Congress’s Gutenberg Bible, the black text was printed. What was still added by hand to make the page look more like a manuscript?",
+      "correctCompletion": "Colored initials and decorations",
+      "sourceName": "Library of Congress — Audio Guide: Gutenberg Bible",
+      "sourceUrl": "https://www.loc.gov/visit/audio-guide/gutenberg-bible/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "gutenberg",
+        "printing",
+        "manuscript"
+      ]
+    },
+    {
+      "id": "general-s5k-008-009",
+      "text": "The fourteenth-century Korean book Jikji was printed with movable metal type. What material was carved to print the complete edition made the following year?",
+      "correctCompletion": "Wood",
+      "sourceName": "Bibliothèque nationale de France — Jikji, A Treasure of the World of Printing",
+      "sourceUrl": "https://www.bnf.fr/en/jikji-treasure-world-printing",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "korea",
+        "printing",
+        "parallel-editions"
+      ]
+    },
+    {
+      "id": "general-s5k-009-007",
+      "text": "In the steep mountains of northern Türkiye, people developed a way to carry their words across valleys. What do they do instead of speaking them aloud?",
+      "correctCompletion": "Whistle them",
+      "sourceName": "UNESCO Türkiye National Commission — List of Intangible Cultural Heritage",
+      "sourceUrl": "https://unesco.org.tr/Home/Page/1980?slug=List-of-the-Intangible-Cultural-Heritage-of-T%25C3%25BCrkiye",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "turkiye",
+        "language",
+        "mountains"
+      ]
+    },
+    {
+      "id": "general-s5k-023-001",
+      "text": "On an Inka khipu used to record numbers, how could a reader tell whether a knot represented ones or tens?",
+      "correctCompletion": "Its position along the cord",
+      "sourceName": "National Institute of Standards and Technology",
+      "sourceUrl": "https://www.nist.gov/nist-museum/standardizing-empire",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "khipu",
+        "inka",
+        "place-value"
+      ]
+    },
+    {
+      "id": "general-s5k-026-001",
+      "text": "When the Library of Congress switched its talking books to a slower record speed in the 1960s, what did readers gain?",
+      "correctCompletion": "More listening time per side",
+      "sourceName": "Library of Congress National Library Service",
+      "sourceUrl": "https://www.loc.gov/nls/who-we-are/history/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "talking-books",
+        "library-of-congress",
+        "records"
+      ]
+    },
+    {
+      "id": "general-s5k-035-002",
+      "text": "Before Louis Braille settled on a six-dot cell, the ‘night writing’ system he encountered used how many dot positions per cell?",
+      "correctCompletion": "12",
+      "sourceName": "Library of Congress National Library Service",
+      "sourceUrl": "https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "braille",
+        "barbier",
+        "night-writing"
+      ]
+    },
+    {
+      "id": "general-s5k-039-004",
+      "text": "Oxford’s Radcliffe Camera is a library building, not a photographic device. What does ‘camera’ mean in its Latin name?",
+      "correctCompletion": "Room",
+      "sourceName": "Bodleian Libraries",
+      "sourceUrl": "https://visit.bodleian.ox.ac.uk/plan-your-visit/our-spaces",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "radcliffe-camera",
+        "oxford",
+        "latin"
+      ]
+    },
+    {
+      "id": "general-s5k-040-006",
+      "text": "Luis Soriano took books to remote Colombian communities with help from two animals nicknamed Alfa and Beto. What were they?",
+      "correctCompletion": "Donkeys",
+      "sourceName": "Latino Public Broadcasting documentary",
+      "sourceUrl": "https://lpbp.org/programs/biblioburro-the-donkey-library/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "biblioburro",
+        "luis-soriano",
+        "mobile-library"
+      ]
+    },
+    {
+      "id": "general-s5k-041-001",
+      "text": "In 1982, Scott Fahlman proposed using :-) on a computer bulletin board. What did he want it to tell readers?",
+      "correctCompletion": "The post was a joke",
+      "sourceName": "Carnegie Mellon University",
+      "sourceUrl": "https://www.cs.cmu.edu/events/smiley",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "scott-fahlman",
+        "smiley",
+        "bulletin-board"
+      ]
+    },
+    {
+      "id": "general-s5k-042-003",
+      "text": "A 19th-century edition of Samuel Johnson’s dictionary was just three centimetres tall. What extra tool came with it so the reader could see the print?",
+      "correctCompletion": "A magnifying clip",
+      "sourceName": "Samuel Johnson Birthplace Museum",
+      "sourceUrl": "https://samueljohnsonbirthplace.org.uk/miniature-dictionaries/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "samuel-johnson",
+        "miniature-dictionary",
+        "magnifier"
+      ]
+    },
+    {
+      "id": "general-s5k-048-001",
+      "text": "Some consonants in the original Korean Hangeul alphabet were drawn to resemble things we use to make speech. What kinds of things?",
+      "correctCompletion": "Parts of the mouth and throat",
+      "sourceName": "National Folk Museum of Korea",
+      "sourceUrl": "https://www.nfm.go.kr/k-box/ui/annyeong/hangeul.do?lang=en",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "hangeul",
+        "consonants",
+        "mouth"
+      ]
+    },
+    {
+      "id": "general-s5k-048-002",
+      "text": "How do you read an ancient Greek inscription written ‘like an ox turning at the end of a furrow’?",
+      "correctCompletion": "Reverse direction at each new line",
+      "sourceName": "The Open University",
+      "sourceUrl": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=114207&section=7.2",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "boustrophedon",
+        "ancient-greek",
+        "reading"
+      ]
+    },
+    {
+      "id": "general-s5k-048-003",
+      "text": "In historic Chilmark on Martha’s Vineyard, who used the island’s local sign language in everyday life?",
+      "correctCompletion": "Deaf and hearing residents alike",
+      "sourceName": "Martha’s Vineyard Museum",
+      "sourceUrl": "https://mvmuseum.org/wp-content/uploads/2022/02/MVM%40Homeschool-Chilmark-Deaf.pdf#page=14",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "marthas-vineyard",
+        "chilmark",
+        "sign-language"
+      ]
+    },
+    {
+      "id": "general-s5k-048-004",
+      "text": "In Jiangyong’s Nüshu tradition, a woman received a handwritten ‘third day letter’ three days after what event?",
+      "correctCompletion": "Her wedding",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://www.unesco.org/en/articles/nushu-tears-sunshine-0",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "nushu",
+        "jiangyong",
+        "third-day-letter"
+      ]
+    },
+    {
+      "id": "general-s5k-048-005",
+      "text": "If you’re reading a typical Irish standing stone marked in ogham, where does the inscription begin?",
+      "correctCompletion": "At the bottom of the left edge",
+      "sourceName": "National Museum of Ireland",
+      "sourceUrl": "https://www.museum.ie/getmedia/52e10d5c-ac70-46f2-bb6b-1dd4c5d28121/Ogham-Code.pdf#page=2",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ogham",
+        "ireland",
+        "standing-stones"
+      ]
+    },
+    {
+      "id": "general-s5k-060-001",
+      "text": "On Seiichi Miyake’s two original styles of tactile paving, raised lines showed a path. What shape did the warning blocks use instead?",
+      "correctCompletion": "Raised round bumps",
+      "sourceName": "Victoria and Albert Museum design resource",
+      "sourceUrl": "https://vanda-production-assets.s3.amazonaws.com/2022/05/23/22/10/25/5f575434-312f-4d12-850b-9ca902c7469b/V%26A%20Innovate%20Theme%20Inspiration%20Pack.pdf#page=6",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "seiichi-miyake",
+        "tactile-paving",
+        "truncated-domes"
+      ]
+    },
+    {
+      "id": "general-s5k-068-004",
+      "text": "What now-standard state name appears with one fewer ‘n’ on Philadelphia’s Liberty Bell?",
+      "correctCompletion": "Pennsylvania",
+      "sourceName": "National Park Service teaching packet",
+      "sourceUrl": "https://www.nps.gov/teachers/classrooms/upload/TwHP-Lessons_36libertybell.pdf#page=9",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "liberty-bell",
+        "pensylvania",
+        "spelling"
+      ]
+    },
+    {
+      "id": "general-s5k-073-001",
+      "text": "Some Indian palm-leaf manuscripts have letters scratched into the leaf rather than written on top. How could a scribe make the scratches stand out?",
+      "correctCompletion": "Rub soot into them",
+      "sourceName": "National Mission for Manuscripts, India",
+      "sourceUrl": "https://namami.gov.in/sites/default/files/conservation.pdf#page=5",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "palm-leaf",
+        "manuscripts",
+        "incised-writing"
+      ]
+    },
+    {
+      "id": "general-s5k-078-002",
+      "text": "What did an Intertype newspaper typesetting machine cast from molten metal in one piece?",
+      "correctCompletion": "A whole line of text",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/explore/stories/printing-history-and-intertype-linotype-machine",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "printing",
+        "newspapers",
+        "machines"
+      ]
+    },
+    {
+      "id": "general-s5k-093-002",
+      "text": "What could a blind person feel in the top-left corner of the Bank of England's polymer £10 note introduced in 2017?",
+      "correctCompletion": "A series of raised dots",
+      "sourceName": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/news/2017/july/the-new-10-note-unveiled",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "currency",
+        "accessibility",
+        "design",
+        "uk"
+      ]
+    },
+    {
+      "id": "general-s5k-096-001",
+      "text": "A medieval monk reused parchment that held works by Archimedes. What kind of book did he make from those pages?",
+      "correctCompletion": "A prayer book",
+      "sourceName": "Walters Art Museum",
+      "sourceUrl": "https://thewalters.org/news/lost-and-found-the-secrets-of-archimedes/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "manuscripts",
+        "archimedes",
+        "reuse",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-096-003",
+      "text": "In La Gomera's Silbo Gomero, how many distinct whistle sounds stand in for the five Spanish vowels, according to UNESCO?",
+      "correctCompletion": "Two",
+      "sourceName": "UNESCO Intangible Cultural Heritage",
+      "sourceUrl": "https://ich.unesco.org/en/RL/reed-dance-00172",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "canary",
+        "islands",
+        "language",
+        "whistles"
+      ]
+    },
+    {
+      "id": "general-s5k-097-001",
+      "text": "How could Helen Keller read her Swiss pocket watch without seeing the dial?",
+      "correctCompletion": "Feeling a hand against raised pins",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_851873",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "helen-keller",
+        "watches",
+        "touch",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "general-s5k-098-002",
+      "text": "In Hereford Cathedral’s Chained Library, what part of each shelved book faces readers?",
+      "correctCompletion": "The exposed edges of the pages",
+      "sourceName": "Hereford Cathedral",
+      "sourceUrl": "https://www.herefordcathedral.org/chained-library",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "libraries",
+        "books",
+        "Hereford",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-107-005",
+      "text": "The word 'petrichor' for the smell associated with rain starts with Greek for stone. What does the other half refer to in Greek myth?",
+      "correctCompletion": "The blood of the gods",
+      "sourceName": "CSIRO",
+      "sourceUrl": "https://www.csiro.au/en/news/All/Articles/2015/March/the-smell-of-rain-how-our-scientists-invented-a-new-word",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "words",
+        "rain",
+        "mythology",
+        "scent"
+      ]
+    },
+    {
+      "id": "general-s5k-134-004",
+      "text": "On an Islamic calligraphic panel described as musanna at the Met, what visual trick is used to pair the writing on either side?",
+      "correctCompletion": "Mirror-image lettering",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/935833",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "islamic",
+        "calligraphy",
+        "art",
+        "symmetry"
+      ]
+    },
+    {
+      "id": "general-s5k-141-002",
+      "text": "What material explains why some early Indian manuscript pages are much wider than they are tall?",
+      "correctCompletion": "Trimmed palm leaves",
+      "sourceName": "Smithsonian National Museum of Asian Art",
+      "sourceUrl": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1975.4/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "india",
+        "manuscripts",
+        "palm",
+        "leaf",
+        "writing"
+      ]
+    },
+    {
+      "id": "general-s5k-152-003",
+      "text": "Before brushing on traditional Chinese calligraphy ink, what do you do with the solid inkstick on a wet inkstone?",
+      "correctCompletion": "Grind it",
+      "sourceName": "The Metropolitan Museum of Art, Chinese Calligraphy",
+      "sourceUrl": "https://www.metmuseum.org/zh/essays/chinese-calligraphy",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "calligraphy",
+        "china",
+        "inks"
+      ]
+    },
+    {
+      "id": "general-s5k-155-001",
+      "text": "In a typical ancient Egyptian papyrus sheet, how did the second layer of plant strips lie relative to the first?",
+      "correctCompletion": "At right angles",
+      "sourceName": "The Metropolitan Museum of Art, Papyrus-Making in Egypt",
+      "sourceUrl": "https://www.metmuseum.org/pt/essays/papyrus-making-in-egypt",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "egypt",
+        "papyrus",
+        "writing"
+      ]
+    },
+    {
+      "id": "general-s5k-199-002",
+      "text": "What animal helped deliver books for the Kenya National Library Service’s mobile library in Garissa?",
+      "correctCompletion": "A camel",
+      "sourceName": "Kenya National Library Service, Kenal newsletter",
+      "sourceUrl": "https://www.knls.ac.ke/wp-content/uploads/Kenal-6.pdf#page=29",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "kenya",
+        "libraries",
+        "mobile-services"
+      ]
+    },
+    {
+      "id": "general-s5k-215-001",
+      "text": "A traditional black ink made with iron can also use knobby growths from oak trees. What are those growths called?",
+      "correctCompletion": "Oak galls",
+      "sourceName": "The Metropolitan Museum of Art, Ink",
+      "sourceUrl": "https://www.metmuseum.org/pt/perspectives/materials-and-techniques-drawing-ink",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ink",
+        "manuscript-history",
+        "materials"
+      ]
+    },
+    {
+      "id": "general-s5k-217-001",
+      "text": "Besides ordinary text, what did Louis Braille’s first published six-dot system let people read and write?",
+      "correctCompletion": "Music",
+      "sourceName": "Library of Congress National Library Service, About Braille",
+      "sourceUrl": "https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "braille",
+        "music",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "general-s5k-224-004",
+      "text": "In a nineteenth-century Ethiopian prayer book made by Wäldä Maryam, what are the leaves made from instead of paper?",
+      "correctCompletion": "Parchment",
+      "sourceName": "The Metropolitan Museum of Art, Prayer book with case (mahdar)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/307602",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "ethiopia",
+        "manuscripts",
+        "bookmaking"
+      ]
+    },
+    {
+      "id": "general-s5k-233-002",
+      "text": "Which country gave English the word ‘geyser’ through the name of one of its own erupting hot springs?",
+      "correctCompletion": "Iceland",
+      "sourceName": "National Park Service, Old Faithful Virtual Visitor Center: Iceland",
+      "sourceUrl": "https://www.nps.gov/features/yell/ofvec/exhibits/treasures/global/iceland.htm",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "language",
+        "geysers",
+        "iceland"
+      ]
+    },
+    {
+      "id": "general-s5k-238-001",
+      "text": "What ran through the holes in old public library catalog cards so visitors could flip them without accidentally removing one?",
+      "correctCompletion": "A rod",
+      "sourceName": "Library of Congress, The Library of Congress Card Catalog FAQ",
+      "sourceUrl": "https://guides.loc.gov/card-catalog/frequently-asked-questions",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "libraries",
+        "card-catalog",
+        "design"
+      ]
+    },
+    {
+      "id": "general-s5k-255-003",
+      "text": "Many Portuguese azulejo tiles are blue, but their name comes from an Arabic expression for what?",
+      "correctCompletion": "Polished stone",
+      "sourceName": "The Metropolitan Museum of Art, Portuguese Azulejos and Quinta da Aveleda’s Cellars",
+      "sourceUrl": "https://www.metmuseum.org/perspectives/penafiels-azulejos-and-cellars",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "portuguese",
+        "art",
+        "etymology",
+        "tiles"
+      ]
+    },
+    {
+      "id": "general-s5k-256-003",
+      "text": "On a Perkins Brailler, how many main keys correspond to the individual dots of one standard Braille cell?",
+      "correctCompletion": "Six",
+      "sourceName": "Library of Congress, Louis Braille: His Legacy and Influence",
+      "sourceUrl": "https://loc.gov/exhibits/louis-braille/exhibition-items.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "braille",
+        "accessibility",
+        "writing-machines"
+      ]
+    },
+    {
+      "id": "general-s5k-338-003",
+      "text": "William Moon designed a raised script that readers could feel. What familiar alphabet did his simplified shapes come from?",
+      "correctCompletion": "The Roman alphabet",
+      "sourceName": "American Printing House for the Blind Museum",
+      "sourceUrl": "https://sites.aph.org/museum-virtual-exhibit/vex2/5B1FA565-8F26-499D-999D-974523341900.htm",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "moon-type",
+        "raised-writing",
+        "roman-alphabet",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "general-s5k-346-003",
+      "text": "What part of their writing equipment did 19th-century students sharpen with a penknife when it broke?",
+      "correctCompletion": "The tip of a quill",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.americanhistory.si.edu/explore/stories/slates-crayons-and-quills-back-school-supplies-past",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "quill",
+        "school",
+        "penknife",
+        "writing",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-348-002",
+      "text": "To make telescope images readable by touch, what did the book ‘Touch the Invisible Sky’ add over the printed pictures?",
+      "correctCompletion": "Raised patterns",
+      "sourceName": "NASA Science",
+      "sourceUrl": "https://science.nasa.gov/missions/hubble/nasa-unveils-cosmic-images-book-in-braille-for-blind-readers/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "astronomy",
+        "tactile",
+        "pictures",
+        "braille",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "general-s5k-348-003",
+      "text": "What name did Benjamin Franklin use as the supposed author of ‘Poor Richard’s Almanack’?",
+      "correctCompletion": "Richard Saunders",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/exhibits/franklin/franklin-printer.html",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "franklin",
+        "almanack",
+        "pseudonym",
+        "publishing"
+      ]
+    },
+    {
+      "id": "general-s5k-355-002",
+      "text": "Some printed Hebrew books had paper wheels that turned. What could a reader work out years ahead by lining them up?",
+      "correctCompletion": "The calendar",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://blogs.loc.gov/international-collections/2019/08/stargazing-yiddish-theater-and-hebrew-calendars-come-together-in-the-library-of-congress/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "volvelle",
+        "hebrew",
+        "books",
+        "calendar",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "general-s5k-359-003",
+      "text": "Why do strokes of old iron gall ink sometimes become holes in a manuscript page?",
+      "correctCompletion": "The ink can corrode the paper",
+      "sourceName": "Library of Congress Preservation Science",
+      "sourceUrl": "https://www.loc.gov/preservation/scientists/projects/iron_gall_ink.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "iron",
+        "gall",
+        "ink",
+        "corrosion",
+        "manuscripts"
+      ]
+    },
+    {
+      "id": "general-s5k-381-003",
+      "text": "The airtight display case for the U.S. Declaration of Independence is filled with what inert gas to protect the parchment?",
+      "correctCompletion": "Argon",
+      "sourceName": "U.S. National Archives Museum",
+      "sourceUrl": "https://visit.archives.gov/visit/about-national-archives",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "declaration",
+        "independence",
+        "parchment",
+        "preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-384-003",
+      "text": "How did some early Indian Buddhist manuscripts keep their long, loose palm-leaf pages together?",
+      "correctCompletion": "A cord passed through holes",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/exhibitions/listings/2008/early-buddhist-manuscript-painting?exhshow=art&pg=2&rpp=6",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "palm",
+        "leaf",
+        "manuscripts",
+        "binding",
+        "india"
+      ]
+    },
+    {
+      "id": "general-s5k-389-003",
+      "text": "Traditional hazzāt marks in Coptic chant show the movement of the melody. What detail about the height of each note do they leave out?",
+      "correctCompletion": "Its exact pitch",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/collections/coptic-orthodox-liturgical-chant/articles-and-essays/collection-galleries/transcriptions/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "coptic",
+        "chant",
+        "notation",
+        "hazzat",
+        "music"
+      ]
+    },
+    {
+      "id": "general-s5k-451-003",
+      "text": "One of the Library of Congress’s oldest Buddhist manuscripts, the Gandhara Scroll, was written on the bark of what tree?",
+      "correctCompletion": "Birch",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://guides.loc.gov/south-asian-manuscripts/gandhara",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "buddhist",
+        "manuscripts",
+        "birch-bark"
+      ]
+    },
+    {
+      "id": "general-s5k-458-001",
+      "text": "What could the Roman-numeral dial on a medieval rotary bookmark mark more precisely than an ordinary ribbon?",
+      "correctCompletion": "Which text column to return to",
+      "sourceName": "Monumenta Germaniae Historica Library, Describing Medieval Bookbindings",
+      "sourceUrl": "https://www.mgh-bibliothek.de/dokumente/a/a091014.pdf#page=8",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "bookmarks",
+        "medieval",
+        "manuscripts"
+      ]
+    },
+    {
+      "id": "general-s5k-463-002",
+      "text": "Medieval singers used a body part as a map of musical pitches. What part did their teachers point to for each note?",
+      "correctCompletion": "The hand",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/the-musical-hand/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "medieval",
+        "music",
+        "notation",
+        "mnemonics"
+      ]
+    },
+    {
+      "id": "general-s5k-464-002",
+      "text": "What hand-held tool let Louis Braille press raised dots into paper without needing a printing press?",
+      "correctCompletion": "A pointed stylus",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/spotlight/printing-presses/braille-printers",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "braille",
+        "tactile-writing",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "general-s5k-465-002",
+      "text": "The old French roots of ‘curfew’ literally told households to cover what at the end of the day?",
+      "correctCompletion": "Their fires",
+      "sourceName": "Library of Congress historical book collection",
+      "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/goldsmithsdesert01gold/goldsmithsdesert01gold.pdf#page=79",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "curfew",
+        "etymology",
+        "language"
+      ]
+    },
+    {
+      "id": "general-s5k-477-002",
+      "text": "How can a tactile map show a street to a reader who can’t see the lines printed on an ordinary map?",
+      "correctCompletion": "With a raised line",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/exhibits/maps/maps-exhibit.html",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "tactile-maps",
+        "accessibility",
+        "cartography"
+      ]
+    },
+    {
+      "id": "general-s5k-500-002",
+      "text": "Before photocopiers, a hectograph made copies by transferring an inked original onto what soft, jelly-like surface?",
+      "correctCompletion": "A gelatin pad",
+      "sourceName": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object-groups/printing-presses/copying-devices",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "hectograph",
+        "copying",
+        "print-history"
+      ]
+    },
+    {
+      "id": "general-s5k-505-002",
+      "text": "Before paper envelopes, what did Mesopotamians sometimes seal a written clay tablet inside to protect its contents in transit?",
+      "correctCompletion": "An envelope made of clay",
+      "sourceName": "British Museum Scientific Research newsletter",
+      "sourceUrl": "https://www.britishmuseum.org/sites/default/files/2022-11/Scientific_Research_newsletter_Issue_4_2018.pdf#page=1",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "mesopotamia",
+        "cuneiform",
+        "clay-envelope"
+      ]
+    },
+    {
+      "id": "general-s5k-516-002",
+      "text": "The modern Trajan typeface gets its shapes from a Roman inscription at the base of what kind of monument?",
+      "correctCompletion": "A column",
+      "sourceName": "Adobe Fonts",
+      "sourceUrl": "https://fonts.adobe.com/fonts/trajan-sans",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "trajan",
+        "typography",
+        "roman-inscriptions"
+      ]
+    },
+    {
+      "id": "general-s5k-663-003",
+      "text": "What varies about the raised six-dot symbols on Canadian banknotes so people can tell denominations apart by touch?",
+      "correctCompletion": "Their number and position",
+      "sourceName": "Bank of Canada",
+      "sourceUrl": "https://www.bankofcanada.ca/banknotes/audience-specific-resources/blind-and-partially-sighted/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "banknotes",
+        "accessibility",
+        "canada"
+      ]
+    },
+    {
+      "id": "general-s5k-665-003",
+      "text": "The pages of the Dresden Maya Codex fold like an accordion. What plant material were the sheets made from?",
+      "correctCompletion": "Tree bark",
+      "sourceName": "SLUB Dresden Book Museum",
+      "sourceUrl": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "maya",
+        "manuscripts",
+        "bark"
+      ]
+    },
+    {
+      "id": "general-s5k-675-001",
+      "text": "The U.S. Library of Congress marks some books in its Thomas Jefferson display with green ribbons. What did those actual volumes survive?",
+      "correctCompletion": "A fire",
+      "sourceName": "Library of Congress audio guide",
+      "sourceUrl": "https://www.loc.gov/visit/audio-guide/thomas-jeffersons-library/",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "jefferson",
+        "library",
+        "preservation"
+      ]
+    },
+    {
+      "id": "general-s5k-678-002",
+      "text": "In a medieval manuscript at Corpus Christi College, holes already existed before the scribe wrote. What did the scribe do when a line reached one?",
+      "correctCompletion": "Wrote around it",
+      "sourceName": "Corpus Christi College, Cambridge",
+      "sourceUrl": "https://www.corpus.cam.ac.uk/articles/holey-books-ancrene-wisse-and-art-medieval-manuscript-repair",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "parchment",
+        "books",
+        "scribes"
+      ]
+    },
+    {
+      "id": "general-s5k-685-003",
+      "text": "On a seventeenth-century nasta’liq page at the Met, how do the lines of dark writing run across the marbled paper?",
+      "correctCompletion": "Diagonally",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/453272",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "nastaliq",
+        "calligraphy",
+        "manuscripts"
+      ]
+    },
+    {
+      "id": "general-s5k-694-003",
+      "text": "In a Lakota winter count, how many chosen events normally get a pictograph for a given year?",
+      "correctCompletion": "One",
+      "sourceName": "Smithsonian National Museum of the American Indian",
+      "sourceUrl": "https://americanindian.si.edu/sites/1/files/pdf/education/poster_lone_dog_final.pdf#page=10",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "lakota",
+        "winter-count",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-716-002",
+      "text": "The Smithsonian links the idea of wood-pulp paper to observing which insects chew up wood fibres to make papery nests?",
+      "correctCompletion": "Paper wasps",
+      "sourceName": "Smithsonian Libraries and Archives, Nature of the Book",
+      "sourceUrl": "https://library.si.edu/finding-aid/smithsonian-libraries-and-archives-opens-nature-book",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "papermaking",
+        "paper",
+        "wasp"
+      ]
+    },
+    {
+      "id": "general-s5k-720-003",
+      "text": "In a Japanese fukurotoji book, which way does the printed side of a sheet face once it’s folded?",
+      "correctCompletion": "On the outside",
+      "sourceName": "Smithsonian National Museum of Asian Art, Pulverer Collection",
+      "sourceUrl": "https://pulverer.si.edu/node/171",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "fukurotoji",
+        "japanese",
+        "bookbinding"
+      ]
+    },
+    {
+      "id": "general-s5k-739-001",
+      "text": "Why are there neat rows of tiny pinholes at the outer edges of some medieval manuscript pages? What did the holes help scribes line up?",
+      "correctCompletion": "The writing guidelines",
+      "sourceName": "Corpus Christi College Cambridge, Making medieval manuscripts",
+      "sourceUrl": "https://www.corpus.cam.ac.uk/articles/making-medieval-manuscripts",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "medieval",
+        "parchment",
+        "ruling"
+      ]
+    },
+    {
+      "id": "general-s5k-742-001",
+      "text": "In Rui’an, China, what kind of book preserves family descent and is still made with wooden movable type?",
+      "correctCompletion": "A clan genealogy",
+      "sourceName": "UNESCO, Wooden movable-type printing of China",
+      "sourceUrl": "https://ich.unesco.org/en/usl/wooden-movable-type-printing-of-china-00322",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ruian",
+        "wooden",
+        "type",
+        "printing"
+      ]
+    },
+    {
+      "id": "general-s5k-743-001",
+      "text": "An old Dutch inkstand includes a little shaker called a sander. What was shaken onto a freshly written letter to blot the wet ink?",
+      "correctCompletion": "Fine sand",
+      "sourceName": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/192917",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "inkstand",
+        "handwriting",
+        "blotting"
+      ]
+    },
+    {
+      "id": "general-s5k-754-003",
+      "text": "On a Rapa Nui rongorongo tablet, the symbols alternate orientation each line. What must you do to put the next line right-side up?",
+      "correctCompletion": "Turn the tablet upside down",
+      "sourceName": "Australian Museum, Kōhau Roŋoroŋo: Talking Tablet",
+      "sourceUrl": "https://australian.museum/learn/cultures/pasifika-collections/rapa-nui-collections/kohau-rongorongo-talking-tablet/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "rongorongo",
+        "alternate",
+        "lines"
+      ]
+    },
+    {
+      "id": "general-s5k-757-002",
+      "text": "The Ottoman sultan's ornate signature included his own name and which relative's name?",
+      "correctCompletion": "His father's",
+      "sourceName": "The Metropolitan Museum of Art, Süleiman tughra",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449533",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "ottoman",
+        "tughra",
+        "signature"
+      ]
+    },
+    {
+      "id": "general-s5k-759-003",
+      "text": "When an 1881 flood cut a Missouri newspaper off from its normal printing paper, what everyday paper did it gather around town to get an edition out?",
+      "correctCompletion": "Wrapping paper",
+      "sourceName": "Library of Congress, Holt County Sentinel record",
+      "sourceUrl": "https://www.loc.gov/item/sn85034039/",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "missouri",
+        "newspapers",
+        "flood"
+      ]
+    },
+    {
+      "id": "general-s5k-766-003",
+      "text": "To demonstrate an Inka record-keeping tradition, a NIST exhibit represents the modern kilogram and second with what instead of printed digits?",
+      "correctCompletion": "Knots in cords",
+      "sourceName": "NIST Museum",
+      "sourceUrl": "https://www.nist.gov/nist-museum/standardizing-empire",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "inka",
+        "khipu",
+        "metrology",
+        "metric-system"
+      ]
+    },
+    {
+      "id": "general-s5k-779-001",
+      "text": "On a palm-sized Babylonian writing exercise, a teacher wrote the model on the front of a clay tablet. Where did the student copy it?",
+      "correctCompletion": "On the back",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/321878",
+      "category": "culture-society",
+      "difficulty": "easy",
+      "tags": [
+        "cuneiform",
+        "babylon",
+        "school",
+        "tablets"
+      ]
+    },
+    {
+      "id": "general-s5k-801-001",
+      "text": "The word ‘robot’ entered popular use through the Czech play R.U.R. What did its Czech root word robota mean?",
+      "correctCompletion": "Forced labor",
+      "sourceName": "Smithsonian Libraries",
+      "sourceUrl": "https://library.si.edu/exhibition/fantastic-worlds/rise-of-the-machines",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "robot",
+        "robota",
+        "capek",
+        "language"
+      ]
+    },
+    {
+      "id": "general-s5k-802-003",
+      "text": "On a page of the Blue Qur’an, the letters are gold on deep blue parchment. What contrasting metal was used for the verse markers?",
+      "correctCompletion": "Silver",
+      "sourceName": "Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/454662",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "blue-quran",
+        "indigo",
+        "gilt",
+        "manuscript"
+      ]
+    },
+    {
+      "id": "general-s5k-823-002",
+      "text": "For news meant for everyone, how did the Cherokee Phoenix present Cherokee and English on the same printed page?",
+      "correctCompletion": "In parallel columns",
+      "sourceName": "Library of Congress",
+      "sourceUrl": "https://www.loc.gov/item/sn83020874",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "cherokee",
+        "phoenix",
+        "bilingual",
+        "newspapers",
+        "sequencing"
+      ]
+    },
+    {
+      "id": "general-s5k-841-003",
+      "text": "In a Smithsonian collection piece from Guerrero, Mexico, the amate paper wasn’t made from wood pulp. What kind of tree supplied the traditional fiber?",
+      "correctCompletion": "A fig tree",
+      "sourceName": "Smithsonian National Museum of the American Indian",
+      "sourceUrl": "https://www.si.edu/object/paper%3ANMAI_281180",
+      "category": "culture-society",
+      "difficulty": "medium",
+      "tags": [
+        "amate",
+        "paper",
+        "mexico",
+        "fig",
+        "bark"
+      ]
+    },
+    {
+      "id": "lingua-franca-bridge-language",
+      "text": "A language used as a common means of communication between people with different native languages is a lingua ____.",
+      "correctCompletion": "franca",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "language",
+        "communication"
+      ]
+    },
+    {
+      "id": "loanword-borrowing",
+      "text": "A word adopted from another language is known as a ____ word.",
+      "correctCompletion": "loan",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "language",
+        "linguistics"
+      ]
+    },
+    {
+      "id": "onomatopoeia-sound-imitation",
+      "text": "Words that imitate or evoke sounds, such as 'buzz', are examples of ____.",
+      "correctCompletion": "onomatopoeia",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "language",
+        "figures-of-speech"
+      ]
+    },
+    {
+      "id": "palindrome-reverse",
+      "text": "A word or sequence that reads the same forward and backward is a ____.",
+      "correctCompletion": "palindrome",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "easy",
+      "tags": [
+        "language",
+        "wordplay"
+      ]
+    },
+    {
+      "id": "sign-language-natural-languages",
+      "text": "Sign languages are fully developed natural languages, not simply gestures or word-for-word ____ versions of spoken languages.",
+      "correctCompletion": "manual",
+      "sourceName": "UNESCO",
+      "sourceUrl": "https://ich.unesco.org/",
+      "category": "culture",
+      "difficulty": "medium",
+      "tags": [
+        "language",
+        "accessibility"
+      ]
+    }
+  ]
+}

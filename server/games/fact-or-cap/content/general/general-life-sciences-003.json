@@ -1,0 +1,1294 @@
+{
+  "contentPackId": "general-life-sciences-003",
+  "questions": [
+    {
+      "id": "general-s5k-827-003",
+      "text": "When millions of bats occupy Texas’s Bracken Cave, temperatures inside can reach over 40°C. What is heating the cave?",
+      "correctCompletion": "Heat from the bats’ bodies",
+      "sourceName": "U.S. Geological Survey",
+      "sourceUrl": "https://pubs.usgs.gov/sir/2017/5023/sir20175023.pdf#page=234",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "bracken-cave",
+        "bats",
+        "colony",
+        "heat"
+      ]
+    },
+    {
+      "id": "general-s5k-835-003",
+      "text": "A study of Mauritius’s rare plants considered bringing back seed dispersal with the Aldabra giant tortoise. What extinct island animal shares that lost role and is famous for being flightless?",
+      "correctCompletion": "The dodo",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/news/2025/october/extinctions-invasions-threatening-rare-island-plants.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "mauritius",
+        "dodo",
+        "seed-dispersal",
+        "ecology"
+      ]
+    },
+    {
+      "id": "legume-root-nodules",
+      "text": "Many legumes host nitrogen-fixing bacteria in specialized root ____.",
+      "correctCompletion": "nodules",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "plants",
+        "nitrogen-cycle"
+      ]
+    },
+    {
+      "id": "lichen-fungus-alga",
+      "text": "A lichen is a partnership involving a fungus and a photosynthetic partner, often an alga or ____.",
+      "correctCompletion": "cyanobacterium",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "hard",
+      "tags": [
+        "fungi",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "mushroom-fairy-rings",
+      "text": "A circular growth pattern of mushrooms is commonly called a fairy ____.",
+      "correctCompletion": "ring",
+      "sourceName": "Natural History Museum — Fairy Rings",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/fairy-rings.html",
+      "category": "plants",
+      "difficulty": "easy",
+      "tags": [
+        "fungi",
+        "patterns"
+      ]
+    },
+    {
+      "id": "mycorrhizae-fungal-roots",
+      "text": "A symbiotic association between fungi and plant roots is called a ____.",
+      "correctCompletion": "mycorrhiza",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "hard",
+      "tags": [
+        "fungi",
+        "plants"
+      ]
+    },
+    {
+      "id": "nitrogen-fixation-atmosphere",
+      "text": "Nitrogen fixation converts atmospheric nitrogen gas into biologically usable nitrogen ____.",
+      "correctCompletion": "compounds",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "ecology",
+        "nitrogen-cycle"
+      ]
+    },
+    {
+      "id": "symbiosis-commensalism",
+      "text": "A relationship in which one species benefits and the other is not significantly affected is ____.",
+      "correctCompletion": "commensalism",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "ecology",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "symbiosis-mutualism",
+      "text": "A relationship in which both interacting species benefit is called ____.",
+      "correctCompletion": "mutualism",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "ecology",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "symbiosis-parasitism",
+      "text": "A relationship in which one organism benefits at the expense of its host is ____.",
+      "correctCompletion": "parasitism",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "ecology",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "codon-three-bases",
+      "text": "A sequence of three nucleotides in mRNA that specifies an amino acid or stop signal is a ____.",
+      "correctCompletion": "codon",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "genetics",
+        "translation"
+      ]
+    },
+    {
+      "id": "dna-base-pair-adenine-thymine",
+      "text": "In DNA, adenine pairs with ____.",
+      "correctCompletion": "thymine",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "genetics",
+        "dna"
+      ]
+    },
+    {
+      "id": "dna-base-pair-cytosine-guanine",
+      "text": "In DNA, cytosine pairs with ____.",
+      "correctCompletion": "guanine",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "genetics",
+        "dna"
+      ]
+    },
+    {
+      "id": "dna-double-helix",
+      "text": "The familiar twisted-ladder structure of DNA is called a double ____.",
+      "correctCompletion": "helix",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "genetics",
+        "dna"
+      ]
+    },
+    {
+      "id": "founder-effect-population",
+      "text": "When a new population begins with a small subset of a larger one, allele frequencies may shift through the ____ effect.",
+      "correctCompletion": "founder",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "hard",
+      "tags": [
+        "evolution",
+        "populations"
+      ]
+    },
+    {
+      "id": "gene-expression-transcription",
+      "text": "The process of making RNA from a DNA template is called ____.",
+      "correctCompletion": "transcription",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "genetics",
+        "gene-expression"
+      ]
+    },
+    {
+      "id": "general-s5k-230-001",
+      "text": "Microscopic pigment structures in fossils suggest that dark stripes on Sinosauropteryx’s tail were what color?",
+      "correctCompletion": "Reddish-brown",
+      "sourceName": "Zhang et al., Nature, Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds",
+      "sourceUrl": "https://www.nature.com/articles/nature08740",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dinosaurs",
+        "fossil-pigments",
+        "china"
+      ]
+    },
+    {
+      "id": "general-s5k-294-003",
+      "text": "Victorian sculptors put a spike on their Iguanodon’s nose. Where do palaeontologists now place that kind of spike?",
+      "correctCompletion": "On its thumb",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/the-discovery-of-iguanodon.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "iguanodon",
+        "dinosaurs",
+        "fossils",
+        "crystalpalace"
+      ]
+    },
+    {
+      "id": "general-s5k-307-001",
+      "text": "Many trilobite eyes fossilise well. What mineral made up their little lenses in life?",
+      "correctCompletion": "Calcite",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/how-trilobites-conquered-prehistoric-oceans.html",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "trilobites",
+        "fossils",
+        "calcite",
+        "vision"
+      ]
+    },
+    {
+      "id": "general-s5k-307-002",
+      "text": "The name Oviraptor means ‘egg robber’. What were ostrich-like dinosaurs of its group actually doing in the famous fossils found sitting on eggs?",
+      "correctCompletion": "Brooding their own nests",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/explore/ology/paleontology/going-gobi2/going-gobi-roy-chapman-andrews",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dinosaurs",
+        "eggs",
+        "oviraptor",
+        "fossil",
+        "history"
+      ]
+    },
+    {
+      "id": "general-s5k-342-001",
+      "text": "To estimate a dinosaur’s age, what can palaeontologists count inside a thin slice of its fossil bone?",
+      "correctCompletion": "Growth lines",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/what-can-scientists-learn-about-dinosaurs-and-how.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dinosaur",
+        "bones",
+        "growth",
+        "ageing",
+        "fossils"
+      ]
+    },
+    {
+      "id": "general-s5k-375-003",
+      "text": "Two English collections held different halves of one fossil skull studied in connection with Darwin. What type of giant extinct mammal was it?",
+      "correctCompletion": "A giant ground sloth",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/what-was-megatherium.html",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "megatherium",
+        "darwin",
+        "fossils",
+        "giant",
+        "sloth"
+      ]
+    },
+    {
+      "id": "general-s5k-397-003",
+      "text": "Inside the long crest of Parasaurolophus, what made it possible to model a sound it might have produced?",
+      "correctCompletion": "A hollow looping passage",
+      "sourceName": "Natural History Museum",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/parasaurolophus.html",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "dinosaur",
+        "parasaurolophus",
+        "crest",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "general-s5k-449-003",
+      "text": "How many sets of chromosomes does a typical seedless Cavendish banana plant have, instead of the usual two?",
+      "correctCompletion": "Three",
+      "sourceName": "University of Florida IFAS Extension",
+      "sourceUrl": "https://ask.ifas.ufl.edu/publication/mg040",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "banana",
+        "chromosomes",
+        "triploidy"
+      ]
+    },
+    {
+      "id": "general-s5k-483-001",
+      "text": "Why were dark peppered moths better camouflaged near sooty industrial cities when many tree trunks had darkened?",
+      "correctCompletion": "They blended into the bark",
+      "sourceName": "Natural History Museum, London",
+      "sourceUrl": "https://www.nhm.ac.uk/schools/teaching-resources/key-stage-2/evolution-and-inheritance/species-variation-game-peppered-moth-lucky-landing.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "peppered-moths",
+        "camouflage",
+        "natural-selection"
+      ]
+    },
+    {
+      "id": "general-s5k-535-002",
+      "text": "If a mostly white animal still has normal dark pigmentation in its eyes, what is the pale coloring often called instead of complete albinism?",
+      "correctCompletion": "Leucism",
+      "sourceName": "Missouri Department of Conservation",
+      "sourceUrl": "https://mdc.mo.gov/magazines/conservationist/2005-06/all-about-albinism",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "leucism",
+        "coloration",
+        "albinism"
+      ]
+    },
+    {
+      "id": "general-s5k-547-004",
+      "text": "Fossil pigments revealed the camouflage of Psittacosaurus. Where on its body was the coloring lightest?",
+      "correctCompletion": "On its belly",
+      "sourceName": "University of Bristol: Dinosaur colour patterns",
+      "sourceUrl": "https://www.bristol.ac.uk/news/2016/september/dinosaur-colour-patterns.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "dinosaurs",
+        "fossils",
+        "camouflage"
+      ]
+    },
+    {
+      "id": "general-s5k-553-004",
+      "text": "What color do fossil pigments suggest the eggs of some oviraptorids were?",
+      "correctCompletion": "Blue-green",
+      "sourceName": "Wiemann et al.: Dinosaur origin of egg color",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5580385/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "eggs",
+        "dinosaurs",
+        "pigments"
+      ]
+    },
+    {
+      "id": "general-s5k-601-002",
+      "text": "What did scientists find in the jaws of the extinct platypus relative Obdurodon that living platypuses lose as they grow up?",
+      "correctCompletion": "Teeth",
+      "sourceName": "Queensland Museum: Fossils of Queensland’s past",
+      "sourceUrl": "https://www.museum.qld.gov.au/learn-and-discover/queenslands-ancient-past/fossils-of-queenslands-past",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "fossils",
+        "platypus",
+        "evolution"
+      ]
+    },
+    {
+      "id": "general-s5k-627-003",
+      "text": "DNA linked the dodo to a living bird from the Nicobar Islands. What kind of bird is it?",
+      "correctCompletion": "A pigeon",
+      "sourceName": "Oxford University Museum of Natural History: How did the dodo evolve?",
+      "sourceUrl": "https://oumnh.ox.ac.uk/learn-how-did-dodo-evolve",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "evolution",
+        "dodo",
+        "birds"
+      ]
+    },
+    {
+      "id": "general-s5k-660-001",
+      "text": "Tiny bumps on a fossil Velociraptor forearm matched the attachment points for what feature on modern birds?",
+      "correctCompletion": "Feathers",
+      "sourceName": "Turner, Makovicky and Norell in Science",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17885130/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "velociraptor",
+        "fossils",
+        "feathers"
+      ]
+    },
+    {
+      "id": "general-s5k-777-001",
+      "text": "The extinct fish Helicoprion had a spiral of teeth that looked like a buzz saw. Which part of its mouth held that spiral?",
+      "correctCompletion": "The lower jaw",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/explore/ology/marine-biology/all-about-sharks/meet-the-sharks",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "helicoprion",
+        "fossil",
+        "tooth-whorl",
+        "jaw"
+      ]
+    },
+    {
+      "id": "general-s5k-799-002",
+      "text": "What reproductive trick lets a single marbled crayfish start a new population without a mate?",
+      "correctCompletion": "Eggs develop without fertilization",
+      "sourceName": "Nature Ecology & Evolution, Gutekunst et al.",
+      "sourceUrl": "https://www.nature.com/articles/s41559-018-0467-9",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "marbled-crayfish",
+        "cloning",
+        "parthenogenesis"
+      ]
+    },
+    {
+      "id": "general-s5k-807-001",
+      "text": "The pterosaur Pterodaustro had teeth as thin as brush bristles. What could they do with those teeth instead of biting?",
+      "correctCompletion": "Filter tiny food from water",
+      "sourceName": "American Museum of Natural History",
+      "sourceUrl": "https://www.amnh.org/content/download/342030/5312571/file/ancient-flyers.pdf#page=4",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "pterodaustro",
+        "pterosaur",
+        "filter-feeding",
+        "fossil"
+      ]
+    },
+    {
+      "id": "general-s5k-837-004",
+      "text": "A fossil of Spinosaurus revealed an unexpectedly tall, paddle-shaped part of the dinosaur. Which part was it?",
+      "correctCompletion": "The tail",
+      "sourceName": "Nature, Ibrahim et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32376955/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "spinosaurus",
+        "fossil",
+        "tail",
+        "paddling"
+      ]
+    },
+    {
+      "id": "genetic-drift-small-population",
+      "text": "Random changes in allele frequencies are especially influential in small populations through genetic ____.",
+      "correctCompletion": "drift",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "hard",
+      "tags": [
+        "evolution",
+        "populations"
+      ]
+    },
+    {
+      "id": "meiosis-gametes",
+      "text": "The cell division process that produces haploid gametes in many organisms is ____.",
+      "correctCompletion": "meiosis",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "cells",
+        "reproduction"
+      ]
+    },
+    {
+      "id": "mitosis-daughter-cells",
+      "text": "The division of a eukaryotic nucleus into two genetically similar nuclei is ____.",
+      "correctCompletion": "mitosis",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "cells",
+        "division"
+      ]
+    },
+    {
+      "id": "mutation-dna-sequence",
+      "text": "A lasting change in a DNA sequence is called a ____.",
+      "correctCompletion": "mutation",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "easy",
+      "tags": [
+        "genetics",
+        "evolution"
+      ]
+    },
+    {
+      "id": "natural-selection-heritable",
+      "text": "Natural selection acts on heritable variation that affects survival or reproductive ____.",
+      "correctCompletion": "success",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "evolution",
+        "selection"
+      ]
+    },
+    {
+      "id": "rna-uracil-base",
+      "text": "RNA uses the base uracil in place of DNA's ____.",
+      "correctCompletion": "thymine",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "genetics",
+        "rna"
+      ]
+    },
+    {
+      "id": "translation-ribosome",
+      "text": "The process by which a ribosome reads mRNA to build a polypeptide is called ____.",
+      "correctCompletion": "translation",
+      "sourceName": "Smithsonian National Museum of Natural History",
+      "sourceUrl": "https://naturalhistory.si.edu/education/teaching-resources",
+      "category": "biology",
+      "difficulty": "medium",
+      "tags": [
+        "genetics",
+        "proteins"
+      ]
+    },
+    {
+      "id": "amygdala-emotion-learning",
+      "text": "The brain structure often associated with processing emotional salience and fear learning is the ____.",
+      "correctCompletion": "amygdala",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "nervous-system",
+        "emotion"
+      ]
+    },
+    {
+      "id": "aorta-largest-artery",
+      "text": "The body's largest artery is the ____.",
+      "correctCompletion": "aorta",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "circulation",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "arteries-away-heart",
+      "text": "Arteries carry blood ____ from the heart.",
+      "correctCompletion": "away",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "circulation",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "bone-osteoblasts-build",
+      "text": "Bone-forming cells are called ____.",
+      "correctCompletion": "osteoblasts",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "skeleton",
+        "cells"
+      ]
+    },
+    {
+      "id": "bone-osteoclasts-breakdown",
+      "text": "Bone cells that break down and resorb bone tissue are called ____.",
+      "correctCompletion": "osteoclasts",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "hard",
+      "tags": [
+        "skeleton",
+        "cells"
+      ]
+    },
+    {
+      "id": "bones-baby-count",
+      "text": "Babies are born with more bones than adults because some bones later ____.",
+      "correctCompletion": "fuse",
+      "sourceName": "NIH MedlinePlus — Bones, Joints and Muscles",
+      "sourceUrl": "https://medlineplus.gov/bonesjointsandmuscles.html",
+      "category": "human-body",
+      "difficulty": "easy",
+      "tags": [
+        "skeleton",
+        "development"
+      ]
+    },
+    {
+      "id": "brain-brainstem-vital-functions",
+      "text": "The brainstem helps regulate vital functions such as breathing and heart rate and connects the brain with the spinal ____.",
+      "correctCompletion": "cord",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "nervous-system",
+        "brain"
+      ]
+    },
+    {
+      "id": "brain-cerebellum-balance",
+      "text": "The brain region especially important for coordinating movement and balance is the ____.",
+      "correctCompletion": "cerebellum",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "nervous-system",
+        "brain"
+      ]
+    },
+    {
+      "id": "brain-pain-itself",
+      "text": "The brain tissue itself lacks pain receptors, although surrounding structures can generate head ____.",
+      "correctCompletion": "pain",
+      "sourceName": "Harvard Health — Pain in the Brain",
+      "sourceUrl": "https://www.health.harvard.edu/mind-and-mood/what-causes-headaches",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "brain",
+        "physiology"
+      ]
+    },
+    {
+      "id": "capillaries-exchange",
+      "text": "The smallest blood vessels, where much exchange with tissues occurs, are ____.",
+      "correctCompletion": "capillaries",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "circulation",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "cochlea-inner-ear",
+      "text": "The spiral-shaped inner-ear structure involved in hearing is the ____.",
+      "correctCompletion": "cochlea",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "senses",
+        "hearing"
+      ]
+    },
+    {
+      "id": "cornea-eye-front",
+      "text": "The transparent front surface of the eye is the ____.",
+      "correctCompletion": "cornea",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "senses",
+        "vision"
+      ]
+    },
+    {
+      "id": "cornea-no-blood-vessels",
+      "text": "The clear cornea at the front of the eye contains no blood ____.",
+      "correctCompletion": "vessels",
+      "sourceName": "National Eye Institute — How the Eye Works",
+      "sourceUrl": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "eye",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "diaphragm-inhalation",
+      "text": "During quiet inhalation, the diaphragm contracts and moves generally ____.",
+      "correctCompletion": "downward",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "respiration",
+        "muscles"
+      ]
+    },
+    {
+      "id": "ear-bones-smallest",
+      "text": "The three tiny bones of the middle ear include the malleus, incus, and ____.",
+      "correctCompletion": "stapes",
+      "sourceName": "NIDCD — How Do We Hear?",
+      "sourceUrl": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "hearing",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "esophagus-stomach",
+      "text": "The muscular tube that carries swallowed food to the stomach is the ____.",
+      "correctCompletion": "esophagus",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "digestion",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "eye-blind-spot-optic-nerve",
+      "text": "The normal blind spot occurs where the optic nerve exits the ____.",
+      "correctCompletion": "retina",
+      "sourceName": "National Eye Institute — How the Eye Works",
+      "sourceUrl": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "vision",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "fingerprints-before-birth",
+      "text": "Human fingerprints begin forming before ____.",
+      "correctCompletion": "birth",
+      "sourceName": "NIH MedlinePlus — Genetics",
+      "sourceUrl": "https://medlineplus.gov/genetics/understanding/traits/fingerprints/",
+      "category": "human-body",
+      "difficulty": "easy",
+      "tags": [
+        "skin",
+        "development"
+      ]
+    },
+    {
+      "id": "gallbladder-bile-storage",
+      "text": "The small organ that stores and concentrates bile is the ____.",
+      "correctCompletion": "gallbladder",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "digestion",
+        "organs"
+      ]
+    },
+    {
+      "id": "general-s5k-041-005",
+      "text": "In one lab experiment, people with water-wrinkled fingers moved wet objects faster. What advantage did the wrinkles give them when the objects were dry?",
+      "correctCompletion": "No measurable advantage",
+      "sourceName": "Biology Letters research article",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3639753/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "wrinkled-fingers",
+        "wet-grip",
+        "experiment"
+      ]
+    },
+    {
+      "id": "general-s5k-163-003",
+      "text": "When the tiny stapedius muscle contracts, what happens to the movement of the stirrup-shaped bone in your ear?",
+      "correctCompletion": "The movement is dampened",
+      "sourceName": "StatPearls, Inner Ear Anatomy and Cochlear Physiology",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538335/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "human-body",
+        "hearing",
+        "muscles"
+      ]
+    },
+    {
+      "id": "general-s5k-187-003",
+      "text": "A blue patch and a red patch look equally bright in daylight. What happens to the blue patch’s apparent brightness relative to the red one at dusk?",
+      "correctCompletion": "It looks brighter",
+      "sourceName": "Anstis, Vision Research, The Purkinje rod-cone shift",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12445842/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "vision",
+        "physiology",
+        "low-light"
+      ]
+    },
+    {
+      "id": "general-s5k-197-003",
+      "text": "In a flavor experiment, volunteers rated a taste stronger when a vanilla smell arrived at the time it normally would during a sip. Which taste did it enhance?",
+      "correctCompletion": "Sweetness",
+      "sourceName": "Odor-Induced Taste Enhancement Is Specific to Naturally Occurring Temporal Order and the Respiration Phase",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35998899/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "smell",
+        "flavor",
+        "psychology"
+      ]
+    },
+    {
+      "id": "general-s5k-207-003",
+      "text": "Some people produce the characteristic odor after eating asparagus but never notice it. What ability can vary independently of producing the odor?",
+      "correctCompletion": "The ability to smell it",
+      "sourceName": "Pelchat et al., Chemical Senses, Excretion and perception of a characteristic odor in urine after asparagus ingestion",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20876394/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "smell",
+        "asparagus",
+        "genetics"
+      ]
+    },
+    {
+      "id": "general-s5k-550-001",
+      "text": "In the Ames room illusion, two people of equal height look wildly different in size. What has been deliberately distorted to produce the effect?",
+      "correctCompletion": "The shape of the room",
+      "sourceName": "Exploratorium: Distorted Room",
+      "sourceUrl": "https://www.exploratorium.edu/exhibits/distorted-room",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "vision",
+        "perspective",
+        "illusions"
+      ]
+    },
+    {
+      "id": "general-s5k-550-002",
+      "text": "In the hollow-mask illusion, what does the nose seem to do when you look at the concave side of a face mold?",
+      "correctCompletion": "Stick out toward you",
+      "sourceName": "The Oxford Compendium of Visual Illusions: Hollow-Mask Illusion",
+      "sourceUrl": "https://academic.oup.com/book/27344/chapter-abstract/197070675",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "faces",
+        "illusion",
+        "psychology"
+      ]
+    },
+    {
+      "id": "general-s5k-550-004",
+      "text": "The Exploratorium’s Shepard scale sounds like it keeps rising. Where does the pitch end up after twelve steps?",
+      "correctCompletion": "Back at the starting pitch",
+      "sourceName": "Exploratorium: Find the Highest Note",
+      "sourceUrl": "https://www.exploratorium.edu/exhibits/find-the-highest-note",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "hearing",
+        "music",
+        "auditory",
+        "illusion"
+      ]
+    },
+    {
+      "id": "general-s5k-550-005",
+      "text": "In MIT's checker-shadow illusion, two marked squares look like different grays. What does sampling the image's pixel values reveal about the pair?",
+      "correctCompletion": "They’re the same shade",
+      "sourceName": "MIT Perceptual Science Group: Checker Shadow Illusion",
+      "sourceUrl": "https://persci.mit.edu/gallery/checkershadow",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "optics",
+        "perception",
+        "shadow"
+      ]
+    },
+    {
+      "id": "general-s5k-570-002",
+      "text": "The train next to yours pulls away, and for a second you're sure your own train is moving. What name do vision researchers give that feeling?",
+      "correctCompletion": "Vection",
+      "sourceName": "The effect of vection on the use of optic flow cues",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289190/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "vision",
+        "transport",
+        "perception"
+      ]
+    },
+    {
+      "id": "general-s5k-582-001",
+      "text": "In the thermal grill illusion, what can you feel when you touch alternating warm and cool bars that are each painless on their own?",
+      "correctCompletion": "A burning sensation",
+      "sourceName": "Harper and Hollins, European Journal of Pain",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28573748/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "touch",
+        "neuroscience",
+        "laboratory",
+        "illusion"
+      ]
+    },
+    {
+      "id": "general-s5k-590-004",
+      "text": "In a brain-imaging study of blind expert echolocators, echoes of their clicks lit up a region usually associated with which sense?",
+      "correctCompletion": "Sight",
+      "sourceName": "Goodale Lab, Western University: The Neural Substrates of Human Echolocation",
+      "sourceUrl": "https://www.uwo.ca/bmi/goodalelab/research/past/human_echolocation.html",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "brain",
+        "echolocation",
+        "vision",
+        "research"
+      ]
+    },
+    {
+      "id": "general-s5k-612-002",
+      "text": "In the classic rubber hand illusion, an experimenter brushes a visible fake hand and your hidden real hand. Which timing helps create the illusion that the fake hand feels like yours?",
+      "correctCompletion": "Brush both at the same time",
+      "sourceName": "Botvinick and Cohen, Nature: Rubber hands feel touch that eyes see",
+      "sourceUrl": "https://petit.ucdavis.edu/sites/g/files/dgvnsk13046/files/inline-files/botvinik%20cohen%20rubber%20hand.pdf#page=1",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "touch",
+        "body",
+        "ownership",
+        "illusion"
+      ]
+    },
+    {
+      "id": "general-s5k-615-001",
+      "text": "When researchers amplified the crunch of potato chips in headphones, how did that affect the eaters’ impression of the chips?",
+      "correctCompletion": "They seemed fresher",
+      "sourceName": "University of Oxford Experimental Psychology: Auditory Cues and Potato Chips",
+      "sourceUrl": "https://www.psy.ox.ac.uk/publication/4405",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "perception",
+        "sound",
+        "experiments"
+      ]
+    },
+    {
+      "id": "general-s5k-615-002",
+      "text": "When researchers colored white wine with odorless red dye, tasters described its aroma using terms usually reserved for which wines?",
+      "correctCompletion": "Red wines",
+      "sourceName": "Morrot et al., Brain and Language: The color of odors",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11712849/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "wine",
+        "senses",
+        "color",
+        "perception"
+      ]
+    },
+    {
+      "id": "general-s5k-630-003",
+      "text": "In the lab version of a ventriloquist trick, timing a flash to match a sound can make people hear the sound as if it came from where?",
+      "correctCompletion": "The location of the flash",
+      "sourceName": "Bonath et al., NeuroImage: Audio-visual synchrony modulates the ventriloquist illusion",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24814210/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "perception",
+        "sound",
+        "vision"
+      ]
+    },
+    {
+      "id": "general-s5k-665-004",
+      "text": "Which sea animal has a nerve fiber so large that Hodgkin and Huxley used it to study how electrical signals travel in nerves?",
+      "correctCompletion": "A squid",
+      "sourceName": "Hodgkin and Huxley in The Journal of Physiology",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392413/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "squid",
+        "nerve",
+        "electrophysiology"
+      ]
+    },
+    {
+      "id": "general-s5k-783-002",
+      "text": "When researchers measured nail growth in young adults, which finger’s nail grew slowest?",
+      "correctCompletion": "The little finger",
+      "sourceName": "Journal of the European Academy of Dermatology and Venereology, Yaemsiri et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19744178/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "fingernails",
+        "nail-growth",
+        "human-body"
+      ]
+    },
+    {
+      "id": "general-s5k-786-002",
+      "text": "In Stroop’s classic experiment, when a word like “green” appeared in red ink, what task took longer than reading the word aloud?",
+      "correctCompletion": "Naming the ink color",
+      "sourceName": "Journal of Experimental Psychology, J. Ridley Stroop",
+      "sourceUrl": "https://bpb-us-w2.wpmucdn.com/sites.uwm.edu/dist/0/196/files/2016/06/stroop1935-27qepmo.pdf#page=18",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "stroop",
+        "color",
+        "perception",
+        "cognition"
+      ]
+    },
+    {
+      "id": "general-s5k-834-002",
+      "text": "In a study of 60 newborns, cries in the French group tended to rise in pitch. Which way did cries in the German group tend to go?",
+      "correctCompletion": "Down in pitch",
+      "sourceName": "Current Biology, Mampe et al.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19896378/",
+      "category": "life-sciences",
+      "difficulty": "medium",
+      "tags": [
+        "newborn",
+        "cries",
+        "pitch",
+        "prosody",
+        "study"
+      ]
+    },
+    {
+      "id": "general-s5k-845-003",
+      "text": "Old taste maps put sweetness at the tip of the tongue. Where can a healthy tongue actually detect it?",
+      "correctCompletion": "In multiple areas, including the tip",
+      "sourceName": "Institute for Quality and Efficiency in Health Care, NCBI Bookshelf",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279408/",
+      "category": "life-sciences",
+      "difficulty": "easy",
+      "tags": [
+        "tongue",
+        "taste",
+        "map",
+        "sweetness",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "goosebumps-vestigial",
+      "text": "Goosebumps are produced by tiny muscles attached to hair follicles, a response that can raise body ____.",
+      "correctCompletion": "hairs",
+      "sourceName": "Cleveland Clinic — Goosebumps",
+      "sourceUrl": "https://health.clevelandclinic.org/goosebumps",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "skin",
+        "evolution"
+      ]
+    },
+    {
+      "id": "heart-left-ventricle",
+      "text": "The heart chamber that pumps oxygenated blood into the aorta is the left ____.",
+      "correctCompletion": "ventricle",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "anatomy",
+        "circulation"
+      ]
+    },
+    {
+      "id": "heart-right-ventricle",
+      "text": "The heart chamber that pumps blood toward the lungs through the pulmonary artery is the right ____.",
+      "correctCompletion": "ventricle",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "anatomy",
+        "circulation"
+      ]
+    },
+    {
+      "id": "hippocampus-memory",
+      "text": "The brain structure important for forming many new episodic memories is the ____.",
+      "correctCompletion": "hippocampus",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "nervous-system",
+        "memory"
+      ]
+    },
+    {
+      "id": "human-heart-chambers",
+      "text": "A typical human heart has ____ chambers.",
+      "correctCompletion": "four",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "anatomy",
+        "heart"
+      ]
+    },
+    {
+      "id": "iris-pupil-size",
+      "text": "The colored part of the eye that controls pupil size is the ____.",
+      "correctCompletion": "iris",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "senses",
+        "vision"
+      ]
+    },
+    {
+      "id": "kidneys-nephron",
+      "text": "The microscopic functional unit of the kidney is the ____.",
+      "correctCompletion": "nephron",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "urinary-system",
+        "kidneys"
+      ]
+    },
+    {
+      "id": "large-intestine-water-absorption",
+      "text": "The large intestine absorbs water and helps form ____.",
+      "correctCompletion": "stool",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "digestion",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "larynx-voice-box",
+      "text": "The organ containing the vocal folds is the ____.",
+      "correctCompletion": "larynx",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "respiration",
+        "voice"
+      ]
+    },
+    {
+      "id": "liver-bile-production",
+      "text": "The organ that produces bile to aid fat digestion is the ____.",
+      "correctCompletion": "liver",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "easy",
+      "tags": [
+        "digestion",
+        "organs"
+      ]
+    },
+    {
+      "id": "liver-regeneration",
+      "text": "The liver can regrow much of its lost mass through a process of ____.",
+      "correctCompletion": "regeneration",
+      "sourceName": "NIDDK — Liver Disease",
+      "sourceUrl": "https://www.niddk.nih.gov/health-information/liver-disease",
+      "category": "human-body",
+      "difficulty": "medium",
+      "tags": [
+        "liver",
+        "physiology"
+      ]
+    },
+    {
+      "id": "lungs-alveoli",
+      "text": "Tiny air sacs where oxygen and carbon dioxide are exchanged in the lungs are ____.",
+      "correctCompletion": "alveoli",
+      "sourceName": "MedlinePlus",
+      "sourceUrl": "https://medlineplus.gov/",
+      "category": "human_body",
+      "difficulty": "medium",
+      "tags": [
+        "respiration",
+        "anatomy"
+      ]
+    }
+  ]
+}
