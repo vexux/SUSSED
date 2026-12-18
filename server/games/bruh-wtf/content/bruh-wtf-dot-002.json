@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-002",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-002-001",
+      "prompt": "{{player1}} promised a quiet entrance to the surprise party. What rolls through the door before they do?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-002",
+      "prompt": "Across the café, {{player1}} waves back at a stranger who wasn't waving at them. What do they pretend the wave was for?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-003",
+      "prompt": "In the middle of a handshake, {{player1}} realizes the other person has wet paint on their hand. Where do they leave their mark?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-004",
+      "prompt": "{{player1}} writes a fake dedication in a secondhand book so it won't get thrown out. What does it say?",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-005",
+      "prompt": "{{player1}} insists on a selfie with {{player2}}'s ex, thinking they're famous. What does the ex autograph?",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-006",
+      "prompt": "The photo booth prints photos from ten seconds in the future. What makes {{player1}} put the curtain back immediately?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-007",
+      "prompt": "{{player1}} gets the worst seat at an outdoor movie. What free entertainment makes them refuse to swap?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-008",
+      "prompt": "{{player1}} promises {{player2}} a five-star meal without buying anything. What's the fanciest bit of table service?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-009",
+      "prompt": "On the first day as manager, {{player1}} receives a resignation letter from someone who doesn't work there. Give us its first sentence.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-010",
+      "prompt": "{{player1}} got their shopping bag mixed up with a magician's. What's the first thing they pull out that isn't a prop?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-011",
+      "prompt": "When {{player1}} stands on a chair to fix the lights, {{player2}} starts selling tickets. What do the tickets promise?",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-012",
+      "prompt": "The hotel gives {{player1}} two keys to the same room. One works on a door in the minibar. What's behind it?",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-013",
+      "prompt": "{{player1}} brings a homemade trophy to an argument about who gets the window seat. What's engraved on the base?",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-014",
+      "prompt": "{{player1}} unfolds the deck chair, {{player2}} tries it first, and {{player3}} takes a photo. What pose survives the collapse?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-015",
+      "prompt": "{{player1}} has to carry a full mug across a bouncy castle. Where does the mug land, completely upright?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-016",
+      "prompt": "{{player1}} gives the dog their phone to get it out of the way. What's the first app the dog opens on purpose?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-017",
+      "prompt": "{{player1}} keeps leaving the balcony light on. {{player2}} across the street thinks it's a signal. What shows up in response?",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-018",
+      "prompt": "There’s only one prop left for {{player1}} to play a horse in the school play. What is it?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-019",
+      "prompt": "{{player1}} bets {{player2}} can’t stay quiet through a whole movie. What line finally breaks the silence one second before the credits?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-020",
+      "prompt": "A stranger's headphones accidentally pick up {{player1}}'s thoughts at the shoe shop. What thought comes through?",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-021",
+      "prompt": "{{player1}} puts on a disguise for a blind date they want to leave early. What makes them decide to stay in character?",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-022",
+      "prompt": "A giant asks {{player1}} to pull out a tiny splinter. What full-sized object comes out?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-023",
+      "prompt": "{{player1}} asks for privacy. {{player2}} closes the blinds. {{player3}} starts a timer. What did they think was about to happen?",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-024",
+      "prompt": "{{player1}} photobombed {{player2}}’s passport photo and nobody noticed until border control. Where in the picture is the extra face?",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    },
+    {
+      "id": "bruh-dot-002-025",
+      "prompt": "{{player1}} spots their old office chair riding past on a parade float. What did the float builders turn it into?",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-002"
+    }
+  ]
+}

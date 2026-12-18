@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-018",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-018-001",
+      "prompt": "The jukebox accepts exactly one word instead of money. {{player1}} finds the word that makes it play only elevator music. Type it.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-002",
+      "prompt": "{{player1}} gets a cardboard cutout of {{player2}} as a gift. Write the only instruction on the box that makes it feel like a favor.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-003",
+      "prompt": "The detective says the footprints go in circles. {{player1}} points out they aren't human. Name the unlikely thing that made them.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-004",
+      "prompt": "Every time {{player1}} lies, their sword gets stuck in its sheath. What compliment to the king seals it shut for good?",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-005",
+      "prompt": "The cook asks {{player1}} for a recipe they know by heart. Finish their first instruction: “Whatever you do, don't measure the…”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-006",
+      "prompt": "{{player1}} gives {{player2}} a gift bag full of receipts instead of a present. Write the dedication on the one receipt worth framing.",
+      "requiredPlayers": 2,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-007",
+      "prompt": "The theater seats won't fold for {{player1}} until they say something nice about the last film. Give us their tiniest possible compliment.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-008",
+      "prompt": "{{player1}} starts a speech with the wrong name and commits. Give us the first sentence that makes the name sound deliberately chosen.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-009",
+      "prompt": "{{player1}} tries to learn {{player2}}'s signature move from a screenshot. Give us the movement the still image leaves out.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-010",
+      "prompt": "The wedding seating chart has {{player1}} at a table for two, but the other chair has no name, just a doodle. Describe the doodle.",
+      "requiredPlayers": 1,
+      "category": "social-flirting",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-011",
+      "prompt": "{{player1}} asks an empty room to keep a secret. The room repeats everything except one word. Type the word it refuses to repeat.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-012",
+      "prompt": "A leaf lands upright in {{player1}}’s coffee. What does it look like that makes the barista ask for a photo?",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-013",
+      "prompt": "The game won't let {{player1}} pick “Easy” again. Write the new difficulty title that appears between Easy and Normal.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-014",
+      "prompt": "{{player1}} challenges {{player2}} to a paper boat contest. Loser drives the winner home. What feature wins it?",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-015",
+      "prompt": "On moving day, {{player1}} keeps exactly one box marked “UNPACK FIRST.” It isn't food or bedding. Name what's in it.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-016",
+      "prompt": "{{player1}} draws the dragon, {{player2}} paints the teeth, and {{player3}} insists on a caption. Write the caption that ruins its menace.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-017",
+      "prompt": "Before the bus arrives, {{player1}} has time to teach a stranger one word in a made-up language. Write its oddly useful translation.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-018",
+      "prompt": "{{player1}} demands the thank-you note {{player2}} promised. It's written entirely as a warning to future borrowers. Give us the best sentence.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-019",
+      "prompt": "The checkout clerk asks {{player1}} if they want a bag for one grape. Give the only reason they'd say yes.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-020",
+      "prompt": "{{player1}} receives the anonymous compliment “Nice save.” They didn't play a sport. Type the incident they're hoping nobody saw.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-021",
+      "prompt": "The lift doors jam just high enough for {{player1}} to see a pair of shoes. What do the shoes say first?",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-022",
+      "prompt": "{{player1}} tosses the keys, {{player2}} catches them, and {{player3}} asks for the spare they're not supposed to know about. Write their excuse.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-023",
+      "prompt": "A volunteer asks {{player1}} to name a star after {{player2}} without using their name. Write the official scientific-sounding answer.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-024",
+      "prompt": "Finish the ski instructor's advice to {{player1}} after seeing them move sideways for the whole lesson: “Whatever you're doing, save it for…”",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    },
+    {
+      "id": "bruh-dot-018-025",
+      "prompt": "{{player1}} takes a thermos to a fortune teller. Type the one thing the fortune teller sees in the steam instead of the future.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-018"
+    }
+  ]
+}

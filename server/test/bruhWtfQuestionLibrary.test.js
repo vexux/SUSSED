@@ -16,6 +16,12 @@ const contentDirectory = path.join(__dirname, "../games/bruh-wtf/content");
 const validatorPath = path.join(__dirname, "../games/bruh-wtf/validate-question-pack.js");
 const fixture = JSON.parse(fs.readFileSync(path.join(contentDirectory, "development-fixtures.json"), "utf8"));
 
+function readInventory() {
+    return fs.readdirSync(contentDirectory)
+        .filter((file) => file.endsWith(".json"))
+        .map((file) => JSON.parse(fs.readFileSync(path.join(contentDirectory, file), "utf8")));
+}
+
 function pack(id, questionId, prompt = "What happens to {{player1}}?") {
     return {
         formatVersion: 1,
@@ -39,7 +45,11 @@ test("production batches load automatically beside development fixtures", () => 
     assert.equal(batchOne.length, 25);
     assert.equal(batchTwo.length, 50);
     assert.equal(batchThree.length, 50);
-    assert.equal(loaded.length, 136);
+    const expected = readInventory().flatMap((batch) =>
+        batch.questions.map(({ id }) => `${batch.contentPackId}/${id}`));
+    assert.deepEqual(loaded.map(({ contentPackId, id }) => `${contentPackId}/${id}`).sort(), expected.sort());
+    const dotIds = loaded.filter(({ contentPackId }) => contentPackId === "bruh-wtf-dot-001").map(({ id }) => id);
+    assert.deepEqual(dotIds.sort(), Array.from({ length: 25 }, (_, i) => `bruh-dot-001-${String(i + 1).padStart(3, "0")}`));
     assert.ok(batchOne.every(({ id }) => id.startsWith("bruh-b001-")));
     assert.ok(batchTwo.length > 0);
     assert.ok(batchThree.every(({ id }) => id.startsWith("bruh-b003-")));
@@ -98,7 +108,9 @@ test("all-pack validation succeeds and is read-only", () => {
         createHash("sha256").update(fs.readFileSync(path.join(contentDirectory, file))).digest("hex")
     ]);
     assert.equal(run.status, 0, run.stderr);
-    assert.match(run.stdout, /Validated 4 Bruh wtf\? pack\(s\) and 136 question\(s\)/u);
+    const packs = readInventory();
+    const count = packs.reduce((total, batch) => total + batch.questions.length, 0);
+    assert.equal(run.stdout.trim(), `Validated ${packs.length} Bruh wtf? pack(s) and ${count} question(s).`);
     assert.deepEqual(after, before);
 });
 

@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-020",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-020-001",
+      "prompt": "“No, I didn't take your parking spot.” Finish the note {{player1}} leaves for {{player2}} from inside the shopping trolley parked in it.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-002",
+      "prompt": "{{player1}}’s slow cooker can see seven minutes into the future. What emergency is it already cooking for?",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-003",
+      "prompt": "{{player1}} can’t take snacks into the theater, so the snacks get their own red carpet entrance. What does the usher say?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-004",
+      "prompt": "At the dragon's lair, {{player1}} can keep the treasure if they also take the dragon's most annoying possession. Identify the dealbreaker.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-005",
+      "prompt": "“Real leather?” asks {{player1}}. “Real enough to have opinions,” says the shoe seller. Give us the new shoe's first complaint.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-006",
+      "prompt": "With {{player1}} handing out ice cream and {{player2}} counting cones, {{player3}} starts handing out forks. Write the announcement that explains why.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-007",
+      "prompt": "The crystal ball shows {{player1}} a future date with {{player2}}. Write the one caption that makes this less promising than it sounds.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-008",
+      "prompt": "{{player1}} has caused a traffic jam in a living room. No vehicles involved. Give the live traffic report.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-009",
+      "prompt": "“I know the owner,” {{player1}} assures {{player2}} at a terrible restaurant. How does the owner greet them to make it worse?",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-010",
+      "prompt": "“Manual sold separately.” Write the first instruction {{player1}} gets after paying more for the manual than the thing itself.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-011",
+      "prompt": "The bowling alley bans {{player1}}'s lucky ball for having an unfair feature. Describe the feature without making the ball heavier or lighter.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-012",
+      "prompt": "A kid hands {{player1}} a toy microphone and says “Say it in your work voice.” Give the line they wish a real coworker could hear.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-013",
+      "prompt": "A squirrel settles on {{player1}}'s shoulder, ignoring a perfectly good nut. Write the line the park ranger uses to explain its preference.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-014",
+      "prompt": "{{player1}} waves from the float, {{player2}} drives, and {{player3}} keeps pulling down the banner. Give the phrase they can't let the mayor see.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-015",
+      "prompt": "“It's only a game,” says {{player1}}, silently taking {{player2}}'s name off something. Name the place they erase it from.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-016",
+      "prompt": "The house has one clean mug and fifteen dirty ones. Write {{player1}}'s unmistakable oath to the mug before they carry it away.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-017",
+      "prompt": "At the barber, {{player1}} says “Just take a little off.” The barber unties a cord instead. Name the thing that comes loose.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-018",
+      "prompt": "At a three-legged race, {{player1}} asks {{player2}} to whisper the plan. Give the loud thing they yell instead that makes the other teams copy them.",
+      "requiredPlayers": 2,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-019",
+      "prompt": "The backstage mirror shows {{player1}} wearing tomorrow's outfit. Give the costume note they leave for whoever dressed them.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-020",
+      "prompt": "First one to honk loses. Where does {{player1}} lead the other driver to guarantee a chorus of honking?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-021",
+      "prompt": "Outside an exam room, {{player1}} sees “You must leave your phone and your confidence at the door.” Write the note they tape to their confidence.",
+      "requiredPlayers": 1,
+      "category": "confessions",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-022",
+      "prompt": "After {{player1}} misreads {{player2}}'s invitation, they arrive at a housewarming prepared for winter. Name the thing they volunteer to install.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-023",
+      "prompt": "The hotel lobby has a fountain full of room keys. {{player1}} fishes one out. Write the tiny engraving that makes it worth a complaint.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-024",
+      "prompt": "With a mouthful of toothpaste, {{player1}} gets asked why the kettle is in the bathroom. Give the first answer anyone can understand.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    },
+    {
+      "id": "bruh-dot-020-025",
+      "prompt": "Write the sign on {{player1}}'s side of the blanket fort after they lose the right to use the main entrance.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-020"
+    }
+  ]
+}

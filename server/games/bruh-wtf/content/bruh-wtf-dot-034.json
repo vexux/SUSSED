@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-034",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-034-001",
+      "prompt": "The lecturer asks for a volunteer to define patience. {{player1}} raises their hand after the room has emptied. Give their definition.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-002",
+      "prompt": "At the movies, {{player1}} silently hands {{player2}} a receipt every time they talk. Write the charge on the last receipt.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-003",
+      "prompt": "There are three candles in the cabin. One calls {{player1}} by a childhood nickname. Give the first thing they say before lighting another.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-004",
+      "prompt": "“Enter through the gift shop.” Give the line {{player1}} whispers after following this instruction at a job interview.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-005",
+      "prompt": "At dinner, {{player1}} tries to send the salad back on grounds of identity theft. Give the one detail they allege the salad stole.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-006",
+      "prompt": "“It's not your favorite anymore.” Write {{player1}}'s follow-up after {{player2}} asks why their song has been removed from their own playlist.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-007",
+      "prompt": "At the shelter, a dog tries to adopt {{player1}}. Supply its answer to “Why can you provide a good home?”",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-wholesome",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-008",
+      "prompt": "The host puts {{player1}}'s emergency contact on the quiz screen by mistake. Give the question the host reads to play it off.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-009",
+      "prompt": "“Don't read the signs out loud.” At the knight's castle, {{player1}} fails once. Give the sign they picked that wasn't a warning.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-010",
+      "prompt": "At the rental desk, {{player1}} and {{player2}} both get blamed for the same missing paddle. Give the one thing the paddle did that clears them.",
+      "requiredPlayers": 2,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-011",
+      "prompt": "The parade marching orders say “stay in step unless there's a good reason.” Give the explanation {{player1}} yells from a completely stationary float.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-012",
+      "prompt": "“Do this on company time.” Finish the unexpected note {{player1}} finds attached to their birthday gift from {{player2}}.",
+      "requiredPlayers": 2,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-013",
+      "prompt": "On the bus, the announcement tells {{player1}} to remove one item before exiting. Name the thing nobody thought would count as luggage.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-014",
+      "prompt": "The local aquarium holds one seat at its gala for {{player1}}. The invitation is scented like a fish's worst fear. Name the scent.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-015",
+      "prompt": "A talent judge lets {{player1}} carry one item onstage as proof of how badly rehearsals went. Name the item without explaining the performance.",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-016",
+      "prompt": "During cleanup, {{player1}} finds a “delete this evening” button in the sink. Give the confirmation text that appears after they press it.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-017",
+      "prompt": "In the school play, {{player1}} is “tree number three.” Type their single line after the leading actor decides to hide behind them.",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-018",
+      "prompt": "“Breakfast is included.” {{player1}} finds it in the bedside drawer and turns to {{player2}}. Give the line that makes it seem like a luxury.",
+      "requiredPlayers": 2,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-019",
+      "prompt": "Somebody rewrites {{player1}}'s calendar invitation as a dare but keeps all the office wording. Give the new subject line.",
+      "requiredPlayers": 1,
+      "category": "work-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-020",
+      "prompt": "At the ticket window, {{player1}} is offered a child ticket for their inflatable kayak. Write the polite correction they give for its actual age.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-021",
+      "prompt": "The pancake lands on {{player1}}'s head. Give the host's introduction after deciding they must be tonight's entertainment.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-022",
+      "prompt": "While {{player1}} wipes the floor, {{player2}} carries the mop water, and {{player3}} ties a bow around the bucket. Write the gift tag.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-023",
+      "prompt": "“They told me to bring a friend.” {{player1}} brings a sketch of {{player2}} instead. Give the one detail on the drawing the bouncer recognizes.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-024",
+      "prompt": "{{player1}} opens the gate, {{player2}} parks the bikes, and {{player3}} rings a bell to demand better service. Give the reply from inside the tent.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    },
+    {
+      "id": "bruh-dot-034-025",
+      "prompt": "{{player1}} ends a chess game with just a king and a pawn. The coach hands over a paper crown. What’s this tiny kingdom called?",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-034"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "formatVersion": 1,
+  "contentPackId": "bruh-wtf-dot-027",
+  "packType": "production",
+  "questions": [
+    {
+      "id": "bruh-dot-027-001",
+      "prompt": "“Cupholders are for customers only.” At the drive-in, {{player1}} hears that from someone in their own passenger seat. Give the reply.",
+      "requiredPlayers": 1,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-002",
+      "prompt": "The hedge maze attendant offers {{player1}} a map with the exit scribbled out. Give the sentence they say about getting their deposit back.",
+      "requiredPlayers": 1,
+      "category": "survival-missions",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-003",
+      "prompt": "An announcer congratulates {{player1}} for showing up in “full kit.” It's not a sport. Name the ordinary errand they're embarrassingly ready for.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-004",
+      "prompt": "A pigeon sits in {{player1}}'s regular bus seat and refuses to move. Give the one-sentence claim it makes when {{player2}} intervenes.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-absurd",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-005",
+      "prompt": "The flatmates call a meeting after {{player1}} labels the laundry basket “Lost Property.” Write the first complaint in the minutes.",
+      "requiredPlayers": 1,
+      "category": "group-chaos",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-006",
+      "prompt": "Before a cartwheel, {{player1}} hands {{player2}} their glasses and one more thing. Name the thing that makes them stop the cartwheel.",
+      "requiredPlayers": 2,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-007",
+      "prompt": "In the candlelit restaurant, {{player1}} notices a price tag on the candle. Write the server's defense after it shows up on the bill.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-008",
+      "prompt": "A balloon floats in through {{player1}}'s attic window with a party invitation on it. Write the location line that isn't “the attic.”",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-009",
+      "prompt": "{{player1}} locks the parade drum in the car boot. What message does it beat out all the way home?",
+      "requiredPlayers": 1,
+      "category": "pop-culture",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-010",
+      "prompt": "{{player1}} feeds the coin, {{player2}} waits for the gumball, and {{player3}} puts out a saucer. Name the thing they expect to land in it.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-011",
+      "prompt": "A return form asks {{player1}} why the trampoline was “not as pictured.” Write the answer without mentioning bouncing or size.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-012",
+      "prompt": "“I'm on mute,” {{player1}} mouths to {{player2}} in person. Give the ridiculous next line they use to defend not talking.",
+      "requiredPlayers": 2,
+      "category": "friend-roasts",
+      "tags": [
+        "tone-roast",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-013",
+      "prompt": "The innkeeper tells {{player1}} they've been upgraded to a dream instead of a room. Give the one-sentence terms of checkout.",
+      "requiredPlayers": 1,
+      "category": "fantasy-roles",
+      "tags": [
+        "tone-surreal",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-014",
+      "prompt": "Guests applaud when {{player1}} falls through a chair. Give the formal closing bow line that saves the moment.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-015",
+      "prompt": "{{player1}} cries, {{player2}} offers a tissue, and {{player3}} pulls out a scorecard. Give the judge's first sentence about the performance.",
+      "requiredPlayers": 3,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-group",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-016",
+      "prompt": "At the ballroom, {{player1}} and {{player2}} can only talk between musical beats. Type the line they finally get across in the silence.",
+      "requiredPlayers": 2,
+      "category": "social-flirting",
+      "tags": [
+        "tone-flirty",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-017",
+      "prompt": "“Don't break the seal.” On {{player1}}'s snack, that's not a sticker. Write the animal's opening objection when they reach for it.",
+      "requiredPlayers": 1,
+      "category": "fictional-worlds",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-018",
+      "prompt": "The first pitch at {{player1}}'s bake sale earns a refund from someone who didn't buy anything. Give the reason they demand it anyway.",
+      "requiredPlayers": 1,
+      "category": "money",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-019",
+      "prompt": "The fitness watch reports {{player1}} climbed thirty flights of stairs while seated. Write its most patronizing message after it realizes the truth.",
+      "requiredPlayers": 1,
+      "category": "technology",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-020",
+      "prompt": "When the jury comes back, {{player1}} is thanked for the snacks but nobody mentions the verdict. Give the line they say to bring it back up.",
+      "requiredPlayers": 1,
+      "category": "mystery",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-021",
+      "prompt": "At dawn, the crow borrows {{player1}}'s alarm clock. Write the neighborhood announcement the crow makes when it hits snooze.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-022",
+      "prompt": "The mop bucket has {{player1}}'s name printed next to “Guest of honor.” Give the line where the host invites them to sit.",
+      "requiredPlayers": 1,
+      "category": "ordinary-life",
+      "tags": [
+        "tone-absurd",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-023",
+      "prompt": "{{player1}} and {{player2}} put the wrong sticker on a parcel. Write the one instruction the recipient follows much too literally.",
+      "requiredPlayers": 2,
+      "category": "group-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-pair",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-024",
+      "prompt": "The referee gives {{player1}} a yellow card in a debate. Give the sentence they say to appeal without using the word “fair.”",
+      "requiredPlayers": 1,
+      "category": "competition",
+      "tags": [
+        "tone-roast",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    },
+    {
+      "id": "bruh-dot-027-025",
+      "prompt": "Someone asks {{player1}} for a jump scare they can do with no sound and both hands in their pockets. Describe the shortest version.",
+      "requiredPlayers": 1,
+      "category": "creative-chaos",
+      "tags": [
+        "tone-chaotic",
+        "target-one",
+        "evergreen"
+      ],
+      "contentPackId": "bruh-wtf-dot-027"
+    }
+  ]
+}
