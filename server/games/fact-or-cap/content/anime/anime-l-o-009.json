@@ -1,0 +1,1064 @@
+{
+  "contentPackId": "anime-l-o-009",
+  "questions": [
+    {
+      "id": "anime-s5k-279-001",
+      "text": "What did the stop-motion crew spin to make the town fountain in My Melody & Kuromi look as if it had flowing water?",
+      "correctCompletion": "Clear beads",
+      "sourceName": "Animation World Network: Tomoki Misato on My Melody & Kuromi",
+      "sourceUrl": "https://www.awn.com/animationworld/my-melody-kuromi-celebrates-sanrios-legacy-kawaii-stop-motion",
+      "category": "my-melody-and-kuromi",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "stop-motion",
+        "practical-effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-279-005",
+      "text": "The felt puppets in My Melody & Kuromi picked up dust as the animators handled them. What sticky item helped lift it without pulling up the felt?",
+      "correctCompletion": "Low-tack masking tape",
+      "sourceName": "Animation World Network: Tomoki Misato on My Melody & Kuromi",
+      "sourceUrl": "https://www.awn.com/animationworld/my-melody-kuromi-celebrates-sanrios-legacy-kawaii-stop-motion",
+      "category": "my-melody-and-kuromi",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "puppets",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-279-007",
+      "text": "The My Melody & Kuromi crew made miniature sweets that barely got any screen time. Where did they find room to show them off?",
+      "correctCompletion": "In the final end credits",
+      "sourceName": "Animation World Network: Tomoki Misato on My Melody & Kuromi",
+      "sourceUrl": "https://www.awn.com/animationworld/my-melody-kuromi-celebrates-sanrios-legacy-kawaii-stop-motion",
+      "category": "my-melody-and-kuromi",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "production",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-728-001",
+      "text": "The stop-motion bunnies in My Melody & Kuromi look fuzzy, but their ears needed to bend enough to carry an entire emotion. What flexible material did the director use for their hoods?",
+      "correctCompletion": "Soft silicone",
+      "sourceName": "Sanrio Times: Tomoki Misato and Shuhei Yamada interview",
+      "sourceUrl": "https://corporate.sanrio.co.jp/en/sanriotimes/20251003.html",
+      "category": "my-melody-and-kuromi",
+      "difficulty": "medium",
+      "tags": [
+        "puppets",
+        "materials"
+      ]
+    },
+    {
+      "id": "anime-s5k-728-002",
+      "text": "Before My Melody & Kuromi had a custom camera stand, the director balanced a camera on boxes. What did the director wedge between them for fine adjustments?",
+      "correctCompletion": "Pieces of cardboard",
+      "sourceName": "Sanrio Times: Tomoki Misato and Shuhei Yamada interview",
+      "sourceUrl": "https://corporate.sanrio.co.jp/en/sanriotimes/20251003.html",
+      "category": "my-melody-and-kuromi",
+      "difficulty": "medium",
+      "tags": [
+        "cameras",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-728-003",
+      "text": "The handmade town in My Melody & Kuromi needed soft-looking trees. What did the team wrap around the little trees instead of simply painting them?",
+      "correctCompletion": "Soft fabric",
+      "sourceName": "Sanrio Times: Tomoki Misato and Shuhei Yamada interview",
+      "sourceUrl": "https://corporate.sanrio.co.jp/en/sanriotimes/20251003.html",
+      "category": "my-melody-and-kuromi",
+      "difficulty": "medium",
+      "tags": [
+        "miniatures",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-473-007",
+      "text": "In My New Boss Is Goofy, two ad workers get to ride a merry-go-round and a roller coaster on company time. What have they been hired to promote?",
+      "correctCompletion": "A newly renovated amusement park",
+      "sourceName": "My New Boss Is Goofy: official episode 2 synopsis",
+      "sourceUrl": "https://do-tennen.com/story/?id=02",
+      "category": "my-new-boss-is-goofy",
+      "difficulty": "easy",
+      "tags": [
+        "workplace",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-516-002",
+      "text": "The official profile of the kitten in My New Boss Is Goofy doesn’t give its height in centimeters. It measures the cat in threes of what fruit?",
+      "correctCompletion": "Peaches",
+      "sourceName": "My New Boss Is Goofy official site: character profiles",
+      "sourceUrl": "https://do-tennen.com/character/",
+      "category": "my-new-boss-is-goofy",
+      "difficulty": "easy",
+      "tags": [
+        "character-detail",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-373-005",
+      "text": "My Oni Girl’s closest snow particles were made as detailed 3D objects. Roughly how many polygons could a single flake contain?",
+      "correctCompletion": "About 2,400",
+      "sourceName": "CGWORLD making-of for My Oni Girl, snow and fireworks",
+      "sourceUrl": "https://cgworld.jp/article/2309-314amanojaku01.html",
+      "category": "my-oni-girl",
+      "difficulty": "hard",
+      "tags": [
+        "production",
+        "animation",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-505-004",
+      "text": "Keeping every rendered flake around would bog down the long snowy shots in My Oni Girl. At what moment did the crew have each flake start to disappear?",
+      "correctCompletion": "When it touched a surface",
+      "sourceName": "CGWORLD: My Oni Girl snow and fireworks breakdown",
+      "sourceUrl": "https://cgworld.jp/article/2309-314amanojaku01.html",
+      "category": "my-oni-girl",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "snow-effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-615-003",
+      "text": "In a discarded version of My Oni Girl, putting on a mask changed the boy so much that the girl became more like his mother. What did the mask do to him?",
+      "correctCompletion": "Made him younger",
+      "sourceName": "Digital Hollywood University: Tomotaka Shibayama talk",
+      "sourceUrl": "https://www.dhw.ac.jp/news/20240604_shibayama/",
+      "category": "my-oni-girl",
+      "difficulty": "medium",
+      "tags": [
+        "early-draft",
+        "masks",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-440-004",
+      "text": "Instead of a jewel, a luxury restaurant in Mysterious Joker guards a delicacy produced only once a century. What kind of rare object are the thieves after?",
+      "correctCompletion": "A rainbow peacock egg",
+      "sourceName": "TOKYO MX: Mysterious Joker episode 15",
+      "sourceUrl": "https://s.mxtv.jp/joker/episode/?num=15",
+      "category": "mysterious-joker",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "episode",
+        "mysterious-joker"
+      ]
+    },
+    {
+      "id": "anime-s5k-440-005",
+      "text": "When Joker's airship is taken in Mysterious Joker, a frozen mummy he stole as a trainee is still on board. What prehistoric animal is it?",
+      "correctCompletion": "A saber-toothed cat",
+      "sourceName": "TOKYO MX: Mysterious Joker episode 49",
+      "sourceUrl": "https://s.mxtv.jp/joker/episode/?num=49",
+      "category": "mysterious-joker",
+      "difficulty": "medium",
+      "tags": [
+        "animals",
+        "episode",
+        "mysterious-joker"
+      ]
+    },
+    {
+      "id": "anime-s5k-440-006",
+      "text": "The Mysterious Joker recording room had snacks for the cast. What reading material did one actor say they kept there too?",
+      "correctCompletion": "Manga",
+      "sourceName": "TOKYO MX: Mysterious Joker official cast comments",
+      "sourceUrl": "https://s.mxtv.jp/joker/special/cast_comment.html",
+      "category": "mysterious-joker",
+      "difficulty": "medium",
+      "tags": [
+        "studio",
+        "voice-acting",
+        "mysterious-joker"
+      ]
+    },
+    {
+      "id": "anime-s5k-798-004",
+      "text": "Kaneko, the ever-professional secretary in Mysterious Joker, can keep a straight face even when the boss needs her to shake which musical instrument?",
+      "correctCompletion": "Maracas",
+      "sourceName": "TOKYO MX: Mysterious Joker official cast comments",
+      "sourceUrl": "https://s.mxtv.jp/joker/special/cast_comment.html",
+      "category": "mysterious-joker",
+      "difficulty": "easy",
+      "tags": [
+        "character",
+        "comedy",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-798-005",
+      "text": "Asked what treasure he'd swipe if he were a real phantom thief, Mysterious Joker's lead actor didn't choose jewels. What did he imagine a magic candy could give him?",
+      "correctCompletion": "A whole range of voices",
+      "sourceName": "TOKYO MX: Mysterious Joker official cast comments",
+      "sourceUrl": "https://s.mxtv.jp/joker/special/cast_comment.html",
+      "category": "mysterious-joker",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "interview",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-429-001",
+      "text": "The animation studio behind Napping Princess started with a big empty room and just two pieces of work furniture. What were they?",
+      "correctCompletion": "Two desks",
+      "sourceName": "Yatta-Tachi: Napping Princess staff interview",
+      "sourceUrl": "https://yattatachi.com/napping-princess-staff-interview",
+      "category": "napping-princess",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "studio",
+        "napping-princess"
+      ]
+    },
+    {
+      "id": "anime-s5k-429-002",
+      "text": "Napping Princess often lights characters from behind, like a live-action film. What common bit of anime shading did the animators deliberately leave off the characters?",
+      "correctCompletion": "Shadows on their faces",
+      "sourceName": "Yatta-Tachi: Napping Princess staff interview",
+      "sourceUrl": "https://yattatachi.com/napping-princess-staff-interview",
+      "category": "napping-princess",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "lighting",
+        "napping-princess"
+      ]
+    },
+    {
+      "id": "anime-s5k-429-003",
+      "text": "Napping Princess hired an artist whose sketches looked nothing like the director's usual work. On what website did its producer first see Christophe Ferreira's drawings?",
+      "correctCompletion": "Facebook",
+      "sourceName": "Full Frontal: Kenji Kamiyama and Yoshiki Sakurai interview",
+      "sourceUrl": "https://fullfrontal.moe/kenji-kamiyama/",
+      "category": "napping-princess",
+      "difficulty": "medium",
+      "tags": [
+        "art",
+        "hiring",
+        "napping-princess"
+      ]
+    },
+    {
+      "id": "anime-s5k-562-001",
+      "text": "Kokone’s dad turns up as a pirate in her dreams in Napping Princess. Which detail on his real clothes gave her imagination the idea?",
+      "correctCompletion": "A skull on his jacket",
+      "sourceName": "Animate Times / Kenji Kamiyama interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1491281476",
+      "category": "napping-princess",
+      "difficulty": "easy",
+      "tags": [
+        "dream-imagery",
+        "costume-detail"
+      ]
+    },
+    {
+      "id": "anime-s5k-562-002",
+      "text": "The castle in Napping Princess looks odd because Kokone’s never seen a real one. What did she mentally borrow from her father’s workplace to build it?",
+      "correctCompletion": "Car parts",
+      "sourceName": "Animate Times / Kenji Kamiyama interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1491281476",
+      "category": "napping-princess",
+      "difficulty": "easy",
+      "tags": [
+        "dream-imagery",
+        "set-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-562-003",
+      "text": "Napping Princess was going to take place in the present. What real event gave the director an excuse to move it a few years into the future?",
+      "correctCompletion": "Tokyo hosting the Olympics",
+      "sourceName": "Animate Times / Kenji Kamiyama interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1491281476",
+      "category": "napping-princess",
+      "difficulty": "medium",
+      "tags": [
+        "setting",
+        "film-development"
+      ]
+    },
+    {
+      "id": "anime-s5k-346-003",
+      "text": "With thousands of effects in the cheerleading anime Narenare, which animal sound did its sound designer say he reached for most often?",
+      "correctCompletion": "Cicadas",
+      "sourceName": "Narenare official site: Sound effects artist Masami Kitakata",
+      "sourceUrl": "https://narenare-anime.com/interview/186/",
+      "category": "narenare-cheer-for-you",
+      "difficulty": "easy",
+      "tags": [
+        "sound-effects",
+        "animals",
+        "summer"
+      ]
+    },
+    {
+      "id": "anime-s5k-346-004",
+      "text": "When Narenare’s cheerleaders perform, the sound crew deliberately leaves out a noise you’d expect from dancers on a hard floor. What goes missing so the music can take over?",
+      "correctCompletion": "Their footfalls",
+      "sourceName": "Narenare official site: Sound effects artist Masami Kitakata",
+      "sourceUrl": "https://narenare-anime.com/interview/186/",
+      "category": "narenare-cheer-for-you",
+      "difficulty": "easy",
+      "tags": [
+        "sound-effects",
+        "cheerleading",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-537-005",
+      "text": "The voice actors on Naria Girls could see their animated characters move along with them as they performed. What were they wearing to make that happen live?",
+      "correctCompletion": "Motion-capture gear",
+      "sourceName": "Animate Times: studio rehearsal for Mahou Shoujo? Naria Girls",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1467803350",
+      "category": "naria-girls",
+      "difficulty": "easy",
+      "tags": [
+        "live-animation",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-315-006",
+      "text": "Sarada used to laugh at Boruto for riding on the train roof. What did she leave behind on the train that makes her climb up there herself?",
+      "correctCompletion": "A stuffed toy",
+      "sourceName": "TV Tokyo: Boruto: Naruto Next Generations episode guide, episode 17",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "trains",
+        "comedy",
+        "errands"
+      ]
+    },
+    {
+      "id": "anime-s5k-315-007",
+      "text": "In Boruto, Inojin tries to learn his mom’s mind-transfer technique. When he can’t get the hang of it, what awkward family scene breaks out?",
+      "correctCompletion": "His parents start arguing",
+      "sourceName": "TV Tokyo: Boruto: Naruto Next Generations episode guide, episode 140",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_16.html",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "training",
+        "family",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-315-008",
+      "text": "Next to a sleeping Naruto, Kawaki gets an unexpected chat with the Nine-Tails. What household object was Kawaki busy repairing?",
+      "correctCompletion": "A flower vase",
+      "sourceName": "TV Tokyo: Boruto: Naruto Next Generations episode guide, episode 201",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_10.html",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "family",
+        "repairs",
+        "supernatural"
+      ]
+    },
+    {
+      "id": "anime-s5k-334-007",
+      "text": "Sakura’s team lands on an island famous for medicinal plants in Naruto Shippuden. They can barely find any. Who got to the plants first?",
+      "correctCompletion": "A group of merchant ninja",
+      "sourceName": "TV Tokyo: Naruto Shippuden episode archive, episodes 438–450",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes19/index.html",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "comic-obstacle"
+      ]
+    },
+    {
+      "id": "anime-s5k-356-006",
+      "text": "Two impostors sneak into the Hidden Leaf Village dressed as Guy and Lee. Kakashi spots the fakes immediately. Who does Tsunade think might actually fall for it?",
+      "correctCompletion": "Naruto",
+      "sourceName": "Naruto Official Site: Episode 161",
+      "sourceUrl": "https://naruto-official.com/en/anime/naruto1/list/01_385",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "disguises",
+        "ninja",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-356-007",
+      "text": "A princess hires Ino to impersonate her in Naruto. Instead of standing in at a dangerous ceremony, what does the princess need her to do?",
+      "correctCompletion": "Meet a prince she likes",
+      "sourceName": "Naruto Official Site: Episode 192",
+      "sourceUrl": "https://naruto-official.com/en/anime/naruto1/list/01_416",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "disguises",
+        "romance",
+        "ninja"
+      ]
+    },
+    {
+      "id": "anime-s5k-410-001",
+      "text": "A tailed beast needs to arrive at Naruto’s house without being spotted in Boruto. What bit of kitchenware is Shukaku hiding inside when he meets Himawari?",
+      "correctCompletion": "A small tea kettle",
+      "sourceName": "TV Tokyo official Boruto episode archive, episodes 124–133",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_17.html",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "disguise",
+        "household"
+      ]
+    },
+    {
+      "id": "anime-s5k-410-002",
+      "text": "Three young ninja in Boruto meet a boy who’s about to have major surgery. They agree to approach a ninja everyone fears. What souvenir does the boy want them to get?",
+      "correctCompletion": "An autograph",
+      "sourceName": "TV Tokyo official Boruto episode archive, episodes 164–173",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_13.html",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "plot",
+        "hospital",
+        "favor"
+      ]
+    },
+    {
+      "id": "anime-s5k-420-004",
+      "text": "To get ready to animate the Naruto Shippuden opening ‘Kaze,’ Yukio Takatsu says he read the whole manga so fast he barely remembered it afterward. Roughly how long did it take him?",
+      "correctCompletion": "A week",
+      "sourceName": "Full Frontal, Yukio Takatsu's Kaleidoscopic Animation panel at Japan Expo",
+      "sourceUrl": "https://fullfrontal.moe/yukio-yakatsu-paris-japan-expo/",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "opening",
+        "research",
+        "manga"
+      ]
+    },
+    {
+      "id": "anime-s5k-420-005",
+      "text": "Yukio Takatsu got a calligrapher to letter the credits for Naruto Shippuden’s ‘Kaze’ opening. What old objects did he ask her to imitate?",
+      "correctCompletion": "Painted scrolls",
+      "sourceName": "Full Frontal, Yukio Takatsu's Kaleidoscopic Animation panel at Japan Expo",
+      "sourceUrl": "https://fullfrontal.moe/yukio-yakatsu-paris-japan-expo/",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "opening",
+        "lettering",
+        "credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-478-002",
+      "text": "The rogue ninja that Inojin and Cho-Cho are sent to catch in Boruto isn’t in a secret lair anymore. What kind of business is he running?",
+      "correctCompletion": "A ramen shop",
+      "sourceName": "NARUTO Official Site: The Ultimate Recipe",
+      "sourceUrl": "https://naruto-official.com/en/anime/boruto/list/01_1267",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "ninja"
+      ]
+    },
+    {
+      "id": "anime-s5k-478-003",
+      "text": "Kakashi and Guy arrive in a hot-spring village in Boruto during a festival devoted to two kinds of pets. Which pair gets the whole celebration?",
+      "correctCompletion": "Dogs and cats",
+      "sourceName": "NARUTO Official Site: The Dog and Cat War!",
+      "sourceUrl": "https://naruto-official.com/en/anime/boruto/list/01_1051",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "animals",
+        "festival"
+      ]
+    },
+    {
+      "id": "anime-s5k-506-001",
+      "text": "In Boruto, a dessert shop can’t make enough sweet soup because thieves keep raiding its deliveries. What ingredient are they taking?",
+      "correctCompletion": "Red beans",
+      "sourceName": "NARUTO Official Site: Boruto, episode 156",
+      "sourceUrl": "https://naruto-official.com/en/anime/boruto/list/01_1100",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-506-002",
+      "text": "Naruto and Kiba are rushed out on a protection assignment in Naruto. Their job isn’t to guard a person. What fragile object are they supposed to keep safe?",
+      "correctCompletion": "A prized tea bowl",
+      "sourceName": "NARUTO Official Site: The Weight of the Prized Artifact!",
+      "sourceUrl": "https://naruto-official.com/en/anime/naruto1/list/01_432",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "missions"
+      ]
+    },
+    {
+      "id": "anime-s5k-552-006",
+      "text": "Tsunade promises Rock Lee a fancy sushi dinner after winning the lottery. What mistake means her winnings won’t cover the bill?",
+      "correctCompletion": "She misread the prize by one digit",
+      "sourceName": "TV Tokyo / Naruto Spin-Off: Rock Lee, episode 27",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/lee2012/episodes/episodes03/index.html",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "lottery",
+        "food-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-552-007",
+      "text": "In Naruto’s Rock Lee spin-off, nobody celebrates Orochimaru’s birthday. What petty revenge does he plan for Lee’s big day?",
+      "correctCompletion": "Make everyone forget Lee’s birthday",
+      "sourceName": "TV Tokyo / Naruto Spin-Off: Rock Lee, episode 31",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/lee2012/episodes/episodes03/index.html",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "birthday",
+        "petty-revenge"
+      ]
+    },
+    {
+      "id": "anime-s5k-554-002",
+      "text": "When someone catches a cold in the Naruto spin-off starring Rock Lee, Lee steps in to do their job. What job is it, even though it’s technically outside the story?",
+      "correctCompletion": "Narrating the show",
+      "sourceName": "TV Tokyo / Naruto Spin-Off: Rock Lee, episode 32",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/lee2012/episodes/episodes03/index.html",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "fourth-wall",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-607-001",
+      "text": "The Naruto anime director was intimidated by how much detail Kishimoto drew in everyone’s feet. What wardrobe swap did he joke about making to save trouble?",
+      "correctCompletion": "Swap sandals for closed shoes",
+      "sourceName": "Livedoor News: Naruto director Hayato Date and producer Naoji Hoonokidani",
+      "sourceUrl": "https://news.livedoor.com/article/detail/23612654/",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "costume-animation",
+        "drawing-workload"
+      ]
+    },
+    {
+      "id": "anime-s5k-607-002",
+      "text": "Naruto’s shadow clones look identical, yet the anime staff couldn’t simply copy and paste one drawing to fill the screen. What had they changed clone by clone?",
+      "correctCompletion": "The direction each one faced",
+      "sourceName": "Livedoor News: Naruto director Hayato Date and producer Naoji Hoonokidani",
+      "sourceUrl": "https://news.livedoor.com/article/detail/23612654/",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "animation-workload",
+        "clones"
+      ]
+    },
+    {
+      "id": "anime-s5k-607-003",
+      "text": "To keep his visual instincts fresh while directing Naruto, Hayato Date recorded lots of TV, from travel shows to idol programs. What was his trick for getting through it all?",
+      "correctCompletion": "Watch at one-and-a-half speed",
+      "sourceName": "Famitsu: Hayato Date at CEDEC+KYUSHU",
+      "sourceUrl": "https://www.famitsu.com/news/201610/28118843.html",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "director-habit",
+        "television"
+      ]
+    },
+    {
+      "id": "anime-s5k-673-001",
+      "text": "Inojin’s drawings stop coming alive in Boruto. Instead of giving him a refresher in ninja magic, what does his dad tell him to enter?",
+      "correctCompletion": "A children’s art competition",
+      "sourceName": "TV Tokyo: Boruto episodes 31–40",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "naruto",
+        "art",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-673-002",
+      "text": "Naruto has a photo of the exact bug he’s supposed to find. Why is it still no help to him?",
+      "correctCompletion": "He can’t tell the bugs apart",
+      "sourceName": "Naruto Official: Naruto episode 149",
+      "sourceUrl": "https://naruto-official.com/en/anime/naruto1/list/01_373",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "naruto",
+        "insects",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-673-003",
+      "text": "KANA-BOON left an Easter egg in a Boruto opening for fans of their Naruto song ‘Silhouette.’ What did they bring back in the past tense?",
+      "correctCompletion": "A line from the lyrics",
+      "sourceName": "Naruto Official: KANA-BOON interview, part 2",
+      "sourceUrl": "https://naruto-official.com/en/news/01_1532",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "naruto",
+        "music",
+        "opening"
+      ]
+    },
+    {
+      "id": "anime-s5k-703-004",
+      "text": "Sai trains in art and ninja skills, but Sakura finds him searching the library in Naruto Shippuden for books on a very different subject. What’s he studying?",
+      "correctCompletion": "Human relationships",
+      "sourceName": "Naruto Official Site: Naruto Shippuden, ‘Nightmare’",
+      "sourceUrl": "https://naruto-official.com/anime/naruto2/list/01_498",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "books",
+        "character"
+      ]
+    },
+    {
+      "id": "anime-s5k-729-003",
+      "text": "Two young ninja in Boruto track down a fugitive and wind up helping him improve his ramen. What kind of visitor is he more worried about than the ninjas?",
+      "correctCompletion": "A ramen critic",
+      "sourceName": "Naruto Official Site: Boruto episode 256",
+      "sourceUrl": "https://naruto-official.com/en/anime/boruto/list/01_1267",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "undercover"
+      ]
+    },
+    {
+      "id": "anime-s5k-729-004",
+      "text": "Cho-Cho lands a job on a TV production in Boruto without going to drama school. What happened to the actress she was asked to replace?",
+      "correctCompletion": "She got injured",
+      "sourceName": "Naruto Official Site: Boruto episode 68",
+      "sourceUrl": "https://naruto-official.com/en/anime/boruto/list/01_1012",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "acting",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-729-005",
+      "text": "Boruto’s Team 15 gets sent to round up escapees, but they aren’t chasing rogue ninja or prisoners. What institution did the runaways get out of?",
+      "correctCompletion": "The zoo",
+      "sourceName": "Naruto Official Site: Boruto episode 49",
+      "sourceUrl": "https://naruto-official.com/en/anime/boruto/list/01_993",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "animals",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-745-005",
+      "text": "What did the Boruto movie’s Japanese promo team ask fans to contribute as the individual tiles of a giant picture, alongside illustrations and messages?",
+      "correctCompletion": "Their own photos",
+      "sourceName": "TV Tokyo: Boruto: Naruto the Movie mosaic campaign",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/naruto/boruto/pc/",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "fan-promo",
+        "art"
+      ]
+    },
+    {
+      "id": "anime-s5k-769-002",
+      "text": "Kawaki’s undercover job in Boruto has him guarding one of his classmates. When she invites the class to her mansion, what gathering does he have to blend into?",
+      "correctCompletion": "A tea party",
+      "sourceName": "TV Tokyo: Boruto episode archive, page 4",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_4.html",
+      "category": "naruto",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-769-003",
+      "text": "Before their academy class graduates, Boruto gathers everyone on a camping trip. Instead of doing ninja exercises, what kind of remarkable animal are they trying to catch?",
+      "correctCompletion": "A legendary carp",
+      "sourceName": "TV Tokyo: Boruto episode archive, page 26",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+      "category": "naruto",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-286-002",
+      "text": "A spirit in Natsume’s Book of Friends searches for someone who can repair old paper to open a letter. What ruined it so badly it won’t open normally?",
+      "correctCompletion": "It was left out in the rain",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends season four episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/natsume4/episodes/episodes01/index.html",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "objects",
+        "supernatural-rules"
+      ]
+    },
+    {
+      "id": "anime-s5k-286-004",
+      "text": "Natsume dreams that someone is crying under a tree. What tiny object does he find there the next morning that turns out to be a traveling spirit?",
+      "correctCompletion": "An origami doll",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends Seven, December 23 special",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202412/28265_202412232400.html",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "objects",
+        "travel"
+      ]
+    },
+    {
+      "id": "anime-s5k-298-007",
+      "text": "Natsume’s hair and eyes turn blue in Natsume’s Book of Friends. To get the spirit possessing him to leave his body, he tries helping it do what one more time?",
+      "correctCompletion": "Play the koto",
+      "sourceName": "Aniplex: Natsume’s Book of Friends Season 1 stories",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/natsumeyujincho/story/",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "possession",
+        "music",
+        "spirits"
+      ]
+    },
+    {
+      "id": "anime-s5k-317-001",
+      "text": "In the first Natsume’s Book of Friends movie, Nyanko-sensei eats a fruit because it looks a bit like him. What happens to him after he eats it?",
+      "correctCompletion": "He splits into three",
+      "sourceName": "Natsume’s Book of Friends official site: Ephemeral Bond synopsis",
+      "sourceUrl": "https://www.natsume-anime.jp/introduction/movie-utusemi",
+      "category": "natsume-yuujinchou",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "spirits",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-317-002",
+      "text": "Natsume wakes up to find bits of his new flower bed are missing. The spirits who took them show him an entire house inside a wooden box. What were they taking from his garden?",
+      "correctCompletion": "The edging stones",
+      "sourceName": "Natsume’s Book of Friends official site: season 7 episode guide",
+      "sourceUrl": "https://www.natsume-anime.jp/introduction/series7",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "spirits",
+        "garden",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-317-003",
+      "text": "In Natsume’s Book of Friends, strange figures file out of a mansion, muttering the same word as they pass. What farm fixtures do they look like?",
+      "correctCompletion": "Scarecrows",
+      "sourceName": "Natsume’s Book of Friends official site: season 7 episode guide",
+      "sourceUrl": "https://www.natsume-anime.jp/introduction/series7",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "spirits",
+        "mystery",
+        "countryside"
+      ]
+    },
+    {
+      "id": "anime-s5k-435-001",
+      "text": "During a recording break on Natsume’s Book of Friends, Nyanko-sensei’s actor went to a drugstore and began using what he had bought. What was it?",
+      "correctCompletion": "A razor",
+      "sourceName": "Anime! Anime!: Natsume’s Book of Friends AnimeJapan 2017 cast panel",
+      "sourceUrl": "https://s.animeanime.jp/article/2017/04/03/33314.html",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "studio",
+        "natsume"
+      ]
+    },
+    {
+      "id": "anime-s5k-435-002",
+      "text": "When the first Natsume’s Book of Friends movie screened for a preview audience, how recently did its lead actor say the crew had still been working on it?",
+      "correctCompletion": "Two mornings earlier",
+      "sourceName": "Anime! Anime!: Natsume’s Book of Friends the Movie cast and director talk",
+      "sourceUrl": "https://animeanime.jp/article/2018/09/10/40063.html",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "production",
+        "natsume"
+      ]
+    },
+    {
+      "id": "anime-s5k-435-003",
+      "text": "At anime fairs for Natsume’s Book of Friends, the team said they kept up a small celebration for ten years. What occasion did they have every spring besides promoting the show?",
+      "correctCompletion": "Nyanko-sensei’s actor’s birthday",
+      "sourceName": "Anime! Anime!: Natsume’s Book of Friends the Movie cast and director talk",
+      "sourceUrl": "https://animeanime.jp/article/2018/09/10/40063.html",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "conventions",
+        "voice-acting",
+        "natsume"
+      ]
+    },
+    {
+      "id": "anime-s5k-460-006",
+      "text": "While the two leads were working through their lines for the Natsume’s Book of Friends movie, where did the actors playing the off-duty yokai make a racket?",
+      "correctCompletion": "In the studio lobby",
+      "sourceName": "Animate Times: Natsume’s Book of Friends film interview with Hiroshi Kamiya and Kazuhiko Inoue",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1538227377",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "cast",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-567-004",
+      "text": "A little spirit gets caught up in a chase in Natsume’s Book of Friends. It demands that Natsume become its underling after what item of clothing gets damaged?",
+      "correctCompletion": "Its hat",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends Five episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/natsume5/episodes/",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "spirits",
+        "clothing"
+      ]
+    },
+    {
+      "id": "anime-s5k-634-004",
+      "text": "In Natsume’s Book of Friends, a spirit is still waiting for a meeting with Natsume’s grandmother. What scrap from her belongings tells him which station to visit?",
+      "correctCompletion": "A train ticket",
+      "sourceName": "Natsume’s Book of Friends official site: Season 1 guide",
+      "sourceUrl": "https://www.natsume-anime.jp/introduction/series1",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "trains",
+        "spirits",
+        "family"
+      ]
+    },
+    {
+      "id": "anime-s5k-735-001",
+      "text": "Natsume gets a pinch of magical ash and uses it for a craft project. When his work disappears the next morning in Natsume’s Book of Friends, what had he made a clay copy of?",
+      "correctCompletion": "His cat bodyguard",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends season 7 premiere",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202410/28265_202410072400.html",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "crafts",
+        "spirits"
+      ]
+    },
+    {
+      "id": "anime-s5k-735-002",
+      "text": "An unfamiliar girl warns Natsume and a friend to get out of a shop in Natsume’s Book of Friends. What kind of shop did they find on their way home from school?",
+      "correctCompletion": "A used bookstore",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends season 7, episode 4",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202410/28265_202410282400.html",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "spirits",
+        "locations"
+      ]
+    },
+    {
+      "id": "anime-s5k-735-003",
+      "text": "A Natsume’s Book of Friends stationery set lets you make its cat mascot look like he’s relaxing at home. What piece of furniture is one of the tiny message cards shaped like?",
+      "correctCompletion": "A floor cushion",
+      "sourceName": "Natsume’s Book of Friends official site: Felissimo Cat Club collaboration",
+      "sourceUrl": "https://www.natsume-anime.jp/goods/sonota-230124?category=other",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "merchandise",
+        "cats"
+      ]
+    },
+    {
+      "id": "anime-s5k-796-005",
+      "text": "Something blows into Natsume’s hands in a sudden downpour. A spirit shows up later and asks him to return it to the human who gave it to her. What’s the object?",
+      "correctCompletion": "An old towel",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends season five episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/natsume5/episodes/",
+      "category": "natsume-yuujinchou",
+      "difficulty": "medium",
+      "tags": [
+        "spirits",
+        "rain",
+        "objects"
+      ]
+    },
+    {
+      "id": "anime-s5k-818-004",
+      "text": "A crow’s cry tips Natsume off that it has started raining. In Natsume’s Book of Friends, what does he rush home to rescue with his foster mother?",
+      "correctCompletion": "The laundry",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends season five episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/natsume5/episodes/",
+      "category": "natsume-yuujinchou",
+      "difficulty": "easy",
+      "tags": [
+        "weather",
+        "family",
+        "daily-life"
+      ]
+    },
+    {
+      "id": "anime-s5k-818-005",
+      "text": "Nyanko-sensei gets separated from Natsume on a walk in Natsume’s Book of Friends. Who does the cat-shaped spirit have to guide while other spirits give him terrible advice?",
+      "correctCompletion": "Two lost children",
+      "sourceName": "TV Tokyo: Natsume’s Book of Friends season five episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/natsume5/episodes/",
+      "category": "natsume-yuujinchou",
+      "difficulty": "easy",
+      "tags": [
+        "spirits",
+        "comedy",
+        "children"
+      ]
+    },
+    {
+      "id": "anime-s5k-533-005",
+      "text": "Tsutomu builds something to cheer Mikako up in Neighborhood Story. She thinks it’s just a new item for the flea market. What did he make her?",
+      "correctCompletion": "A robot",
+      "sourceName": "Toei Animation: Neighborhood Story episode 32",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/gokinjyo/episode/32/",
+      "category": "neighborhood-story",
+      "difficulty": "easy",
+      "tags": [
+        "misunderstandings",
+        "homemade-gifts"
+      ]
+    },
+    {
+      "id": "anime-s5k-301-006",
+      "text": "Before Akira, Katsuhiro Otomo tried key animation on Neo Tokyo. His first scene was a robot delivering something of steadily worsening quality. What did it bring the prisoner?",
+      "correctCompletion": "Meals",
+      "sourceName": "Full Frontal: Katsuhiro Otomo and Hiroyuki Kitakubo in conversation at Niigata",
+      "sourceUrl": "https://fullfrontal.moe/katushiro-otomo-hiroyuki-kitabuko-talk/",
+      "category": "neo-tokyo",
+      "difficulty": "medium",
+      "tags": [
+        "key-animation",
+        "robots",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-450-003",
+      "text": "Screenplay collaborator Yoshiki Sakurai says hardly any of his material made it into Evangelion 2.22. One exception was a picnic for the pilots. Where did they have it?",
+      "correctCompletion": "At an aquarium",
+      "sourceName": "Animation World Network: Cyborgs, War Dramas and Evangelions: A Career in Anime",
+      "sourceUrl": "https://www.awn.com/animationworld/cyborgs-war-dramas-and-evangelions-career-anime",
+      "category": "neon-genesis-evangelion",
+      "difficulty": "medium",
+      "tags": [
+        "screenwriting",
+        "outings",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-371-002",
+      "text": "On a Saturday crunch shift in New Game!, several coworkers independently hit the same half-price deal to surprise the team. What food does everybody show up with?",
+      "correctCompletion": "Doughnuts",
+      "sourceName": "New Game!’s official season 1 episode 10 guide",
+      "sourceUrl": "https://newgame-anime.com/story/s1.html?st=10",
+      "category": "new-game",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-371-003",
+      "text": "Aoba’s sleeping bag in New Game! got its own tie-in phone pouch. Which animal was the design of that sleeping bag based on?",
+      "correctCompletion": "A bear",
+      "sourceName": "New Game!’s official merchandise catalog, smartphone pouch",
+      "sourceUrl": "https://newgame-anime.com/product/goods_2.html",
+      "category": "new-game",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "promotion",
+        "props"
+      ]
+    }
+  ]
+}

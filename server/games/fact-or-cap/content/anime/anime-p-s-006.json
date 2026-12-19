@@ -1,0 +1,1073 @@
+{
+  "contentPackId": "anime-p-s-006",
+  "questions": [
+    {
+      "id": "anime-s5k-284-002",
+      "text": "Team Rocket tries to swap out Ash’s Pikachu without anyone noticing in Pokémon Journeys. What do they plan to leave in his place?",
+      "correctCompletion": "A Pikachu-shaped robot",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_11.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "technology",
+        "disguises"
+      ]
+    },
+    {
+      "id": "anime-s5k-284-005",
+      "text": "In Pokémon Horizons, Tinkatuff leaps from an airship as it’s about to leave. What kind of salvage does it refuse to leave behind?",
+      "correctCompletion": "Iron for its hammer",
+      "sourceName": "TV Tokyo: Pokémon Horizons episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/episodes/index_6.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "crafts",
+        "adventure"
+      ]
+    },
+    {
+      "id": "anime-s5k-294-004",
+      "text": "In Pokémon Journeys, an island of Slowpoke gets visitors from Galar without a boat ferrying them over. How do the visitors arrive?",
+      "correctCompletion": "Their floating island crashes into it",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode archive, page 6",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_6.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "islands",
+        "slowpoke",
+        "galar"
+      ]
+    },
+    {
+      "id": "anime-s5k-294-005",
+      "text": "Team Yell wants Marnie to win her Pokémon Journeys match without battling. What lie do they tell Ash to make him miss it?",
+      "correctCompletion": "The match is in another city",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode archive, page 6",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_6.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "tournaments",
+        "galar",
+        "misdirection"
+      ]
+    },
+    {
+      "id": "anime-s5k-327-009",
+      "text": "To get through a herd of Bouffalant without getting charged, Nurse Joy and even her Audino put on the same disguise. What are they wearing?",
+      "correctCompletion": "Curly wigs",
+      "sourceName": "Pokémon: Baffling the Bouffalant!",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/15/episode-18-baffling-the-bouffalant",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-327-010",
+      "text": "In Pokémon Chronicles, the Pichu brothers need to see an invisible Pokémon. What does the artist Pokémon Smeargle throw around to make it show up?",
+      "correctCompletion": "Paint",
+      "sourceName": "Pokémon: Big Meowth, Little Dreams",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/chronicles/episode-21-big-meowth-little-dreams",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "comic-problem-solving"
+      ]
+    },
+    {
+      "id": "anime-s5k-369-005",
+      "text": "In Pokémon: Battle Frontier, a company wants to fill in a fishing lake and build something where the water used to be. What’s the proposed replacement?",
+      "correctCompletion": "A spa",
+      "sourceName": "The Pokémon Company’s official On Olden Pond episode page",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/9/episode-7-on-olden-pond",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-390-001",
+      "text": "In the 3D remake of the first Pokémon movie, Brock’s trademark thin eyes looked like wrinkles when the artists made them as simple lines. What did they add to recreate the look?",
+      "correctCompletion": "Dense eyelashes",
+      "sourceName": "CGWORLD: OLM Digital on Mewtwo Strikes Back—Evolution",
+      "sourceUrl": "https://cgworld.jp/interview/pokemon-3dcg.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "design",
+        "face"
+      ]
+    },
+    {
+      "id": "anime-s5k-390-002",
+      "text": "Pikachu got a movie-star lighting treatment in Mewtwo Strikes Back: Evolution. What did the bright light hide so the 3D model stayed cute?",
+      "correctCompletion": "Wrinkles and bumps",
+      "sourceName": "CGWORLD: OLM Digital on Mewtwo Strikes Back—Evolution",
+      "sourceUrl": "https://cgworld.jp/interview/pokemon-3dcg.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "design",
+        "lighting"
+      ]
+    },
+    {
+      "id": "anime-s5k-424-001",
+      "text": "The masked Phantom is nearly too late to register for a Pokémon Contest. What did his mother make him finish before he could sneak off?",
+      "correctCompletion": "Homework",
+      "sourceName": "Pokémon official episode guide: Disguise Da Limit",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/7/episode-22-disguise-da-limit",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "plot",
+        "contests",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-424-002",
+      "text": "One gang in Pokémon: Black & White tries to recruit an army of hungry wild Pokémon by raiding a warehouse. What are they planning to hand out?",
+      "correctCompletion": "Frozen food",
+      "sourceName": "Pokémon official episode guide: The Mighty Accelguard to the Rescue!",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/15/episode-9-the-mighty-accelguard-to-the-rescue",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "heist",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-424-003",
+      "text": "Skwovet is too full to keep up with Morpeko in a Pokémon eating contest. It ends up winning without waiting for the food to settle. What does it do mid-meal?",
+      "correctCompletion": "Evolves into Greedent",
+      "sourceName": "Pokémon official episode guide: Crowning the Chow Crusher!",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/23/episode-47-crowning-the-chow-crusher",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "plot",
+        "competition",
+        "evolution"
+      ]
+    },
+    {
+      "id": "anime-s5k-426-004",
+      "text": "Meowth means to give Skitty roses in Pokémon Chronicles. Azurill bounces by, and what is Meowth left holding instead?",
+      "correctCompletion": "A bundle of laundry",
+      "sourceName": "Pokémon official site: Big Meowth, Little Dreams",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/chronicles/episode-21-big-meowth-little-dreams",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "comedy",
+        "episode",
+        "pokemon"
+      ]
+    },
+    {
+      "id": "anime-s5k-431-002",
+      "text": "To make Ash feel more like a ten-year-old in Pokémon the Series: Sun & Moon, the team aimed for the atmosphere of which earlier anime?",
+      "correctCompletion": "Future Boy Conan",
+      "sourceName": "Full Frontal: Satoshi Nakano interview",
+      "sourceUrl": "https://fullfrontal.moe/nakano/",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "animation",
+        "pokemon"
+      ]
+    },
+    {
+      "id": "anime-s5k-431-003",
+      "text": "What did Pokémon animator Masaaki Iwane sometimes remove from a movement to make a joke land better?",
+      "correctCompletion": "Drawings between the main poses",
+      "sourceName": "Full Frontal: Satoshi Nakano interview",
+      "sourceUrl": "https://fullfrontal.moe/nakano/",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "comedy",
+        "pokemon"
+      ]
+    },
+    {
+      "id": "anime-s5k-454-004",
+      "text": "After a Ditto crashes Dot’s Pokémon Horizons livestream and goes viral, she decides to bring it along to a stage show. What kind of festival booked the show?",
+      "correctCompletion": "A bread festival",
+      "sourceName": "TV Tokyo: Pokémon Horizons episode archive, episode 140",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/episodes/",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "pokemon",
+        "streaming",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-454-005",
+      "text": "A trainer calls a Pokémon livestream for advice because her Oinkologne won’t team up with anyone for a big match. What turns out to be distracting it?",
+      "correctCompletion": "It has a crush",
+      "sourceName": "TV Tokyo: Pokémon Horizons episode archive, page 11",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/episodes/index_11.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "pokemon",
+        "romance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-474-001",
+      "text": "Ash and a photographer spend the night in a mysterious fog in Pokémon the Series: Black & White. When they reunite with their friends, how long do the others say they’ve been looking for them?",
+      "correctCompletion": "Ten minutes",
+      "sourceName": "The Pokémon Company: The Four Seasons of Sawsbuck!",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/15/episode-6-the-four-seasons-of-sawsbuck",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "pokemon",
+        "time",
+        "photography"
+      ]
+    },
+    {
+      "id": "anime-s5k-474-002",
+      "text": "A delayed trip to Galar turns into a picnic in Pokémon Horizons. What routine-sounding thing is the airship’s computer doing that keeps it from taking off?",
+      "correctCompletion": "Scanning for errors",
+      "sourceName": "The Pokémon Company: An Unexpected Picnic!",
+      "sourceUrl": "https://www.pokemon.com/uk/animation/horizons/1/an-unexpected-picnic",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "pokemon",
+        "technology"
+      ]
+    },
+    {
+      "id": "anime-s5k-504-003",
+      "text": "What inspired the green color of the rear deck on the Pokémon Horizons airship?",
+      "correctCompletion": "Liko’s Pokémon Sprigatito",
+      "sourceName": "CGWORLD: Pokémon Horizons airship design, part one",
+      "sourceUrl": "https://cgworld.jp/article/animecg136-pokemon01.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "vehicle-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-506-003",
+      "text": "At a town festival in Pokémon, Team Rocket tosses free Pokémon food to get the competitors to follow them. What are they riding through the crowd?",
+      "correctCompletion": "A parade float",
+      "sourceName": "Pokémon.com: Once More with Reeling",
+      "sourceUrl": "https://www.pokemon.com/uk/animation/seasons/9/episode-46-once-more-with-reeling",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "festival"
+      ]
+    },
+    {
+      "id": "anime-s5k-539-004",
+      "text": "The Pokémon director wanted a realistic sea to be offset by something sillier in Mewtwo Strikes Back: Evolution. What style did he use for Team Rocket’s boat scene to honor the original writer’s tastes?",
+      "correctCompletion": "A musical",
+      "sourceName": "Animate Times: Kunihiko Yuyama and Rica Matsumoto on Mewtwo Strikes Back: Evolution",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1563515130",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "tone"
+      ]
+    },
+    {
+      "id": "anime-s5k-539-005",
+      "text": "The director of Pokémon: Dragonite and the Special Delivery listened to game and anime cries to prepare for recording. Which person at his animation studio helped out because they were a huge Pokémon fan?",
+      "correctCompletion": "The head of the studio",
+      "sourceName": "Animate Times: official interview for Pokémon: Dragonite and the Special Delivery",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1740022326",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "recording-prep"
+      ]
+    },
+    {
+      "id": "anime-s5k-545-005",
+      "text": "The crew on Pokémon Concierge even gave the resort lamps a special finish. What did they want them to look like they were made of?",
+      "correctCompletion": "Real glass",
+      "sourceName": "The Pokémon Company / Making Pokémon Concierge",
+      "sourceUrl": "https://corporate.pokemon.co.jp/en/topics/detail/t-13/",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "stop-motion",
+        "prop-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-547-005",
+      "text": "Professor Oak visits an island full of Rotom in Pokémon: Adventures in Unova and Beyond. What does Ash use as bait that they eat on the spot?",
+      "correctCompletion": "Pikachu’s electricity",
+      "sourceName": "TV Tokyo / Pokémon: BW Decolore Adventures, Rotom vs. Professor Oak",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon_bw/episodes/episodes11/index.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "unusual-food",
+        "pokemon-research"
+      ]
+    },
+    {
+      "id": "anime-s5k-547-006",
+      "text": "James hides Team Rocket’s snacks from Morpeko in Pokémon Journeys. What supposedly foolproof hiding place still doesn’t save the food?",
+      "correctCompletion": "A safe",
+      "sourceName": "TV Tokyo / Pokémon Journeys, Please! Catch Morpeko!!",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_9.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "food-gag",
+        "team-rocket"
+      ]
+    },
+    {
+      "id": "anime-s5k-581-001",
+      "text": "The animators on Mewtwo Strikes Back: Evolution heard a little grunt in Ash’s recorded performance and built a new beat around it. What goes wrong as he runs up the stairs?",
+      "correctCompletion": "He misses a step",
+      "sourceName": "Animate Times: Mewtwo Strikes Back: Evolution interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1563515130",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-594-001",
+      "text": "Koko grew up among Pokémon in Secrets of the Jungle. When he talks directly to Ash, how does his speech differ from the fluent Pokémon dialogue the audience hears in translation?",
+      "correctCompletion": "He spoke in broken human language",
+      "sourceName": "Cinema Today: Tetsuo Yajima on Pokémon the Movie: Secrets of the Jungle",
+      "sourceUrl": "https://www.cinematoday.jp/news/N0120678",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "languages"
+      ]
+    },
+    {
+      "id": "anime-s5k-594-002",
+      "text": "The director let Koko briefly disappear behind foreground objects in Pokémon the Movie: Secrets of the Jungle to make his vine-swinging feel faster. What kept passing in front of the camera?",
+      "correctCompletion": "Tree trunks",
+      "sourceName": "Cinema Today: Tetsuo Yajima on Pokémon the Movie: Secrets of the Jungle",
+      "sourceUrl": "https://www.cinematoday.jp/news/N0120678",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "forests"
+      ]
+    },
+    {
+      "id": "anime-s5k-612-001",
+      "text": "The actor who wanted Navi’s part in Pokémon Horizons had a nightly audition ritual. What did she ask to help her get picked?",
+      "correctCompletion": "A stuffed Ditto",
+      "sourceName": "TV Tokyo Plus: Pokémon Horizons Navi casting interview",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/plus/anime/entry/202606/19477.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "casting",
+        "lucky-charm"
+      ]
+    },
+    {
+      "id": "anime-s5k-627-001",
+      "text": "A Pokémon aquarium curator wants to find the golden fish that supposedly rescued a diver. Which famously unimpressive battler stars in the local legend?",
+      "correctCompletion": "Magikarp",
+      "sourceName": "Pokémon official animation guide: Going for the Gold!",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/17/episode-22-going-for-the-gold",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "aquarium",
+        "rescue",
+        "legends"
+      ]
+    },
+    {
+      "id": "anime-s5k-627-002",
+      "text": "A shy Roserade becomes brave enough to fend off Team Rocket when the berries for a cooking class are threatened. Which bit of clothing does it put on first?",
+      "correctCompletion": "A scarf",
+      "sourceName": "Pokémon official animation guide: Oh Do You Know the Poffin Plan",
+      "sourceUrl": "https://www.pokemon.com/uk/animation/seasons/10/episode-25-oh-do-you-know-the-poffin-plan",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "clothing",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-636-002",
+      "text": "For the storm in Pokémon: Mewtwo Strikes Back–Evolution, the effects crew researched how high a wave would have to get before what real-world service would be canceled?",
+      "correctCompletion": "Ferry service",
+      "sourceName": "CGWORLD: Mewtwo Strikes Back–Evolution CG breakdown",
+      "sourceUrl": "https://cgworld.jp/interview/pokemon-3dcg.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "weather",
+        "research",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-657-001",
+      "text": "Nurse Joy takes the microphone at an unofficial Pokémon contest in Terracotta Town. What impression does she do for the audience?",
+      "correctCompletion": "The regular contest host",
+      "sourceName": "Pokémon.com – Once More with Reeling",
+      "sourceUrl": "https://www.pokemon.com/uk/animation/seasons/9/episode-46-once-more-with-reeling",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "pokemon-contests",
+        "unexpected-hosts"
+      ]
+    },
+    {
+      "id": "anime-s5k-657-002",
+      "text": "For a weekend in Pokémon the Series: Sun & Moon, Mallow gets an electric hedgehog instead of her usual partner. What everyday job is Togedemaru surprisingly good at?",
+      "correctCompletion": "Cleaning the restaurant",
+      "sourceName": "Pokémon.com – The Ol’ Raise and Switch!",
+      "sourceUrl": "https://www.pokemon.com/us/animation/seasons/20/episode-30-the-ol-raise-and-switch",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "pokemon-partners",
+        "restaurant-work"
+      ]
+    },
+    {
+      "id": "anime-s5k-729-001",
+      "text": "When Ash dresses up as a Pokémon to get near a runaway, Team Rocket nearly winds up taking home Ash instead. Which clownish Pokémon is he pretending to be?",
+      "correctCompletion": "Mr. Mime",
+      "sourceName": "Apple TV licensed synopsis: Pokémon, ‘It’s Mr. Mime Time’",
+      "sourceUrl": "https://tv.apple.com/us/episode/its-mr-mime-time/umc.cmc.6bh7mkt0apb1ywnj2jo1mt66p?showId=umc.cmc.721uypshyjjv0u0zbet4rqu71",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "disguises",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-729-002",
+      "text": "Ash has long conversations with Volcanion in Pokémon: Volcanion and the Mechanical Marvel. Why did Ash’s actor say she had to imagine the other half of those conversations?",
+      "correctCompletion": "The guest recorded separately",
+      "sourceName": "Animate Times: Rica Matsumoto on Volcanion and the Mechanical Marvel",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1468544991",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-744-001",
+      "text": "In Pokémon the Series: Black & White, Team Rocket dresses as tour guides to lure Ash into a factory. What unlimited prize do they promise him?",
+      "correctCompletion": "All-you-can-eat honey sweets",
+      "sourceName": "TV Tokyo: Pokémon Best Wishes Decolora Adventure episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon_bw/episodes/episodes11/",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-744-002",
+      "text": "In Pokémon: Diamond and Pearl, Ash’s Pikachu impersonates a missing Pikachu named Sugar. What job does Sugar usually do for the grandmother he’s trying to fool?",
+      "correctCompletion": "Helps bake cakes",
+      "sourceName": "TV Tokyo: Pokémon Diamond and Pearl episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/pokemon_dp/episodes/episodes02/index.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-768-005",
+      "text": "Ash and Misty both lay claim to the same wild Clauncher. Instead of having their Pokémon fight each other, what do they compete at to settle it?",
+      "correctCompletion": "Fishing",
+      "sourceName": "TV Tokyo: Pokémon Journeys final episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "pokemon"
+      ]
+    },
+    {
+      "id": "anime-s5k-771-001",
+      "text": "A Magnemite in Pokémon Journeys is so picky that it only feeds on electricity from one type of object. What does it prefer?",
+      "correctCompletion": "Old-fashioned devices",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode archive, page 6",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_6.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "technology"
+      ]
+    },
+    {
+      "id": "anime-s5k-771-002",
+      "text": "Ash wants Gengar to grow to its giant Gigantamax form in Pokémon Journeys. A trip to the woods will help him gather mushrooms for what?",
+      "correctCompletion": "A special soup",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode archive, page 6",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_6.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "pokemon"
+      ]
+    },
+    {
+      "id": "anime-s5k-771-003",
+      "text": "A pair of repair workers arrive at the lab in Pokémon Journeys with Plusle and Minun in tow. What's broken at the lab that they’re supposed to fix?",
+      "correctCompletion": "The plumbing",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode archive, page 9",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_9.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "work",
+        "pokemon"
+      ]
+    },
+    {
+      "id": "anime-s5k-775-003",
+      "text": "Misty drops Psyduck off at a Pokémon day care with two instructions. One is to give him a sharper expression. What does she hope he’ll finally learn to do?",
+      "correctCompletion": "Think for himself",
+      "sourceName": "TV Tokyo: Pokémon original-series archive, page eleven",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pokemon/poke_en/epi_en/enepi/index_11.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "pokemon",
+        "comedy",
+        "training"
+      ]
+    },
+    {
+      "id": "anime-s5k-786-001",
+      "text": "Goh’s Magikarp looks out of shape for a high-jump contest in Pokémon Journeys. What does Goh use from the reigning champion to train it?",
+      "correctCompletion": "A workout video",
+      "sourceName": "TV Tokyo: Pokémon Journeys episode archive, page thirteen",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_13.html",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "training",
+        "pokemon",
+        "competition"
+      ]
+    },
+    {
+      "id": "anime-s5k-789-001",
+      "text": "Kyogre ended up in Pokémon: Dragonite and the Special Delivery after the writer loved something the director submitted. What convinced the writer to put the legendary Pokémon in the script?",
+      "correctCompletion": "An early concept drawing",
+      "sourceName": "Anime Hack: Pokémon Special Delivery director and writer interview",
+      "sourceUrl": "https://anime.eiga.com/news/123249/",
+      "category": "pokemon",
+      "difficulty": "medium",
+      "tags": [
+        "pokemon",
+        "adaptation",
+        "art"
+      ]
+    },
+    {
+      "id": "anime-s5k-799-004",
+      "text": "Mallow’s first taste test for a legendary Alolan stew goes horribly in Pokémon Sun & Moon. Ash helps her hunt for a rare ingredient that's out of season. What kind of ingredient is it?",
+      "correctCompletion": "Nectar",
+      "sourceName": "TV Tokyo: Pokémon Sun & Moon, Mallow’s cooking episode",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/24340_201703161855.html",
+      "category": "pokemon",
+      "difficulty": "easy",
+      "tags": [
+        "pokemon",
+        "food",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-308-001",
+      "text": "Grizzly takes Polar Bear shopping in Polar Bear Café. Because he’ll be asleep for so long, he can’t decide which ____ to buy for hibernation.",
+      "correctCompletion": "Pillow",
+      "sourceName": "TV Tokyo: Polar Bear Café episode archive, page 3",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes03/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "hibernation",
+        "shopping",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-308-003",
+      "text": "Panda and friends win the jackpot in a Polar Bear Café raffle. Before they know it, they’re helping the café with what end-of-year job?",
+      "correctCompletion": "A deep clean",
+      "sourceName": "TV Tokyo: Polar Bear Café episode archive, page 3",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes03/",
+      "category": "polar-bear-cafe",
+      "difficulty": "medium",
+      "tags": [
+        "chores",
+        "holidays",
+        "raffles"
+      ]
+    },
+    {
+      "id": "anime-s5k-344-004",
+      "text": "In Polar Bear Café, Panda wrecks something his mom has only just planted and has to find replacement flowers. What had she planted?",
+      "correctCompletion": "Tulips",
+      "sourceName": "TV Tokyo: Polar Bear Café episode archive, episodes 39–50",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes04/",
+      "category": "polar-bear-cafe",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "domestic-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-344-005",
+      "text": "Grizzly gets dragged out of hibernation again in Polar Bear Café. What winter chore does he come to the café to help with?",
+      "correctCompletion": "Clearing snow off the café",
+      "sourceName": "TV Tokyo: Polar Bear Café episode archive, episodes 39–50",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes04/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "seasonal-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-392-006",
+      "text": "In Polar Bear Café, one zoo animal is tired of visitors walking right past him. What does he ask the zoo to create in his honor?",
+      "correctCompletion": "An official Llama Day",
+      "sourceName": "TV Tokyo: Polar Bear Café episodes 27–38",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes03/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "zoo"
+      ]
+    },
+    {
+      "id": "anime-s5k-424-004",
+      "text": "Panda asks for a different job in Polar Bear Café. His zoo puts him in a new exhibit rather than giving him a desk. Which animal does he have to stand in for first?",
+      "correctCompletion": "A badger",
+      "sourceName": "TV Tokyo official Polar Bear Café archive, episodes 14–26",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/sp/episodes/episodes02/",
+      "category": "polar-bear-cafe",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "zoo",
+        "job"
+      ]
+    },
+    {
+      "id": "anime-s5k-424-006",
+      "text": "In Polar Bear Café, Llama and his friends make a trip to his old hometown to dig up something he left there as a kid. What are they looking for?",
+      "correctCompletion": "A time capsule",
+      "sourceName": "TV Tokyo official Polar Bear Café archive, episodes 39–50",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes04/",
+      "category": "polar-bear-cafe",
+      "difficulty": "easy",
+      "tags": [
+        "plot",
+        "childhood",
+        "search"
+      ]
+    },
+    {
+      "id": "anime-s5k-455-001",
+      "text": "Daisuke Ono made such a convincing licking noise in a Polar Bear Café test that the sound director kept it. What was the llama trying to operate with his tongue?",
+      "correctCompletion": "A smartphone",
+      "sourceName": "Animate Times: Daisuke Ono on voicing Polar Bear Café’s Llama",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1343674389",
+      "category": "polar-bear-cafe",
+      "difficulty": "medium",
+      "tags": [
+        "animals",
+        "comedy",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-427-005",
+      "text": "Pompo: The Cinéphile cut a scene in which Nathalie comes home crying over the film she's been working on. What had just happened to her work?",
+      "correctCompletion": "Too many of her scenes were cut",
+      "sourceName": "GIGAZINE: director Takayuki Hirao on Pompo: The Cinéphile",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20210720-pompo-the-cinephile-takayuki-hirao-interview",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "adaptation",
+        "pompo"
+      ]
+    },
+    {
+      "id": "anime-s5k-427-006",
+      "text": "With recording already done, how small a cut did the director of Pompo: The Cinéphile say he was willing to make to a line to save time?",
+      "correctCompletion": "A single sound",
+      "sourceName": "ComingSoon: Takayuki Hirao on Pompo: The Cinéphile",
+      "sourceUrl": "https://www.comingsoon.net/anime/features/1217703-interview-pompo-the-cinephile-director-takayuki-hirao",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "voice-acting",
+        "pompo"
+      ]
+    },
+    {
+      "id": "anime-s5k-560-001",
+      "text": "Pompo’s voice actor left her audition thinking she’d blown it. What did the Pompo: The Cinéphile director keep asking her to do that actually meant he was interested?",
+      "correctCompletion": "Record different versions of Pompo",
+      "sourceName": "Animate Times / Pompo: The Cinéphile fifth-anniversary talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1780287686",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "audition",
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "anime-s5k-560-002",
+      "text": "Pompo: The Cinéphile is about making a film that won’t quite stay finished. What inconvenience did Gene’s actor experience that made real life feel like the movie?",
+      "correctCompletion": "He was called back to record more",
+      "sourceName": "Animate Times / Takayuki Hirao and Ryoichiro Matsuo interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1622707785&p=2",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "voice-recording",
+        "film-within-film"
+      ]
+    },
+    {
+      "id": "anime-s5k-666-003",
+      "text": "The editor on Pompo: The Cinéphile had ideas for better dialogue before the final voice track existed. How did he show the director exactly where his proposed lines would go?",
+      "correctCompletion": "With on-screen captions",
+      "sourceName": "Anime Hack – Takayuki Hirao and Tsuyoshi Imai on editing Pompo, part 1",
+      "sourceUrl": "https://anime.eiga.com/news/113592/",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "film-editing",
+        "script-revisions"
+      ]
+    },
+    {
+      "id": "anime-s5k-666-004",
+      "text": "Pompo: The Cinéphile’s director used another anime film as an example of getting the opening moving without rushing the story. Which movie follows Suzu and starts with brisk narration?",
+      "correctCompletion": "In This Corner of the World",
+      "sourceName": "Anime Hack – Takayuki Hirao and Tsuyoshi Imai on editing Pompo, part 2",
+      "sourceUrl": "https://anime.eiga.com/news/113608/",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "film-influences"
+      ]
+    },
+    {
+      "id": "anime-s5k-778-004",
+      "text": "Gene imagines editing as swinging a blade in Pompo: The Cinéphile. Instead of adding drawings to make the swing look sharper, what does the editor say he can do?",
+      "correctCompletion": "Remove a single frame",
+      "sourceName": "Anime Hack: Pompo director and editor discussion, part two",
+      "sourceUrl": "https://anime.eiga.com/news/113608/",
+      "category": "pompo-the-cinephile",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "film",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-355-001",
+      "text": "Drawing Pop Team Epic as a fake video game sounded simple until the artist had to redraw it about eleven times. Which tiny facial detail was holding him up?",
+      "correctCompletion": "The characters’ eyes",
+      "sourceName": "Denfaminicogamer: Interview with Pop Team Epic pixel animator Makoto Yamashita",
+      "sourceUrl": "https://news.denfaminicogamer.jp/interview/180313",
+      "category": "pop-team-epic",
+      "difficulty": "easy",
+      "tags": [
+        "pixel-art",
+        "animation",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-355-002",
+      "text": "One Pop Team Epic animator got the original strips and was told to make whatever he wanted. Why was he going to have to imagine the jokes from the pictures alone?",
+      "correctCompletion": "He didn’t know Japanese",
+      "sourceName": "Animate Times: Interview with Pop Team Epic producer Kotaro Sudo",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1517584766",
+      "category": "pop-team-epic",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "comics",
+        "visual-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-355-003",
+      "text": "Other Pop Team Epic animators would normally start by sending a script or storyboard. What did the Bob Epic Team duo send as their first draft instead?",
+      "correctCompletion": "The finished animated segment",
+      "sourceName": "Animate Times: Interview with Pop Team Epic producer Kotaro Sudo",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1517584766",
+      "category": "pop-team-epic",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "staff-stories",
+        "visual-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-398-001",
+      "text": "Pop Team Epic commissioned a felt animation segment. Instead of leading with puppet designs or storyboards, what did the artists hand the producer to set to music?",
+      "correctCompletion": "Song lyrics",
+      "sourceName": "Animate Times interview: Pop Team Epic producer Kotaro Sudo",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1517584766",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "animation",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-398-002",
+      "text": "To promote Pop Team Epic, two people were paid to copy the same comic panel by hand over and over. They had a rubber stamp. What were they stamping it on?",
+      "correctCompletion": "Sticky notes",
+      "sourceName": "Animate Times: on-site account of the Pop Team Epic copy-and-paste promotion",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1515430763",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "promotion",
+        "comedy",
+        "merchandise"
+      ]
+    },
+    {
+      "id": "anime-s5k-569-004",
+      "text": "Sega released a crossover promo with the voices of Kazuma Kiryu and Goro Majima. Which anime’s cartoon style did Sega use to redraw the Like a Dragon characters for it?",
+      "correctCompletion": "Pop Team Epic",
+      "sourceName": "Sega: Like a Dragon × Pop Team Epic",
+      "sourceUrl": "https://ryu-ga-gotoku.com/info/detail/000052.html",
+      "category": "pop-team-epic",
+      "difficulty": "easy",
+      "tags": [
+        "merchandise",
+        "video-games"
+      ]
+    },
+    {
+      "id": "anime-s5k-710-001",
+      "text": "The producer of Pop Team Epic had a fallback for spare seconds after they’d adjusted the timing of all the jokes. What could the characters draw to fill that time?",
+      "correctCompletion": "Paper fortunes",
+      "sourceName": "Animate Times: Pop Team Epic producer Kotaro Sudo interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1517584766",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "editing"
+      ]
+    },
+    {
+      "id": "anime-s5k-710-002",
+      "text": "The team behind a weird-looking Pop Team Epic segment figured viewers might assume the main studio had drawn it. What did they learn would appear on-screen and spoil that cover?",
+      "correctCompletion": "Their own studio credit",
+      "sourceName": "JDN: Kamikaze Douga and AC-bu roundtable",
+      "sourceUrl": "https://www.japandesign.ne.jp/column/tsukuru-kamikaze-acbu/",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-710-003",
+      "text": "Pop Team Epic’s sketches didn’t go straight into episodes as each one arrived. Before scheduling them, how much of the series did the series composer have on hand to rearrange?",
+      "correctCompletion": "A whole season’s worth",
+      "sourceName": "JDN: Kamikaze Douga and AC-bu roundtable",
+      "sourceUrl": "https://www.japandesign.ne.jp/column/tsukuru-kamikaze-acbu/",
+      "category": "pop-team-epic",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "editing"
+      ]
+    },
+    {
+      "id": "anime-s5k-532-001",
+      "text": "What was POPIN Q’s future character designer drawing in his spare time when he caught the attention of Toei’s director and producer?",
+      "correctCompletion": "Pretty Cure fan art",
+      "sourceName": "Animate Times: Kouhaku Kuroboshi on POPIN Q",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1482457360",
+      "category": "popin-q",
+      "difficulty": "medium",
+      "tags": [
+        "fan-art",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-532-002",
+      "text": "POPIN Q’s dance costumes look like magical transformations. What ordinary fastener did the designer put in them to make it clear the girls could put them on by themselves?",
+      "correctCompletion": "Zippers",
+      "sourceName": "Animate Times: Kouhaku Kuroboshi on POPIN Q",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1482457360",
+      "category": "popin-q",
+      "difficulty": "easy",
+      "tags": [
+        "costumes",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-277-006",
+      "text": "Chimney Town: Frozen in Time simulated falling roof tiles for a chase. Which tiles had to be animated again by hand?",
+      "correctCompletion": "The ones that hit the characters",
+      "sourceName": "Cartoon Brew: Chimney Town director Yusuke Hirota interview",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/chimney-town-frozen-in-time-yusuke-hirota-interview-262780.html",
+      "category": "poupelle-of-chimney-town",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "animation",
+        "chase-sequence"
+      ]
+    },
+    {
+      "id": "anime-s5k-375-003",
+      "text": "The Powerpuff Girls Z abandon their picnic because Fuzzy Lumpkins claims the whole mountain. Back in town, what marks do they find telling them he’s claimed parts of the city too?",
+      "correctCompletion": "His handprints",
+      "sourceName": "TV Tokyo’s Powerpuff Girls Z early episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/ppgz/episodes/episodes1/",
+      "category": "powerpuff-girls-z",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-375-004",
+      "text": "A taste of fruit brings back Mojo Jojo’s childhood memories of the zoo in Powerpuff Girls Z. What does he bite into?",
+      "correctCompletion": "An orange",
+      "sourceName": "TV Tokyo’s Powerpuff Girls Z early episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/ppgz/episodes/episodes1/",
+      "category": "powerpuff-girls-z",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-375-005",
+      "text": "A villainous hairdresser takes away the heroes’ ability to use their gear in Powerpuff Girls Z. What salon product does he stop it with?",
+      "correctCompletion": "Extra-hold hair gel",
+      "sourceName": "TV Tokyo’s Powerpuff Girls Z early episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/ppgz/episodes/episodes1/",
+      "category": "powerpuff-girls-z",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-600-002",
+      "text": "In Pretty Boy Detective Club, the detectives get an invitation to a mysterious casino. What’s odd about both the people gambling and the people working there?",
+      "correctCompletion": "They look like middle schoolers",
+      "sourceName": "Pretty Boy Detective Club official episode 4 guide",
+      "sourceUrl": "https://bishonen-tanteidan.com/story/?id=ep4",
+      "category": "pretty-boy-detective-club",
+      "difficulty": "medium",
+      "tags": [
+        "detective-story",
+        "secret-venue"
+      ]
+    },
+    {
+      "id": "anime-s5k-600-003",
+      "text": "Someone leaves an oversized object with no note in the Pretty Boy Detective Club’s art room. What traditional Japanese game accessory is it?",
+      "correctCompletion": "A decorated badminton-like paddle",
+      "sourceName": "Pretty Boy Detective Club official episode 8 guide",
+      "sourceUrl": "https://bishonen-tanteidan.com/story/?id=ep8",
+      "category": "pretty-boy-detective-club",
+      "difficulty": "hard",
+      "tags": [
+        "anonymous-gift",
+        "school-mystery"
+      ]
+    }
+  ]
+}

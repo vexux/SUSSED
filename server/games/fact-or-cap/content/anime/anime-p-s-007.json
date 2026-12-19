@@ -1,0 +1,1295 @@
+{
+  "contentPackId": "anime-p-s-007",
+  "questions": [
+    {
+      "id": "anime-s5k-278-001",
+      "text": "Two TV reporters in Go! Princess PreCure settle a doughnut contest with a race. What do they have to wear that makes them both fall over?",
+      "correctCompletion": "Their own mascot costumes",
+      "sourceName": "Toei Animation: Go! Princess PreCure, episode 12",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/princess_precure/episode/summary/12/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "competition",
+        "television"
+      ]
+    },
+    {
+      "id": "anime-s5k-278-005",
+      "text": "Witchy PreCure! has a festival where kids chase a magical bird. It normally enjoys the game, so why is it so miserable this year?",
+      "correctCompletion": "A toothache",
+      "sourceName": "Toei Animation: Witchy PreCure!, episode 38",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/mahotsukai_precure/episode/summary/38/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "festivals",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-312-003",
+      "text": "A Halloween broom becomes a monster in Star Detective PreCure!, but it still loves cleaning. What do the girls use to distract it?",
+      "correctCompletion": "Fallen leaves",
+      "sourceName": "Toei Animation: Star Detective PreCure!, episode 39",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/precure/episode/39/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "magic",
+        "halloween",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-312-004",
+      "text": "Nozomi's lunch is already gone in Yes! PreCure 5. A friend gives her a Japanese sweet to cheer her up, and the soft toy she picked up eats that too. What was the sweet?",
+      "correctCompletion": "Bean daifuku",
+      "sourceName": "Toei Animation: Yes! PreCure 5, episode 21",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/yes_precure5/episode/summary/21/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "fairies",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-312-005",
+      "text": "In Witchy PreCure!, a fairy spy sneaks into Mirai’s house. He’d go unnoticed if he could resist the smell of honey. What does he get caught eating?",
+      "correctCompletion": "Pancakes",
+      "sourceName": "Toei Animation: Witchy PreCure!, episode 36",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/mahotsukai_precure/episode/summary/36/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "magic",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-348-001",
+      "text": "At a banquet in Delicious Party Pretty Cure, Yui wants everyone to transform and use a magical wand. Nothing is attacking them. What ordinary party chore needs that much power?",
+      "correctCompletion": "Lighting the cake candles",
+      "sourceName": "Toei Animation: Delicious Party Pretty Cure episode 45",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/delicious-party_precure//episode/summary/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "party-scenes",
+        "food",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-348-002",
+      "text": "To attract more food fairies in Delicious Party Pretty Cure, Ran doesn’t lay out a magic lure. What deal does her family restaurant run instead?",
+      "correctCompletion": "A second dish half-price",
+      "sourceName": "Toei Animation: Delicious Party Pretty Cure episode 7",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/delicious-party_precure/episode/7/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "restaurants",
+        "magic",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-348-003",
+      "text": "One Delicious Party Pretty Cure monster looks like two kitchen utensils stuck together. One’s a soup ladle. What utensil for scooping another staple food makes up the other half?",
+      "correctCompletion": "A rice paddle",
+      "sourceName": "Toei Animation: Delicious Party Pretty Cure episode 17",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/delicious-party_precure/episode/summary/17/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "kitchen",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-389-001",
+      "text": "The team in Tropical-Rouge! Pretty Cure briefly holds a park monster still instead of finishing the fight. What do they use the time to do?",
+      "correctCompletion": "Eat their packed lunches",
+      "sourceName": "Toei Animation: Tropical-Rouge! Pretty Cure episode 8",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/tropical-rouge_precure/episode/summary/8/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-389-002",
+      "text": "In Tropical-Rouge! Pretty Cure, old classmates return for a treasure they stashed a decade ago. What animal-shaped ornament is hiding it?",
+      "correctCompletion": "A penguin",
+      "sourceName": "Toei Animation: Tropical-Rouge! Pretty Cure episode 6",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/tropical-rouge_precure/episode/summary/6/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "prop",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-389-003",
+      "text": "The villains in Delicious Party Pretty Cure may be using Ran’s food posts to pick restaurants to raid for fairies. How does she decide she can keep reviewing the food without putting them on the trail?",
+      "correctCompletion": "Order it to go",
+      "sourceName": "Toei Animation: Delicious Party Pretty Cure episode 8",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/delicious-party_precure/episode/summary/8/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "food",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-408-007",
+      "text": "Everyone’s eating at the campground in Delicious Party Pretty Cure when the latest villain ruins lunch. The dishes turn into what?",
+      "correctCompletion": "Blocks",
+      "sourceName": "Toei Animation official Delicious Party Pretty Cure episode 25",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/delicious-party_precure/episode/summary/25/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "food",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-417-006",
+      "text": "A sponge cake bigger than a person collapses during a public experiment in KiraKira Pretty Cure. Which tiny animals do the salvaged crumbs become as cake pops?",
+      "correctCompletion": "Baby chicks",
+      "sourceName": "Toei Animation KiraKira Pretty Cure à la Mode official episode 28",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/precure_alamode/episode/28/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "baking",
+        "invention"
+      ]
+    },
+    {
+      "id": "anime-s5k-430-001",
+      "text": "A used-book dealer's gold medal goes missing in Star Detective Precure. What game had he played well enough to win it?",
+      "correctCompletion": "Darts",
+      "sourceName": "Toei Animation: Star Detective Precure episode 36",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/precure/episode/36/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "mystery",
+        "sports",
+        "pretty-cure"
+      ]
+    },
+    {
+      "id": "anime-s5k-430-002",
+      "text": "A thief walks into a pastry shop in Star Detective Precure looking for a magical jewel. Instead of the till, which object does she announce she'll steal?",
+      "correctCompletion": "A photograph",
+      "sourceName": "Toei Animation: Star Detective Precure episode 23",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/precure/episode/23/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "mystery",
+        "props",
+        "pretty-cure"
+      ]
+    },
+    {
+      "id": "anime-s5k-430-003",
+      "text": "At an omelet-rice restaurant in Delicious Party Pretty Cure, a villain grabs a food fairy and summons a monster. Which piece of cookware does it resemble?",
+      "correctCompletion": "A frying pan",
+      "sourceName": "Toei Animation: Delicious Party Pretty Cure episode 1",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/delicious-party_precure/episode/summary/1/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "episode",
+        "pretty-cure"
+      ]
+    },
+    {
+      "id": "anime-s5k-461-003",
+      "text": "In Witchy Pretty Cure!, a remedial magic lesson sets its students an improbably domestic task. What do they have to prepare with their enchanted kettle?",
+      "correctCompletion": "Tea",
+      "sourceName": "Toei Animation: Witchy Pretty Cure! episode 5 official synopsis",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/mahotsukai_precure/episode/summary/5/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "magic",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-461-004",
+      "text": "In Star Detective Precure!, the investigators eat magical gummy candy and can suddenly interview a witness nobody else would question. What kind of animal do they talk to?",
+      "correctCompletion": "A cat",
+      "sourceName": "Toei Animation: Star Detective Precure! episode 3 official synopsis",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv//precure/episode/3/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "mystery",
+        "animals",
+        "candy"
+      ]
+    },
+    {
+      "id": "anime-s5k-486-001",
+      "text": "While the girls make pancakes for lunch in Yes! PreCure 5 GoGo!, Urara reaches for a seasoning Kurumi absolutely does not want in the batter. What is it?",
+      "correctCompletion": "Curry powder",
+      "sourceName": "Toei Animation: Yes! PreCure 5 GoGo!, episode 21",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/precure5_gogo/episode/21/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-486-002",
+      "text": "Komachi knows the answer on a rigged TV quiz show in Yes! PreCure 5 GoGo!. What part of the set comes alive and runs away before she can answer?",
+      "correctCompletion": "The answer buzzer",
+      "sourceName": "Toei Animation: Yes! PreCure 5 GoGo!, episode 36",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/precure5_gogo/episode/36/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "games",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-486-003",
+      "text": "Syrup says he doesn’t make deliveries off the clock in Yes! PreCure 5 GoGo!. Nozomi talks him into taking an urgent item to Urara at her movie audition. What does she need?",
+      "correctCompletion": "Her script",
+      "sourceName": "Toei Animation: Yes! PreCure 5 GoGo!, episode 4",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/precure5_gogo/episode/4/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "acting",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-504-001",
+      "text": "The closing credits of Star Detective Precure! start with streaks and picture noise. What worn-out object were the artists trying to make the picture look like?",
+      "correctCompletion": "A VHS tape",
+      "sourceName": "CGWORLD: Star Detective Precure! ending, direction",
+      "sourceUrl": "https://cgworld.jp/article/335-meitanteiprecure01.html",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "visual-effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-504-002",
+      "text": "In the Star Detective Precure! credits, Pochitan’s dance was animated by hand, not captured from a dancer. The animator made it look like what kind of learner was copying the moves?",
+      "correctCompletion": "A baby",
+      "sourceName": "CGWORLD: Star Detective Precure! ending, animation",
+      "sourceUrl": "https://cgworld.jp/article/335-meitanteiprecure03.html",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "choreography"
+      ]
+    },
+    {
+      "id": "anime-s5k-591-004",
+      "text": "Kirara steps away from modeling in Go! Princess Precure. Her friends throw her a surprise party that lets them show off their own dreams. What kind of show do they put on?",
+      "correctCompletion": "A fashion show",
+      "sourceName": "Toei Animation: Go! Princess Precure episode 43",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/princess_precure/episode/43/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "fashion",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-591-005",
+      "text": "The team in KiraKira Precure A La Mode decorates a new pastry shop with magic from a pot. To fit the bakery theme, what does the stuff coming out look like?",
+      "correctCompletion": "Whipped cream",
+      "sourceName": "Toei Animation: KiraKira Precure A La Mode episode 8",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/precure_alamode/episode/summary/8/",
+      "category": "pretty-cure",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-633-004",
+      "text": "Nagisa puts on an impressive burst of speed at sports day in Futari wa Pretty Cure. It isn’t down to a training trick. What does she admit she was in such a hurry to do?",
+      "correctCompletion": "Eat her lunch",
+      "sourceName": "Toei Animation: Futari wa Pretty Cure Episode 34",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/precure/episode/34/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "food",
+        "relay"
+      ]
+    },
+    {
+      "id": "anime-s5k-637-003",
+      "text": "The director of Pretty Cure and Réfi’s Wonder Night! wrote new code to animate faces. The old system had a memorable bug: a big change to the mouth could make what pop right out?",
+      "correctCompletion": "The eyeballs",
+      "sourceName": "CGWORLD: Hiroshi Miyamoto on Pretty Cure and Réfi’s Wonder Night!",
+      "sourceUrl": "https://cgworld.jp/interview/1602-cgwaward-miyamoto.html",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "digital-animation",
+        "faces",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-677-003",
+      "text": "A spell swaps people into animal bodies in Fresh Pretty Cure! What local business gets swamped with the confused victims?",
+      "correctCompletion": "A veterinary clinic",
+      "sourceName": "Toei Animation: Fresh Pretty Cure! episode 10",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/fresh_precure/episode/10/",
+      "category": "pretty-cure",
+      "difficulty": "medium",
+      "tags": [
+        "pretty-cure",
+        "magic",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-395-002",
+      "text": "Two idol groups draw lots to put someone in charge of a struggling business for the day in Pretty Rhythm. What does Siyun end up running?",
+      "correctCompletion": "A zoo",
+      "sourceName": "TV Tokyo: Pretty Rhythm Dear My Future, 28 July 2012",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201207/21577_201207281000.html",
+      "category": "pretty-rhythm",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "job"
+      ]
+    },
+    {
+      "id": "anime-s5k-362-006",
+      "text": "Business slows at an android-run café in Prima Doll, so the staff put together a musical revue. Where do they go for showmanship tips?",
+      "correctCompletion": "The red-light district",
+      "sourceName": "ANIPLUS Asia’s official Prima Doll episode guide",
+      "sourceUrl": "https://www.aniplus-asia.com/show/prima-doll/",
+      "category": "prima-doll",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "music",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-611-005",
+      "text": "Princess Arete finds a way out of her tower without waiting for rescue. What does she read that helps her locate a secret passage?",
+      "correctCompletion": "An ancient document",
+      "sourceName": "Japanese Film Database: Princess Arete, Studio 4°C listing",
+      "sourceUrl": "https://jfdb.jp/title/7964",
+      "category": "princess-arete",
+      "difficulty": "medium",
+      "tags": [
+        "castle-escape",
+        "resourcefulness"
+      ]
+    },
+    {
+      "id": "anime-s5k-349-001",
+      "text": "Pecorine thinks her friend’s in danger and bursts into her room ready to fight. The thing she actually beats up in Princess Connect! Re:Dive is ____.",
+      "correctCompletion": "Her friend’s favorite stuffed toy",
+      "sourceName": "ANIPLUS Asia: Princess Connect! Re:Dive episode guide",
+      "sourceUrl": "https://www.aniplus-asia.com/show/princess-connect-redive/",
+      "category": "princess-connect-redive",
+      "difficulty": "easy",
+      "tags": [
+        "comic-misunderstandings",
+        "fantasy",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-349-002",
+      "text": "In Princess Connect! Re:Dive, a tavern owner looks like he’s under a spell. He isn’t speaking in tongues. Which dessert is he frantically making?",
+      "correctCompletion": "Pudding",
+      "sourceName": "ANIPLUS Asia: Princess Connect! Re:Dive episode guide",
+      "sourceUrl": "https://www.aniplus-asia.com/show/princess-connect-redive/",
+      "category": "princess-connect-redive",
+      "difficulty": "easy",
+      "tags": [
+        "restaurants",
+        "food",
+        "supernatural"
+      ]
+    },
+    {
+      "id": "anime-s5k-349-003",
+      "text": "Three hungry adventurers show up at a restaurant in Princess Connect! Re:Dive, but the regular menu is completely sold out. Where did all the food go?",
+      "correctCompletion": "Their friend Pecorine ate it",
+      "sourceName": "ANIPLUS Asia: Princess Connect! Re:Dive episode guide",
+      "sourceUrl": "https://www.aniplus-asia.com/show/princess-connect-redive/",
+      "category": "princess-connect-redive",
+      "difficulty": "easy",
+      "tags": [
+        "restaurants",
+        "food",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-496-004",
+      "text": "The adventurers of Princess Connect! Re:Dive have finished a day of farm work when they find a girl by the road. Which staple crop does their guild grow for itself?",
+      "correctCompletion": "Rice",
+      "sourceName": "Cygames: Princess Connect! Re:Dive, season 2 episode 7",
+      "sourceUrl": "https://anime.priconne-redive.jp/story/ep_07.html",
+      "category": "princess-connect-redive",
+      "difficulty": "medium",
+      "tags": [
+        "episode-plot",
+        "farming"
+      ]
+    },
+    {
+      "id": "anime-s5k-496-005",
+      "text": "The Gourmet Guild lands the top prize in a shopping district raffle in Princess Connect! Re:Dive. It’s not a banquet. Where does it send the whole group?",
+      "correctCompletion": "To the beach",
+      "sourceName": "Cygames: Princess Connect! Re:Dive, season 1 episode 9",
+      "sourceUrl": "https://anime.priconne-redive.jp/archive/1st/story/id_09.html",
+      "category": "princess-connect-redive",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "contest"
+      ]
+    },
+    {
+      "id": "anime-s5k-681-003",
+      "text": "A monster blocks supplies to town in Princess Connect! Re:Dive. Which breakfast item is missing from Karyl’s table when she realizes something’s wrong?",
+      "correctCompletion": "Bread",
+      "sourceName": "Cygames: Princess Connect! Re:Dive episode 12",
+      "sourceUrl": "https://anime.priconne-redive.jp/archive/1st/story/id_12.html",
+      "category": "princess-connect-redive",
+      "difficulty": "easy",
+      "tags": [
+        "princess-connect-redive",
+        "food",
+        "adventure"
+      ]
+    },
+    {
+      "id": "anime-s5k-681-004",
+      "text": "The credits for Princess Connect! Re:Dive list a director for something most fantasy anime would leave to the general animation team. What does this specialist oversee?",
+      "correctCompletion": "The cooking scenes",
+      "sourceName": "Cygames: Princess Connect! Re:Dive season 2 episode 1",
+      "sourceUrl": "https://anime.priconne-redive.jp/story/ep_01.html",
+      "category": "princess-connect-redive",
+      "difficulty": "medium",
+      "tags": [
+        "princess-connect-redive",
+        "food",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-671-003",
+      "text": "In Princess Jellyfish, Kuranosuke proposes making and selling jellyfish-inspired dresses. What does he hope they can buy with the profits?",
+      "correctCompletion": "Their apartment building",
+      "sourceName": "Princess Jellyfish official site – story guide",
+      "sourceUrl": "https://kuragehime.net/story.html",
+      "category": "princess-jellyfish",
+      "difficulty": "easy",
+      "tags": [
+        "fashion",
+        "fundraising"
+      ]
+    },
+    {
+      "id": "anime-s5k-671-004",
+      "text": "In Princess Jellyfish, the tenants duck out of sight when a developer comes to their building. The developer doesn’t have to threaten them to get them out. What lures them back?",
+      "correctCompletion": "A souvenir gift",
+      "sourceName": "Princess Jellyfish official site – story guide",
+      "sourceUrl": "https://kuragehime.net/story.html",
+      "category": "princess-jellyfish",
+      "difficulty": "medium",
+      "tags": [
+        "comedy",
+        "apartment-life"
+      ]
+    },
+    {
+      "id": "anime-s5k-434-005",
+      "text": "Ribbon Hero finds a way to give Osamu Tezuka's Princess Knight an actual cameo. Rather than inserting footage of the old anime, what does the new film show on screen?",
+      "correctCompletion": "One of the original manga comics",
+      "sourceName": "Animation Scoop: Yûki Igarashi on Ribbon Hero",
+      "sourceUrl": "https://www.animationscoop.com/interview-yuki-igarashi-on-honoring-a-manga-classic-with-ribbon-hero/",
+      "category": "princess-knight",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "cameo",
+        "ribbon-hero"
+      ]
+    },
+    {
+      "id": "anime-s5k-639-001",
+      "text": "Princess Knight’s sound crew didn’t bring a horse into the studio. They had a big sandbox and which kitchen objects to make the clop of hooves?",
+      "correctCompletion": "Bowls",
+      "sourceName": "Anime Hack – Susumu Aketagawa’s sound column, No. 56",
+      "sourceUrl": "https://anime.eiga.com/news/column/aketagawa_oto/114906/",
+      "category": "princess-knight",
+      "difficulty": "easy",
+      "tags": [
+        "sound-effects",
+        "classic-anime"
+      ]
+    },
+    {
+      "id": "anime-s5k-756-001",
+      "text": "When the orchestra recorded Princess Knight, the conductor could follow the beat by watching the film itself. What was punched into the composer's special print?",
+      "correctCompletion": "Timing marks for the beat",
+      "sourceName": "Anime Hack: Susumu Aketagawa on Princess Knight’s score",
+      "sourceUrl": "https://anime.eiga.com/news/column/aketagawa_oto/114724/",
+      "category": "princess-knight",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-278-003",
+      "text": "The hosts of an Idol Time PriPara promo show plan around a superstar guest. What odd bird is the first thing to turn up instead?",
+      "correctCompletion": "A shoebill",
+      "sourceName": "TV Tokyo: Idol Time PriPara episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+      "category": "pripara",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "television",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-278-006",
+      "text": "In Idol Time PriPara, Nino’s chance to enter an idol competition depends on winning another event fast enough to get there. What game is she playing first?",
+      "correctCompletion": "Softball",
+      "sourceName": "TV Tokyo: Idol Time PriPara episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+      "category": "pripara",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "scheduling",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-331-004",
+      "text": "The idol trainees in Idol Time PriPara pick up café shifts on tour. They sell out of something made from a special local rice before Yui heads out to restock. What’s the snack?",
+      "correctCompletion": "Rice balls",
+      "sourceName": "TV Tokyo: Idol Time PriPara episode guide, episodes 12–21",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+      "category": "pripara",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-331-005",
+      "text": "A robot starts a self-destruct countdown in Idol Time PriPara. The girls can’t just switch it off: they have to move the robot emotionally. How are they supposed to do that?",
+      "correctCompletion": "Give a live performance",
+      "sourceName": "TV Tokyo: Idol Time PriPara episode guide, episodes 12–21",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+      "category": "pripara",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "idol-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-331-006",
+      "text": "Just before the Grand Prix in Idol Time PriPara, the idols can win an item that gives them an advantage. What kind of race do they have to run first?",
+      "correctCompletion": "A scavenger race",
+      "sourceName": "TV Tokyo: Idol Time PriPara episode guide, episodes 12–21",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+      "category": "pripara",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "competition"
+      ]
+    },
+    {
+      "id": "anime-s5k-395-001",
+      "text": "PriPara’s Shion arrives on the idol scene with a world student championship already under her belt. Which board game did she win at?",
+      "correctCompletion": "Go",
+      "sourceName": "TV Tokyo: PriPara episode 14",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201410/21577_201410041000.html",
+      "category": "pripara",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "competition",
+        "games"
+      ]
+    },
+    {
+      "id": "anime-s5k-435-004",
+      "text": "To bring life to an empty shopping plaza in Idol Time PriPara, the girls recruit a cheerleader for a job that has nothing to do with cheering. What will she do?",
+      "correctCompletion": "Teach makeup",
+      "sourceName": "TV Tokyo: Idol Time PriPara episodes 2–11",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+      "category": "pripara",
+      "difficulty": "medium",
+      "tags": [
+        "makeup",
+        "episode",
+        "pripara"
+      ]
+    },
+    {
+      "id": "anime-s5k-435-005",
+      "text": "To see why the boys' idol venue draws a bigger crowd in Idol Time PriPara, the girls sneak in with a fan club. How do they get inside?",
+      "correctCompletion": "Through an underground tunnel",
+      "sourceName": "TV Tokyo: Idol Time PriPara episodes 2–11",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+      "category": "pripara",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "episode",
+        "pripara"
+      ]
+    },
+    {
+      "id": "anime-s5k-499-003",
+      "text": "One number in the PriPara: Prism Tours movie couldn’t afford a choreographer. Who worked out the steps and danced them to show the crew?",
+      "correctCompletion": "The film’s director",
+      "sourceName": "Animate Times: Masakazu Hishida screening Q&A",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1437790143",
+      "category": "pripara",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "choreography"
+      ]
+    },
+    {
+      "id": "anime-s5k-499-004",
+      "text": "The fans who attended a PriPara: Prism Tours screening ended up in the home-release extras. What did the producers record them doing?",
+      "correctCompletion": "Cheering during the songs",
+      "sourceName": "Animate Times: Masakazu Hishida screening Q&A",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1437790143",
+      "category": "pripara",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "home-video"
+      ]
+    },
+    {
+      "id": "anime-s5k-640-004",
+      "text": "The idols in Idol Time PriPara turn up to sing, but that day the venue won’t let them perform unless they win an entirely different contest. Which kind?",
+      "correctCompletion": "A quiz contest",
+      "sourceName": "TV Tokyo – Idol Time PriPara episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_2.html",
+      "category": "pripara",
+      "difficulty": "easy",
+      "tags": [
+        "idols",
+        "competition"
+      ]
+    },
+    {
+      "id": "anime-s5k-640-005",
+      "text": "When a runaway idol ducks into a room to escape her friends in PriPara, she accidentally reaches the controls for the whole park’s everyday environment. What can the room change overhead?",
+      "correctCompletion": "The weather",
+      "sourceName": "TV Tokyo – PriPara episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pripara/sp/episodes/index_5.html",
+      "category": "pripara",
+      "difficulty": "medium",
+      "tags": [
+        "idols",
+        "unusual-hideouts"
+      ]
+    },
+    {
+      "id": "anime-s5k-301-001",
+      "text": "Promare’s writer suddenly saw how to get the story from its opening action to the climax while eating a burger. What did he scribble the plan on?",
+      "correctCompletion": "A paper napkin",
+      "sourceName": "GIGAZINE: Hiroyuki Imaishi and Kazuki Nakashima after finishing Promare",
+      "sourceUrl": "https://gigazine.net/news/20190605-promare-hiroyuki-imaishi-kazuki-nakashima-interview/",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "production",
+        "breakthroughs"
+      ]
+    },
+    {
+      "id": "anime-s5k-301-002",
+      "text": "Promare’s writer pictured a fairly straight-faced rescue team putting out fires at the start. Which older TV series did he compare his original idea to?",
+      "correctCompletion": "Thunderbirds",
+      "sourceName": "GIGAZINE: Hiroyuki Imaishi and Kazuki Nakashima after finishing Promare",
+      "sourceUrl": "https://gigazine.net/news/20190605-promare-hiroyuki-imaishi-kazuki-nakashima-interview/",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "rescue",
+        "influences",
+        "television"
+      ]
+    },
+    {
+      "id": "anime-s5k-301-003",
+      "text": "Promare’s director caught a gag that a 3D animator slipped into a scene where Galo gets knocked away. What did the artist secretly change his eyes into?",
+      "correctCompletion": "Spirals",
+      "sourceName": "GIGAZINE: Hiroyuki Imaishi and Kazuki Nakashima after finishing Promare",
+      "sourceUrl": "https://gigazine.net/news/20190605-promare-hiroyuki-imaishi-kazuki-nakashima-interview/",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "visual-gags",
+        "character-expressions"
+      ]
+    },
+    {
+      "id": "anime-s5k-321-004",
+      "text": "Taichi Saotome was in the middle of working in a different medium when he got offered Lio’s role in Promare. Where was he standing when he heard the news?",
+      "correctCompletion": "In a backstage hallway",
+      "sourceName": "Animate Times: Kenichi Matsuyama and Taichi Saotome on Promare",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1558416456",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "casting",
+        "theater"
+      ]
+    },
+    {
+      "id": "anime-s5k-321-005",
+      "text": "Lio’s actor expected to match his Promare dialogue to animation already playing on the screen. What surprised him about the pictures in the booth?",
+      "correctCompletion": "They didn’t move",
+      "sourceName": "Animate Times: Kenichi Matsuyama and Taichi Saotome on Promare",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1558416456",
+      "category": "promare",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "animation",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-321-006",
+      "text": "The Promare home-video team printed a miniature copy of the original movie pamphlet. What mistakes did they deliberately leave in it?",
+      "correctCompletion": "The typos",
+      "sourceName": "Animate Times: Promare all-night event staff talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1583041700",
+      "category": "promare",
+      "difficulty": "easy",
+      "tags": [
+        "publishing",
+        "design",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-491-001",
+      "text": "Studio Trigger made a three-character animation to put before its movies, then decided it didn’t fit Promare. What was the animation meant to be?",
+      "correctCompletion": "A moving studio logo",
+      "sourceName": "Animate Times: Promare all-night staff screening, part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1583041700&p=2",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "branding"
+      ]
+    },
+    {
+      "id": "anime-s5k-491-002",
+      "text": "Watching the Promare staff commentary means hearing a lot about little visual mistakes. What job had the team just finished when they sat down to record it?",
+      "correctCompletion": "Making the retakes",
+      "sourceName": "Animate Times: Promare all-night staff screening",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1583041700",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-491-003",
+      "text": "At a Promare screening, Hiroyuki Imaishi joked that the people in the audience qualified to direct movies at his old studio. What had so many of them done?",
+      "correctCompletion": "Watched the film ten-plus times",
+      "sourceName": "Animate Times: Promare all-night staff screening",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1583041700",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "fandom"
+      ]
+    },
+    {
+      "id": "anime-s5k-582-003",
+      "text": "Promare’s animators thought the pink and green in an early shot might be temporary. What were they surprised to find was supposed to stay pink and green?",
+      "correctCompletion": "The flames",
+      "sourceName": "GIGAZINE: Promare staff screening Q&A",
+      "sourceUrl": "https://gigazine.net/news/20190601-promare/",
+      "category": "promare",
+      "difficulty": "easy",
+      "tags": [
+        "fire",
+        "color"
+      ]
+    },
+    {
+      "id": "anime-s5k-582-004",
+      "text": "The Promare soundtrack came with sleeve notes that did more than list tracks and credits. What did you get if you unfolded those notes all the way?",
+      "correctCompletion": "A fluorescent poster",
+      "sourceName": "GIGAZINE: Promare staff screening Q&A",
+      "sourceUrl": "https://gigazine.net/news/20190601-promare/",
+      "category": "promare",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "packaging"
+      ]
+    },
+    {
+      "id": "anime-s5k-700-004",
+      "text": "Promare’s writer got all three actors he wanted for the leads. In what kind of production had he already heard them deliver his lines?",
+      "correctCompletion": "Stage plays",
+      "sourceName": "Media Arts Current Contents: Kazuki Nakashima interview, part 2",
+      "sourceUrl": "https://mediag.bunka.go.jp/article/article-15013/",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "casting",
+        "theater"
+      ]
+    },
+    {
+      "id": "anime-s5k-782-001",
+      "text": "Promare’s character designer stayed involved through coloring and compositing. His unusual extra credit ended in ‘Boy.’ Which color effect did the credit name?",
+      "correctCompletion": "Gradient",
+      "sourceName": "Anime Hack: Promare staff roundtable on color and CG",
+      "sourceUrl": "https://anime.eiga.com/news/108741/",
+      "category": "promare",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "color",
+        "credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-817-004",
+      "text": "In Promare, the designers gave the rescue crew a square visual language, right down to little details. Which shape did they give their rivals on Lio’s side?",
+      "correctCompletion": "Triangles",
+      "sourceName": "Gizmodo Japan: Promare interview with Imaishi, Koyama and Ishikawa",
+      "sourceUrl": "https://www.gizmodo.jp/article/promare-trigger-interview/",
+      "category": "promare",
+      "difficulty": "easy",
+      "tags": [
+        "character-design",
+        "shapes",
+        "art"
+      ]
+    },
+    {
+      "id": "anime-s5k-817-005",
+      "text": "The design meetings for the fire-filled movie Promare always had one condiment on hand, according to Shigeto Koyama. Which sauce was a fixture?",
+      "correctCompletion": "Sriracha",
+      "sourceName": "Gizmodo Japan: Promare interview with Imaishi, Koyama and Ishikawa",
+      "sourceUrl": "https://www.gizmodo.jp/article/promare-trigger-interview/",
+      "category": "promare",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "studio",
+        "interview"
+      ]
+    },
+    {
+      "id": "anime-s5k-400-005",
+      "text": "At the first Promise of Wizard recording, the actor playing the Sage brought sweets that looked like something straight out of the game. What did they resemble?",
+      "correctCompletion": "Mana stones",
+      "sourceName": "Animate Times: Promise of Wizard anime’s official preview event report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1734587548",
+      "category": "promise-of-wizard",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "voice",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-380-004",
+      "text": "The Promised Neverland’s second-season ending shows the same object near the start and in ruins near the end. What does the animator use to show how much time has passed?",
+      "correctCompletion": "A window",
+      "sourceName": "Febri interview with The Promised Neverland ending animator Daiki Konno",
+      "sourceUrl": "https://febri.jp/topics/konnotaiki_02/",
+      "category": "promised-neverland",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "endings",
+        "visual-storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-718-002",
+      "text": "The director of The Promised Neverland didn’t want little scraps of score playing whenever the tension rose. When he did bring music in, how much of a piece did he play?",
+      "correctCompletion": "The whole piece",
+      "sourceName": "Anime Trending: The Promised Neverland director and producers",
+      "sourceUrl": "https://www.anitrendz.com/news/2019/08/13/interview-the-promised-neverland-director-and-producers",
+      "category": "promised-neverland",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "suspense"
+      ]
+    },
+    {
+      "id": "anime-s5k-718-003",
+      "text": "For suspense inside the house in The Promised Neverland, the director kept the near part of the shot lit. What did he do to the far end to give the corridors depth?",
+      "correctCompletion": "Kept it dark",
+      "sourceName": "Anime Trending: The Promised Neverland director and producers",
+      "sourceUrl": "https://www.anitrendz.com/news/2019/08/13/interview-the-promised-neverland-director-and-producers",
+      "category": "promised-neverland",
+      "difficulty": "medium",
+      "tags": [
+        "lighting",
+        "suspense"
+      ]
+    },
+    {
+      "id": "anime-s5k-453-006",
+      "text": "To make Psychic School Wars feel like being young, the director gave the animated picture little bursts of glare usually associated with a real camera. What are those flashes called?",
+      "correctCompletion": "Lens flares",
+      "sourceName": "Full Frontal: Ryôsuke Nakamura and Mieko Hosoi at Japan Tours Festival",
+      "sourceUrl": "https://fullfrontal.moe/ryosuke-nakamura-mieko-hosoi/",
+      "category": "psychic-school-wars",
+      "difficulty": "medium",
+      "tags": [
+        "cinematography",
+        "lighting",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-372-003",
+      "text": "A bonus disc for Madoka Magica: Rebellion leaves every image alone but swaps in another version of some of Homura’s lines. Which version of the performance did it restore?",
+      "correctCompletion": "Her original first take",
+      "sourceName": "Official Madoka Magica: Rebellion Blu-ray details",
+      "sourceUrl": "https://www.madoka-magica.com/rebellion/sp/blu-ray_dvd/",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "voice-acting",
+        "home-video"
+      ]
+    },
+    {
+      "id": "anime-s5k-372-004",
+      "text": "Before Madoka Magica: Rebellion, animated guests from the Monogatari series had a job unrelated to the plot. What were they there to explain to the audience?",
+      "correctCompletion": "Cinema etiquette",
+      "sourceName": "Official Madoka Magica: Rebellion Blu-ray details",
+      "sourceUrl": "https://www.madoka-magica.com/rebellion/sp/blu-ray_dvd/",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "easy",
+      "tags": [
+        "promotion",
+        "crossover",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-497-001",
+      "text": "Madoka Magica’s composer got so caught up reading the script on her way to work that she turned up late. What had she missed?",
+      "correctCompletion": "Her train stop",
+      "sourceName": "Madoka Magica official guidebook: Yuki Kajiura interview",
+      "sourceUrl": "https://note.com/madoka_magica/n/n59d41b8616cf?hl=en",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-497-002",
+      "text": "When the Madoka Magica composer and sound director discussed how the witch world should feel, they pictured a scarier take on what classic children’s story?",
+      "correctCompletion": "Alice in Wonderland",
+      "sourceName": "Madoka Magica official guidebook: Yuki Kajiura interview",
+      "sourceUrl": "https://note.com/madoka_magica/n/n59d41b8616cf?hl=en",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "anime-s5k-497-003",
+      "text": "The ominous Madoka Magica ending song Magia turned out stranger than its composer expected. What kind of song did she think she was writing at first?",
+      "correctCompletion": "A ballad",
+      "sourceName": "Madoka Magica official guidebook: Yuki Kajiura interview",
+      "sourceUrl": "https://note.com/madoka_magica/n/n59d41b8616cf?hl=en",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "ending-theme"
+      ]
+    },
+    {
+      "id": "anime-s5k-597-001",
+      "text": "The witch artists for Madoka Magica’s first two movies were still working at dawn on deadline day. What did a production assistant have to fan dry?",
+      "correctCompletion": "Fresh watercolor artwork",
+      "sourceName": "Madoka Magica: official two-film Blu-ray booklet interview",
+      "sourceUrl": "https://note.com/madoka_magica/n/nf3cc336cbd10",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "medium",
+      "tags": [
+        "witch-world",
+        "watercolor",
+        "deadline"
+      ]
+    },
+    {
+      "id": "anime-s5k-597-002",
+      "text": "For Madoka Magica: Walpurgisnacht Rising, the visual team got a brief for a battleship shaped like a dessert. Which dessert?",
+      "correctCompletion": "A parfait",
+      "sourceName": "MANTANWEB: Madoka Magica visual concept designer Kazuki Kawada",
+      "sourceUrl": "https://mantan-web.jp/article/20260924dog00m200094000a.html",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "medium",
+      "tags": [
+        "concept-art",
+        "dessert",
+        "surreal"
+      ]
+    },
+    {
+      "id": "anime-s5k-719-001",
+      "text": "The writer of Walpurgisnacht Rising didn’t initially have a new Madoka Magica story. Instead of a draft script, what did the witches’ design team hand him that changed his mind?",
+      "correctCompletion": "Sketchbooks full of ideas",
+      "sourceName": "MANTANWEB: Gen Urobuchi on Walpurgisnacht Rising",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20260910dog00m200080000a.html",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "medium",
+      "tags": [
+        "films",
+        "writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-719-002",
+      "text": "Gen Urobuchi compares Homura’s approach in Madoka Magica to playing a city-building game: she’s juggling resources and trying to keep her little world running. Which game does he name?",
+      "correctCompletion": "SimCity",
+      "sourceName": "MANTANWEB: Gen Urobuchi on Walpurgisnacht Rising",
+      "sourceUrl": "https://en.mantan-web.jp/e_article/20260910dog00m200080000a.html",
+      "category": "puella-magi-madoka-magica",
+      "difficulty": "medium",
+      "tags": [
+        "games",
+        "writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-284-003",
+      "text": "Two living cars and a zombie stop chasing each other in Pui Pui Molcar when a food truck drops its cargo. What do all three scramble for?",
+      "correctCompletion": "A hamburger",
+      "sourceName": "Pui Pui Molcar official site: original series",
+      "sourceUrl": "https://molcar-anime.com/season1/",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "stop-motion",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-284-007",
+      "text": "The pupils in Pui Pui Molcar: Driving School watch fish through a transparent dome. Where are the little guinea-pig cars driving?",
+      "correctCompletion": "Through an undersea tunnel",
+      "sourceName": "BS TV Tokyo: Pui Pui Molcar Driving School, December 18 program",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202212/27295_202212180530.html",
+      "category": "pui-pui-molcar",
+      "difficulty": "easy",
+      "tags": [
+        "episode-canon",
+        "setting",
+        "driving-school"
+      ]
+    },
+    {
+      "id": "anime-s5k-285-006",
+      "text": "Besides its felt guinea pig cars, Pui Pui Molcar used stop-motion on what very different kind of performer to make its world feel more real?",
+      "correctCompletion": "Live people",
+      "sourceName": "Pui Pui Molcar official site: original series",
+      "sourceUrl": "https://molcar-anime.com/season1/",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "production",
+        "acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-397-005",
+      "text": "Early in production on Pui Pui Molcar: Molmax, the director saw the new CG guinea-pig cars in a promotional crossover. Which live-action franchise were they paired with?",
+      "correctCompletion": "Transformers",
+      "sourceName": "CGWORLD interview: Mankyū on Pui Pui Molcar the Movie: Molmax",
+      "sourceUrl": "https://cgworld.jp/article/2411-molcarmovie.html",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "promotion",
+        "crossover"
+      ]
+    },
+    {
+      "id": "anime-s5k-397-006",
+      "text": "Teddy is so hungry in Pui Pui Molcar: Molmax that it’s not enough to eat the pellets. What goes down with the food?",
+      "correctCompletion": "The pellet box",
+      "sourceName": "CGWORLD interview: Mankyū on Pui Pui Molcar the Movie: Molmax",
+      "sourceUrl": "https://cgworld.jp/article/2411-molcarmovie.html",
+      "category": "pui-pui-molcar",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-537-001",
+      "text": "The creator of Pui Pui Molcar made a voice cameo in MOLMAX, but not as one of the squeaking cars. Whose driver did he play?",
+      "correctCompletion": "The DJ’s driver",
+      "sourceName": "Animate Times: MOLMAX public screening talk with Mankyu and Tomoki Misato",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1734926619",
+      "category": "pui-pui-molcar",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "cameos"
+      ]
+    },
+    {
+      "id": "anime-s5k-537-002",
+      "text": "In a cut Stone Age scene from Pui Pui Molcar: MOLMAX, Choco was going to end a fight by decorating the people involved. What was she supposed to give them?",
+      "correctCompletion": "Her flowers",
+      "sourceName": "Animate Times: MOLMAX public screening talk with Mankyu and Tomoki Misato",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1734926619",
+      "category": "pui-pui-molcar",
+      "difficulty": "easy",
+      "tags": [
+        "deleted-scenes",
+        "animal-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-746-001",
+      "text": "A little guinea pig car has to hang partway up a vine in Pui Pui Molcar. What does the crew do to the soft puppet so it stays put between photos?",
+      "correctCompletion": "Pins it to a support",
+      "sourceName": "Febri: Hana Ono on Pui Pui Molcar: Driving School, part one",
+      "sourceUrl": "https://febri.jp/topics/molcar_anime1/",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-746-002",
+      "text": "A Pui Pui Molcar puppet had to rotate just a bit for each photograph. What did the crew stick on its rig so they could judge each small turn?",
+      "correctCompletion": "Tape marked like a ruler",
+      "sourceName": "Febri: Hana Ono on Pui Pui Molcar: Driving School, part one",
+      "sourceUrl": "https://febri.jp/topics/molcar_anime1/",
+      "category": "pui-pui-molcar",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "measuring"
+      ]
+    },
+    {
+      "id": "anime-s5k-502-001",
+      "text": "The hero of Puniru Is a Kawaii Slime finds himself in a fantasy world after a cleaning accident. What fell on his head before he woke up there?",
+      "correctCompletion": "A picture book",
+      "sourceName": "TV Tokyo: Puniru Is a Kawaii Slime, episode 14",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202507/28634_202507131730.html",
+      "category": "puniru-is-a-kawaii-slime",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-502-002",
+      "text": "The whole school in Puniru Is a Kawaii Slime is celebrating Valentine’s Day. Puniru knows there’s chocolate involved but thinks it all goes to whom?",
+      "correctCompletion": "Herself",
+      "sourceName": "TV Tokyo: Puniru Is a Kawaii Slime, episode 14",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202507/28634_202507131730.html",
+      "category": "puniru-is-a-kawaii-slime",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "holidays"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1338 @@
+{
+  "contentPackId": "anime-h-k-003",
+  "questions": [
+    {
+      "id": "anime-s5k-466-002",
+      "text": "A Haigakura actor came to the studio with a greasy stain after a convenience-store snack mishap. What did he spill on his clothes?",
+      "correctCompletion": "Fried chicken grease",
+      "sourceName": "Animate Times: Takeo Otsuka and Ayumu Murase revisit Haigakura recording",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1744100777",
+      "category": "haigakura",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "voice-acting",
+        "studio"
+      ]
+    },
+    {
+      "id": "anime-s5k-290-003",
+      "text": "The gym in Haikyu!! The Dumpster Battle has several matches going at once. To sell the noise, what did the director ask the actors sharing the booth to imagine?",
+      "correctCompletion": "They couldn’t hear each other",
+      "sourceName": "MANTANWEB: Susumu Mitsunaka on Haikyu!! The Dumpster Battle",
+      "sourceUrl": "https://mantan-web.jp/article/20240216dog00m200029000c.html",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "volleyball",
+        "sound"
+      ]
+    },
+    {
+      "id": "anime-s5k-316-003",
+      "text": "Before the original Haikyu!! recording sessions, the director got the cast onto a real volleyball court. What did he want them to see from a jumper’s height?",
+      "correctCompletion": "The court over the net",
+      "sourceName": "Animate Times: Susumu Mitsunaka on Haikyu!! The Dumpster Battle, part 1",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1707793814",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "volleyball",
+        "voice-acting",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-316-004",
+      "text": "To show how hard a serve is hit in Haikyu!! The Dumpster Battle, what did the animators change about the way it was drawn?",
+      "correctCompletion": "The brushstrokes",
+      "sourceName": "Anime! Anime!: Haikyu!! Jump Festa stage report",
+      "sourceUrl": "https://animeanime.jp/article/2023/12/18/81892.html",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "volleyball",
+        "animation",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-316-005",
+      "text": "For Haikyu!! The Dumpster Battle, Kageyama’s actor came in on a separate day for a different side of the match. What did that session record?",
+      "correctCompletion": "Cheering from the stands",
+      "sourceName": "Anime! Anime!: Haikyu!! Jump Festa stage report",
+      "sourceUrl": "https://animeanime.jp/article/2023/12/18/81892.html",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "volleyball",
+        "voice-acting",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-388-003",
+      "text": "In a long first-person shot in Haikyu!! The Dumpster Battle, the ball's path had to be honest on screen. What could the animators exaggerate when a player blocked or spiked?",
+      "correctCompletion": "How high they jumped",
+      "sourceName": "CGWORLD: Haikyu!! The Dumpster Battle, first-person shot",
+      "sourceUrl": "https://cgworld.jp/article/2408-haikyumovie02.html",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "sports",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-388-004",
+      "text": "Instead of making every Haikyu!! player’s posture from scratch, the creators of The Dumpster Battle built a searchable library of what?",
+      "correctCompletion": "Volleyball poses",
+      "sourceName": "CGWORLD: Haikyu!! The Dumpster Battle, game layout",
+      "sourceUrl": "https://cgworld.jp/article/2408-haikyumovie01.html",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "sports",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-457-005",
+      "text": "When the Haikyu!! director came into the recording studio to demonstrate something from a real volleyball match, he was louder than anyone playing the students. What did he demonstrate?",
+      "correctCompletion": "The players’ on-court shouts",
+      "sourceName": "Animate Times: Haikyu!! official interview with ten cast members",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1396519059",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "sports",
+        "voice-acting",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-483-002",
+      "text": "When Haikyu!! first went on TV, the merch team wasn’t sure who its fans would be, so they tried some unusual products. Kenma got a set for doing what daily chore?",
+      "correctCompletion": "Brushing your teeth",
+      "sourceName": "Animate Times: Haikyu!! editor roundtable before The Dumpster Battle",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1707878575&p=2",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "merchandise",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-483-003",
+      "text": "An editor who sat in on Haikyu!! The Dumpster Battle’s voice recording compared how long the actors spent in the booth to the length of what?",
+      "correctCompletion": "A real volleyball match",
+      "sourceName": "Animate Times: Haikyu!! editor roundtable before The Dumpster Battle",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1707878575&p=2",
+      "category": "haikyu",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-693-001",
+      "text": "When the rival crowd throws Karasuno off in Haikyu!!, Saeko arrives to change the sound in the stands. What instrument does her cheering section bring?",
+      "correctCompletion": "Taiko drums",
+      "sourceName": "Haikyu!! official season 4 recap",
+      "sourceUrl": "https://haikyu.jp/news/2173/",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "haikyu",
+        "volleyball",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-796-001",
+      "text": "Voices in the back of a Haikyu!! shot give the matches a sense of depth. What were the actors allowed to invent for those faraway characters?",
+      "correctCompletion": "Their own dialogue",
+      "sourceName": "Animate Times: Haikyu!! 2015 movie cast event",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1435851927",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "sports",
+        "crowd",
+        "sound"
+      ]
+    },
+    {
+      "id": "anime-s5k-815-003",
+      "text": "Haikyu!! animator Hideki Takahashi asked the producer to let him take on a whole episode solo, then saw the storyboard and thought he'd never finish. What drawings had he volunteered to do himself?",
+      "correctCompletion": "The episode’s key animation",
+      "sourceName": "Volleyball Magazine: Haikyu!! action animation supervisor Hideki Takahashi",
+      "sourceUrl": "https://volleyballmagazine.jp/12443/2/",
+      "category": "haikyu",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "storyboards",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-679-003",
+      "text": "Takamura ordered a life-size statue of himself before he’d even won the title in Hajime no Ippo. What does he bring to the boxing gym to sell after the match?",
+      "correctCompletion": "Miniature copies of the statue",
+      "sourceName": "Nippon TV: Hajime no Ippo New Challenger episode guide",
+      "sourceUrl": "https://www.ntv.co.jp/ippo_newchallenger/static/story.html",
+      "category": "hajime-no-ippo",
+      "difficulty": "medium",
+      "tags": [
+        "hajime-no-ippo",
+        "boxing",
+        "merchandise"
+      ]
+    },
+    {
+      "id": "anime-s5k-679-004",
+      "text": "The boxing gym in Hajime no Ippo decides to take a day off. Once everybody’s aboard Ippo’s family boat, Yagi turns the trip into a contest in what sport?",
+      "correctCompletion": "Fishing",
+      "sourceName": "Apple TV: Hajime no Ippo Rising episode 15",
+      "sourceUrl": "https://tv.apple.com/jp/episode/a-storm-descends-on-the-makunouchi-fishing-boat/umc.cmc.6etjrtcug61mlga7861qurgbb?l=en&showId=umc.cmc.2tjk185bvs5bp75hc4jrpm6ti",
+      "category": "hajime-no-ippo",
+      "difficulty": "easy",
+      "tags": [
+        "hajime-no-ippo",
+        "sports",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-470-004",
+      "text": "Director Osamu Dezaki usually storyboarded at home. On Hakugei: Legend of the Moby Dick, what did Tezuka Productions set up for him to break that habit?",
+      "correctCompletion": "A desk at the studio",
+      "sourceName": "Full Frontal: interview with Ryōsuke Nakamura and Mieko Hosoi",
+      "sourceUrl": "https://fullfrontal.moe/ryosuke-nakamura-mieko-hosoi/",
+      "category": "hakugei-legend-of-the-moby-dick",
+      "difficulty": "easy",
+      "tags": [
+        "workplace",
+        "storyboards"
+      ]
+    },
+    {
+      "id": "anime-s5k-595-003",
+      "text": "For the tiny heroes of Hakumei and Mikochi, the ride home from the morning market is on the back of what kind of insect?",
+      "correctCompletion": "A Goliath beetle",
+      "sourceName": "Hulu Japan: Hakumei and Mikochi episode 3",
+      "sourceUrl": "https://www.hulu.jp/watch/100041842",
+      "category": "hakumei-and-mikochi",
+      "difficulty": "medium",
+      "tags": [
+        "tiny-world",
+        "transport"
+      ]
+    },
+    {
+      "id": "anime-s5k-595-004",
+      "text": "In Hakumei and Mikochi, Conju thinks Mikochi is making a mess of her new home. It turns out those handmade goods are stock for a shop Conju knows. How well does she know it?",
+      "correctCompletion": "She’s a regular customer",
+      "sourceName": "Apple TV Japan: Hakumei and Mikochi episode 4",
+      "sourceUrl": "https://tv.apple.com/jp/episode/%E4%BB%95%E4%BA%8B%E3%81%AE%E6%97%A52-%E3%81%A8-%E3%83%9F%E3%83%9F%E3%82%BA%E3%82%AF%E3%81%A8%E6%98%94%E8%A9%B1/umc.cmc.3kiffsnvr8gjwgbwxqbi679wj?showId=umc.cmc.10077n59k8m0nxgpmrcoct203",
+      "category": "hakumei-and-mikochi",
+      "difficulty": "medium",
+      "tags": [
+        "slice-of-life",
+        "shopkeeper"
+      ]
+    },
+    {
+      "id": "anime-s5k-809-004",
+      "text": "A tiny submarine in Hakumei and Mikochi responds to sound rather than engine controls. Which instrument does Conju play so enthusiastically during the test dive that it starts to worry the inventor?",
+      "correctCompletion": "A tambourine",
+      "sourceName": "Hakumei and Mikochi official site: episode 9",
+      "sourceUrl": "https://hakumiko.com/story09.html",
+      "category": "hakumei-and-mikochi",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "invention",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-809-005",
+      "text": "Noises above Mikochi’s home lead the tiny roommates to an unexpected front door. Its new tenant is so apologetic that Mikochi can’t stay mad. What kind of insect answers the knock?",
+      "correctCompletion": "A stag beetle",
+      "sourceName": "Hakumei and Mikochi official site: episode 7",
+      "sourceUrl": "https://hakumiko.com/story07.html",
+      "category": "hakumei-and-mikochi",
+      "difficulty": "easy",
+      "tags": [
+        "neighbors",
+        "insects",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-287-003",
+      "text": "The hamsters come home to a trashed clubhouse in Hamtaro Hai! and suspect a burglar. What got stuck on their friend’s head and made him knock everything over?",
+      "correctCompletion": "A pot",
+      "sourceName": "TV Tokyo: Hamtaro Hai! episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ham_hi/episodes/episodes5/index.html",
+      "category": "hamtaro",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "slapstick",
+        "household"
+      ]
+    },
+    {
+      "id": "anime-s5k-287-006",
+      "text": "To impress the others during a flying contest in Hamtaro Hai!, Panda strikes a ninja-like pose while riding what homemade contraption?",
+      "correctCompletion": "A kite",
+      "sourceName": "TV Tokyo: Hamtaro Hai! episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ham_hi/episodes/episodes2/index.html",
+      "category": "hamtaro",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "flying",
+        "toys"
+      ]
+    },
+    {
+      "id": "anime-s5k-392-004",
+      "text": "The other hamsters have to give up looking for Cappy in Hamtaro. What does he wear in the grass to win hide-and-seek?",
+      "correctCompletion": "A camouflage helmet",
+      "sourceName": "TV Tokyo: Tottoko Hamtaro Hai! episode archive, page 3",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/ham_hi/episodes/episodes3/",
+      "category": "hamtaro",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "disguise"
+      ]
+    },
+    {
+      "id": "anime-s5k-392-005",
+      "text": "Boss barges into a Hamtaro fashion show after mistaking it for a costume party. His first bird costume is a penguin. What other bird does he dress as?",
+      "correctCompletion": "A sparrow",
+      "sourceName": "TV Tokyo: Hamtaro segment, 7 March 2012",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201203/21637_201203070730.html",
+      "category": "hamtaro",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "comedy",
+        "wardrobe"
+      ]
+    },
+    {
+      "id": "anime-s5k-804-005",
+      "text": "The studio behind Hanasaku Iroha wanted to tell a story about how animation crews learn to work together, without setting it at an anime studio. What workplace looked like a good stand-in?",
+      "correctCompletion": "A traditional inn",
+      "sourceName": "ASCII: P.A. Works founder Kenji Horikawa on Hanasaku Iroha",
+      "sourceUrl": "https://ascii.jp/elem/000/000/646/646790/",
+      "category": "hanasaku-iroha",
+      "difficulty": "easy",
+      "tags": [
+        "workplace",
+        "production",
+        "story"
+      ]
+    },
+    {
+      "id": "anime-s5k-804-006",
+      "text": "The staff in Hanasaku Iroha live where they work. At the anime’s real studio, what kind of building did its young animators first share before they got a proper dorm?",
+      "correctCompletion": "A farmhouse",
+      "sourceName": "ASCII: Hanasaku Iroha discussion and the real P.A. Works dorm",
+      "sourceUrl": "https://ascii.jp/elem/000/000/646/646790/3/",
+      "category": "hanasaku-iroha",
+      "difficulty": "easy",
+      "tags": [
+        "studio",
+        "workplace",
+        "housing"
+      ]
+    },
+    {
+      "id": "anime-s5k-506-005",
+      "text": "The actors who played heroes in Handyman Saitou took on a modern side hustle for a live-action home-video extra. What online job did they try?",
+      "correctCompletion": "YouTubers",
+      "sourceName": "Handyman Saitou official site: Blu-ray and DVD, volume 3",
+      "sourceUrl": "https://saitou-anime.com/bd/03.html",
+      "category": "handyman-saitou",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "home-video"
+      ]
+    },
+    {
+      "id": "anime-s5k-692-005",
+      "text": "The fairy healer in Handyman Saitou in Another World charges even her own teammates. Under what circumstances does she waive the bill?",
+      "correctCompletion": "In an emergency",
+      "sourceName": "Handyman Saitou official Lafanpan profile",
+      "sourceUrl": "https://saitou-anime.com/chara/03.html",
+      "category": "handyman-saitou",
+      "difficulty": "medium",
+      "tags": [
+        "handyman-saitou",
+        "magic",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-346-006",
+      "text": "An episode of Hanebado! could generate about 5.6 GB of sound effects. What everyday backup disc did the sound artist say they could no longer burn the files onto?",
+      "correctCompletion": "A DVD",
+      "sourceName": "Hanebado! official interview with the sound team",
+      "sourceUrl": "https://hanebad.com/sp/special/detail3.html",
+      "category": "hanebad",
+      "difficulty": "medium",
+      "tags": [
+        "sound-effects",
+        "sports",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-737-003",
+      "text": "To give Hanebado! the sound of a match in a real gym, whom did the effects crew ask to play shots for their microphones?",
+      "correctCompletion": "A real school badminton team",
+      "sourceName": "Hanebado! official site: sound staff interview",
+      "sourceUrl": "https://hanebad.com/sp/special/detail3.html",
+      "category": "hanebad",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-646-005",
+      "text": "The sci-fi anime Harmony shows the world through futuristic contact lenses. What ordinary device did its director walk around with to test how that footage might look?",
+      "correctCompletion": "An iPhone",
+      "sourceName": "Anime Hack – Michael Arias interview on Harmony",
+      "sourceUrl": "https://anime.eiga.com/news/101589/",
+      "category": "harmony-project-itoh",
+      "difficulty": "easy",
+      "tags": [
+        "visual-reference",
+        "science-fiction"
+      ]
+    },
+    {
+      "id": "anime-s5k-780-004",
+      "text": "Michael Arias imagined a stripped-down, almost stage-like version of Harmony before it became a futuristic anime. What medium did he initially want to shoot it in?",
+      "correctCompletion": "Live action",
+      "sourceName": "Anime Hack: Director Michael Arias on the design of Harmony",
+      "sourceUrl": "https://anime.eiga.com/news/101589/",
+      "category": "harmony-project-itoh",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "adaptation",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-780-005",
+      "text": "The Harmony art team tested mathematical shapes that resemble patterns on leaves and flowers. They weren’t just designing plants. What part of future Tokyo got those shapes?",
+      "correctCompletion": "The buildings",
+      "sourceName": "Anime Hack: Director Michael Arias on the design of Harmony",
+      "sourceUrl": "https://anime.eiga.com/news/101589/",
+      "category": "harmony-project-itoh",
+      "difficulty": "medium",
+      "tags": [
+        "architecture",
+        "design",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-514-001",
+      "text": "Tatsuya Ishihara gets the director credit on The Melancholy of Haruhi Suzumiya. Which member of the show’s cast of characters is credited above him as ‘super director’?",
+      "correctCompletion": "Haruhi herself",
+      "sourceName": "Kyoto Animation: The Melancholy of Haruhi Suzumiya (2006) credits",
+      "sourceUrl": "https://www.kyotoanimation.co.jp/works/haruhi/",
+      "category": "haruhi-suzumiya",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-636-001",
+      "text": "The girls’ school-festival band in The Melancholy of Haruhi Suzumiya was animated using footage of real players. Who played the instruments in the footage?",
+      "correctCompletion": "Adult male musicians",
+      "sourceName": "CGWORLD: Yutaka Yamamoto interview",
+      "sourceUrl": "https://cgworld.jp/regular/006-yamamoto.html",
+      "category": "haruhi-suzumiya",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "reference",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-667-004",
+      "text": "A stranger invites Sakamoto to a Christmas night gathering in Haven’t You Heard? I’m Sakamoto. What kind of six-person get-together is the unfailingly cool teenager roped into?",
+      "correctCompletion": "A group blind date",
+      "sourceName": "TBS Channel – Haven’t You Heard? I’m Sakamoto episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/tbs-ch/item/a0213/",
+      "category": "havent-you-heard-im-sakamoto",
+      "difficulty": "easy",
+      "tags": [
+        "school-comedy",
+        "christmas"
+      ]
+    },
+    {
+      "id": "anime-s5k-742-001",
+      "text": "The food Sakamoto buys is too hot to eat. Naturally, he juggles it until it cools. What is flying through the air?",
+      "correctCompletion": "Steamed meat buns",
+      "sourceName": "TBS Channel: Haven’t You Heard? I’m Sakamoto episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/tbs-ch/item/a0213/",
+      "category": "havent-you-heard-im-sakamoto",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-305-001",
+      "text": "In Hayate the Combat Butler, Nagi sneaks out by bicycle to see the first sunrise of the year. What does Maria find open on the floor that tells her where Nagi went?",
+      "correctCompletion": "A manga",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler episodes 40 onward",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate/episodes/episodes4/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "new-year",
+        "clues",
+        "cycling"
+      ]
+    },
+    {
+      "id": "anime-s5k-305-002",
+      "text": "A teacher is unusually friendly to every student in the hallway in Hayate the Combat Butler. What falls out of her attendance book and makes everyone think she’s leaving?",
+      "correctCompletion": "A resignation letter",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler episodes 40 onward",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate/episodes/episodes4/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "misunderstandings",
+        "teachers"
+      ]
+    },
+    {
+      "id": "anime-s5k-305-003",
+      "text": "After reading Nagi’s baffling homemade manga in Hayate the Combat Butler, Hayate gets asked to draw one himself. Why is his magical-girl comic a letdown for the others?",
+      "correctCompletion": "It’s too conventional",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler episodes 40 onward",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate/episodes/episodes4/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "manga",
+        "parody",
+        "writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-344-006",
+      "text": "Hayate hopes a school video club will give Nagi a normal hobby. Then he watches the club’s videos and finds that they’ve been using him as their subject. What did they add to the footage without asking?",
+      "correctCompletion": "Made-up dialogue",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler episode archive, episodes 39–52",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate/episodes/episodes4/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-344-007",
+      "text": "Maria goes to a fancy hotel to get a break from work in Hayate the Combat Butler. A student she knows shows up in uniform delivering room service. Why is the student on the hotel staff for the day?",
+      "correctCompletion": "A school work-experience day",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler episode archive, episodes 39–52",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate/episodes/episodes4/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "mistaken-normalcy"
+      ]
+    },
+    {
+      "id": "anime-s5k-344-008",
+      "text": "Nagi abruptly hangs up on Sakuya in Hayate the Combat Butler. Sakuya doesn’t call back or knock. How does she get into the mansion to continue the conversation?",
+      "correctCompletion": "She crashes through a window",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler episode archive, early episodes",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate/episodes/episodes1/index.html",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "comic-reveal"
+      ]
+    },
+    {
+      "id": "anime-s5k-387-004",
+      "text": "In Hayate the Combat Butler, a meteorite gives a hot spring a few strange advertised benefits. The trip could help students get better grades in which school subject?",
+      "correctCompletion": "Math",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler!! second season episodes 14–25",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate2/episodes/episodes2/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "school",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-387-005",
+      "text": "Hayate stops to buy a phone and loses sight of Nagi in the electronics store. She ends up dueling another customer in which very unglamorous part of the store?",
+      "correctCompletion": "The lost-child center",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler!! second season episodes 14–25",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate2/episodes/episodes2/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "comedy",
+        "location"
+      ]
+    },
+    {
+      "id": "anime-s5k-463-008",
+      "text": "Nagi refuses to rely on her fortune for Hayate’s birthday gift. She decides to earn the money by working part-time. What does she plan to buy him?",
+      "correctCompletion": "A wristwatch",
+      "sourceName": "TV Tokyo: Hayate the Combat Butler season two, late episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate2/episodes/episodes2/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "gifts",
+        "jobs",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-471-005",
+      "text": "A fishing manga gets Nagi to take up angling in Hayate the Combat Butler. What does her family’s estate already have for her to fish in?",
+      "correctCompletion": "Its own two-kilometer-wide lake",
+      "sourceName": "Bandai Channel: Hayate the Combat Butler episode guide",
+      "sourceUrl": "https://www.b-ch.com/titles/2223/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "wealth",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-471-006",
+      "text": "Hayate the Combat Butler gives a class a new teacher. Nagi’s household has already seen this teacher’s work. What kind of robot did she build for them?",
+      "correctCompletion": "A care robot",
+      "sourceName": "Bandai Channel: Hayate the Combat Butler episode guide",
+      "sourceUrl": "https://www.b-ch.com/titles/2223/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "robots"
+      ]
+    },
+    {
+      "id": "anime-s5k-561-001",
+      "text": "Nagi and Sakuya start roasting a terrible retro game in Hayate the Combat Butler. How does the machine get the last word before it starts smoking?",
+      "correctCompletion": "It displays a taunting message",
+      "sourceName": "TV Tokyo / Hayate the Combat Butler, episode 10",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate/episodes/episodes1/index.html",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "medium",
+      "tags": [
+        "retro-games",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-561-002",
+      "text": "Hinagiku in Hayate the Combat Butler just wants to talk under the cherry blossoms. She’s terrified of heights, so which amusement ride makes things much harder?",
+      "correctCompletion": "A Ferris wheel",
+      "sourceName": "TV Tokyo / Hayate the Combat Butler!!, episode 24",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate2/episodes/episodes2/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "easy",
+      "tags": [
+        "heights",
+        "cherry-blossoms"
+      ]
+    },
+    {
+      "id": "anime-s5k-647-004",
+      "text": "The pet white tiger in Hayate the Combat Butler follows another cat around the estate and winds up stranded in a strange neighborhood. What did he accidentally hitch a ride in?",
+      "correctCompletion": "A delivery truck",
+      "sourceName": "TV Tokyo – Hayate the Combat Butler second-season guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/hayate2/episodes/episodes2/",
+      "category": "hayate-the-combat-butler",
+      "difficulty": "easy",
+      "tags": [
+        "animal-comedy",
+        "mishaps"
+      ]
+    },
+    {
+      "id": "anime-s5k-280-002",
+      "text": "In the 2025 Hell Teacher: Jigoku Sensei Nube, a mysterious figure haunts school after hours and quietly does chores. What animal’s cages does it clean?",
+      "correctCompletion": "Rabbits",
+      "sourceName": "Prime Video: Hell Teacher Jigoku Sensei Nube (2025) episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0LLXGCPVWBKKWNLLK91JFN7UXN?tr=ni",
+      "category": "hell-teacher-nube",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "ghost-story",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-280-004",
+      "text": "What everyday object dangles from the sky in the 2025 Hell Teacher: Jigoku Sensei Nube and lets anyone who grabs it go back to fix one mistake?",
+      "correctCompletion": "A pouch",
+      "sourceName": "Prime Video: Hell Teacher Jigoku Sensei Nube (2025) episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0LLXGCPVWBKKWNLLK91JFN7UXN?tr=ni",
+      "category": "hell-teacher-nube",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "time-travel",
+        "supernatural-rules"
+      ]
+    },
+    {
+      "id": "anime-s5k-280-006",
+      "text": "A giant spirit in Hell Teacher: Jigoku Sensei Nube lays its eggs somewhere students have an especially hard time reaching. Where does it leave them?",
+      "correctCompletion": "On the students’ backs",
+      "sourceName": "Prime Video: Hell Teacher Jigoku Sensei Nube (2025) episode guide",
+      "sourceUrl": "https://www.primevideo.com/detail/0LLXGCPVWBKKWNLLK91JFN7UXN?tr=ni",
+      "category": "hell-teacher-nube",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "monsters",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-387-003",
+      "text": "Most kids stay away from the haunted school pool in Hell Teacher Nube. Why is Kyoko quietly going there night after night?",
+      "correctCompletion": "She’s practicing how to swim",
+      "sourceName": "Toei Animation: the original Nube, episode 17",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/tv_nube/episode/17/",
+      "category": "hell-teacher-nube",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "school",
+        "supernatural"
+      ]
+    },
+    {
+      "id": "anime-s5k-455-003",
+      "text": "The Hell Teacher Nube cast came back from a blessing to record the first episode, and something in the studio turned on without anyone touching it. What did Nube’s actor say it was?",
+      "correctCompletion": "An air purifier",
+      "sourceName": "Animate Times: Ryotaro Okiayu on voicing Nube in the new anime, page 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1751329694&p=2",
+      "category": "hell-teacher-nube",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "studio",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-466-003",
+      "text": "After recording a Hell Teacher Nube scene where the teacher gives Yukime a drink, his actor gave Yukime’s actress the same thing for real. What was it?",
+      "correctCompletion": "Black coffee",
+      "sourceName": "Animate Times: Hell Teacher Nube second-cour cast special report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1775611629",
+      "category": "hell-teacher-nube",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "drinks",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-527-003",
+      "text": "The original Nube actor wanted staff to hear how his voice had changed before he recorded the new anime. What did his unofficial voice test end up being released as?",
+      "correctCompletion": "An anniversary ad on YouTube",
+      "sourceName": "Animate Times: Ryotaro Okiayu on returning as Hell Teacher Nube",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1751329694",
+      "category": "hell-teacher-nube",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "remakes"
+      ]
+    },
+    {
+      "id": "anime-s5k-406-006",
+      "text": "Hell’s Paradise looked three decades back to find an anime whose action felt both fluid and heavy. Which 1990 video anime did its director study?",
+      "correctCompletion": "The Hakkenden",
+      "sourceName": "Crunchyroll interview with Hell’s Paradise anime director Kaori Makita",
+      "sourceUrl": "https://www.crunchyroll.com/th/news/interviews/2023/8/9/kaori-makita-hells-paradise-interview",
+      "category": "hells-paradise",
+      "difficulty": "hard",
+      "tags": [
+        "animation",
+        "influence",
+        "action"
+      ]
+    },
+    {
+      "id": "anime-s5k-806-003",
+      "text": "Hell’s Paradise director Kaori Makita credits a very different anime with helping draw her into the industry. Which series about a girl who wants to be a prince impressed her as a kid?",
+      "correctCompletion": "Revolutionary Girl Utena",
+      "sourceName": "Real Sound: Hell’s Paradise director Kaori Makita interview",
+      "sourceUrl": "https://realsound.jp/movie/2023/04/post-1293871_2.html",
+      "category": "hells-paradise",
+      "difficulty": "medium",
+      "tags": [
+        "director",
+        "inspiration",
+        "anime-history"
+      ]
+    },
+    {
+      "id": "anime-s5k-654-003",
+      "text": "When the Hi Score Girl crew captured a fighting game at the wrong frame rate, a fighter flew backward even though the screen showed nothing hitting him. Which attack kept disappearing?",
+      "correctCompletion": "A fireball",
+      "sourceName": "NetLab – Hi Score Girl production lead interview, page 2",
+      "sourceUrl": "https://nlab.itmedia.co.jp/cont/articles/3281557/2/",
+      "category": "hi-score-girl",
+      "difficulty": "easy",
+      "tags": [
+        "video-games",
+        "frame-rate"
+      ]
+    },
+    {
+      "id": "anime-s5k-654-004",
+      "text": "For Hi Score Girl’s bonus episodes, the anime crew needed footage from RPG Maker. They didn’t just animate a game menu. What did the animators make to get the footage?",
+      "correctCompletion": "An actual game",
+      "sourceName": "Bell Alert – Hi Score Girl OVA event report with producer Shinya Tsuruoka",
+      "sourceUrl": "https://alert.shop-bell.com/news/43644/",
+      "category": "hi-score-girl",
+      "difficulty": "easy",
+      "tags": [
+        "anime-production",
+        "video-games"
+      ]
+    },
+    {
+      "id": "anime-s5k-654-005",
+      "text": "Hi Score Girl announced season two by showing fans a screen asking them a simple yes-or-no question. What familiar arcade screen did the reveal copy?",
+      "correctCompletion": "A game’s continue screen",
+      "sourceName": "Bell Alert – Hi Score Girl OVA event report with producer Shinya Tsuruoka",
+      "sourceUrl": "https://alert.shop-bell.com/news/43644/",
+      "category": "hi-score-girl",
+      "difficulty": "easy",
+      "tags": [
+        "anime-events",
+        "video-games"
+      ]
+    },
+    {
+      "id": "anime-s5k-432-001",
+      "text": "When the art students in Hidamari Sketch rewrite a board game, they add careers like painter and illustrator. What decidedly non-art career does Miyako sneak in?",
+      "correctCompletion": "Prime minister",
+      "sourceName": "TBS: Hidamari Sketch × Honeycomb official episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/hidamari/story/",
+      "category": "hidamari-sketch",
+      "difficulty": "medium",
+      "tags": [
+        "board-games",
+        "comedy",
+        "hidamari-sketch"
+      ]
+    },
+    {
+      "id": "anime-s5k-432-002",
+      "text": "The art teacher in Hidamari Sketch donates a pile of books to the school. What embarrassing work do the students discover has been mixed into the pile?",
+      "correctCompletion": "Their first sketches from school",
+      "sourceName": "TBS: Hidamari Sketch × Honeycomb official episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/hidamari/story/",
+      "category": "hidamari-sketch",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "art",
+        "hidamari-sketch"
+      ]
+    },
+    {
+      "id": "anime-s5k-432-003",
+      "text": "Nazuna told her parents she'd mastered basic cooking in Hidamari Sketch. When they announce a visit, what dish do her neighbors taste-test as she scrambles to learn?",
+      "correctCompletion": "Fried chicken",
+      "sourceName": "TBS: Hidamari Sketch × Honeycomb official episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/hidamari/story/",
+      "category": "hidamari-sketch",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "school",
+        "hidamari-sketch"
+      ]
+    },
+    {
+      "id": "anime-s5k-645-003",
+      "text": "Yuno from Hidamari Sketch says she’s just out buying art supplies. Her friend is surprised to find her holding a book that promises to make a fortune doing what?",
+      "correctCompletion": "The stock market",
+      "sourceName": "TBS – Hidamari Sketch × Hoshimittsu episode guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/hidamari/3rd/story/story.html",
+      "category": "hidamari-sketch",
+      "difficulty": "medium",
+      "tags": [
+        "slice-of-life",
+        "unexpected-reading"
+      ]
+    },
+    {
+      "id": "anime-s5k-708-004",
+      "text": "Yuno’s art teacher in Hidamari Sketch can dash off a convincing self-portrait during class. What drawing aid does she not even need to look at?",
+      "correctCompletion": "A mirror",
+      "sourceName": "TBS: Hidamari Sketch × Honeycomb story guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/hidamari/story/",
+      "category": "hidamari-sketch",
+      "difficulty": "medium",
+      "tags": [
+        "art",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-708-005",
+      "text": "When the principal reminds Yuno there are exams coming in Hidamari Sketch, she insists the fun she has planned will be educational. What winter activity is she trying to get away with?",
+      "correctCompletion": "A snowball fight",
+      "sourceName": "TBS: Hidamari Sketch × Honeycomb story guide",
+      "sourceUrl": "https://www.tbs.co.jp/anime/hidamari/story/",
+      "category": "hidamari-sketch",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "winter"
+      ]
+    },
+    {
+      "id": "anime-s5k-338-007",
+      "text": "The stop-motion animators on Hidari needed something to stand in for blood that wouldn’t make their wooden world look gory. What material did they have burst from the puppets?",
+      "correctCompletion": "Sawdust",
+      "sourceName": "Hidari official production site: The World Made of Wood",
+      "sourceUrl": "https://hidari-movie.com/",
+      "category": "hidari",
+      "difficulty": "easy",
+      "tags": [
+        "stop-motion",
+        "visual-effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-338-008",
+      "text": "On the Hidari stop-motion pilot, a shift in light can change the look on a carved wooden face. What traditional theater objects inspired the shape of those faces?",
+      "correctCompletion": "Noh masks",
+      "sourceName": "Hidari official production site: The World Made of Wood",
+      "sourceUrl": "https://hidari-movie.com/",
+      "category": "hidari",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "costume-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-368-003",
+      "text": "A young artist on Higurashi: When They Cry – Gou thought a shot of someone opening a soda can had a mistake. What did the 1980s can do that newer ones usually don’t?",
+      "correctCompletion": "The pull tab came off",
+      "sourceName": "Febri interview with Higurashi: When They Cry – Gou director Keiichiro Kawaguchi",
+      "sourceUrl": "https://febri.jp/topics/higurashianime_director_interview/",
+      "category": "higurashi",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "props",
+        "period-detail"
+      ]
+    },
+    {
+      "id": "anime-s5k-368-004",
+      "text": "Higurashi: When They Cry – Gou’s director was especially proud of a detail outside the town toy store. What coin-operated fixture did he have recreated from his childhood?",
+      "correctCompletion": "Capsule toy machines",
+      "sourceName": "Febri interview with Higurashi: When They Cry – Gou director Keiichiro Kawaguchi",
+      "sourceUrl": "https://febri.jp/topics/higurashianime_director_interview/",
+      "category": "higurashi",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "props",
+        "period-detail"
+      ]
+    },
+    {
+      "id": "anime-s5k-387-001",
+      "text": "A celebrity trashes the studio rather than pose for Akko’s dad. To find out what’s wrong, Akko transforms into the same kind of animal as the star. What is it?",
+      "correctCompletion": "A penguin",
+      "sourceName": "Toei Animation: Himitsu no Akko-chan (1998), episode 2",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/akko_3rd/episode/2/",
+      "category": "himitsu-no-akko-chan",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "transformation"
+      ]
+    },
+    {
+      "id": "anime-s5k-387-002",
+      "text": "An inspection is about to start when the principal goes to hospital in Himitsu no Akko-chan. Pretending to be him, Akko shows the inspectors what the kids have tucked under the fire stairs. What is it?",
+      "correctCompletion": "A makeshift animal pen",
+      "sourceName": "Toei Animation: Himitsu no Akko-chan (1998), episode 6",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/akko_3rd/episode/6/",
+      "category": "himitsu-no-akko-chan",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "school",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-495-004",
+      "text": "Her teacher’s off sick, and Akko wants to know why. What does she turn into to slip into the teacher’s family home in Himitsu no Akko-chan?",
+      "correctCompletion": "A cat",
+      "sourceName": "Toei Animation: Himitsu no Akko-chan 2, episode 25",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/akko_2nd/episode/25/",
+      "category": "himitsu-no-akko-chan",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "transformation"
+      ]
+    },
+    {
+      "id": "anime-s5k-548-001",
+      "text": "Someone finds out about Akko’s magic mirror in Himitsu no Akko-chan and makes her take them in to keep it secret. Who’s blackmailing her?",
+      "correctCompletion": "A parrot",
+      "sourceName": "Toei Animation / Himitsu no Akko-chan, episode 45",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/akko/episode/45/",
+      "category": "himitsu-no-akko-chan",
+      "difficulty": "easy",
+      "tags": [
+        "talking-animals",
+        "magic-secret"
+      ]
+    },
+    {
+      "id": "anime-s5k-548-002",
+      "text": "To save her friend’s credibility in Himitsu no Akko-chan, Akko makes a ridiculous rumor about a runaway pet come true. What animal does she turn into?",
+      "correctCompletion": "A crocodile",
+      "sourceName": "Toei Animation / Himitsu no Akko-chan 3, episode 14",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/akko_3rd/episode/14/",
+      "category": "himitsu-no-akko-chan",
+      "difficulty": "medium",
+      "tags": [
+        "transformation",
+        "rumors"
+      ]
+    },
+    {
+      "id": "anime-s5k-633-001",
+      "text": "Akko changes back but finds her clothes in tatters in Himitsu no Akko-chan. What does a girl nearby dislike so much that it’s interfering with Akko’s magic?",
+      "correctCompletion": "Mirrors",
+      "sourceName": "Toei Animation: Himitsu no Akko-chan Episode 8",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/akko/episode/8/",
+      "category": "himitsu-no-akko-chan",
+      "difficulty": "medium",
+      "tags": [
+        "magic",
+        "clothes",
+        "transformation"
+      ]
+    },
+    {
+      "id": "anime-s5k-633-002",
+      "text": "A game of hide-and-seek goes badly wrong in Himitsu no Akko-chan. The hiding place gets picked up by a scrap collector with a child still inside. What did he hide in?",
+      "correctCompletion": "An old refrigerator",
+      "sourceName": "Toei Animation: Himitsu no Akko-chan Episode 44",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/akko/episode/44/",
+      "category": "himitsu-no-akko-chan",
+      "difficulty": "medium",
+      "tags": [
+        "hide-and-seek",
+        "rescue",
+        "appliances"
+      ]
+    },
+    {
+      "id": "anime-s5k-445-006",
+      "text": "Anzu's old habits are hard to break even after she has a place to stay in Hinamatsuri. What kind of restaurant becomes her new home?",
+      "correctCompletion": "A Chinese restaurant",
+      "sourceName": "Crunchyroll: Hinamatsuri episode 7, Anzu Is a Greeter Now",
+      "sourceUrl": "https://www.crunchyroll.com/watch/GYNVQQ5JR/anzu-is-a-greeter-now",
+      "category": "hinamatsuri",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "episode",
+        "hinamatsuri"
+      ]
+    },
+    {
+      "id": "anime-s5k-733-001",
+      "text": "One episode of His and Her Circumstances stops looking like normal animation and suddenly looks like a school craft project. What are the characters made out of?",
+      "correctCompletion": "Paper puppets on sticks",
+      "sourceName": "Bandai Channel: His and Her Circumstances production introduction",
+      "sourceUrl": "https://www.b-ch.com/titles/477/",
+      "category": "his-and-her-circumstances",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "practical-effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-733-002",
+      "text": "A His and Her Circumstances Blu-ray box included a physical picture you couldn’t predict in advance. What were those random pictures cut from?",
+      "correctCompletion": "The original animation film",
+      "sourceName": "Studio Khara: His and Her Circumstances Blu-ray contents announcement",
+      "sourceUrl": "https://www.khara.co.jp/2019/02/26/karekanobdbox-2/",
+      "category": "his-and-her-circumstances",
+      "difficulty": "medium",
+      "tags": [
+        "home-video",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-675-001",
+      "text": "An ordinary piece of furniture in Horimiya makes practically everyone stop and sit down, including two dads with an old grudge. What is it?",
+      "correctCompletion": "A heated table called a kotatsu",
+      "sourceName": "Horimiya: The Missing Pieces official episode 4",
+      "sourceUrl": "https://horimiya-anime.com/story/?id=4",
+      "category": "horimiya",
+      "difficulty": "medium",
+      "tags": [
+        "horimiya",
+        "school",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-675-002",
+      "text": "The director of Horimiya recognized his own anime-opening editing style in the videos of a Norwegian band he’d watched as a teen. Which band?",
+      "correctCompletion": "A-ha",
+      "sourceName": "Sony: Masashi Ishihama interview",
+      "sourceUrl": "https://www.sony.com/en/brand/voicesofcreativity/interviews/crunchyroll-anime-awards-2024/",
+      "category": "horimiya",
+      "difficulty": "medium",
+      "tags": [
+        "horimiya",
+        "animation",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-534-003",
+      "text": "The director of House of Five Leaves would rather hear his cast speak very plainly than act too hard. Besides keeping their voices down, what did he do to the pace of their dialogue?",
+      "correctCompletion": "Slowed it way down",
+      "sourceName": "Animate Times: Tomomi Mochizuki on House of Five Leaves",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1274939050",
+      "category": "house-of-five-leaves",
+      "difficulty": "medium",
+      "tags": [
+        "direction",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-439-003",
+      "text": "The Hozuki’s Coolheadedness tie-in radio show let the hosts bring in King Enma’s voice every week without booking his actor. What did they use?",
+      "correctCompletion": "A sampler of prerecorded lines",
+      "sourceName": "Animate Times: Hozuki’s Coolheadedness season-two web radio interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1507013001",
+      "category": "hozukis-coolheadedness",
+      "difficulty": "medium",
+      "tags": [
+        "radio",
+        "voice-acting",
+        "hozuki"
+      ]
+    },
+    {
+      "id": "anime-s5k-427-003",
+      "text": "When the hula dancers struggle through rehearsal in Hula Fulla Dance, the filmmakers switch from the 3D used for stage performances to what?",
+      "correctCompletion": "Hand-drawn animation",
+      "sourceName": "Cinema Art Online: Seiji Mizushima's Tokyo International Film Festival Q&A",
+      "sourceUrl": "https://cinema.u-cs.jp/event/34th-tiff_hula-fulladance_qa/",
+      "category": "hula-fulla-dance",
+      "difficulty": "medium",
+      "tags": [
+        "dance",
+        "animation",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-427-004",
+      "text": "Before Hula Fulla Dance had a finished script, its directors and writer did research at the resort. What did the three try doing themselves?",
+      "correctCompletion": "Dancing the hula",
+      "sourceName": "GIGAZINE: Hula Fulla Dance stage greeting with Seiji Mizushima",
+      "sourceUrl": "https://gigazine.net/news/20211204-hula-fulla-dance-osaka-greeting-report/",
+      "category": "hula-fulla-dance",
+      "difficulty": "easy",
+      "tags": [
+        "dance",
+        "research",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-747-004",
+      "text": "During research for Hula Fulla Dance, the director learned the real resort had been expanded so often, its backstage routes reminded him of what?",
+      "correctCompletion": "A maze",
+      "sourceName": "Febri: Seiji Mizushima on Hula Fulla Dance, part one",
+      "sourceUrl": "https://febri.jp/topics/hula_fulladance_1/",
+      "category": "hula-fulla-dance",
+      "difficulty": "easy",
+      "tags": [
+        "scouting",
+        "architecture"
+      ]
+    },
+    {
+      "id": "anime-s5k-607-004",
+      "text": "Gon’s 2011 Hunter × Hunter actor noticed that the boy looked like he was quietly growing up. Besides his build, what did the animation supervisor say changed starting with Greed Island?",
+      "correctCompletion": "His hairstyle",
+      "sourceName": "Madhouse: Megumi Han meets Hunter × Hunter animation supervisor Takahiko Abiru",
+      "sourceUrl": "https://madhouse.co.jp/special2/hunter_chimeraamt/madhouserealture_02.html",
+      "category": "hunter-x-hunter",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "subtle-change"
+      ]
+    },
+    {
+      "id": "anime-s5k-661-004",
+      "text": "Gon builds three different techniques in Hunter × Hunter after Biscuit explains the backstory of a game anyone can play with one hand. Which game?",
+      "correctCompletion": "Rock, paper, scissors",
+      "sourceName": "Nippon TV – Hunter × Hunter episode 65",
+      "sourceUrl": "https://www.ntv.co.jp/hunterhunter/story/065.html",
+      "category": "hunter-x-hunter",
+      "difficulty": "easy",
+      "tags": [
+        "training",
+        "playground-games"
+      ]
+    },
+    {
+      "id": "anime-s5k-465-007",
+      "text": "The anime about the Fullmetal Alchemist creator’s farming days takes a sharp turn into science fiction in one episode. Where is her expedition sent to fix Earth’s food shortage?",
+      "correctCompletion": "Mars",
+      "sourceName": "Tokyo MX: Hyakushō Kizoku anime episode guide",
+      "sourceUrl": "https://s.mxtv.jp/anime/hyakusho_kizoku1/intro.html",
+      "category": "hyakusho-kizoku",
+      "difficulty": "easy",
+      "tags": [
+        "farming",
+        "science-fiction",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-559-002",
+      "text": "A crowd gathers to see if a thief can swipe the Classics Club’s exhibit in Hyouka. What piece of the group’s publication is the thief expected to go after?",
+      "correctCompletion": "The final proof of the manuscript",
+      "sourceName": "Hyouka official site / episode 17",
+      "sourceUrl": "https://kotenbu.com/story/story17.html",
+      "category": "hyouka",
+      "difficulty": "medium",
+      "tags": [
+        "school-festival",
+        "mystery"
+      ]
+    },
+    {
+      "id": "anime-s5k-559-003",
+      "text": "Houtaro says his knack for deductions is nothing special in Hyouka. What ordinary bit of school chatter gives him a chance to see if he’s right?",
+      "correctCompletion": "An announcement over the PA",
+      "sourceName": "Hyouka official site / episode 19",
+      "sourceUrl": "https://kotenbu.com/story/story19.html",
+      "category": "hyouka",
+      "difficulty": "medium",
+      "tags": [
+        "school-life",
+        "deduction"
+      ]
+    },
+    {
+      "id": "anime-s5k-635-002",
+      "text": "Three members of the Classics Club in Hyouka pass a baton at the school festival. The friend who’s meant to take it last goes missing. What kind of contest are they in?",
+      "correctCompletion": "A cooking contest",
+      "sourceName": "Kyoto Animation: Hyouka Episode 14",
+      "sourceUrl": "https://www.kyotoanimation.co.jp/kotenbu/story/14/",
+      "category": "hyouka",
+      "difficulty": "medium",
+      "tags": [
+        "festival",
+        "food",
+        "games"
+      ]
+    },
+    {
+      "id": "anime-s5k-363-004",
+      "text": "The Hypnosis Mic movie’s 3D team had a fan of male idol anime on staff. Which part of the rappers did that staffer's feedback prompt them to make bonier?",
+      "correctCompletion": "Their hands",
+      "sourceName": "Febri interview with Hypnosis Mic producer Ryo Nakaoka, part 2",
+      "sourceUrl": "https://febri.jp/topics/hypnosismic-movie2/",
+      "category": "hypnosis-mic",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "character-design",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-363-005",
+      "text": "In the Hypnosis Mic movie, the dancers helped invent moves to suit the venue of the Shibuya team’s second-round number. Where was that rap set?",
+      "correctCompletion": "In a video arcade",
+      "sourceName": "Febri interview with Hypnosis Mic producer Ryo Nakaoka, part 2",
+      "sourceUrl": "https://febri.jp/topics/hypnosismic-movie2/",
+      "category": "hypnosis-mic",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "music",
+        "choreography"
+      ]
+    }
+  ]
+}

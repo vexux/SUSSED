@@ -1,0 +1,1330 @@
+{
+  "contentPackId": "anime-h-k-005",
+  "questions": [
+    {
+      "id": "anime-s5k-530-005",
+      "text": "Kabaneri of the Iron Fortress gave an artist a special credit for touching up hair, lip color and eye highlights. What was the job title?",
+      "correctCompletion": "Makeup animator",
+      "sourceName": "Animate Times: Yukiko Matsumoto on Kabaneri’s character art",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1462415212",
+      "category": "kabaneri-of-the-iron-fortress",
+      "difficulty": "easy",
+      "tags": [
+        "character-design",
+        "animation-credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-773-003",
+      "text": "The action anime Kabaneri of the Iron Fortress got a bonus audio drama for moviegoers. What did its director deliberately leave out to make room for character drama?",
+      "correctCompletion": "Fights",
+      "sourceName": "Animate Times: Kabaneri director Tetsurō Araki on the compilation films",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1483149737",
+      "category": "kabaneri-of-the-iron-fortress",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "adaptations",
+        "action"
+      ]
+    },
+    {
+      "id": "anime-s5k-605-004",
+      "text": "The composer of Kageki Shojo!! read the manga before getting the anime job. Where did he find a copy among other manga about the stage?",
+      "correctCompletion": "In the theater company’s cafeteria",
+      "sourceName": "Kageki Shojo!! official roundtable with the composer and opening songwriter",
+      "sourceUrl": "https://kageki-anime.com/relay/06.html",
+      "category": "kageki-shoujo",
+      "difficulty": "medium",
+      "tags": [
+        "theater",
+        "manga-discovery"
+      ]
+    },
+    {
+      "id": "anime-s5k-605-005",
+      "text": "Kageki Shojo!! keeps the same tune for several versions of its ending. To fit whoever is singing, what changes besides the performer?",
+      "correctCompletion": "The lyrics",
+      "sourceName": "Kageki Shojo!! official roundtable with the composer and opening songwriter",
+      "sourceUrl": "https://kageki-anime.com/relay/06.html",
+      "category": "kageki-shoujo",
+      "difficulty": "medium",
+      "tags": [
+        "theme-song",
+        "character-voices"
+      ]
+    },
+    {
+      "id": "anime-s5k-605-006",
+      "text": "The songwriter for Kageki Shojo!! wanted the opening to give a little hint of the theater school before the rock instruments kicked in. What sound did he use to evoke its school song?",
+      "correctCompletion": "A chime",
+      "sourceName": "Kageki Shojo!! official roundtable with the composer and opening songwriter",
+      "sourceUrl": "https://kageki-anime.com/relay/06.html",
+      "category": "kageki-shoujo",
+      "difficulty": "medium",
+      "tags": [
+        "theme-song",
+        "sound-motif"
+      ]
+    },
+    {
+      "id": "anime-s5k-317-006",
+      "text": "Perfect student council president, terrible athlete. In Kaguya-sama: Love Is War, which sport makes Shirogane swallow his pride and ask Chika for coaching before gym class?",
+      "correctCompletion": "Volleyball",
+      "sourceName": "Kaguya-sama: Love Is War official site: season 1 episode 5",
+      "sourceUrl": "https://kaguya.love/1st/story/05.html",
+      "category": "kaguya-sama",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "sports",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-317-007",
+      "text": "Chika already taught Shirogane to sing and dance. In Kaguya-sama: Love Is War, what is the thing she tries to teach him next, only to find he knows more about it than she does?",
+      "correctCompletion": "Rapping",
+      "sourceName": "Kaguya-sama: Love Is War – Ultra Romantic official site: episode 5",
+      "sourceUrl": "https://kaguya.love/3rd/story/?id=5",
+      "category": "kaguya-sama",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "school",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-339-006",
+      "text": "In Kaguya-sama: Love Is War, Kaguya misses out on the student council’s brochure photo, so they offer to take a private picture on the roof. What suddenly sends her phone over the edge?",
+      "correctCompletion": "A gust of wind",
+      "sourceName": "Kaguya-sama: Love Is War? official episode guide: Episode 12",
+      "sourceUrl": "https://kaguya.love/2nd/story/?id=12",
+      "category": "kaguya-sama",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "school-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-372-001",
+      "text": "The third Kaguya-sama season opens with a ridiculous CD full of sweet male voices. What are those voices there to do for the girl listening?",
+      "correctCompletion": "Give her a pep talk",
+      "sourceName": "Febri interview with Kaguya-sama lead actor Aoi Koga",
+      "sourceUrl": "https://febri.jp/topics/kaguya_3rd_1/",
+      "category": "kaguya-sama",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-372-002",
+      "text": "Kaguya is frantic when she tries to find Hayasaka and Shirogane’s karaoke room. Why did Kaguya’s actor have to redo some of the yelling in Kaguya-sama: Love Is War?",
+      "correctCompletion": "Her voice was too deep",
+      "sourceName": "Febri interview with Kaguya-sama lead actor Aoi Koga",
+      "sourceUrl": "https://febri.jp/topics/kaguya_3rd_1/",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "voice-acting",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-561-003",
+      "text": "The narration in Kaguya-sama: Love Is War sounds like someone enjoying every failed scheme a little too much. What kind of creature did the actor imagine himself as?",
+      "correctCompletion": "A devil",
+      "sourceName": "Animate Times / Yutaka Aoyama interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1553249688",
+      "category": "kaguya-sama",
+      "difficulty": "easy",
+      "tags": [
+        "narration",
+        "voice-direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-561-004",
+      "text": "Aka Akasaka wanted one tiny detail kept delicate in Kaguya-sama: Love Is War. Instead of solid clumps, what did he want the anime team to draw as individual hairs?",
+      "correctCompletion": "Eyelashes",
+      "sourceName": "Animate Times / Aka Akasaka interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1546670233",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "manga-adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-609-001",
+      "text": "For Chika’s surprise end-credits dance in Kaguya-sama: Love Is War, the producer wanted a tune that would stick like a jingle. What kind of music did the hired composer usually write?",
+      "correctCompletion": "Music for commercials",
+      "sourceName": "Animate Times: official Kaguya-sama New York premiere report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1668913655",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "theme-song",
+        "dance",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-609-002",
+      "text": "The third Kaguya-sama ending pokes fun at old anime by acting out bits of the song. When the lyrics call for squeezing tight, which accessory does the animation have someone clutch?",
+      "correctCompletion": "A ribbon",
+      "sourceName": "ABEMA TIMES: Kaguya-sama season 3 ending interview",
+      "sourceUrl": "https://times.abema.tv/articles/-/10026336?page=1",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "theme-song",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-628-005",
+      "text": "Ishigami signs up to cheer at sports day in Kaguya-sama: Love Is War, then considers quitting because he'd have to borrow which outfit?",
+      "correctCompletion": "A girls’ school uniform",
+      "sourceName": "Kaguya-sama official site: Season 2 Episode 9",
+      "sourceUrl": "https://kaguya.love/2nd/story/?id=09",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "sports-day",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-731-001",
+      "text": "Fans who posted a picture from Kaguya-sama’s real-world festival could get a sticker that looked like it admitted them somewhere. What did the sticker imitate?",
+      "correctCompletion": "A concert ticket",
+      "sourceName": "Kaguya-sama official Hoshin Festival in Akihabara program",
+      "sourceUrl": "https://kaguya.love/event/",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "merchandise",
+        "events"
+      ]
+    },
+    {
+      "id": "anime-s5k-731-002",
+      "text": "In Kaguya-sama: Love Is War, Tsubasa takes three little Valentine treats as enough encouragement to make a confession. What exactly did he get three of?",
+      "correctCompletion": "Chocolate balls",
+      "sourceName": "Kaguya-sama: Love Is War – Ultra Romantic official character guide",
+      "sourceUrl": "https://kaguya.love/character/",
+      "category": "kaguya-sama",
+      "difficulty": "medium",
+      "tags": [
+        "romance",
+        "sweets"
+      ]
+    },
+    {
+      "id": "anime-s5k-709-001",
+      "text": "Mr. Tonegawa tries to regain his staff’s trust at an overnight company retreat. The all-you-can-eat barbecue is no ordinary office cookout. What premium meat does he buy for it?",
+      "correctCompletion": "Kobe beef",
+      "sourceName": "VAP: Mr. Tonegawa episode 3",
+      "sourceUrl": "https://www.vap.co.jp/tonegawa-anime/story/03.html",
+      "category": "kaiji",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "workplace"
+      ]
+    },
+    {
+      "id": "anime-s5k-709-002",
+      "text": "A stranger keeps turning up in every restaurant Otsuki tries on his rare day off in Mr. Tonegawa. What specific coincidence keeps happening even though they never speak?",
+      "correctCompletion": "They order the same food",
+      "sourceName": "VAP: Mr. Tonegawa episode 18",
+      "sourceUrl": "https://www.vap.co.jp/tonegawa-anime/story/18.html",
+      "category": "kaiji",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-709-003",
+      "text": "Otsuki is under tight supervision on his day out in Mr. Tonegawa. To tempt the man watching him, what does he sample at shops that represent different prefectures?",
+      "correctCompletion": "Regional food specialties",
+      "sourceName": "VAP: Mr. Tonegawa episode 15",
+      "sourceUrl": "https://www.vap.co.jp/tonegawa-anime/story/15.html",
+      "category": "kaiji",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "travel"
+      ]
+    },
+    {
+      "id": "anime-s5k-658-003",
+      "text": "When Reno finally gets a day off in Kaiju No. 8, he can’t remember how to spend free time. He and Iharu decide to spend it doing what to their suspiciously busy superior?",
+      "correctCompletion": "They follow him in secret",
+      "sourceName": "Kaiju No. 8 official site – Hoshina’s Day Off synopsis",
+      "sourceUrl": "https://www.kaiju-no8.net/episodes/another.html",
+      "category": "kaiju-no-8",
+      "difficulty": "medium",
+      "tags": [
+        "workplace-comedy",
+        "day-off"
+      ]
+    },
+    {
+      "id": "anime-s5k-383-003",
+      "text": "A designer from Gundam was hired to draw a giant robot for Kaiketsu Zorori. What do its three pilots use as fuel?",
+      "correctCompletion": "Their own farts",
+      "sourceName": "Sunrise World: Kunio Okawara’s Gandaboo design announcement",
+      "sourceUrl": "https://www.sunrise-world.net/news/news.php?id=18144",
+      "category": "kaiketsu-zorori",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "production",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-513-003",
+      "text": "A fussy guest in Kakuriyo asks Aoi to cook something interesting. Which runny, savory Japanese griddle dish gets her attention when Aoi prepares it in front of her?",
+      "correctCompletion": "Monjayaki",
+      "sourceName": "Kakuriyo official site: season one episode guide",
+      "sourceUrl": "https://kakuriyo-anime.com/1st/story/",
+      "category": "kakuriyo-bed-breakfast-for-spirits",
+      "difficulty": "medium",
+      "tags": [
+        "episode-plot",
+        "cooking"
+      ]
+    },
+    {
+      "id": "anime-s5k-513-004",
+      "text": "After a family quarrel in Kakuriyo, Aoi sets a meal in front of Akatsuki and he refuses to touch it. With his spirit powers gone, what tiny creature has he become?",
+      "correctCompletion": "A spider",
+      "sourceName": "Kakuriyo official site: season one episode guide",
+      "sourceUrl": "https://kakuriyo-anime.com/1st/sp/story/",
+      "category": "kakuriyo-bed-breakfast-for-spirits",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "transformation"
+      ]
+    },
+    {
+      "id": "anime-s5k-291-001",
+      "text": "In Kakushigoto, a girl asks her dad for a family meeting. Her dad claims they need a meeting room first, so she and her friends go looking for ____.",
+      "correctCompletion": "A well",
+      "sourceName": "Kakushigoto official anime site: Episode synopses",
+      "sourceUrl": "https://kakushigoto-anime.com/tv/story/",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "family-life",
+        "misunderstandings",
+        "childhood"
+      ]
+    },
+    {
+      "id": "anime-s5k-291-002",
+      "text": "In Kakushigoto, a mystery sender leaves a new gift on the family’s doorstep nearly every year. Their closet holds a whole row of what?",
+      "correctCompletion": "School backpacks",
+      "sourceName": "Kakushigoto official anime site: Episode synopses",
+      "sourceUrl": "https://kakushigoto-anime.com/tv/story/",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "family-life",
+        "recurring-gifts"
+      ]
+    },
+    {
+      "id": "anime-s5k-291-003",
+      "text": "The manga assistants in Kakushigoto are unusually keen to meet their brutal December deadlines. What annual perk gets canceled to save money, leaving their boss afraid to tell them?",
+      "correctCompletion": "The publisher’s year-end party",
+      "sourceName": "Kakushigoto official anime site: Episode synopses",
+      "sourceUrl": "https://kakushigoto-anime.com/tv/story/",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "deadlines",
+        "manga",
+        "office-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-496-003",
+      "text": "In Kakushigoto, an editor shows up late to his first meeting with a manga artist because he went to the wrong place. Where does he turn up, risking giving away the artist’s secret job?",
+      "correctCompletion": "At the artist’s home",
+      "sourceName": "Kakushigoto official site: episode guide",
+      "sourceUrl": "https://kakushigoto-anime.com/tv/story/",
+      "category": "kakushigoto",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "workplace"
+      ]
+    },
+    {
+      "id": "anime-s5k-556-003",
+      "text": "Kakushigoto needed extra punch in its anime gags, so the director used a familiar manga effect its own manga avoids. What did he add around the drawn characters?",
+      "correctCompletion": "Speed and emphasis lines",
+      "sourceName": "Animate Times / Yuta Murano interview, part four",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1588839933&p=4",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "visual-comedy",
+        "manga-adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-556-004",
+      "text": "The Kakushigoto director reheard a nearly forty-year-old pop song while picking the ending music. Which version wound up in the credits?",
+      "correctCompletion": "The original recording",
+      "sourceName": "Animate Times / Yuta Murano interview, part four",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1588839933&p=4",
+      "category": "kakushigoto",
+      "difficulty": "medium",
+      "tags": [
+        "ending-theme",
+        "music-history"
+      ]
+    },
+    {
+      "id": "anime-s5k-719-003",
+      "text": "The Fuuto PI practice DVDs weren’t bare storyboard videos. Besides a familiar narrator, which recognizable bits of audio from the heroes’ action were already in the actors’ rehearsal material?",
+      "correctCompletion": "The special-move sound effects",
+      "sourceName": "PASH! PLUS: Yoshimasa Hosoya and Koki Uchiyama on Fuuto PI",
+      "sourceUrl": "https://www.pashplus.jp/interview/249724/",
+      "category": "kamen-rider",
+      "difficulty": "medium",
+      "tags": [
+        "recording",
+        "sound-effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-719-004",
+      "text": "Fuuto PI surprised its actors by holding onto a first-day habit even late in the recording schedule. What about the studio made later sessions feel like a premiere episode?",
+      "correctCompletion": "Lots of production staff attended",
+      "sourceName": "PASH! PLUS: Yoshimasa Hosoya and Koki Uchiyama on Fuuto PI",
+      "sourceUrl": "https://www.pashplus.jp/interview/249724/",
+      "category": "kamen-rider",
+      "difficulty": "medium",
+      "tags": [
+        "recording",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-753-003",
+      "text": "A Tojima Wants to Be a Kamen Rider recording got so loud that Fairouz Ai received a noise warning, even though no speakers were on. Which device warned her?",
+      "correctCompletion": "Her smartwatch",
+      "sourceName": "Animate Times: Fairouz Ai on Tojima Wants to Be a Kamen Rider",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1763726560",
+      "category": "kamen-rider",
+      "difficulty": "medium",
+      "tags": [
+        "sound",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-801-001",
+      "text": "The crew of Tojima Wants to Be a Kamen Rider planned to add a sound effect to his homemade transformation belt later. How did the actor get a sound into the scene first?",
+      "correctCompletion": "He made it with his mouth",
+      "sourceName": "Animate Times: Tojima Wants to Be a Kamen Rider director and sound team, part two",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1773444833",
+      "category": "kamen-rider",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "sound",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-801-002",
+      "text": "Tojima Wants to Be a Kamen Rider wanted its fights to feel like a nightclub. Which constant part of the dance music did the punches’ sound effects have to compete with?",
+      "correctCompletion": "The bass drum",
+      "sourceName": "Animate Times: Tojima Wants to Be a Kamen Rider director and sound team, part one",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1772840379",
+      "category": "kamen-rider",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "sound",
+        "fight-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-599-001",
+      "text": "A gang of cats in Kamichu! steals from a dried-goods shop, then their leader makes a proclamation at an abandoned shipyard. What does he declare?",
+      "correctCompletion": "Independence for the cats",
+      "sourceName": "Aniplex: Kamichu! official episode archive",
+      "sourceUrl": "https://www.aniplex.co.jp/kamichu/archive/story/index.html",
+      "category": "kamichu",
+      "difficulty": "medium",
+      "tags": [
+        "cats",
+        "surreal-politics"
+      ]
+    },
+    {
+      "id": "anime-s5k-599-002",
+      "text": "An entire New Year’s episode of Kamichu! follows a junior-high goddess who’s too comfortable to leave one piece of furniture. Where does she spend her day?",
+      "correctCompletion": "Under a heated table",
+      "sourceName": "Aniplex: Kamichu! official episode archive",
+      "sourceUrl": "https://www.aniplex.co.jp/kamichu/archive/story/index.html",
+      "category": "kamichu",
+      "difficulty": "medium",
+      "tags": [
+        "winter",
+        "slice-of-life"
+      ]
+    },
+    {
+      "id": "anime-s5k-599-003",
+      "text": "Yurie might be a goddess in Kamichu!, but her friend still strong-arms her into running in an election. Which office is she running for?",
+      "correctCompletion": "Student council president",
+      "sourceName": "Aniplex: Kamichu! official episode archive",
+      "sourceUrl": "https://www.aniplex.co.jp/kamichu/archive/story/index.html",
+      "category": "kamichu",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "election",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-759-003",
+      "text": "The Kamiina Botan opening is animated, but its director imagined the dorm residents shooting and editing it themselves. What kind of camera did he picture them using?",
+      "correctCompletion": "An 8mm film camera",
+      "sourceName": "Febri: China on making the Kamiina Botan opening",
+      "sourceUrl": "https://febri.jp/topics/kamiina_botan_04/",
+      "category": "kamiina-botan",
+      "difficulty": "medium",
+      "tags": [
+        "camera",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-641-001",
+      "text": "Even a goddess can get in trouble for too many absences. In Kamisama Kiss, a feverish Nanami needs a fox spirit to impersonate her where?",
+      "correctCompletion": "At school",
+      "sourceName": "TV Tokyo – Kamisama Kiss first-season guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/kamisama2012/sp/episodes/episodes01/index.html",
+      "category": "kamisama-kiss",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "shapeshifting"
+      ]
+    },
+    {
+      "id": "anime-s5k-641-004",
+      "text": "A snake spirit heads into town to learn how to pass as human in Kamisama Kiss. Before he even meets his teacher, a street salesperson gets him to spend too much on what?",
+      "correctCompletion": "Stickers",
+      "sourceName": "TV Tokyo – Kamisama Kiss first-season guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/kamisama2012/sp/episodes/episodes01/index.html",
+      "category": "kamisama-kiss",
+      "difficulty": "easy",
+      "tags": [
+        "comedy",
+        "city-mishaps"
+      ]
+    },
+    {
+      "id": "anime-s5k-345-001",
+      "text": "Gonjiro doesn’t enter his town’s Halloween costume contest for the trophy. The winner gets a year’s supply of what lunch food?",
+      "correctCompletion": "Yakisoba sandwiches",
+      "sourceName": "TV Tokyo: Kedama no Gonjiro episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_3.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "easy",
+      "tags": [
+        "costume-contests",
+        "food",
+        "school-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-345-002",
+      "text": "Two kids sneak into the teachers’ office with ninja help in Kedama no Gonjiro. What confiscated item is worth the heist?",
+      "correctCompletion": "A ninja manga",
+      "sourceName": "TV Tokyo: Kedama no Gonjiro episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_3.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "easy",
+      "tags": [
+        "manga",
+        "school-comedy",
+        "sneaking"
+      ]
+    },
+    {
+      "id": "anime-s5k-398-005",
+      "text": "A world-famous magician challenges a ball of hair for a million yen in Kedama no Gonjiro. Where does their magic contest play out?",
+      "correctCompletion": "On live television",
+      "sourceName": "TV Tokyo: Kedama no Gonjiro episode archive, page 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_2.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "comedy",
+        "competition"
+      ]
+    },
+    {
+      "id": "anime-s5k-398-006",
+      "text": "Santa needs Gonjiro to take the sleigh on Christmas Eve. What painfully ordinary thing has taken Santa out of action?",
+      "correctCompletion": "He threw out his back",
+      "sourceName": "TV Tokyo: Kedama no Gonjiro episode archive, page 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_2.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "holiday",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-488-004",
+      "text": "Gonjiro is a living ball of hair. He turns himself into a protective bundle for Makoto’s walk to cooking class. What fragile ingredient is he carrying?",
+      "correctCompletion": "An egg",
+      "sourceName": "TV Tokyo: Kedama no Gonjiro official episodes, page 5",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_5.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-488-005",
+      "text": "Gonjiro gets stranded at a Hokkaido airport and makes friends with a souvenir called Keni. What kind of souvenir is it?",
+      "correctCompletion": "A hairy crab",
+      "sourceName": "TV Tokyo: Kedama no Gonjiro official episodes, page 5",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_5.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "medium",
+      "tags": [
+        "travel",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-488-006",
+      "text": "Forget homework in Kedama no Gonjiro and the PE teacher rubs something scratchy on you as punishment. What part of himself does he use?",
+      "correctCompletion": "His beard",
+      "sourceName": "TV Tokyo: Kedama no Gonjiro official episodes, page 5",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_5.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-672-001",
+      "text": "Kedama no Gonjiro’s walking ball of hair gets shrunk to the size of a bug. Suddenly, which household appliance is trying to swallow him?",
+      "correctCompletion": "A vacuum cleaner",
+      "sourceName": "TV Tokyo – Kedama no Gonjiro episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_3.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "easy",
+      "tags": [
+        "comedy",
+        "shrinking"
+      ]
+    },
+    {
+      "id": "anime-s5k-672-002",
+      "text": "In Kedama no Gonjiro, evil hair starts out by attaching itself to animals. What does it begin to cover next, threatening to leave Earth in the dark?",
+      "correctCompletion": "The Sun",
+      "sourceName": "TV Tokyo – Kedama no Gonjiro episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/gonjiro/episodes/index_3.html",
+      "category": "kedama-no-gonjiro",
+      "difficulty": "easy",
+      "tags": [
+        "supernatural-comedy",
+        "cosmic-weirdness"
+      ]
+    },
+    {
+      "id": "anime-s5k-513-001",
+      "text": "An otter girl in Kemono Friends looks like she’s practicing a little juggling routine. The producer says it’s something real otters do. What is she tossing and rolling?",
+      "correctCompletion": "Small stones",
+      "sourceName": "Animate Times: Kemono Friends project team, part two",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1488452395&p=2",
+      "category": "kemono-friends",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "animal-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-513-002",
+      "text": "When Kemono Friends’ travelers finally get to the library, they ask two owl librarians about Kaban’s past. What do the owls demand in exchange for an answer?",
+      "correctCompletion": "Something delicious to eat",
+      "sourceName": "TV Tokyo: Kemono Friends, episode 7",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201702/24327_201702212535.html",
+      "category": "kemono-friends",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "libraries"
+      ]
+    },
+    {
+      "id": "anime-s5k-536-005",
+      "text": "A tiger was drawn specially for the Kemono Friends Blu-ray guide, but it went on the back. What separate part of the guide was meant to be read starting from that side?",
+      "correctCompletion": "The animal encyclopedia",
+      "sourceName": "Animate Times: Kemono Friends team long interview, page five",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1488452395&p=5",
+      "category": "kemono-friends",
+      "difficulty": "medium",
+      "tags": [
+        "home-video",
+        "publishing"
+      ]
+    },
+    {
+      "id": "anime-s5k-587-005",
+      "text": "The wrestler in Kemono Michi: Rise Up already runs a business near the start of the manga. The anime turned opening it into his big goal instead. What is he trying to open?",
+      "correctCompletion": "A pet shop",
+      "sourceName": "Anime! Anime!: Natsume Akatsuki and Kazuya Miura",
+      "sourceUrl": "https://animeanime.jp/article/2019/10/02/48696.html?pickup_list_click4=true",
+      "category": "kemono-michi-rise-up",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "jobs"
+      ]
+    },
+    {
+      "id": "anime-s5k-394-001",
+      "text": "A dummy used to plan out impossible moves for Kengan Ashura wasn’t originally meant for a fighting series. Which decidedly non-sporting anime had it been brought in for?",
+      "correctCompletion": "Scum’s Wish",
+      "sourceName": "CGWORLD: Kengan Ashura team roundtable",
+      "sourceUrl": "https://cgworld.jp/feature/202007-kengan-ashura.html",
+      "category": "kengan-ashura",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "anime",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-394-002",
+      "text": "Kengan Ashura brought in martial artists to film animation references. What was the day job of one volunteer who also knew the story especially well?",
+      "correctCompletion": "Editing the original manga",
+      "sourceName": "CGWORLD: Kengan Ashura team roundtable",
+      "sourceUrl": "https://cgworld.jp/feature/202007-kengan-ashura.html",
+      "category": "kengan-ashura",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "credits",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-540-001",
+      "text": "A singer for Kiitaro’s Yokai Picture Diary heard a strange animal noise on a recording take. The studio kept a dog, but what did the sound resemble?",
+      "correctCompletion": "A cat meowing",
+      "sourceName": "Animate Times: Kiitaro’s Yokai Picture Diary cast interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1475650806",
+      "category": "kiitaros-yokai-picture-diary",
+      "difficulty": "easy",
+      "tags": [
+        "sound-recording",
+        "studio-stories"
+      ]
+    },
+    {
+      "id": "anime-s5k-466-001",
+      "text": "Kill Blue voice actor Daisuke Sakuma bought four versions of one object to test which he could talk around most clearly. What did he finally record with in his mouth?",
+      "correctCompletion": "A baby pacifier",
+      "sourceName": "Animate Times: Daisuke Sakuma on playing Shin in Kill Blue",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1776645216",
+      "category": "kill-blue",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "props",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-321-001",
+      "text": "Mako’s wildly theatrical gestures in Kill la Kill weren’t in the script. What set of drawings did the director add them to?",
+      "correctCompletion": "The storyboards",
+      "sourceName": "Animate Times: Kill la Kill Machi Asobi staff panel",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1402475877",
+      "category": "kill-la-kill",
+      "difficulty": "medium",
+      "tags": [
+        "storyboarding",
+        "comedy",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-321-002",
+      "text": "Kill la Kill had to cut its bonus episode from 40 minutes to 22. What were Mako’s family and the Elite Four eating in a scene the writer cut because nothing happened?",
+      "correctCompletion": "Croquettes",
+      "sourceName": "Animate Times: Kill la Kill Machi Asobi staff panel",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1402475877",
+      "category": "kill-la-kill",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "food",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-321-003",
+      "text": "The Kill la Kill cast got through its audio drama unusually fast. What did they skip before recording it in one go?",
+      "correctCompletion": "The rehearsal take",
+      "sourceName": "Animate Times: Kill la Kill Machi Asobi staff panel",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1402475877",
+      "category": "kill-la-kill",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "recording",
+        "drama"
+      ]
+    },
+    {
+      "id": "anime-s5k-639-004",
+      "text": "The crew of Kimba the White Lion wanted animal sounds that didn’t sound like people doing impressions. Where in Tokyo did they go to make reference recordings?",
+      "correctCompletion": "Ueno Zoo",
+      "sourceName": "Anime Hack – Susumu Aketagawa’s sound column, No. 56",
+      "sourceUrl": "https://anime.eiga.com/news/column/aketagawa_oto/114906/",
+      "category": "kimba-the-white-lion",
+      "difficulty": "easy",
+      "tags": [
+        "sound-effects",
+        "field-recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-559-004",
+      "text": "Sawako’s class decides to run a café at the Kimi ni Todoke school festival. What spooky specialty does it advertise instead of cute servers or fancy pastries?",
+      "correctCompletion": "Black magic",
+      "sourceName": "Nippon TV / Kimi ni Todoke, season two episode 5",
+      "sourceUrl": "https://www.ntv.co.jp/kiminitodoke/static/story.html",
+      "category": "kimi-ni-todoke",
+      "difficulty": "easy",
+      "tags": [
+        "school-festival",
+        "cafe"
+      ]
+    },
+    {
+      "id": "anime-s5k-559-005",
+      "text": "Yuki Ono was a rookie on Kimi ni Todoke with no nickname of his own. Where did the recording crew get the ‘Pin’ in the nickname they started calling him?",
+      "correctCompletion": "The teacher he voiced",
+      "sourceName": "Animate Times / Kimi ni Todoke season three cast comments",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1703907898",
+      "category": "kimi-ni-todoke",
+      "difficulty": "medium",
+      "tags": [
+        "voice-cast",
+        "nicknames"
+      ]
+    },
+    {
+      "id": "anime-s5k-675-004",
+      "text": "Before drawing storyboards for Kimi wa Kanata, the director planned shots in words. To explain how that works, he used a famous haiku about which animal?",
+      "correctCompletion": "A frog",
+      "sourceName": "GIGAZINE: Kimi wa Kanata director Yoshinobu Sena interview",
+      "sourceUrl": "https://gigazine.net/news/20200922-kimihakanata-yoshinobu-sena-interview/",
+      "category": "kimi-wa-kanata",
+      "difficulty": "medium",
+      "tags": [
+        "kimi-wa-kanata",
+        "directing",
+        "literature"
+      ]
+    },
+    {
+      "id": "anime-s5k-523-002",
+      "text": "Two KINMOZA! staffers tried to travel exactly like the girls for a beach episode. The pair’s legs kept bumping into each other. Where were they trying to copy the girls’ poses?",
+      "correctCompletion": "On a train",
+      "sourceName": "Animate Times: Munenori Nawa and Tetsuya Tomioka on KINMOZA!",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1652779690&p=2",
+      "category": "kinmoza",
+      "difficulty": "easy",
+      "tags": [
+        "location-scouting",
+        "recreation"
+      ]
+    },
+    {
+      "id": "anime-s5k-446-003",
+      "text": "Kinnikuman burns through the money sent to him and needs a part-time job. To combine work with his favorite meal, where does he apply?",
+      "correctCompletion": "A beef bowl restaurant",
+      "sourceName": "Toei Animation: Kinnikuman episode 4",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/kinniku/episode/4/",
+      "category": "kinnikuman",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "episode",
+        "kinnikuman"
+      ]
+    },
+    {
+      "id": "anime-s5k-550-003",
+      "text": "When Kinnikuman gets the wrong lunch, one of the toppings disappears and returns as a monster. What did the villain pluck out of the bowl?",
+      "correctCompletion": "A tempura shrimp",
+      "sourceName": "Toei Animation / Kinnikuman, episode 24",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/kinniku/episode/24/",
+      "category": "kinnikuman",
+      "difficulty": "easy",
+      "tags": [
+        "food-gag",
+        "monsters"
+      ]
+    },
+    {
+      "id": "anime-s5k-550-004",
+      "text": "Kinnikuman’s royal parents left him behind on Earth during a trip. What had they mistaken their own baby for?",
+      "correctCompletion": "A pig",
+      "sourceName": "Toei Animation / Kinnikuman series story",
+      "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/kinniku/episode/",
+      "category": "kinnikuman",
+      "difficulty": "easy",
+      "tags": [
+        "mistaken-identity",
+        "origin-story"
+      ]
+    },
+    {
+      "id": "anime-s5k-502-004",
+      "text": "The first Kino’s Journey 2017 Blu-ray included a drama originally shaped by viewer votes. Instead of just the winning version, what did the bonus disc preserve?",
+      "correctCompletion": "Every story route",
+      "sourceName": "Kino’s Journey official site: first limited-edition Blu-ray",
+      "sourceUrl": "https://www.kinonotabi-anime.com/blu-ray/as01/",
+      "category": "kinos-journey",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "home-video"
+      ]
+    },
+    {
+      "id": "anime-s5k-432-004",
+      "text": "Sara hides her love of cute things by climbing into a mascot suit in Kiratto Pri☆Chan. What gives her away before anyone has to look inside?",
+      "correctCompletion": "The way the mascot moves",
+      "sourceName": "TV Tokyo: Kiratto Pri☆Chan episodes 134–143",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/prichan/episodes/index_2.html",
+      "category": "kiratto-pri-chan",
+      "difficulty": "easy",
+      "tags": [
+        "costumes",
+        "episode",
+        "kiratto-pri-chan"
+      ]
+    },
+    {
+      "id": "anime-s5k-543-002",
+      "text": "In Kiratto Pri☆Chan, an idol trio gets roped into helping with another performer’s livestream. Instead of dancing, what farm chore do they end up doing?",
+      "correctCompletion": "Planting rice",
+      "sourceName": "TV Tokyo / Kiratto Pri☆Chan, episode 122",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/prichan/episodes/index_4.html",
+      "category": "kiratto-pri-chan",
+      "difficulty": "easy",
+      "tags": [
+        "idol-comedy",
+        "livestream"
+      ]
+    },
+    {
+      "id": "anime-s5k-543-003",
+      "text": "Rinka leaves something at home on the day of an important Kiratto Pri☆Chan livestream. The others go live when they see it arrive. Who have they just mistaken for Rinka?",
+      "correctCompletion": "Her mother",
+      "sourceName": "TV Tokyo / Kiratto Pri☆Chan, episode 42",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/prichan/episodes/index_12.html",
+      "category": "kiratto-pri-chan",
+      "difficulty": "easy",
+      "tags": [
+        "mistaken-identity",
+        "livestream"
+      ]
+    },
+    {
+      "id": "anime-s5k-393-005",
+      "text": "A Kirio Fanclub actor showed up unprepared for a surprise party in the booth. Both Kirio’s actor and a producer brought versions of what snack?",
+      "correctCompletion": "Croquettes",
+      "sourceName": "Animate Times interview: Fūka Izumi on Kirio Fanclub",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1779945293&p=2",
+      "category": "kirio-fanclub",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "voice",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-608-005",
+      "text": "In the KochiKame finale, a martial arts master tests an unlikely successor. Ryotsu only wants back the thing they took to lure him there. What was it?",
+      "correctCompletion": "A plastic model kit",
+      "sourceName": "Fuji TV: KochiKame original TV anime finale synopsis",
+      "sourceUrl": "https://www.fujitv.co.jp/b_hp/kotikame/index.html",
+      "category": "kochikame",
+      "difficulty": "medium",
+      "tags": [
+        "collectibles",
+        "misdirection"
+      ]
+    },
+    {
+      "id": "anime-s5k-541-005",
+      "text": "The characters in Komada: A Whisky Family were drawn by hand, but the director went with 3D even for small props from the distillery. Which props?",
+      "correctCompletion": "The bottles and glasses",
+      "sourceName": "Animate Times / Masayuki Yoshihara interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1699242097&p=2",
+      "category": "komada-a-whisky-family",
+      "difficulty": "medium",
+      "tags": [
+        "animation-technique",
+        "prop-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-338-003",
+      "text": "The kitten in the stop-motion anime Komaneko tries to make a stop-motion movie of her own. She draws the backgrounds and makes the toys. What kind of film camera does she use?",
+      "correctCompletion": "An 8 mm camera",
+      "sourceName": "Japanese Film Database: Komaneko – The Curious Cat",
+      "sourceUrl": "https://jfdb.jp/en/title/531",
+      "category": "komaneko",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "episode-story"
+      ]
+    },
+    {
+      "id": "anime-s5k-338-004",
+      "text": "Before the cat in Komaneko got a full movie, her creators filmed some of her stop-motion story in front of museum visitors. What art form did the Tokyo museum specialize in?",
+      "correctCompletion": "Photography",
+      "sourceName": "Stop Motion Magazine: Interview with Komaneko director Tsuneo Goda",
+      "sourceUrl": "https://stopmotionmagazine.com/wp-content/uploads/2015/09/February-2011-Issue.pdf#page=18",
+      "category": "komaneko",
+      "difficulty": "medium",
+      "tags": [
+        "production-history",
+        "exhibition"
+      ]
+    },
+    {
+      "id": "anime-s5k-728-004",
+      "text": "To make Komaneko’s Overseas Trip after a long gap, the crew didn’t rebuild its world from scratch. Besides the puppets, what old parts of the production did they repair for the new film?",
+      "correctCompletion": "The miniature sets",
+      "sourceName": "Komaneko’s Overseas Trip official production and story notes",
+      "sourceUrl": "https://komaneko.com/",
+      "category": "komaneko",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "restoration"
+      ]
+    },
+    {
+      "id": "anime-s5k-728-005",
+      "text": "Koma has already drawn the boards and built the props for her homemade stop-motion movie. Just as she starts filming in Komaneko, what tiny intruder causes trouble?",
+      "correctCompletion": "A fly",
+      "sourceName": "Komaneko’s Overseas Trip official production and story notes",
+      "sourceUrl": "https://komaneko.com/",
+      "category": "komaneko",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-728-006",
+      "text": "Koma runs away from an apparent yeti on a picnic in Komaneko. What lost treasure does the scary stranger quietly bring back to her home?",
+      "correctCompletion": "Her doll",
+      "sourceName": "Komaneko’s Overseas Trip official production and story notes",
+      "sourceUrl": "https://komaneko.com/",
+      "category": "komaneko",
+      "difficulty": "medium",
+      "tags": [
+        "toys",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-345-003",
+      "text": "Make too much noise in Komi’s school library and you get thwacked with a paper fan. What very un-library-like game breaks out under that rule?",
+      "correctCompletion": "Jenga",
+      "sourceName": "TV Tokyo: Komi Can’t Communicate episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/index_2.html",
+      "category": "komi-cant-communicate",
+      "difficulty": "easy",
+      "tags": [
+        "library",
+        "school-comedy",
+        "games"
+      ]
+    },
+    {
+      "id": "anime-s5k-345-004",
+      "text": "A visibly shaking Komi hands Tadano a sealed envelope before class. Instead of a confession or a favor, what did she write?",
+      "correctCompletion": "A pun about a futon",
+      "sourceName": "TV Tokyo: Komi Can’t Communicate episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/index_2.html",
+      "category": "komi-cant-communicate",
+      "difficulty": "easy",
+      "tags": [
+        "wordplay",
+        "school-comedy",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-398-003",
+      "text": "Komi follows a slow-moving truck but looks away every time the driver notices. What is he selling that she can’t work up the nerve to ask for?",
+      "correctCompletion": "Roasted sweet potatoes",
+      "sourceName": "TV Tokyo: Komi Can’t Communicate second-season episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/",
+      "category": "komi-cant-communicate",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "food",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-398-004",
+      "text": "Two classmates ask Tadano how to understand Komi better. Instead of telling them to ask her questions, what guessing game does he suggest?",
+      "correctCompletion": "Guess what Komi’s thinking",
+      "sourceName": "TV Tokyo: Komi Can’t Communicate second-season episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/komisan/episodes/",
+      "category": "komi-cant-communicate",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "friendship"
+      ]
+    },
+    {
+      "id": "anime-s5k-609-003",
+      "text": "Since Komi often struggles to speak, her actor had to convey reactions in little breaths. Besides her script, what did Aoi Koga take into the booth to check Komi’s face before each take?",
+      "correctCompletion": "The relevant manga volume",
+      "sourceName": "Anime! Anime!: Komi Can’t Communicate interview with Aoi Koga",
+      "sourceUrl": "https://s.animeanime.jp/article/2021/10/19/64762.html",
+      "category": "komi-cant-communicate",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "visual-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-587-001",
+      "text": "Retake after retake made the first KonoSuba recording feel like a time loop to Kazuma’s actor. What farming vehicle did he joke he couldn’t even get to?",
+      "correctCompletion": "A tractor",
+      "sourceName": "KonoSuba official tenth-anniversary cast comments",
+      "sourceUrl": "https://konosuba.com/10th_anniv/comments/",
+      "category": "konosuba",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "retakes"
+      ]
+    },
+    {
+      "id": "anime-s5k-587-002",
+      "text": "To pull off a body swap on KonoSuba, the actors for Kazuma and Iris rehearsed secretly before the studio session. What did they send each other to help with their impressions?",
+      "correctCompletion": "Recordings of their lines",
+      "sourceName": "KonoSuba official tenth-anniversary cast comments",
+      "sourceUrl": "https://konosuba.com/10th_anniv/comments/",
+      "category": "konosuba",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "rehearsal"
+      ]
+    },
+    {
+      "id": "anime-s5k-587-003",
+      "text": "In KonoSuba, Kazuma’s ad-libs kept making Vanir’s actor laugh. Moving Kazuma’s actor to another room didn’t solve it. How did the crew finally get clean takes?",
+      "correctCompletion": "They recorded the actors separately",
+      "sourceName": "Animate Times: KonoSuba 3 cast interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1715063680&p=5",
+      "category": "konosuba",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-300-010",
+      "text": "In Kotaro Lives Alone, the boy’s old-fashioned way of talking sounds like it came from another century. Where is he actually getting it from?",
+      "correctCompletion": "His favorite TV cartoon",
+      "sourceName": "Netflix: Kotaro Lives Alone official episode listings",
+      "sourceUrl": "https://www.netflix.com/title/81275353",
+      "category": "kotaro-lives-alone",
+      "difficulty": "easy",
+      "tags": [
+        "cartoons",
+        "speech",
+        "childhood"
+      ]
+    },
+    {
+      "id": "anime-s5k-538-003",
+      "text": "A star ends up inside a claw machine at a traveling fair in Kotenco Kotenco. How do the Baron and his crew disguise themselves so they can hide in the machine with it?",
+      "correctCompletion": "They turn into stuffed toys",
+      "sourceName": "TV Tokyo: Kotenco Kotenco episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/kotenco/episodes/",
+      "category": "kotenco-kotenco",
+      "difficulty": "easy",
+      "tags": [
+        "magic",
+        "disguises"
+      ]
+    },
+    {
+      "id": "anime-s5k-538-004",
+      "text": "The Baron lies to a goddess in Kotenco Kotenco. She changes him into something that’s supposed to teach him a lesson, but he treats it like a permanent vacation. What does he become?",
+      "correctCompletion": "A fish",
+      "sourceName": "TV Tokyo: Kotenco Kotenco episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/kotenco/episodes/",
+      "category": "kotenco-kotenco",
+      "difficulty": "easy",
+      "tags": [
+        "transformations",
+        "fantasy-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-538-005",
+      "text": "A plant monster pops up after a magical seed is used selfishly in Kotenco Kotenco. What sport does the forest fairy try playing to calm the creature?",
+      "correctCompletion": "Table tennis",
+      "sourceName": "TV Tokyo: Kotenco Kotenco episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/kotenco/episodes/",
+      "category": "kotenco-kotenco",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "fantasy-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-303-004",
+      "text": "Kagami’s actor thought his Meteor Jam dunk in Kuroko’s Basketball hit the back of the rim and dropped straight through. What extra motion did he spot in the drawings years later?",
+      "correctCompletion": "It bounced off the front rim",
+      "sourceName": "Animate Times: Kensho Ono and Yuki Ono revisit Kuroko’s Basketball",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1652670957",
+      "category": "kurokos-basketball",
+      "difficulty": "medium",
+      "tags": [
+        "basketball",
+        "exhibition",
+        "key-animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-303-005",
+      "text": "Before recording the last episode of Kuroko’s Basketball, the cast finished a practice take. What did the sound director tell them to change before recording it for real?",
+      "correctCompletion": "Nothing",
+      "sourceName": "Animate Times: Kensho Ono and Yuki Ono revisit Kuroko’s Basketball",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1652670957",
+      "category": "kurokos-basketball",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "finales",
+        "rehearsal"
+      ]
+    },
+    {
+      "id": "anime-s5k-303-001",
+      "text": "Kyousougiga’s priest Myoue took visual inspiration from a character in a school horror movie. What unexpectedly non-monkish job did that character actually do?",
+      "correctCompletion": "Thief",
+      "sourceName": "Kikan Ace: Rie Matsumoto and Yuki Hayashi on Kyousougiga’s shorts, translated transcript",
+      "sourceUrl": "https://catchercatch.wordpress.com/2015/10/05/kyousougiga-artbook-interviews-13-pv-and-ova/",
+      "category": "kyousougiga",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "horror",
+        "costume"
+      ]
+    },
+    {
+      "id": "anime-s5k-303-002",
+      "text": "In the Kyousougiga short, the real distance between characters would spoil a shot of their reactions at the Council of Three. How did the director get all three faces on screen?",
+      "correctCompletion": "Put them in separate manga panels",
+      "sourceName": "Kikan Ace: Rie Matsumoto and Yuki Hayashi on Kyousougiga’s shorts, translated transcript",
+      "sourceUrl": "https://catchercatch.wordpress.com/2015/10/05/kyousougiga-artbook-interviews-13-pv-and-ova/",
+      "category": "kyousougiga",
+      "difficulty": "medium",
+      "tags": [
+        "framing",
+        "manga",
+        "storyboards"
+      ]
+    },
+    {
+      "id": "anime-s5k-303-003",
+      "text": "A short that grew into Kyousougiga turned Kyoto into a surreal mirror capital. Which English novel gave director Rie Matsumoto a motif for that alternate world?",
+      "correctCompletion": "Through the Looking-Glass",
+      "sourceName": "Anime! Anime!: Rie Matsumoto on Kyousougiga, translated interview",
+      "sourceUrl": "https://wavemotioncannon.com/2017/09/25/rie-matsumoto-a-new-generation-of-directing-via-kyousougiga/",
+      "category": "kyousougiga",
+      "difficulty": "medium",
+      "tags": [
+        "literary-influences",
+        "fantasy",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-583-004",
+      "text": "You might expect people in Kyousougiga’s mirror city to climb inside a giant robot to make it move. What does the official profile say Bishamaru boasts instead?",
+      "correctCompletion": "Smooth remote control",
+      "sourceName": "Toei Animation: Kyousougiga character guide",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/kyousougiga/character/index.html",
+      "category": "kyousougiga",
+      "difficulty": "easy",
+      "tags": [
+        "robots",
+        "cities"
+      ]
+    }
+  ]
+}
