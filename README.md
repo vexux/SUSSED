@@ -24,6 +24,7 @@ Open the URL printed by Vite (normally http://localhost:5173). The Node.js Socke
 | Extend the game library | [Architecture](docs/ARCHITECTURE.md), [game registry](server/gameRegistry.js) |
 | Find a question or add a pack | [Content directory](server/games/CONTENT.md) |
 | Change rules or question content | [Fact or Cap and Anime](server/games/fact-or-cap/README.md), [Bruh wtf?](server/games/bruh-wtf/README.md) |
+| Review downloaded Dot packs or playability audits | [Studio import and patch workflow](studio/ingest/README.md) |
 | Change chat or report review | [Chat manager](server/roomChatManager.js), [moderation](server/moderation.js) |
 | Change persistent account data | [Server repository](server/profileRepository.js), [SQL migrations](supabase/migrations) |
 | Configure hosting or manually exercise recovery | [Deployment](DEPLOYMENT.md) |

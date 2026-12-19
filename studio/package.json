@@ -3,6 +3,7 @@
   "private": true,
   "engines": { "node": ">=22.13.0" },
   "scripts": {
+    "ingest": "node ingest/cli.js",
     "dev": "concurrently -k -n api,studio \"npm run api\" \"npm run ui\"",
     "api": "node server/index.js",
     "ui": "node ../client/node_modules/vite/bin/vite.js",

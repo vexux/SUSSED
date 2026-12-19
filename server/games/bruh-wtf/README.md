@@ -99,6 +99,16 @@ one player remains, the game session ends and the room returns to the lobby;
 an empty room and session are removed. Host departure migrates the host and
 does not abort the game.
 
+## Prompt selection
+
+Each room remembers the IDs of Bruh wtf? prompts as their rounds open. The
+history survives rematches, switching games and reconnects until the room
+closes or the server restarts. The selector prefers eligible, unseen prompts,
+spreads rounds across categories, and varies tone tags when possible. It
+reuses the oldest eligible prompts only after unseen ones run out. When a
+player leaves, replacements follow the same rules, excluding all prompts
+already kept for the match. Unplayed prompts are never marked as seen.
+
 ## Development fixtures
 
 The 11 prompts in `content/development-fixtures.json` exercise one-, two- and

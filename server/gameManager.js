@@ -72,9 +72,11 @@ function startGame(room, gameId) {
     const game = getGameDefinition(gameId);
     validatePlayerCount(game, room.players.length);
 
+    // Game-start projections share this private map with the room across rematches.
+    const questionHistory = room.questionHistoryByGame?.get(game.id) ?? new Set();
     const initialState = game.createInitialState(
         room.players.map(({ id, name }) => ({ id, name })),
-        { roundCount: room.selectedRoundCount }
+        { roundCount: room.selectedRoundCount, questionHistory }
     );
     const privateState = game.start(initialState);
     const session = {
@@ -97,6 +99,7 @@ function startGame(room, gameId) {
             );
         }
     }
+    room.questionHistoryByGame?.set(game.id, questionHistory);
     sessions.set(room.code, session);
     return createPublicGameState(session);
 }
