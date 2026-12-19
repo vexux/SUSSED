@@ -794,8 +794,8 @@
     },
     {
       "id": "delta-river-sediment",
-      "text": "As a river slows near its mouth and deposits sediment, it may build a ____.",
-      "correctCompletion": "delta",
+      "text": "At a river mouth, sediment can build up into a landform that sends the river into branching channels. What is that landform called?",
+      "correctCompletion": "A delta",
       "sourceName": "National Geographic Society — Delta",
       "sourceUrl": "https://education.nationalgeographic.org/resource/delta/",
       "category": "geography",

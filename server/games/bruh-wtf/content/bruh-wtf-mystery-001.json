@@ -761,7 +761,7 @@
     },
     {
       "id": "bruh-dot-013-022",
-      "prompt": "{{player1}} rescues {{player2}}'s lost gloves from a pawn shop. One has been used. Write the extremely specific task on the pawn ticket.",
+      "prompt": "{{player1}} finds {{player2}}’s lost gloves in a pawn shop. Only one glove has a “previous use” listed on the tag. What does it say?",
       "requiredPlayers": 2,
       "category": "mystery",
       "tags": [

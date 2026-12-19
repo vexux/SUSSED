@@ -629,7 +629,7 @@
     },
     {
       "id": "bruh-dot-026-002",
-      "prompt": "At the pool, {{player1}} reserves a deck chair with a photo of {{player2}} instead of a towel. Write the message someone leaves on the photo.",
+      "prompt": "At the pool, {{player1}} saves a deck chair with a photo of {{player2}} instead of a towel. Write the note a stranger leaves for whoever saved the chair.",
       "requiredPlayers": 2,
       "category": "friend-roasts",
       "tags": [
@@ -713,7 +713,7 @@
     },
     {
       "id": "bruh-dot-030-014",
-      "prompt": "“Number not saved.” {{player1}} gets a text that only {{player2}} could have sent. Type the oddly specific first sentence.",
+      "prompt": "{{player1}} gets a text from an unknown number. Invent the first line that makes it obvious the sender is {{player2}}.",
       "requiredPlayers": 2,
       "category": "friend-roasts",
       "tags": [

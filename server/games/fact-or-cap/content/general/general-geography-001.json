@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "africa-equator-crossing",
-      "text": "The Equator crosses the continent of ____.",
+      "text": "Which continent does the Equator cross through both Gabon and Kenya?",
       "correctCompletion": "Africa",
       "sourceName": "National Geographic Education",
       "sourceUrl": "https://education.nationalgeographic.org/",
@@ -114,7 +114,7 @@
     },
     {
       "id": "general-s5k-050-003",
-      "text": "A brass survey marker near Yellowstone’s Apollinaris Spring reads 7337.580. What does that number record?",
+      "text": "A brass survey marker near Yellowstone’s Apollinaris Spring reads 7337.580. What was measured, and in what units?",
       "correctCompletion": "Elevation in feet",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://www.usgs.gov/observatories/yvo/news/benchmarking-benchmarks",
@@ -777,8 +777,8 @@
     },
     {
       "id": "dead-sea-salinity",
-      "text": "The Dead Sea is exceptionally salty and borders Jordan and ____.",
-      "correctCompletion": "Israel",
+      "text": "Which exceptionally salty lake lies between Jordan to the east and Israel and the West Bank to the west?",
+      "correctCompletion": "The Dead Sea",
       "sourceName": "National Geographic Education",
       "sourceUrl": "https://education.nationalgeographic.org/",
       "category": "geography",

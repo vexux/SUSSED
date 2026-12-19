@@ -146,7 +146,7 @@
     },
     {
       "id": "general-s5k-364-002",
-      "text": "Where on a male leafy seadragon’s body can you see the eggs it carries?",
+      "text": "A male leafy seadragon carries its eggs out in the open. Where on its body do they attach? Give the body part and which side.",
       "correctCompletion": "On the underside of its tail",
       "sourceName": "Australian Museum",
       "sourceUrl": "https://australian.museum/learn/animals/fishes/leafy-seadragon-phycodurus-eques/",
@@ -1293,8 +1293,8 @@
     },
     {
       "id": "mantis-shrimp-punch",
-      "text": "A mantis shrimp's punch can create...",
-      "correctCompletion": "tiny collapsing bubbles hot enough to emit light",
+      "text": "Even a missed punch from a mantis shrimp can stun prey. What collapses in the water to create the shock wave?",
+      "correctCompletion": "Tiny vapor bubbles",
       "sourceName": "Smithsonian Ocean",
       "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/mantis-shrimp",
       "category": "wildlife",

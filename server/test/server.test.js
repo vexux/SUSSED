@@ -114,9 +114,12 @@ function assertQuestionPrivateDataAbsent(publicState, question) {
 }
 
 test("private-answer checks allow answer text already present in the public prompt", () => {
-    const question = questions.find(({ id }) => id === "moon-synchronous-rotation");
-    assert.ok(question);
-    assert.equal(question.correctCompletion, "Earth");
+    const question = {
+        text: "The same side of the Moon faces Earth as it orbits ____.",
+        correctCompletion: "Earth",
+        sourceName: "Test source",
+        sourceUrl: "https://example.org/moon"
+    };
     assert.ok(question.text.includes(question.correctCompletion));
 
     const publicState = {

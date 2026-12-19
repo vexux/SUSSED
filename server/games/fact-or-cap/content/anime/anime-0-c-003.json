@@ -774,7 +774,7 @@
     },
     {
       "id": "anime-s5k-040-006",
-      "text": "When the anime CUE! needed a digital model of a recording studio, they copied a real place. Which studio did they use as reference?",
+      "text": "The CUE! team built a 3D model of a real recording studio, right down to the lobby. How was that studio connected to the show?",
       "correctCompletion": "The one they were recording in",
       "sourceName": "MANTANWEB: CUE! director Shin Katagai and sound director Kazuzou Hamano interview",
       "sourceUrl": "https://mantan-web.jp/article/20220210dog00m200050000c.html",
@@ -800,8 +800,8 @@
     },
     {
       "id": "anime-s5k-006-011",
-      "text": "Studio Trigger gave the director of Cyberpunk: Edgerunners a private room he could lock. What was he doing in there?",
-      "correctCompletion": "playing an unreleased build of Cyberpunk 2077",
+      "text": "Studio Trigger gave the Cyberpunk: Edgerunners director a room he could lock. What was he doing there on a laptop?",
+      "correctCompletion": "Playing Cyberpunk 2077",
       "sourceName": "The-O Network: How Cyberpunk Edgerunners Designed the Anime Around the Game",
       "sourceUrl": "https://www.t-ono.net/anime-news/ax-2022-how-cyberpunk-edgerunners-designed-the-anime-around-the-game.html",
       "category": "cyberpunk-edgerunners",

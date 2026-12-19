@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "anime-s5k-443-003",
-      "text": "Coco gets a hero's welcome in Yona Yona Penguin even though she's just a girl in a costume. What do the goblins mistake her for?",
+      "text": "In Yona Yona Penguin, the goblins believe Coco has come to save their village. Which figure from their legend do they think she is?",
       "correctCompletion": "Their legendary flightless bird",
       "sourceName": "Japanese Film Database: Yona Yona Penguin",
       "sourceUrl": "https://jfdb.jp/en/title/1623",
@@ -275,8 +275,8 @@
     },
     {
       "id": "anime-s5k-335-005",
-      "text": "Makishima can barely get the timid Onoda to talk in Yowamushi Pedal: Special Ride. Then he asks about one thing Onoda’s carrying and suddenly can’t get a word in. What was it?",
-      "correctCompletion": "An anime capsule toy",
+      "text": "In Yowamushi Pedal: Special Ride, Makishima gets the quiet Onoda talking by asking about a tiny collectible. What sort of toy was it?",
+      "correctCompletion": "A capsule toy",
       "sourceName": "TMS Entertainment: Yowamushi Pedal Special Ride",
       "sourceUrl": "https://www.tms-e.co.jp/alltitles/2010s/entry-25742.html",
       "category": "yowamushi-pedal",
@@ -602,8 +602,8 @@
     },
     {
       "id": "anime-s5k-406-003",
-      "text": "To get the everyday scenes right in Yuki Yuna Is a Hero, the staff went beyond filming an actual classroom. Whom did they gather into focus groups?",
-      "correctCompletion": "Real middle school students",
+      "text": "The Yuki Yuna Is a Hero team filmed a real classroom and interviewed students about their daily lives. What level of school were the students in?",
+      "correctCompletion": "Middle school",
       "sourceName": "Crunchyroll interview with anime writer Makoto Uezu",
       "sourceUrl": "https://www.crunchyroll.com/news/interviews/2018/9/14/interview-makoto-uezu-shares-how-blogging-got-him-a-job-in-anime",
       "category": "yuki-yuna-is-a-hero",
@@ -697,8 +697,8 @@
     },
     {
       "id": "anime-s5k-620-001",
-      "text": "In Oomuroke: Dear Sisters, the director even borrowed a real floor plan for the sisters’ house. Which room did he deliberately leave a mystery?",
-      "correctCompletion": "The one opposite the front door",
+      "text": "In Oomuroke: Dear Sisters, the director borrowed a real floor plan but deliberately left one room a mystery. Where is that room relative to the entrance?",
+      "correctCompletion": "Opposite the front door",
       "sourceName": "Febri: Oomuroke director and writer interview, part 3",
       "sourceUrl": "https://febri.jp/topics/ohmuroke_taidan_3/",
       "category": "yuru-yuri",
@@ -779,8 +779,8 @@
     },
     {
       "id": "anime-s5k-407-004",
-      "text": "One candy in Zenitendo makes you great at keeping other people’s secrets. The number of tablets you swallow also dictates what?",
-      "correctCompletion": "How many secrets you must keep",
+      "text": "In Zenitendo, a sweet helps you keep secrets. What decides how many secrets you’ll have to keep?",
+      "correctCompletion": "How many tablets you swallow",
       "sourceName": "Toei Animation official Zenitendo episode 106",
       "sourceUrl": "https://lineup.toei-anim.co.jp/ja/tv/zenitendo/episode/106/",
       "category": "zenitendo",

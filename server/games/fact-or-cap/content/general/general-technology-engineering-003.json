@@ -82,7 +82,7 @@
     },
     {
       "id": "api-software-interface",
-      "text": "A defined interface through which software components communicate is an application programming ____.",
+      "text": "What does the I in API stand for when two pieces of software talk to each other?",
       "correctCompletion": "interface",
       "sourceName": "Computer History Museum",
       "sourceUrl": "https://computerhistory.org/",
@@ -701,8 +701,8 @@
     },
     {
       "id": "gpu-parallel-processing",
-      "text": "A graphics processing unit is especially effective at highly parallel workloads such as graphics and matrix ____.",
-      "correctCompletion": "operations",
+      "text": "A GPU can run many calculations at once, which makes it useful for matrix math. What is this way of processing called?",
+      "correctCompletion": "Parallel processing",
       "sourceName": "Computer History Museum",
       "sourceUrl": "https://computerhistory.org/",
       "category": "technology",

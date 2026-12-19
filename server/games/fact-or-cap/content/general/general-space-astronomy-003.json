@@ -845,8 +845,8 @@
     },
     {
       "id": "general-s5k-451-001",
-      "text": "What deli lunch did astronaut John Young sneak aboard Gemini III in his suit pocket, where loose crumbs soon became a concern?",
-      "correctCompletion": "A corned beef on rye sandwich",
+      "text": "What sandwich did astronaut John Young sneak aboard Gemini III, only to put it away when crumbs started floating off?",
+      "correctCompletion": "A corned beef sandwich",
       "sourceName": "NASA History",
       "sourceUrl": "https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/",
       "category": "space-astronomy",

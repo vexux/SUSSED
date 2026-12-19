@@ -152,8 +152,8 @@
     },
     {
       "id": "general-s5k-128-001",
-      "text": "Before the Point Reyes Lighthouse was automated, what made the massive lens rotate?",
-      "correctCompletion": "A descending weight",
+      "text": "The Point Reyes Lighthouse used clockwork to rotate its lens. What slowly descended to power the mechanism?",
+      "correctCompletion": "A weight",
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://home.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
       "category": "technology-engineering",

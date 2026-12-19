@@ -601,7 +601,7 @@
     },
     {
       "id": "general-s5k-205-002",
-      "text": "After watching a demonstration with a particular ball, which ball did bumblebees tend to move for a reward when the setup changed?",
+      "text": "In a bumblebee experiment, the bees saw one ball rolled to a target for a reward. Given several balls at different distances, which did they tend to roll?",
       "correctCompletion": "The one closest to the target",
       "sourceName": "Loukola et al., Science, Bumblebees show cognitive flexibility",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28232576/",

@@ -581,7 +581,7 @@
     },
     {
       "id": "bruh-dot-001-020",
-      "prompt": "At the bowling alley, {{player1}} is hiding a crush on {{player2}}. Type the nickname they regret putting on the scoreboard.",
+      "prompt": "At the bowling alley, {{player1}} tries to play it cool around {{player2}}. What hopelessly flirty nickname just popped up on the scoreboard?",
       "requiredPlayers": 2,
       "category": "social-flirting",
       "tags": [
@@ -593,7 +593,7 @@
     },
     {
       "id": "bruh-dot-002-005",
-      "prompt": "{{player1}} insists on a selfie with {{player2}}'s ex, thinking they're famous. What does the ex autograph?",
+      "prompt": "{{player1}} mistakes {{player2}}’s doubles partner for a celebrity. What ridiculous object gets handed over for an autograph?",
       "requiredPlayers": 2,
       "category": "social-flirting",
       "tags": [

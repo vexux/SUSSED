@@ -31,8 +31,8 @@
     },
     {
       "id": "anime-s5k-416-003",
-      "text": "Labyrinth’s director made the 3D modelers’ job harder on purpose. Rather than let them hide behind lots of shiny accessories and detail, how did he ask for the characters to look?",
-      "correctCompletion": "As simple as possible",
+      "text": "For Labyrinth, the director gave the 3D team a design request that made modeling harder. How much detail did he want on the characters?",
+      "correctCompletion": "As little as possible",
       "sourceName": "Crunchyroll interview with Labyrinth director Shoji Kawamori",
       "sourceUrl": "https://www.crunchyroll.com/news/interviews/2026/5/10/shoji-kawamori-labyrinth-anime-movie-interview",
       "category": "labyrinth",
@@ -449,8 +449,8 @@
     },
     {
       "id": "anime-s5k-371-005",
-      "text": "One little girl on Life Lessons with Uramichi Oniisan compares the cheerful exercise host to her dad. What part of his private life does she ask him to explain?",
-      "correctCompletion": "Why he has no wife or kids",
+      "text": "A girl on Life Lessons with Uramichi Oniisan compares the exercise host to her dad. What does she ask about his family situation?",
+      "correctCompletion": "Why he has no wife or children",
       "sourceName": "Crunchyroll’s official Life Lessons with Uramichi Oniisan episode 1 page",
       "sourceUrl": "https://www.crunchyroll.com/watch/GPWUK1347/uramichi-oniisan",
       "category": "life-lessons-with-uramichi-oniisan",
@@ -556,7 +556,7 @@
     },
     {
       "id": "anime-s5k-491-004",
-      "text": "Little Witch Academia: The Enchanted Parade was aiming for forty minutes. Yoh Yoshinari says the short version didn’t leave enough room for a quiet thing between lines and reactions. What did he need more of?",
+      "text": "Yoh Yoshinari felt the 40-minute cut of Little Witch Academia: The Enchanted Parade left too little breathing room. What did he want more of between lines?",
       "correctCompletion": "Pauses",
       "sourceName": "Wave Motion Cannon: Yoh Yoshinari interview on Little Witch Academia",
       "sourceUrl": "https://wavemotioncannon.com/2017/02/15/little-witch-academia-interviw-with-director-yoh-yoshinari/",

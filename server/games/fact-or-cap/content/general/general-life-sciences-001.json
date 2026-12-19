@@ -29,8 +29,8 @@
     },
     {
       "id": "cuckoo-egg-mimicry",
-      "text": "Some brood-parasitic cuckoos lay eggs that mimic the appearance of their host’s ____.",
-      "correctCompletion": "eggs",
+      "text": "Some cuckoos lay their eggs in other birds’ nests. What do the cuckoo eggs mimic to fool the host parents?",
+      "correctCompletion": "The appearance of the host’s eggs",
       "sourceName": "Cornell Lab of Ornithology — Brood Parasitism",
       "sourceUrl": "https://www.allaboutbirds.org/news/why-do-cuckoos-lay-their-eggs-in-other-birds-nests/",
       "category": "animals",
@@ -70,8 +70,8 @@
     },
     {
       "id": "flamingo-color",
-      "text": "Flamingos get their pink color from...",
-      "correctCompletion": "pigments in the algae and crustaceans they eat",
+      "text": "Flamingos eat algae and small crustaceans. What do they get from that food that turns their feathers pink?",
+      "correctCompletion": "Pigments",
       "sourceName": "Smithsonian's National Zoo",
       "sourceUrl": "https://nationalzoo.si.edu/animals/flamingo",
       "category": "wildlife",
