@@ -401,7 +401,7 @@
     },
     {
       "id": "bruh-dot-031-022",
-      "prompt": "{{player1}} tapes the box and {{player2}} shakes it. {{player3}} asks politely for one thing back. Write their request, without naming the contents.",
+      "prompt": "{{player1}} tapes the box shut. {{player2}} shakes it. Write a polite request from {{player3}} to get something back without naming it.",
       "requiredPlayers": 3,
       "category": "group-chaos",
       "tags": [
@@ -581,7 +581,7 @@
     },
     {
       "id": "bruh-dot-039-021",
-      "prompt": "{{player1}} runs the fan, {{player2}} holds the tarp, and {{player3}} narrates the sofa reveal like a magic trick. Give the climax.",
+      "prompt": "{{player1}} runs the fan and {{player2}} holds the tarp. Give magician {{player3}} a dramatic line for the grand reveal of a sofa.",
       "requiredPlayers": 3,
       "category": "group-chaos",
       "tags": [

@@ -785,7 +785,7 @@
     },
     {
       "id": "bruh-dot-004-009",
-      "prompt": "{{player1}} finds a shortcut on a miniature golf course. {{player2}} takes it literally. Where does the ball come out?",
+      "prompt": "{{player1}} points out a shortcut on the miniature golf course. {{player2}} sends the ball through it. Name the ridiculous place the ball comes out.",
       "requiredPlayers": 2,
       "category": "competition",
       "tags": [

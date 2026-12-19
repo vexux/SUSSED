@@ -140,7 +140,7 @@
     },
     {
       "id": "anime-s5k-025-007",
-      "text": "For a key song in Lazarus, the director asked electronic musician Bonobo to sound like Robert Johnson. Bonobo said he couldn’t imitate him but offered his own take on what genre?",
+      "text": "For the Lazarus song “Dark Will Fall,” electronic musician Bonobo offered his own take on what musical genre?",
       "correctCompletion": "Blues",
       "sourceName": "ele-king: Shinichiro Watanabe on the Lazarus soundtrack",
       "sourceUrl": "https://www.ele-king.net/interviews/012120/index-2.php",
@@ -300,8 +300,8 @@
     },
     {
       "id": "anime-b009-letsplay-bus-stop",
-      "text": "What specifically American location detail did the Let’s Play anime director look up while adapting the webtoon?",
-      "correctCompletion": "what an American bus stop should look like",
+      "text": "While adapting Let’s Play, the team researched how to draw a spot where American commuters wait for a ride. What was it?",
+      "correctCompletion": "A bus stop",
       "sourceName": "Anime Trending - Let’s Play anime interview",
       "sourceUrl": "https://anitrendz.net/news/2025/07/16/lets-play-interview/",
       "category": "lets-play",
@@ -639,8 +639,8 @@
     },
     {
       "id": "anime-s5k-014-004",
-      "text": "The director of Lu Over the Wall wanted his mermaid to sound slightly inhuman. Along with marine animals, what singing style did he suggest as a reference?",
-      "correctCompletion": "Mongolian throat singing",
+      "text": "The director of Lu Over the Wall suggested a traditional Mongolian vocal style to make the mermaid sound slightly inhuman. Which style?",
+      "correctCompletion": "Throat singing",
       "sourceName": "GIGAZINE: Masaaki Yuasa interview on Lu Over the Wall",
       "sourceUrl": "https://gigazine.net/gsc_news/en/20170417-masaaki-yuasa-interview",
       "category": "lu-over-the-wall",
@@ -1082,8 +1082,8 @@
     },
     {
       "id": "anime-b008-mechaude-previz-voices",
-      "text": "During Mecha-Ude previsualization, what does creator-director Okamoto do herself for the characters?",
-      "correctCompletion": "temporarily voices the characters",
+      "text": "When blocking out scenes for Mecha-Ude before final animation, what performance does director Okamoto temporarily provide herself?",
+      "correctCompletion": "She voices the characters",
       "sourceName": "ANIPLUS Asia - Interview with Mecha-Ude Director Okamoto",
       "sourceUrl": "https://www.aniplus-asia.com/news/mecha-ude-mechanical-arms-interview-with-director-okamoto/",
       "category": "mecha-ude",

@@ -68,7 +68,7 @@
     },
     {
       "id": "anime-s5k-052-003",
-      "text": "In Sgt. Frog, a wealthy dad puts his foundation to work trying to make Sunday sunny. What school event does he want to do with his daughter?",
+      "text": "In Sgt. Frog, a wealthy dad puts his foundation to work trying to make Sunday sunny. What kind of race does he want to enter with his daughter?",
       "correctCompletion": "A three-legged race",
       "sourceName": "TV Tokyo: Sgt. Frog, episode guide",
       "sourceUrl": "https://www.tv-tokyo.co.jp/anime/keroro2/story01_26.html",
@@ -273,8 +273,8 @@
     },
     {
       "id": "anime-s5k-026-005",
-      "text": "The creator of Shaman King turned down an early remake offer because he couldn’t keep the original voice actors or the original ____.",
-      "correctCompletion": "music",
+      "text": "An early Shaman King remake fell through because the creator couldn’t keep the original voice cast. What other part of the show’s sound did he want to keep?",
+      "correctCompletion": "The music",
       "sourceName": "Patch Café: original Hiroyuki Takei statement and English translation",
       "sourceUrl": "https://www.patch-cafe.net/?p=2758",
       "category": "shaman-king",
@@ -338,8 +338,8 @@
     },
     {
       "id": "anime-b003-shirobako-title-term",
-      "text": "In animation-industry terminology, shirobako is a white box containing a finished animation ____.",
-      "correctCompletion": "video tape",
+      "text": "Animators once used “shirobako” for a white box holding a finished cut. What physical recording format did the box typically contain?",
+      "correctCompletion": "Videotape",
       "sourceName": "P.A.WORKS SHIROBAKO Works Page",
       "sourceUrl": "https://www.pa-works.jp/works_en/shirobako/",
       "category": "anime-trivia",

@@ -114,8 +114,8 @@
     },
     {
       "id": "general-s5k-049-002",
-      "text": "What does an ‘orrery’, the brass model named for an Irish earl, demonstrate when its mechanism is turned?",
-      "correctCompletion": "The motions of planets and moons",
+      "text": "A mechanical model called an orrery gets its name from an Irish earl. What does turning its gears show planets and moons doing?",
+      "correctCompletion": "Orbiting other bodies",
       "sourceName": "Science Museum Group",
       "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co56970/orrery-made-by-john-rowley-for-the-earl-of-orrery",
       "category": "space-astronomy",
@@ -228,7 +228,7 @@
     },
     {
       "id": "general-s5k-176-001",
-      "text": "Uranus’s rings were found after astronomers saw what brief change in a distant star’s light as the rings passed in front of it?",
+      "text": "When astronomers discovered Uranus’s rings, what happened repeatedly to the light of a star behind them?",
       "correctCompletion": "It dimmed repeatedly",
       "sourceName": "NASA, William Herschel Identifies Uranus as the Seventh Planet",
       "sourceUrl": "https://science.nasa.gov/missions/hubble/240-years-ago-astronomer-william-herschel-identifies-uranus-as-the-seventh-planet/",
@@ -549,7 +549,7 @@
     },
     {
       "id": "meteorite-injury-record",
-      "text": "The first known case of a person in the United States being injured by an extraterrestrial object involved a meteorite striking Ann Hodges in ____.",
+      "text": "In what year was Ann Hodges struck by a meteorite in Alabama?",
       "correctCompletion": "1954",
       "sourceName": "NASA Science — What’s That Space Rock?",
       "sourceUrl": "https://science.nasa.gov/solar-system/10-things-whats-that-space-rock/",
@@ -885,8 +885,8 @@
     },
     {
       "id": "moon-synchronous-rotation",
-      "text": "Because the Moon rotates at the same rate it orbits Earth, the same lunar hemisphere always faces ____.",
-      "correctCompletion": "Earth",
+      "text": "We always see roughly the same side of the Moon. How many times does it spin on its axis during one orbit of Earth?",
+      "correctCompletion": "Once",
       "sourceName": "NASA — Moon Facts",
       "sourceUrl": "https://science.nasa.gov/moon/facts/",
       "category": "space",

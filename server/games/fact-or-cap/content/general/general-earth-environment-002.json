@@ -206,8 +206,8 @@
     },
     {
       "id": "earth-crust-oceanic-thinner",
-      "text": "Compared with continental crust, oceanic crust is generally ____.",
-      "correctCompletion": "thinner",
+      "text": "In terms of thickness, how does oceanic crust generally compare with continental crust?",
+      "correctCompletion": "It’s thinner",
       "sourceName": "USGS Earth Science",
       "sourceUrl": "https://www.usgs.gov/programs/climate-research-and-development-program/science",
       "category": "earth_science",

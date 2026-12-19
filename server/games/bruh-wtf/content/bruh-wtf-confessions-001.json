@@ -53,7 +53,7 @@
     },
     {
       "id": "bruh-dot-010-014",
-      "prompt": "{{player1}} finds a shop that buys back bad decisions. Which one gets valued at less than a coin?",
+      "prompt": "{{player1}} visits a shop that buys back bad decisions. Invent the decision that gets an offer of half a penny.",
       "requiredPlayers": 1,
       "category": "confessions",
       "tags": [
@@ -137,7 +137,7 @@
     },
     {
       "id": "bruh-dot-021-008",
-      "prompt": "The bartender can make a drink that tastes like {{player1}}'s greatest lie. Write its name as it would appear on the menu.",
+      "prompt": "The bartender makes a drink that tastes like the most ridiculous lie {{player1}} might tell. Invent the name as it appears on the menu.",
       "requiredPlayers": 1,
       "category": "confessions",
       "tags": [
@@ -221,7 +221,7 @@
     },
     {
       "id": "bruh-dot-037-001",
-      "prompt": "The videographer says “Pretend you're alone.” {{player1}} is in front of 200 relatives. Give the first line they say that the family can't unhear.",
+      "prompt": "A videographer tells {{player1}} to pretend they’re alone. Invent the first line that 200 relatives can never unhear.",
       "requiredPlayers": 1,
       "category": "confessions",
       "tags": [

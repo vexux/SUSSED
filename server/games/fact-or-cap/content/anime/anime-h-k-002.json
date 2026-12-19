@@ -519,8 +519,8 @@
     },
     {
       "id": "anime-b009-kagurabachi-water-bill",
-      "text": "What household bill tends to rise when Kagurabachi creator Takeru Hokazono gets stuck while writing?",
-      "correctCompletion": "his water bill, because he takes showers",
+      "text": "Which utility bill goes up when Kagurabachi creator Takeru Hokazono gets stuck on a chapter?",
+      "correctCompletion": "His water bill",
       "sourceName": "MANGA Plus by SHUEISHA - Kagurabachi editor interview",
       "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1290/",
       "category": "kagurabachi",
@@ -626,8 +626,8 @@
     },
     {
       "id": "anime-b009-kaijugirl-cute-cool",
-      "text": "What contrast does Aoki say she deliberately draws between Kuroe and Harugon?",
-      "correctCompletion": "Kuroe as cute and Harugon as cool",
+      "text": "In Kaiju Girl Caramelise, how does Spica Aoki contrast the looks of Kuroe and her monster form, Harugon?",
+      "correctCompletion": "Kuroe looks cute and Harugon looks cool",
       "sourceName": "Anime Corner - Interview with Kaiju Girl Caramelise creator Spica Aoki",
       "sourceUrl": "https://animecorner.me/interview-kaiju-girl-caramelise-creator-spica-aoki-on-the-mangas-unique-setting/",
       "category": "kaiju-girl-caramelise",
@@ -668,8 +668,8 @@
     },
     {
       "id": "anime-b009-kaiju8-two-directions",
-      "text": "Which two possible directions for Kafka did the Kaiju No. 8 editor say they considered at serialization’s start?",
-      "correctCompletion": "hiding his identity while living normally, or pursuing his dream after becoming a monster",
+      "text": "The Kaiju No. 8 editor considered letting Kafka hide his identity and live normally. In the other version, what would Kafka do after becoming a monster?",
+      "correctCompletion": "Keep pursuing his dream",
       "sourceName": "MANGA Plus by SHUEISHA - Kaiju No. 8 editor interview",
       "sourceUrl": "https://mangaplus.shueisha.co.jp/web_pages/1272/",
       "category": "kaiju-no-8",

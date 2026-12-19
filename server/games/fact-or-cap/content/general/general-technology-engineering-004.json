@@ -1114,8 +1114,8 @@
     },
     {
       "id": "generator-mechanical-electricity",
-      "text": "An electric generator converts mechanical energy into electrical ____.",
-      "correctCompletion": "energy",
+      "text": "What kind of energy does a generator take from a spinning turbine and turn into electricity?",
+      "correctCompletion": "Mechanical energy",
       "sourceName": "Computer History Museum",
       "sourceUrl": "https://computerhistory.org/",
       "category": "technology",

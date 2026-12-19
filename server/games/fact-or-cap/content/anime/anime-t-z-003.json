@@ -59,8 +59,8 @@
     },
     {
       "id": "anime-s5k-163-005",
-      "text": "The first two episodes of Welcome to the Ballroom had their world premiere outside Japan. At which U.S. anime convention did the audience see them?",
-      "correctCompletion": "Anime Expo in Los Angeles",
+      "text": "At which U.S. anime convention did the first two episodes of Welcome to the Ballroom have their world premiere?",
+      "correctCompletion": "Anime Expo",
       "sourceName": "Animation Scoop: Welcome to the Ballroom staff press conference",
       "sourceUrl": "https://www.animationscoop.com/anime-expo-when-dancing-becomes-a-battle-welcome-to-the-ballroom/",
       "category": "welcome-to-the-ballroom",
@@ -473,8 +473,8 @@
     },
     {
       "id": "anime-b009-wotakoi-free-content",
-      "text": "When Wotakoi moved from free Pixiv posts toward print publication, what did Fujita add so the free story would not lose pages?",
-      "correctCompletion": "extra content available only in the books",
+      "text": "As Wotakoi moved to print, how did Fujita make buying a book worthwhile without removing the existing free pages?",
+      "correctCompletion": "Added exclusive bonus material to the books",
       "sourceName": "Anime Corner - Interview with Wotakoi creator Fujita",
       "sourceUrl": "https://animecorner.me/interview-fujita-creator-of-wotakoi-love-is-hard-for-otaku/",
       "category": "wotakoi",

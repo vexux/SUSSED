@@ -491,8 +491,8 @@
     },
     {
       "id": "anime-s5k-487-004",
-      "text": "Time of Eve is a sci-fi anime about a café with human and robot patrons. Yasuhiro Yoshiura says the story didn’t start out as sci-fi. What kind of workplace anchors the live-action drama that inspired it?",
-      "correctCompletion": "A French restaurant",
+      "text": "The café in Time of Eve was inspired by a live-action workplace drama. What type of business was at the center of that drama?",
+      "correctCompletion": "A restaurant",
       "sourceName": "Popkulturowy Kociołek: interview with Yasuhiro Yoshiura",
       "sourceUrl": "https://popkulturowykociolek.pl/wywiad-z-yasuhiro-yoshiura-rezyserem-anime/",
       "category": "time-of-eve",

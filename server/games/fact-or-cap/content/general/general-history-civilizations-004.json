@@ -1368,7 +1368,7 @@
     },
     {
       "id": "wright-brothers-flight",
-      "text": "The Wright brothers' first powered, controlled airplane flight took place in ____.",
+      "text": "In what year did the Wright brothers make their first powered, controlled airplane flight?",
       "correctCompletion": "1903",
       "sourceName": "Library of Congress",
       "sourceUrl": "https://www.loc.gov/classroom-materials/",

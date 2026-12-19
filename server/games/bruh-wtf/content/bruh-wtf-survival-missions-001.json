@@ -257,7 +257,7 @@
     },
     {
       "id": "bruh-dot-013-011",
-      "prompt": "In an escape room, {{player1}} reads the clue, {{player2}} grabs the key, and {{player3}} asks to stay. Give us their reason.",
+      "prompt": "In an escape room, {{player1}} reads the clue and {{player2}} grabs the key. Give {{player3}} one line explaining why they want to stay locked in.",
       "requiredPlayers": 3,
       "category": "survival-missions",
       "tags": [

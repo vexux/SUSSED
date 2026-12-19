@@ -833,7 +833,7 @@
     },
     {
       "id": "bruh-dot-018-009",
-      "prompt": "{{player1}} tries to learn {{player2}}'s signature move from a screenshot. Give us the movement the still image leaves out.",
+      "prompt": "{{player1}} tries to copy {{player2}}’s signature dance from a single screenshot. Invent the crucial move the photo leaves out.",
       "requiredPlayers": 2,
       "category": "creative-chaos",
       "tags": [

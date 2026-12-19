@@ -231,7 +231,7 @@
     },
     {
       "id": "anime-s5k-709-001",
-      "text": "Mr. Tonegawa tries to regain his staff’s trust at an overnight company retreat. The all-you-can-eat barbecue is no ordinary office cookout. What premium meat does he buy for it?",
+      "text": "At Mr. Tonegawa’s overnight company retreat, what regional variety of Japanese beef does he buy for the all-you-can-eat barbecue?",
       "correctCompletion": "Kobe beef",
       "sourceName": "VAP: Mr. Tonegawa episode 3",
       "sourceUrl": "https://www.vap.co.jp/tonegawa-anime/story/03.html",
@@ -497,7 +497,7 @@
     },
     {
       "id": "anime-s5k-599-003",
-      "text": "Yurie might be a goddess in Kamichu!, but her friend still strong-arms her into running in an election. Which office is she running for?",
+      "text": "In Kamichu!, Matsuri pushes Yurie to run in a school-wide election. What office is she running for?",
       "correctCompletion": "Student council president",
       "sourceName": "Aniplex: Kamichu! official episode archive",
       "sourceUrl": "https://www.aniplex.co.jp/kamichu/archive/story/index.html",
@@ -926,7 +926,7 @@
     },
     {
       "id": "anime-s5k-502-004",
-      "text": "The first Kino’s Journey 2017 Blu-ray included a drama originally shaped by viewer votes. Instead of just the winning version, what did the bonus disc preserve?",
+      "text": "A Kino’s Journey audio drama let viewers vote on which way the story went. Which routes made it onto the first 2017 Blu-ray bonus disc?",
       "correctCompletion": "Every story route",
       "sourceName": "Kino’s Journey official site: first limited-edition Blu-ray",
       "sourceUrl": "https://www.kinonotabi-anime.com/blu-ray/as01/",
@@ -1245,8 +1245,8 @@
     },
     {
       "id": "anime-s5k-303-004",
-      "text": "Kagami’s actor thought his Meteor Jam dunk in Kuroko’s Basketball hit the back of the rim and dropped straight through. What extra motion did he spot in the drawings years later?",
-      "correctCompletion": "It bounced off the front rim",
+      "text": "In Kuroko’s Basketball, Kagami’s actor thought his Meteor Jam dunk went straight in off the back rim. What did he later notice the ball hit next?",
+      "correctCompletion": "The front rim",
       "sourceName": "Animate Times: Kensho Ono and Yuki Ono revisit Kuroko’s Basketball",
       "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1652670957",
       "category": "kurokos-basketball",

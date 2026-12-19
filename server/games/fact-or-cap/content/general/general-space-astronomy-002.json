@@ -177,8 +177,8 @@
     },
     {
       "id": "enceladus-ocean-plumes",
-      "text": "Saturn’s moon Enceladus sprays water vapor and ice particles from an ocean beneath its icy ____.",
-      "correctCompletion": "crust",
+      "text": "Enceladus shoots water vapor and ice into space. What lies beneath this moon’s icy crust that supplies the water?",
+      "correctCompletion": "An ocean",
       "sourceName": "NASA Science — Our Solar System’s Most Marvelous Moons",
       "sourceUrl": "https://science.nasa.gov/solar-system/moons/10-things-about-our-solar-systems-most-marvelous-moons/",
       "category": "space",
@@ -558,8 +558,8 @@
     },
     {
       "id": "general-s5k-779-002",
-      "text": "A Martian dust devil can leave a dark scribble across a pale dune. What did the whirlwind remove to uncover the dark sand?",
-      "correctCompletion": "A layer of pale dust",
+      "text": "A Martian whirlwind leaves a dark scribble on a dune. What pale material did it sweep away to expose the darker sand?",
+      "correctCompletion": "Dust",
       "sourceName": "NASA Science",
       "sourceUrl": "https://science.nasa.gov/resource/dust-devils-on-mars/",
       "category": "space-astronomy",
@@ -684,8 +684,8 @@
     },
     {
       "id": "mars-largest-volcano",
-      "text": "The enormous shield volcano on Mars called Olympus Mons is a ____ volcano.",
-      "correctCompletion": "shield",
+      "text": "On Mars, Olympus Mons has a broad profile with gentle slopes. What class of volcano is it?",
+      "correctCompletion": "Shield volcano",
       "sourceName": "NASA Solar System Exploration",
       "sourceUrl": "https://science.nasa.gov/solar-system/",
       "category": "space",

@@ -29,7 +29,7 @@
     },
     {
       "id": "bruh-b002-22-lie-hat-collection",
-      "prompt": "If every lie {{player1}} told turned into a tiny visible hat, what lie would create the worst hat collection?",
+      "prompt": "Every time {{player1}} tells the same lie, another tiny matching hat appears. What lie explains the mountain of hats?",
       "requiredPlayers": 1,
       "category": "absurd-hypotheticals",
       "tags": [
@@ -77,7 +77,7 @@
     },
     {
       "id": "bruh-b003-11-what-would-player1-do-first-after-discovering",
-      "prompt": "What would {{player1}} do first after discovering they can pause time for exactly nine seconds?",
+      "prompt": "{{player1}} can pause time for exactly nine seconds, but only to fix something petty in public. Name the first tiny correction they make.",
       "requiredPlayers": 1,
       "category": "absurd-hypotheticals",
       "tags": [

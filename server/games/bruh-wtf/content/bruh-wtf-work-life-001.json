@@ -101,7 +101,7 @@
     },
     {
       "id": "bruh-dot-005-002",
-      "prompt": "{{player1}} forgets which table they're serving and puts one dessert between two rival birthday parties. What does the server say to keep it?",
+      "prompt": "{{player1}} accidentally serves one dessert to two rival birthday parties. What does the server say to take it back without picking a side?",
       "requiredPlayers": 1,
       "category": "work-life",
       "tags": [

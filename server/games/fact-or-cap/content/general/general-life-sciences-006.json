@@ -94,8 +94,8 @@
     },
     {
       "id": "general-s5k-125-005",
-      "text": "What keeps a three-fingered sloth's heavier organs from pressing as hard on its lungs when it hangs upside down?",
-      "correctCompletion": "Tissue anchors them to its ribs",
+      "text": "When a three-fingered sloth hangs upside down, what bones help anchor its liver so it puts less pressure on the lungs?",
+      "correctCompletion": "Its ribs",
       "sourceName": "Cliffe et al., Biology Letters",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24759371/",
       "category": "life-sciences",
@@ -1007,8 +1007,8 @@
     },
     {
       "id": "general-s5k-697-003",
-      "text": "How did adding beaver scent to unoccupied sites in New York affect the chances of beavers moving in?",
-      "correctCompletion": "They became less likely to move in",
+      "text": "In a New York experiment, researchers added beaver scent to empty sites. How did that affect the chances of wild beavers moving in?",
+      "correctCompletion": "They were less likely to move in",
       "sourceName": "Welsh and Müller-Schwarze in Journal of Chemical Ecology",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24271891/",
       "category": "life-sciences",

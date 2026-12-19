@@ -927,8 +927,8 @@
     },
     {
       "id": "general-s5k-017-005",
-      "text": "In July 2025, a pool inside Nevada’s Devils Hole started sloshing after a disturbance nearly 4,000 miles away. What was it?",
-      "correctCompletion": "An earthquake off Russia’s Kamchatka Peninsula",
+      "text": "In July 2025, a pool in Nevada’s Devils Hole started sloshing. What happened nearly 4,000 miles away off Russia’s Kamchatka Peninsula?",
+      "correctCompletion": "An earthquake",
       "sourceName": "National Park Service",
       "sourceUrl": "https://www.nps.gov/deva/learn/news/devils-hole-2025-07-29.htm",
       "category": "earth-environment",
@@ -1045,8 +1045,8 @@
     },
     {
       "id": "general-s5k-194-001",
-      "text": "What survives in tiny bubbles inside Antarctic ice cores that lets scientists sample the ancient atmosphere?",
-      "correctCompletion": "Trapped air",
+      "text": "Scientists can sample ancient air inside Antarctic ice cores. What tiny structures in the ice hold that air?",
+      "correctCompletion": "Bubbles",
       "sourceName": "National Science Foundation, Science on the Ice: The United States Antarctic Program",
       "sourceUrl": "https://www.nsf.gov/geo/opp/documents/NSF%20Science%20on%20the%20Ice_fifth_edition.pdf#page=32",
       "category": "earth-environment",

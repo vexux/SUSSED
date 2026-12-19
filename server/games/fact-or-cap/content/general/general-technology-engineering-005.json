@@ -31,7 +31,7 @@
     },
     {
       "id": "general-s5k-012-003",
-      "text": "Before Gore-Tex became famous for rain jackets, its first commercial outdoor product gave campers a roof for the night. What was it?",
+      "text": "What piece of camping gear was the first commercial outdoor product made with Gore-Tex?",
       "correctCompletion": "A tent",
       "sourceName": "Science History Institute — Bob Gore’s Cozy Revolution",
       "sourceUrl": "https://www.sciencehistory.org/stories/magazine/bob-gores-cozy-revolution/",
@@ -284,8 +284,8 @@
     },
     {
       "id": "general-s5k-047-001",
-      "text": "Some historic English kitchen gardens had hollow walls with channels connected to furnaces. What were the gardeners trying to help grow against the warm walls?",
-      "correctCompletion": "Tender fruit such as peaches",
+      "text": "Some old English kitchen gardens had furnaces heating hollow walls. What type of crop did gardeners grow against those walls?",
+      "correctCompletion": "Fruit",
       "sourceName": "Historic England",
       "sourceUrl": "https://historicengland.org.uk/images-books/publications/dlsg-garden-park-structures/heag108-garden-and-park-structures-lsg.pdf#page=9",
       "category": "technology-engineering",
@@ -596,8 +596,8 @@
     },
     {
       "id": "general-s5k-085-002",
-      "text": "The plastic in a vintage comb in the Smithsonian's collection was made with casein. What everyday drink supplied it?",
-      "correctCompletion": "Cow's milk",
+      "text": "What everyday drink supplied the protein used to make the plastic in a vintage Smithsonian comb?",
+      "correctCompletion": "Milk",
       "sourceName": "Smithsonian National Museum of American History",
       "sourceUrl": "https://www.americanhistory.si.edu/collections/object/nmah_1386770",
       "category": "technology-engineering",
@@ -1010,8 +1010,8 @@
     },
     {
       "id": "general-s5k-223-003",
-      "text": "Henry Adler’s 1878 combination ruler had a cone at one end for what desk task?",
-      "correctCompletion": "Sharpening a pencil",
+      "text": "The cone on Henry Adler’s 1878 ruler helped prepare a common writing tool. What did the cone do?",
+      "correctCompletion": "Sharpen a pencil",
       "sourceName": "Smithsonian National Museum of American History, Patent Model for Rule Invented by Henry Adler",
       "sourceUrl": "https://www.americanhistory.si.edu/es/collections/object/nmah_1214922",
       "category": "technology-engineering",
