@@ -688,8 +688,8 @@
     },
     {
       "id": "brain-pain-itself",
-      "text": "The brain tissue itself lacks pain receptors, although surrounding structures can generate head ____.",
-      "correctCompletion": "pain",
+      "text": "What kind of receptors do the membranes around the brain have that the brain tissue itself lacks?",
+      "correctCompletion": "Pain receptors",
       "sourceName": "Harvard Health — Pain in the Brain",
       "sourceUrl": "https://www.health.harvard.edu/mind-and-mood/what-causes-headaches",
       "category": "human-body",
@@ -1032,8 +1032,8 @@
     },
     {
       "id": "general-s5k-615-002",
-      "text": "When researchers colored white wine with odorless red dye, tasters described its aroma using terms usually reserved for which wines?",
-      "correctCompletion": "Red wines",
+      "text": "In a wine experiment, tasters used red wine terms to describe the aroma of a white wine. Which visible property of the wine had researchers secretly changed?",
+      "correctCompletion": "Its color",
       "sourceName": "Morrot et al., Brain and Language: The color of odors",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11712849/",
       "category": "life-sciences",

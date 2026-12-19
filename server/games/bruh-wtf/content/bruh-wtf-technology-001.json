@@ -689,7 +689,7 @@
     },
     {
       "id": "bruh-dot-015-009",
-      "prompt": "On a video call, {{player1}} leaves exactly one file visible to {{player2}}. Name the file that gets the meeting cancelled out of curiosity.",
+      "prompt": "On a video call, {{player1}} shares a screen with {{player2}}. Type the one filename that makes everyone forget the agenda.",
       "requiredPlayers": 2,
       "category": "technology",
       "tags": [
@@ -701,7 +701,7 @@
     },
     {
       "id": "bruh-dot-017-016",
-      "prompt": "{{player1}} can only give {{player2}} a spoken hint for the Wi-Fi password. No spelling it out. What clue gets them online?",
+      "prompt": "{{player1}} gives {{player2}} a hint for the Wi-Fi password. Write the clue and put the password in brackets.",
       "requiredPlayers": 2,
       "category": "technology",
       "tags": [

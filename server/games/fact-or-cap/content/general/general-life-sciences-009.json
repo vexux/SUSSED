@@ -71,8 +71,8 @@
     },
     {
       "id": "parrotfish-sand-production",
-      "text": "Parrotfish produce much of their reef sand by grinding coral rock and excreting it as fine ____.",
-      "correctCompletion": "sand",
+      "text": "Parrotfish crunch up coral while feeding. How does the resulting sand get back out of the fish?",
+      "correctCompletion": "They poop it out",
       "sourceName": "NOAA Ocean Service — Parrotfish",
       "sourceUrl": "https://oceanservice.noaa.gov/facts/parrotfish.html",
       "category": "animals",
@@ -229,8 +229,8 @@
     },
     {
       "id": "sharks-before-trees",
-      "text": "Sharks were swimming in the oceans before...",
-      "correctCompletion": "the first trees appeared on land",
+      "text": "Which group of fish includes makos and threshers and has a fossil record older than the first trees?",
+      "correctCompletion": "Sharks",
       "sourceName": "Smithsonian Ocean",
       "sourceUrl": "https://ocean.si.edu/ocean-life/sharks-rays/sharks",
       "category": "wildlife",
@@ -307,8 +307,8 @@
     },
     {
       "id": "vampire-squid-oxygen-poor",
-      "text": "The vampire squid lives in oxygen-minimum zones and can tolerate very low dissolved ____.",
-      "correctCompletion": "oxygen",
+      "text": "What dissolved gas can the vampire squid tolerate in unusually low concentrations?",
+      "correctCompletion": "Oxygen",
       "sourceName": "Monterey Bay Aquarium Research Institute — Vampire Squid",
       "sourceUrl": "https://www.mbari.org/animal/vampire-squid/",
       "category": "ocean",
@@ -441,8 +441,8 @@
     },
     {
       "id": "general-s5k-015-003",
-      "text": "A young strangler fig can send its roots down a tree trunk without ever starting on the ground. Where did its seed germinate?",
-      "correctCompletion": "On a branch high in the canopy",
+      "text": "A strangler fig’s roots grow down another tree’s trunk toward the ground. Where on the host tree can the seed germinate in the first place?",
+      "correctCompletion": "On a high branch",
       "sourceName": "Royal Botanic Gardens, Kew",
       "sourceUrl": "https://www.kew.org/read-and-watch/strangler-figs-killers-or-bodyguards",
       "category": "life-sciences",

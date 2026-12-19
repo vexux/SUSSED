@@ -730,8 +730,8 @@
     },
     {
       "id": "hydrothermal-vents-minerals",
-      "text": "Hydrothermal vents release hot, mineral-rich fluids from cracks in the ocean ____.",
-      "correctCompletion": "crust",
+      "text": "What are the openings on the ocean floor that spew hot, mineral-rich water called?",
+      "correctCompletion": "Hydrothermal vents",
       "sourceName": "NOAA Ocean Service",
       "sourceUrl": "https://oceanservice.noaa.gov/facts/",
       "category": "oceanography",
@@ -1048,8 +1048,8 @@
     },
     {
       "id": "spring-tide-sun-moon-alignment",
-      "text": "Spring tides occur when the Sun, Earth, and Moon are nearly aligned at new and full ____ phases.",
-      "correctCompletion": "Moon",
+      "text": "During which two phases of the Moon do spring tides occur?",
+      "correctCompletion": "New moon and full moon",
       "sourceName": "NOAA Ocean Service",
       "sourceUrl": "https://oceanservice.noaa.gov/facts/",
       "category": "oceanography",

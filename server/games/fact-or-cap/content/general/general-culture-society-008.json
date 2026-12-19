@@ -1178,7 +1178,7 @@
     },
     {
       "id": "go-board-black-white",
-      "text": "The strategy board game Go is played with black and white stones on a grid, traditionally a ____-by-19 board.",
+      "text": "How many intersections run along one side of a traditional Go board?",
       "correctCompletion": "19",
       "sourceName": "UNESCO",
       "sourceUrl": "https://ich.unesco.org/",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": "sudoku-nine-by-nine",
-      "text": "A standard Sudoku puzzle uses a ____-by-9 grid.",
+      "text": "How many cells are there in a single row of a standard Sudoku grid?",
       "correctCompletion": "9",
       "sourceName": "UNESCO",
       "sourceUrl": "https://ich.unesco.org/",

@@ -85,8 +85,8 @@
     },
     {
       "id": "anime-b009-parasyte-foodchain",
-      "text": "What childhood viewing helped inspire Hitoshi Iwaaki to create Parasyte?",
-      "correctCompletion": "documentaries about food chains in nature",
+      "text": "What topic in the nature documentaries Hitoshi Iwaaki watched as a child helped inspire Parasyte?",
+      "correctCompletion": "Food chains",
       "sourceName": "Kodansha - Creator Interview with Hitoshi Iwaaki about Parasyte",
       "sourceUrl": "https://kodansha.us/2016/11/02/creator-interview-hitoshi-iwaaki-on-parasyte/",
       "category": "parasyte",
@@ -924,7 +924,7 @@
     },
     {
       "id": "anime-s5k-003-031",
-      "text": "In Polar Bear Café, Panda lands a part-time job at the zoo. What role is he hired to play twice a week?",
+      "text": "In Polar Bear Café, a zoo hires a part-timer two days a week. Which animal is he paid to play?",
       "correctCompletion": "a panda",
       "sourceName": "TV Tokyo: Polar Bear Café Episode Guide, Early Episodes",
       "sourceUrl": "https://www.tv-tokyo.co.jp/anime/shirokumacafe/episodes/episodes01/",
@@ -1232,7 +1232,7 @@
     },
     {
       "id": "anime-s5k-055-001",
-      "text": "The creator of the ballet anime Princess Tutu had trouble putting her idea into words. Which martial arts star did she turn to for a line about feeling something instead of explaining it?",
+      "text": "While pitching Princess Tutu, its creator struggled to explain her ballet anime in words. Which martial arts star did she quote to get the idea across?",
       "correctCompletion": "Bruce Lee",
       "sourceName": "Ushicon 2019: Princess Tutu, Concept to Anime panel transcript",
       "sourceUrl": "https://musingsofanotaku.com/verbatim-transcript-ushicon-2019-princess-tutu-concept-to-anime-panel-02-16-2019/",

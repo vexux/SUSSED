@@ -58,8 +58,8 @@
     },
     {
       "id": "anime-s5k-500-004",
-      "text": "Before anyone saw the first episode of Tsuki ga Kirei at its preview event, the cast, staff, and fans all made a group trip. Where did they go to wish the show luck?",
-      "correctCompletion": "A Shinto shrine",
+      "text": "Before the first Tsuki ga Kirei screening, the cast, crew and fans went together to wish the show luck. What type of place did they visit?",
+      "correctCompletion": "A shrine",
       "sourceName": "Tsuki ga Kirei official report: first episode screening",
       "sourceUrl": "https://tsukigakirei.jp/event/48/",
       "category": "tsuki-ga-kirei",
@@ -851,7 +851,7 @@
     },
     {
       "id": "anime-s5k-498-005",
-      "text": "The night before their big duet in Waccha PriMagi!, Lemon starts thinking about her partnership after Miruki says a dish they’re tasting lacks punch. What did Miruki make from leftovers?",
+      "text": "Before their duet in Waccha PriMagi!, Miruki cooks something from leftovers that she says lacks punch. What did she make?",
       "correctCompletion": "Soup",
       "sourceName": "TV Tokyo: Waccha PriMagi!, episode 38",
       "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202207/21577_202207101000.html",
@@ -973,8 +973,8 @@
     },
     {
       "id": "anime-s5k-592-004",
-      "text": "When it started raining at the studio making Weathering With You, the crew went outside to study the real thing. What did they hold over their heads so they could watch drops fall without getting soaked?",
-      "correctCompletion": "Clear umbrellas",
+      "text": "The Weathering With You crew studied falling rain from under umbrellas. What was special about the umbrellas?",
+      "correctCompletion": "They were transparent",
       "sourceName": "Weathernews: Makoto Shinkai on Weathering With You",
       "sourceUrl": "https://weathernews.jp/s/topics/201907/250135/",
       "category": "weathering-with-you",

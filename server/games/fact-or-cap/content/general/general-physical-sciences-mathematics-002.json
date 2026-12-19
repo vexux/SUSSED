@@ -29,8 +29,8 @@
     },
     {
       "id": "fibonacci-sequence-sum",
-      "text": "In the usual Fibonacci sequence, each term after the first two is the sum of the previous ____ terms.",
-      "correctCompletion": "two",
+      "text": "Start the Fibonacci sequence with 0 and 1. What calculation gives each subsequent term?",
+      "correctCompletion": "Add the previous two terms",
       "sourceName": "NIST",
       "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
       "category": "mathematics",
@@ -322,8 +322,8 @@
     },
     {
       "id": "mean-arithmetic-average",
-      "text": "The arithmetic mean is calculated by adding the values and dividing by the number of ____.",
-      "correctCompletion": "values",
+      "text": "When calculating the arithmetic mean, what goes on top of the fraction if the number of values goes on the bottom?",
+      "correctCompletion": "The sum of the values",
       "sourceName": "NIST",
       "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
       "category": "mathematics",
@@ -387,8 +387,8 @@
     },
     {
       "id": "origin-coordinate-zero",
-      "text": "The origin in a Cartesian coordinate plane has coordinates (0, ____).",
-      "correctCompletion": "0",
+      "text": "On a Cartesian graph, what coordinate pair marks the origin?",
+      "correctCompletion": "(0, 0)",
       "sourceName": "NIST",
       "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
       "category": "mathematics",
@@ -582,7 +582,7 @@
     },
     {
       "id": "sphere-volume-cubed",
-      "text": "The volume of a sphere of radius r is (4/3)πr cubed, so the exponent on r is ____.",
+      "text": "In the formula for a sphere’s volume, what exponent goes on the radius?",
       "correctCompletion": "3",
       "sourceName": "NIST",
       "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units",
@@ -1041,8 +1041,8 @@
     },
     {
       "id": "general-s5k-410-003",
-      "text": "What did Lord Rayleigh use an apparatus with ten light filters to measure outdoors at night?",
-      "correctCompletion": "The brightness of the sky",
+      "text": "Lord Rayleigh took an apparatus with ten light filters outside at night. What property of the night sky did he measure?",
+      "correctCompletion": "Brightness",
       "sourceName": "Science Museum Group",
       "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co57043",
       "category": "physical-sciences-mathematics",

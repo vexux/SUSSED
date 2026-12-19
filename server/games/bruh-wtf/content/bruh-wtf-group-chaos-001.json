@@ -377,7 +377,7 @@
     },
     {
       "id": "bruh-dot-002-023",
-      "prompt": "{{player1}} asks for privacy. {{player2}} closes the blinds. {{player3}} starts a timer. What did they think was about to happen?",
+      "prompt": "{{player1}} asks for privacy. {{player2}} closes the blinds. {{player3}} starts a timer. Name the oddly specific competition about to begin.",
       "requiredPlayers": 3,
       "category": "group-chaos",
       "tags": [
