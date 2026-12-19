@@ -1,0 +1,1037 @@
+{
+  "contentPackId": "anime-l-o-011",
+  "questions": [
+    {
+      "id": "anime-s5k-566-003",
+      "text": "At a French festival screening of Okko’s Inn, the director didn’t expect one scene to get such a big reaction. What kind of thing were the characters quoting in it?",
+      "correctCompletion": "Sayings by famous people",
+      "sourceName": "Cinema Art Online: Kitaro Kosaka interview",
+      "sourceUrl": "https://cinema.u-cs.jp/interview/waka-okami-kosaka/",
+      "category": "okkos-inn",
+      "difficulty": "medium",
+      "tags": [
+        "festivals",
+        "audience"
+      ]
+    },
+    {
+      "id": "anime-s5k-566-004",
+      "text": "In live-action film, the Okko’s Inn setting artist got to build sets and scout locations. What did she find surprisingly hard about moving to animated art?",
+      "correctCompletion": "Sitting at a desk all day",
+      "sourceName": "Madhouse: Okko’s Inn staff questionnaire",
+      "sourceUrl": "https://madhouse.co.jp/wakaokami/movie/enquete/",
+      "category": "okkos-inn",
+      "difficulty": "easy",
+      "tags": [
+        "jobs",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-687-003",
+      "text": "Kitaro Kosaka ended up directing Okko’s Inn as a movie. What format was he originally asked to direct before the project changed?",
+      "correctCompletion": "A TV series",
+      "sourceName": "Korea JoongAng Daily: Kitaro Kosaka on Okko’s Inn",
+      "sourceUrl": "https://www.koreajoongangdaily.com/entertainment/director-puts-in-the-work-for-okkos-inn-kitaro-kosaka-hopes-his-heartwarming-film-appeals-not-only-to-children-but-to-adults-as-well/11177782",
+      "category": "okkos-inn",
+      "difficulty": "medium",
+      "tags": [
+        "okkos-inn",
+        "directing",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-801-003",
+      "text": "The director of Okko’s Inn asked its young lead actor for a second opinion on whether the movie poster looked cute. What part of Okko’s outfit had he been thinking of adding a pattern to?",
+      "correctCompletion": "Her apron",
+      "sourceName": "CharaLab: Okko’s Inn director and lead actor interview",
+      "sourceUrl": "https://charalab.com/29517/2/",
+      "category": "okkos-inn",
+      "difficulty": "easy",
+      "tags": [
+        "poster",
+        "clothing",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-759-002",
+      "text": "The rookie TV director in On Air Dekinai! dreads people back home seeing how clueless she is at work. Then a last-minute change makes her do a shoot where?",
+      "correctCompletion": "At her parents’ home",
+      "sourceName": "TV Tokyo: On Air Dekinai! episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/oadekinai/episodes/",
+      "category": "on-air-dekinai",
+      "difficulty": "easy",
+      "tags": [
+        "television",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-520-002",
+      "text": "On Once Upon a Witch’s Death, Sophie’s actor did the sound of something so well that the director had to ask for more actual dialogue. What was Sophie doing as she talked?",
+      "correctCompletion": "Chewing her food",
+      "sourceName": "Animate Times: Yoshino Aoyama and Hina Yomiya interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1745826928&p=2",
+      "category": "once-upon-a-witchs-death",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-337-006",
+      "text": "The cat in 100 Meters was based on a real pet named Hokusai. Which member of the film’s team did Hokusai belong to?",
+      "correctCompletion": "The director",
+      "sourceName": "Anime Herald: A Conversation with 100 Meters Director Kenji Iwaisawa",
+      "sourceUrl": "https://www.animeherald.com/2025/10/28/a-conversation-with-100-meters-director-kenji-iwaisawa/",
+      "category": "one-hundred-meters",
+      "difficulty": "easy",
+      "tags": [
+        "animal-cameos",
+        "production-history"
+      ]
+    },
+    {
+      "id": "anime-s5k-337-007",
+      "text": "Much of 100 Meters was animated by drawing over filmed performances. Which part of the characters’ lives did Iwaisawa deliberately animate without that technique so it would feel further away?",
+      "correctCompletion": "Their elementary-school years",
+      "sourceName": "Anime Trending: Kenji Iwaisawa on the Making of 100 Meters",
+      "sourceUrl": "https://www.animetrending.com/news/2025/12/12/kenji-iwaisawa-100-meters-interview",
+      "category": "one-hundred-meters",
+      "difficulty": "medium",
+      "tags": [
+        "rotoscoping",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-337-008",
+      "text": "The director of 100 Meters planned the long buildup to the rainy sprint from early on. Which change to the picture at the finish line came to him only during production?",
+      "correctCompletion": "It switches to black and white",
+      "sourceName": "Anime Trending: Kenji Iwaisawa on the Making of 100 Meters",
+      "sourceUrl": "https://www.animetrending.com/news/2025/12/12/kenji-iwaisawa-100-meters-interview",
+      "category": "one-hundred-meters",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "visual-style"
+      ]
+    },
+    {
+      "id": "anime-s5k-530-004",
+      "text": "Real runners posed for animation reference in 100 Meters. Beyond making the anime’s racing uniforms for them, what did the stylists bring so the runners would look like the characters from the neck up?",
+      "correctCompletion": "Matching wigs",
+      "sourceName": "Animate Times: 100 Meters rotoscope making-of and director comment",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1756808779",
+      "category": "one-hundred-meters",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "animation-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-306-001",
+      "text": "One Piece’s sound effects artist sometimes made giant animals with his own voice. What kind of creature was Surume, whose voice he made that way?",
+      "correctCompletion": "A giant octopus",
+      "sourceName": "One Piece official sound-team interview, translated by The One Piece Podcast",
+      "sourceUrl": "https://onepiecepodcast.squarespace.com/one-piece-news/2014/05/15/interview-with-hidenori-arai-and-tadashi-jinbo",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "sound-design",
+        "voices",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-306-002",
+      "text": "An animator wasn’t sure his style fit One Piece, but the producer kept trying to recruit him. What did the producer leave on his desk every time a new one came out?",
+      "correctCompletion": "A One Piece manga volume",
+      "sourceName": "Full Frontal: Keiichi Ichikawa on the One Piece anime",
+      "sourceUrl": "https://fullfrontal.moe/keiichi-ichikawa/",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "studio-life",
+        "adaptations",
+        "manga"
+      ]
+    },
+    {
+      "id": "anime-s5k-319-001",
+      "text": "The One Piece Film: Red team talked about only hinting that an existing pirate was around. Which character did Oda tell them they could actually use?",
+      "correctCompletion": "Shanks",
+      "sourceName": "Animate Times: Goro Taniguchi on One Piece Film: Red",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1661736887",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "film",
+        "story",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-319-002",
+      "text": "Uta’s speaking actor had planned a low, cool voice. What part of the character art convinced her to use a brighter register at certain moments?",
+      "correctCompletion": "Her smile",
+      "sourceName": "Animate Times: Kaori Nazuka on One Piece Film: Red",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1659088605",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "character-design",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-319-003",
+      "text": "Luffy’s actor guessed that the opposite of adventure was ‘everyday life.’ According to her, what did One Piece creator Eiichiro Oda say was the opposite?",
+      "correctCompletion": "Mothers",
+      "sourceName": "Animate Times: Mayumi Tanaka on One Piece Film: Red, page two",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1659607541&p=2",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "voice-acting",
+        "adventure"
+      ]
+    },
+    {
+      "id": "anime-s5k-330-006",
+      "text": "In Loguetown, Usopp brags that he’s worth 30 million berries because a girl got to the last one before him. What did she buy as a birthday gift for her father?",
+      "correctCompletion": "A pair of goggles",
+      "sourceName": "ONE PIECE.com: Episode 50",
+      "sourceUrl": "https://one-piece.com/anime/50/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "comic-rivalry"
+      ]
+    },
+    {
+      "id": "anime-s5k-330-007",
+      "text": "Sanji refuses to leave the Baratie, so all the restaurant’s cooks pretend his food is awful to nudge him out the door. Which dish do they bad-mouth?",
+      "correctCompletion": "His soup",
+      "sourceName": "ONE PIECE.com: Episode 30",
+      "sourceUrl": "https://one-piece.com/anime/30/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-330-008",
+      "text": "In One Piece, Carrot has to ask a bunch of mirrors if they’ve seen her missing friends. What visual aids does she bring to help the mirrors recognize them?",
+      "correctCompletion": "Hand-drawn portraits",
+      "sourceName": "ONE PIECE.com: Episode 821",
+      "sourceUrl": "https://one-piece.com/anime/o4591/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "comic-problem-solving"
+      ]
+    },
+    {
+      "id": "anime-s5k-356-004",
+      "text": "Luffy and Sanji sneak into a Navy dining hall in One Piece. The staff think the two are legitimate visitors from headquarters. What jobs does everyone assume they have?",
+      "correctCompletion": "Cooks",
+      "sourceName": "ONE PIECE.com: Episode 197",
+      "sourceUrl": "https://one-piece.com/anime/197/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "disguises",
+        "food",
+        "pirates"
+      ]
+    },
+    {
+      "id": "anime-s5k-356-005",
+      "text": "Pudding keeps the other chefs from finding Sanji in a One Piece kitchen, then asks them not to peek. What does she do to them one by one as an extra precaution?",
+      "correctCompletion": "Rewrites their memories",
+      "sourceName": "ONE PIECE.com: Episode 852",
+      "sourceUrl": "https://one-piece.com/anime/o4843/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "magic",
+        "food",
+        "disguises"
+      ]
+    },
+    {
+      "id": "anime-s5k-363-006",
+      "text": "While One Piece Film Red was still ordering its songs, the director sent MIKIKO briefs for soundtracks that didn’t exist yet. What was she getting ready to make?",
+      "correctCompletion": "The dance choreography",
+      "sourceName": "Febri interview with One Piece Film Red director Goro Taniguchi, part 1",
+      "sourceUrl": "https://febri.jp/topics/onepiece-film-red1/",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "choreography",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-390-004",
+      "text": "Years before Hikari Mitsushima voiced Carina in One Piece Film Gold, she’d already heard herself on the TV anime. What had she recorded?",
+      "correctCompletion": "An opening theme",
+      "sourceName": "ONE PIECE.com: Film Gold guest cast comments",
+      "sourceUrl": "https://one-piece.com/news/o20160329_3549/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "music",
+        "casting"
+      ]
+    },
+    {
+      "id": "anime-s5k-390-005",
+      "text": "For One Piece Film Gold, T-Joy sold popcorn in flashy gold packaging. Toei’s interviewer joked that meat-loving Luffy would love the flavor. What was it?",
+      "correctCompletion": "Barbecue",
+      "sourceName": "ONE PIECE.com: Film Gold theater tie-ins, interview with Toei’s promo staff",
+      "sourceUrl": "https://one-piece.com/news/o20160718_4201/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "promotion",
+        "food",
+        "cinema"
+      ]
+    },
+    {
+      "id": "anime-s5k-390-006",
+      "text": "For a One Piece Film Gold premiere, the team picked a hotel decked out in gold leaf to match the movie’s giant resort. Which city hosted it?",
+      "correctCompletion": "Abu Dhabi",
+      "sourceName": "ONE PIECE.com: Film Gold’s Abu Dhabi premiere",
+      "sourceUrl": "https://one-piece.com/news/o20160719_4249/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "promotion",
+        "location",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-404-001",
+      "text": "The One Piece crew needed old-school cartoon reference for Luffy’s Gear Five antics. Which cartoon did their chief animation director remember playing in the staffroom?",
+      "correctCompletion": "Tom and Jerry",
+      "sourceName": "Full Frontal Japan Expo interview with One Piece chief animation director Keiichi Ichikawa",
+      "sourceUrl": "https://fullfrontal.moe/keiichi-ichikawa/",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "reference",
+        "cartoons"
+      ]
+    },
+    {
+      "id": "anime-s5k-404-002",
+      "text": "The One Piece crew told their new chief animation director that his manga-inspired shadows meant drawing too many extra lines. Which shading trick was he adding?",
+      "correctCompletion": "Hatching",
+      "sourceName": "Full Frontal Japan Expo interview with One Piece chief animation director Keiichi Ichikawa",
+      "sourceUrl": "https://fullfrontal.moe/keiichi-ichikawa/",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "recruitment",
+        "manga"
+      ]
+    },
+    {
+      "id": "anime-s5k-412-001",
+      "text": "In a One Piece period special, Luffy hears about a race that happens once a century. There’s a wish and a pile of money for the winner. What do the teams race with?",
+      "correctCompletion": "Portable shrines",
+      "sourceName": "ONE PIECE.com official episode 406 synopsis",
+      "sourceUrl": "https://one-piece.com/anime/406/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "festival",
+        "race"
+      ]
+    },
+    {
+      "id": "anime-s5k-425-001",
+      "text": "Chilli Beans. filmed the video for One Piece ending theme “Raise” on a boat, on train tracks, and inside what kind of museum?",
+      "correctCompletion": "A science museum",
+      "sourceName": "Crunchyroll: Chilli Beans. on the One Piece ending Raise",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2025/1/16/one-piece-ending-theme-chilli-beans-band-interview",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "one-piece",
+        "filming"
+      ]
+    },
+    {
+      "id": "anime-s5k-436-001",
+      "text": "In One Piece, a tipsy old cook makes a dish so good that even Sanji wants to know the secret. When he sees no fancy cooking technique, where does he suspect the secret lies?",
+      "correctCompletion": "The seasonings",
+      "sourceName": "ONE PIECE.com: anime episode 319",
+      "sourceUrl": "https://one-piece.com/anime/319/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "cooking",
+        "episode",
+        "one-piece"
+      ]
+    },
+    {
+      "id": "anime-s5k-436-002",
+      "text": "Young Sanji teaches himself a practical skill after someone sneaks books and tools into his prison cell. What does he practice in there?",
+      "correctCompletion": "Cooking",
+      "sourceName": "ONE PIECE.com: anime episode 804",
+      "sourceUrl": "https://one-piece.com/anime/o4487/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "episode",
+        "one-piece"
+      ]
+    },
+    {
+      "id": "anime-s5k-451-004",
+      "text": "While some of the Straw Hats sneak through Dressrosa in One Piece, their disguises are neither civilians nor soldiers. What are they dressed as?",
+      "correctCompletion": "Toys",
+      "sourceName": "ONE PIECE.com: Episode 664, Operation SOP Begins",
+      "sourceUrl": "https://one-piece.com/anime/o2721/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "disguises",
+        "adventure",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-478-001",
+      "text": "Nami checks the pantry after Luffy keeps trying to cook a curry in One Piece. How much of the crew’s food supply did his first dinner use up?",
+      "correctCompletion": "A whole week’s worth",
+      "sourceName": "ONE PIECE.com: episode 779 synopsis",
+      "sourceUrl": "https://one-piece.com/anime/o3065/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-503-001",
+      "text": "Sanji enters an annual cooking contest in One Piece, but he’s not after cash or a trophy. What gigantic ingredient is the prize?",
+      "correctCompletion": "A giant tuna",
+      "sourceName": "ONE PIECE.com: episode 51",
+      "sourceUrl": "https://one-piece.com/anime/51/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "cooking-contest"
+      ]
+    },
+    {
+      "id": "anime-s5k-503-004",
+      "text": "Two boys in One Piece keep calling Zoro their big brother. Then their mother drags him home. What job does he end up doing for a family with more than ten kids?",
+      "correctCompletion": "Babysitting an infant",
+      "sourceName": "ONE PIECE.com: episode 318",
+      "sourceUrl": "https://one-piece.com/anime/318/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "family"
+      ]
+    },
+    {
+      "id": "anime-s5k-521-004",
+      "text": "In One Piece, a little zombie with a dog’s face suddenly acts as chivalrous as Sanji. Its body belongs to what kind of bird?",
+      "correctCompletion": "A penguin",
+      "sourceName": "ONE PIECE.com: episode 347",
+      "sourceUrl": "https://one-piece.com/anime/347/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "zombies",
+        "animal-hybrids"
+      ]
+    },
+    {
+      "id": "anime-s5k-521-005",
+      "text": "In One Piece, Niji throws a plate of Cosette’s food. Sanji eats a bit of the spilled meal instead of letting it go to waste. What does he compliment about it?",
+      "correctCompletion": "The seasoning",
+      "sourceName": "ONE PIECE.com: episode 801",
+      "sourceUrl": "https://one-piece.com/anime/o4475/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "cooking",
+        "character-moments"
+      ]
+    },
+    {
+      "id": "anime-s5k-539-001",
+      "text": "Parts of the One Piece Sky Island special kept the old TV flashback footage. What did the cast do from scratch, even for those old shots?",
+      "correctCompletion": "Recorded the voices again",
+      "sourceName": "ONE PIECE.com: Konosuke Uda and Tetsuya Endo on Episode of Sky Island",
+      "sourceUrl": "https://one-piece.com/news/o20180825_7805/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "remakes"
+      ]
+    },
+    {
+      "id": "anime-s5k-539-002",
+      "text": "The first One Piece Sky Island episodes were made while the manga was still in that arc. Director Konosuke Uda says which monument ended up changing shape a bit along the way?",
+      "correctCompletion": "Kalgara’s statue",
+      "sourceName": "ONE PIECE.com: Konosuke Uda and Tetsuya Endo on Episode of Sky Island",
+      "sourceUrl": "https://one-piece.com/news/o20180825_7805/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "background-art"
+      ]
+    },
+    {
+      "id": "anime-s5k-539-003",
+      "text": "A free pen in the limited Sky Island One Piece release did more than write. What happened if owners aimed the other end at the wall in a dark room?",
+      "correctCompletion": "It projected the cover art",
+      "sourceName": "ONE PIECE.com: Sky Island home-video interview with Tomohiro Nakayama",
+      "sourceUrl": "https://one-piece.com/usop/o20181128_0967/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "home-video",
+        "merchandise"
+      ]
+    },
+    {
+      "id": "anime-s5k-551-007",
+      "text": "The song about Cat Viper in One Piece came before Cat Viper himself. Who wrote the tune that inspired the manga creator to invent him?",
+      "correctCompletion": "Brook’s Japanese voice actor",
+      "sourceName": "ONE PIECE.com / Brook’s song and Cho’s comments",
+      "sourceUrl": "https://one-piece.com/news/o20161118_4805/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "song-origins",
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "anime-s5k-551-008",
+      "text": "In One Piece, Brook turns his own captivity into a concert for the onlookers. What instrument does the skeleton pull out?",
+      "correctCompletion": "An electric guitar",
+      "sourceName": "ONE PIECE.com / episode 515",
+      "sourceUrl": "https://one-piece.com/anime/515/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "musical-instruments",
+        "sideshow"
+      ]
+    },
+    {
+      "id": "anime-s5k-612-004",
+      "text": "In One Piece, the Marines don’t recognize two pirates who walk into their dining hall in disguise. What do they think Luffy and Sanji do for a living?",
+      "correctCompletion": "They’re famous chefs",
+      "sourceName": "Crunchyroll: One Piece episode 197",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G7PU4EDNV/sanji-the-cook-proving-his-merit-at-the-marine-dining-hall",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "mistaken-identity",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "anime-s5k-612-005",
+      "text": "After Luffy tries to take over cooking the crew’s catch in One Piece, Nami steps in. What did Sanji leave behind that guides her even though he isn’t there?",
+      "correctCompletion": "Cooking notes",
+      "sourceName": "ONE PIECE.com: episode 784 synopsis",
+      "sourceUrl": "https://one-piece.com/anime/o3095/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "food-preparation",
+        "crew-dynamics"
+      ]
+    },
+    {
+      "id": "anime-s5k-627-003",
+      "text": "The crew is eating in Dressrosa in One Piece when the name of a dish prompts their waiter, a living toy, to tell them about the island’s unusual guardians. What are the guardians said to be?",
+      "correctCompletion": "Fairies",
+      "sourceName": "One Piece official anime guide: Episode 630",
+      "sourceUrl": "https://one-piece.com/anime/o2653/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "legends",
+        "dressrosa"
+      ]
+    },
+    {
+      "id": "anime-s5k-627-004",
+      "text": "Sugar wants to get close enough to turn Luffy into a toy in One Piece. Instead of going straight for him, she offers him which snack?",
+      "correctCompletion": "Grapes",
+      "sourceName": "One Piece official anime guide: Episode 697",
+      "sourceUrl": "https://one-piece.com/anime/o2787/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "villains",
+        "dressrosa"
+      ]
+    },
+    {
+      "id": "anime-s5k-656-001",
+      "text": "On Egghead in One Piece, Luffy and Chopper dive into a huge pile of food and go right through it. What was the feast they thought they were about to eat?",
+      "correctCompletion": "A hologram",
+      "sourceName": "ONE PIECE.com – Episode 1091",
+      "sourceUrl": "https://one-piece.com/anime/65140/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "science-fiction",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-684-001",
+      "text": "The opening of One Piece Film: Gold features a soloist whose animated performance was modeled on the real player. What instrument does the soloist play?",
+      "correctCompletion": "Clarinet",
+      "sourceName": "ONE PIECE.com: FILM GOLD composer and home-video interview",
+      "sourceUrl": "https://one-piece.com/usop/o20161214_0673/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "one-piece",
+        "music",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-684-002",
+      "text": "The One Piece anime crew realized Big Mom’s entrance should sound like a musical. What little symbols in the manga’s speech balloons told them it wasn’t ordinary dialogue?",
+      "correctCompletion": "Musical notes",
+      "sourceName": "ONE PIECE.com: Whole Cake Island anime staff roundtable",
+      "sourceUrl": "https://one-piece.com/news/o20170410_5329/index.html",
+      "category": "one-piece",
+      "difficulty": "easy",
+      "tags": [
+        "one-piece",
+        "music",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-684-003",
+      "text": "A real restaurant based on One Piece’s Baratie played character voices where diners could hear them. What job did the audio pretend Luffy was doing in the kitchen?",
+      "correctCompletion": "Working as the kitchen gofer",
+      "sourceName": "Toei Animation: Inside the real One Piece Baratie restaurant",
+      "sourceUrl": "https://www.toei-anim.co.jp/tv/onep/news/130708_2/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "one-piece",
+        "food",
+        "promotion"
+      ]
+    },
+    {
+      "id": "anime-s5k-703-005",
+      "text": "Sanji’s food stall makes a big enough splash in Wano to attract trouble in One Piece. Which noodles are drawing the crowd?",
+      "correctCompletion": "Soba",
+      "sourceName": "ONE PIECE.com: One Piece episode 920",
+      "sourceUrl": "https://one-piece.com/anime/o5317/index.html",
+      "category": "one-piece",
+      "difficulty": "medium",
+      "tags": [
+        "wano",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-401-006",
+      "text": "The person casting Boros in One-Punch Man passed on the safest audition. What did that audition match almost perfectly?",
+      "correctCompletion": "Boros’s original Japanese performance",
+      "sourceName": "VIZ: firsthand account of casting One-Punch Man’s English dub",
+      "sourceUrl": "https://www.viz.com/blog/posts/one-punch-man-cast-announcement",
+      "category": "one-punch-man",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "dub",
+        "casting"
+      ]
+    },
+    {
+      "id": "anime-s5k-403-001",
+      "text": "Miss a carnival game at the One-Punch Man cast festival and you had to drink a forfeit. The choices included red-bean jelly soda and a soy latte flavored with what?",
+      "correctCompletion": "Seaweed",
+      "sourceName": "One-Punch Man official autumn festival report",
+      "sourceUrl": "https://onepunchman-anime.net/special/event_akimatsuri_repo.php",
+      "category": "one-punch-man",
+      "difficulty": "medium",
+      "tags": [
+        "cast",
+        "festival",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-403-002",
+      "text": "One week after Boros attacks Earth in One-Punch Man, Silver Fang and Atomic Samurai share a rowboat. How are these two top-ranked heroes spending the afternoon?",
+      "correctCompletion": "Fishing",
+      "sourceName": "One-Punch Man season two volume two, official OVA synopsis",
+      "sourceUrl": "https://onepunchman-anime.net/goods/bd/season2_2.php",
+      "category": "one-punch-man",
+      "difficulty": "easy",
+      "tags": [
+        "plot",
+        "outing",
+        "heroes"
+      ]
+    },
+    {
+      "id": "anime-s5k-454-007",
+      "text": "Speed-o’-Sound Sonic’s actor found a clue to his own broke early years in the One-Punch Man books. What kind of plants had he once bought a guide to?",
+      "correctCompletion": "Edible wild plants",
+      "sourceName": "Animate Times: One-Punch Man tenth anniversary music festival cast report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1758789839",
+      "category": "one-punch-man",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "books",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-484-003",
+      "text": "In One Punch Man, heroes hunting a monster at a snowbound lodge find Saitama and Genos stranded there. What winter sport got the pair into trouble?",
+      "correctCompletion": "Skiing",
+      "sourceName": "One-Punch Man official website: season two disc 6 and its OVA",
+      "sourceUrl": "https://onepunchman-anime.net/goods/bd/season2_6.php",
+      "category": "one-punch-man",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-637-001",
+      "text": "Oni: Thunder God’s Tale looks like it was shot using real puppets; in fact, only the pilot tests were. What made the director give up that plan for the series?",
+      "correctCompletion": "The story grew too big",
+      "sourceName": "Slashfilm: Dice Tsutsumi on Oni: Thunder God’s Tale",
+      "sourceUrl": "https://www.slashfilm.com/1065886/oni-thunder-gods-tale-director-on-craig-robinsons-charm-and-making-cg-look-like-stop-motion-exclusive-interview/",
+      "category": "oni-thunder-gods-tale",
+      "difficulty": "medium",
+      "tags": [
+        "stop-motion",
+        "adaptation",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-637-002",
+      "text": "Oni: Thunder God’s Tale gives many figures very simple faces. Moving which features even slightly farther apart could make a character look wrong enough to break the model?",
+      "correctCompletion": "The eyes",
+      "sourceName": "CGWORLD: Oni animation supervisor Toshihiro Nakamura",
+      "sourceUrl": "https://cgworld.jp/article/202303-oni3.html",
+      "category": "oni-thunder-gods-tale",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "digital-animation",
+        "expression"
+      ]
+    },
+    {
+      "id": "anime-s5k-522-004",
+      "text": "ONIMAI’s crew borrowed a real business to film the tools and the movements of someone at work. Where did they go for episode five’s reference footage?",
+      "correctCompletion": "A hair salon",
+      "sourceName": "Animate Times: Shingo Fujii on ONIMAI episode five",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1672029383&p=2",
+      "category": "onimai",
+      "difficulty": "easy",
+      "tags": [
+        "animation-reference",
+        "slice-of-life"
+      ]
+    },
+    {
+      "id": "anime-s5k-670-001",
+      "text": "ONIMAI’s director wanted his characters to change clothes every episode. Which magical-girl anime did he cite to explain why that extra work was worth it?",
+      "correctCompletion": "Sailor Moon",
+      "sourceName": "Animate Times – Shingo Fujii on ONIMAI and Ruri Rocks, part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1765169339&p=2",
+      "category": "onimai",
+      "difficulty": "medium",
+      "tags": [
+        "wardrobe",
+        "anime-influences"
+      ]
+    },
+    {
+      "id": "anime-s5k-681-005",
+      "text": "Onimusha’s Miyamoto Musashi is a drawing with a face borrowed from a classic live-action samurai movie star. Which actor’s likeness did Netflix credit?",
+      "correctCompletion": "Toshiro Mifune",
+      "sourceName": "Netflix Media Center: Onimusha",
+      "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81153116",
+      "category": "onimusha",
+      "difficulty": "medium",
+      "tags": [
+        "onimusha",
+        "character-design",
+        "cinema"
+      ]
+    },
+    {
+      "id": "anime-s5k-726-004",
+      "text": "The writer of an Orb ending song wanted a vehicle that could reveal more of the world the higher you went. Which aircraft stands for the desire to know more in the lyrics?",
+      "correctCompletion": "A balloon",
+      "sourceName": "Orb official site: n-buna on Yorushika’s ending songs",
+      "sourceUrl": "https://www.anime-chi.jp/",
+      "category": "orb-on-the-movements-of-the-earth",
+      "difficulty": "medium",
+      "tags": [
+        "lyrics",
+        "imagery"
+      ]
+    },
+    {
+      "id": "anime-s5k-726-005",
+      "text": "A different ending song for Orb follows a creature waking up in spring and going out to discover the world. The songwriter started it after admiring the scales on which animal?",
+      "correctCompletion": "A snake",
+      "sourceName": "Orb official site: n-buna on Yorushika’s ending songs",
+      "sourceUrl": "https://www.anime-chi.jp/",
+      "category": "orb-on-the-movements-of-the-earth",
+      "difficulty": "medium",
+      "tags": [
+        "lyrics",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-404-006",
+      "text": "The two people shaping the school comedy Ore wa Teppei set an unusually strict quota. What did they want in every single shot?",
+      "correctCompletion": "A joke",
+      "sourceName": "Full Frontal interview with animator Toshiyuki Honda",
+      "sourceUrl": "https://fullfrontal.moe/interview-toshiyuki-honda/",
+      "category": "ore-wa-teppei",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "production",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-526-002",
+      "text": "YOASOBI usually waits for a commission before writing an anime tie-in. What did Ayase already have for Oshi no Ko when the offer came in?",
+      "correctCompletion": "A demo of the song",
+      "sourceName": "Animate Times: Crunchyroll Anime Awards official report, Ayase Q&A",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1709616049",
+      "category": "oshi-no-ko",
+      "difficulty": "easy",
+      "tags": [
+        "soundtrack",
+        "creative-process"
+      ]
+    },
+    {
+      "id": "anime-s5k-631-003",
+      "text": "When writing the Oshi no Ko manga, Aka Akasaka usually gave Mengo Yokoyari detailed storyboards to draw from. What did he hand over sometimes for concert scenes, trusting her to stage them?",
+      "correctCompletion": "Blank pages",
+      "sourceName": "Full Frontal: Aka Akasaka and Mengo Yokoyari on Oshi no Ko",
+      "sourceUrl": "https://fullfrontal.moe/oshi-no-ko/",
+      "category": "oshi-no-ko",
+      "difficulty": "medium",
+      "tags": [
+        "manga",
+        "concerts",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "anime-s5k-694-001",
+      "text": "An Oshi no Ko April Fools’ joke about Kana Arima became a real product. What cleaning ingredient ended up in packages with her face on them?",
+      "correctCompletion": "Baking soda",
+      "sourceName": "Oshi no Ko official: Kana Arima cleaning-product launch",
+      "sourceUrl": "https://ichigoproduction.com/Season1/news/index00700000.html",
+      "category": "oshi-no-ko",
+      "difficulty": "medium",
+      "tags": [
+        "oshi-no-ko",
+        "promotion",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-694-002",
+      "text": "Oshi no Ko released a real exercise song sung in character by Kana. Which green vegetable gets the honor of a whole workout routine?",
+      "correctCompletion": "Green peppers",
+      "sourceName": "Oshi no Ko season one official music credits",
+      "sourceUrl": "https://ichigoproduction.com/Season1/music/",
+      "category": "oshi-no-ko",
+      "difficulty": "medium",
+      "tags": [
+        "oshi-no-ko",
+        "music",
+        "vegetables"
+      ]
+    },
+    {
+      "id": "anime-s5k-694-003",
+      "text": "The Oshi no Ko crew stretches a single manga page into a moment of joy for Ruby. What is she discovering that she can finally do?",
+      "correctCompletion": "Dance",
+      "sourceName": "Anime Corner: Oshi no Ko staff on making the anime",
+      "sourceUrl": "https://animecorner.me/interview-oshi-no-ko-staff-on-the-animes-creation-and-popularity/",
+      "category": "oshi-no-ko",
+      "difficulty": "easy",
+      "tags": [
+        "oshi-no-ko",
+        "dance",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-753-005",
+      "text": "The newer B-Komachi could have sounded exactly like the old group in Oshi no Ko. About how much newer did the director want its pop music to sound?",
+      "correctCompletion": "About a decade newer",
+      "sourceName": "Febri: Daisuke Hiramaki on adapting Oshi no Ko, part one",
+      "sourceUrl": "https://febri.jp/topics/oshinoko_imamaki_01/",
+      "category": "oshi-no-ko",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "idols"
+      ]
+    },
+    {
+      "id": "anime-s5k-798-001",
+      "text": "The two creators of the Oshi no Ko manga didn't just weigh in on scripts. What part of making the anime did the director say they attended every time?",
+      "correctCompletion": "The voice recording sessions",
+      "sourceName": "Febri: Daisuke Hiramaki on adapting Oshi no Ko, part one",
+      "sourceUrl": "https://febri.jp/topics/oshinoko_imamaki_01/",
+      "category": "oshi-no-ko",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "voice-acting",
+        "manga"
+      ]
+    },
+    {
+      "id": "anime-s5k-798-002",
+      "text": "The Oshi no Ko crew could have made the stars in the characters' eyes shine at every obvious big moment. What did they sometimes do instead?",
+      "correctCompletion": "Left them unlit",
+      "sourceName": "Febri: Daisuke Hiramaki on adapting Oshi no Ko, part two",
+      "sourceUrl": "https://febri.jp/topics/oshinoko_imamaki_02/",
+      "category": "oshi-no-ko",
+      "difficulty": "medium",
+      "tags": [
+        "lighting",
+        "character-design",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-326-006",
+      "text": "Haruhi can’t afford to replace the vase she breaks in Ouran High School Host Club. What quota does Tamaki say will clear her debt?",
+      "correctCompletion": "One hundred customer requests",
+      "sourceName": "Nippon TV: Ouran High School Host Club anime Blu-ray synopsis",
+      "sourceUrl": "https://shop.ntv.co.jp/item/1003bEEZ0066",
+      "category": "ouran-high-school-host-club",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "comedy",
+        "jobs"
+      ]
+    },
+    {
+      "id": "anime-s5k-326-007",
+      "text": "A trip to a jungle-themed pool in Ouran High School Host Club takes a turn when Honey gets separated from the group. What reptiles do the boys run into while looking for him?",
+      "correctCompletion": "Alligators",
+      "sourceName": "Crunchyroll: Ouran High School Host Club, episode 7",
+      "sourceUrl": "https://www.crunchyroll.com/watch/G6P80JZW6/jungle-pool-sos",
+      "category": "ouran-high-school-host-club",
+      "difficulty": "medium",
+      "tags": [
+        "animals",
+        "resorts",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-326-008",
+      "text": "When Haruhi first walks into the Ouran High School Host Club, the group is using an ordinary classroom for an unusually fancy club. What kind of classroom is it?",
+      "correctCompletion": "A music room",
+      "sourceName": "Nippon TV: Ouran High School Host Club program information",
+      "sourceUrl": "https://www.ntv.co.jp/host/",
+      "category": "ouran-high-school-host-club",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "setting",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-789-006",
+      "text": "The sound director of Welcome to the Outcast’s Restaurant! says the author nearly soured on his own hero. Dennis risks everything for other people, but what is he terrible at when his own problems come up?",
+      "correctCompletion": "Making decisions for himself",
+      "sourceName": "Animate Times: Welcome to the Outcast’s Restaurant! sound director, part two",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1755665702&p=2",
+      "category": "outcasts-restaurant",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "character",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-399-006",
+      "text": "The first sketches of three undead guards in Overlord II looked too strong next to Ainz’s group. What did the director ask the designer to change about their build?",
+      "correctCompletion": "Make them slimmer",
+      "sourceName": "CGWORLD: Junji Okubo on creature design for Overlord II",
+      "sourceUrl": "https://cgworld.jp/feature/201804-cgw237HS-okubo.html",
+      "category": "overlord",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "character",
+        "design"
+      ]
+    }
+  ]
+}

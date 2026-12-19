@@ -1,0 +1,945 @@
+{
+  "contentPackId": "anime-p-s-005",
+  "questions": [
+    {
+      "id": "anime-s5k-698-004",
+      "text": "Pale Cocoon packs a world’s worth of sci-fi into about 22 minutes. Which early Makoto Shinkai anime showed its director how a short could feel that big?",
+      "correctCompletion": "Voices of a Distant Star",
+      "sourceName": "GIGAZINE: Yasuhiro Yoshiura interview",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20091221_interview_yasuhiro_yoshiura/",
+      "category": "pale-cocoon",
+      "difficulty": "hard",
+      "tags": [
+        "short-films",
+        "influences"
+      ]
+    },
+    {
+      "id": "anime-s5k-800-001",
+      "text": "The composer for New Panty & Stocking with Garterbelt wanted its opening to sound like cheerleaders could sing it. Which Disney Channel musical did he use as a reference?",
+      "correctCompletion": "High School Musical",
+      "sourceName": "WebNewtype: Hiromi Wakabayashi and Taku Takahashi on the new soundtrack",
+      "sourceUrl": "https://webnewtype.com/report/staff/entry-33829.html",
+      "category": "panty-and-stocking-with-garterbelt",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "opening",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-800-002",
+      "text": "The new Panty & Stocking theme was originally meant to run for 30 seconds. Why did the team ask the composer to turn it into a full song?",
+      "correctCompletion": "To use it in episodes",
+      "sourceName": "WebNewtype: Hiromi Wakabayashi and Taku Takahashi on the new soundtrack",
+      "sourceUrl": "https://webnewtype.com/report/staff/entry-33829.html",
+      "category": "panty-and-stocking-with-garterbelt",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "opening",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-489-004",
+      "text": "The detective in Paprika explains a filmmaking rule in a hat and dark glasses. Satoshi Kon confirms he’s dressed like a real director. Who?",
+      "correctCompletion": "Akira Kurosawa",
+      "sourceName": "Midnight Eye: interview with Paprika director Satoshi Kon",
+      "sourceUrl": "https://www.midnighteye.com/interviews/satoshi-kon-2/",
+      "category": "paprika",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "costumes"
+      ]
+    },
+    {
+      "id": "anime-s5k-489-005",
+      "text": "The detective in Paprika also dreams of being a director. Those were traits from two different people in the book. What did Satoshi Kon do to make the adaptation’s cast smaller?",
+      "correctCompletion": "Combined the two characters",
+      "sourceName": "Midnight Eye: interview with Paprika director Satoshi Kon",
+      "sourceUrl": "https://www.midnighteye.com/interviews/satoshi-kon-2/",
+      "category": "paprika",
+      "difficulty": "easy",
+      "tags": [
+        "writing",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-647-001",
+      "text": "During production of Paprika, the studio held a marathon screening of another anime director’s film trilogy. What series had Satoshi Kon and his crew watching giant robots together?",
+      "correctCompletion": "Mobile Suit Gundam",
+      "sourceName": "Anime Hack – Masashi Ando, Kenichi Konishi and Takeshi Honda on Satoshi Kon",
+      "sourceUrl": "https://anime.eiga.com/news/123432/",
+      "category": "paprika",
+      "difficulty": "easy",
+      "tags": [
+        "studio-life",
+        "influences"
+      ]
+    },
+    {
+      "id": "anime-s5k-659-002",
+      "text": "At the end of making Paprika, a film about dreams, sound director Masafumi Mima did something a little too fitting during the final mix. What happened?",
+      "correctCompletion": "He fell asleep",
+      "sourceName": "Japan Foundation JFF Theater – Masafumi Mima interview",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/masafumimima/",
+      "category": "paprika",
+      "difficulty": "easy",
+      "tags": [
+        "studio-life",
+        "sound-mixing"
+      ]
+    },
+    {
+      "id": "anime-s5k-611-004",
+      "text": "Paranoia Agent reused street backgrounds from Tokyo Godfathers. What did the crew have to erase so the same streets could pass for summer?",
+      "correctCompletion": "Snow",
+      "sourceName": "KON’S TONE: Satoshi Kon on Paranoia Agent episode 1",
+      "sourceUrl": "https://konstone.s-kon.net/modules/moso/index.php?content_id=11",
+      "category": "paranoia-agent",
+      "difficulty": "easy",
+      "tags": [
+        "seasonal-edit",
+        "reused-art"
+      ]
+    },
+    {
+      "id": "anime-s5k-647-003",
+      "text": "Paranoia Agent shows people posting on a message board, but the production didn’t need a real website to capture the look. Which photo-editing app did Takayuki Hirao recall using to make the posts?",
+      "correctCompletion": "Photoshop",
+      "sourceName": "Anime Hack – Takayuki Hirao remembers Satoshi Kon, page 3",
+      "sourceUrl": "https://anime.eiga.com/news/111747/3/",
+      "category": "paranoia-agent",
+      "difficulty": "medium",
+      "tags": [
+        "digital-art",
+        "on-screen-graphics"
+      ]
+    },
+    {
+      "id": "anime-s5k-721-001",
+      "text": "Paranoia Agent takes a sudden detour when a suspect tells his story as a fantasy quest. Kon called it a parody of which one of his own movies set around an actor’s memories?",
+      "correctCompletion": "Millennium Actress",
+      "sourceName": "Kon’s Tone: Satoshi Kon interview on his directing work",
+      "sourceUrl": "https://konstone.s-kon.net/modules/interview/index.php/content0008.html",
+      "category": "paranoia-agent",
+      "difficulty": "medium",
+      "tags": [
+        "references",
+        "episodes"
+      ]
+    },
+    {
+      "id": "anime-s5k-751-006",
+      "text": "The ballet animation supervisor on Paris ni Saku Étoile said even expressive performers look more relaxed than animators expect. What part of the drawings did she often ask them to tone down?",
+      "correctCompletion": "The dancers’ facial expressions",
+      "sourceName": "Animate Times: Paris ni Saku Étoile ballet animation interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1772668011",
+      "category": "paris-ni-saku-etoile",
+      "difficulty": "medium",
+      "tags": [
+        "dance",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-487-003",
+      "text": "In Patema Inverted, two people can share the same shot but face opposite directions under gravity. What did an animator physically do to the drawing before adding the other person?",
+      "correctCompletion": "Turn it upside down",
+      "sourceName": "Projected Figures: Yasuhiro Yoshiura on Patema Inverted",
+      "sourceUrl": "https://projectedfigures.com/2014/06/20/yoshiura-yasuhiro-interview/",
+      "category": "patema-inverted",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "gravity"
+      ]
+    },
+    {
+      "id": "anime-s5k-566-001",
+      "text": "The director of Patema Inverted got a key idea while sitting in the balcony at a concert. During the encore, what part of the venue suddenly lit up?",
+      "correctCompletion": "The ceiling",
+      "sourceName": "MOVIEW: Yasuhiro Yoshiura interview",
+      "sourceUrl": "https://www.moview.jp/92462452.html",
+      "category": "patema-inverted",
+      "difficulty": "medium",
+      "tags": [
+        "inspiration",
+        "lighting"
+      ]
+    },
+    {
+      "id": "anime-s5k-566-002",
+      "text": "The original designer was struggling to dress the heroine of Patema Inverted. A designer known for The Idolmaster came in and gave her a bulky but cute take on what kind of garment?",
+      "correctCompletion": "A protective suit",
+      "sourceName": "MOVIEW: Yasuhiro Yoshiura interview",
+      "sourceUrl": "https://www.moview.jp/92462452.html",
+      "category": "patema-inverted",
+      "difficulty": "medium",
+      "tags": [
+        "costumes",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-616-004",
+      "text": "In Patema Inverted, two people fall in opposite directions if they let go. When they hold on to each other, whose direction wins under the director’s rules?",
+      "correctCompletion": "The heavier person’s",
+      "sourceName": "Japan Foundation JFF Theater: Yasuhiro Yoshiura interview",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/yasuhiroyoshiura/",
+      "category": "patema-inverted",
+      "difficulty": "medium",
+      "tags": [
+        "gravity",
+        "worldbuilding",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-292-006",
+      "text": "For Patlabor 2, Mamoru Oshii asked Kenji Kawai for a sound from nature. Kawai built it on analog synthesizers and says he still can’t recreate it. What did he imitate?",
+      "correctCompletion": "Birdsong",
+      "sourceName": "MANTANWEB: Kenji Kawai on Patlabor’s music",
+      "sourceUrl": "https://mantan-web.jp/article/20260903dog00m200069000a.html",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "sound-design",
+        "synthesizers",
+        "nature"
+      ]
+    },
+    {
+      "id": "anime-s5k-325-001",
+      "text": "For a Patlabor EZY parody scene, Kenji Kawai needed a piece he’d composed decades earlier. How did he rebuild his own sheet music?",
+      "correctCompletion": "By listening to the recording",
+      "sourceName": "Animate Times: official Patlabor EZY File 2 staff talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1788242831",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "composition",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-325-002",
+      "text": "A Patlabor EZY theater giveaway looked like paperwork from the characters’ world, right down to prices the anime never said out loud. What was printed on it?",
+      "correctCompletion": "A takeout menu",
+      "sourceName": "Animate Times: official Patlabor EZY File 2 staff talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1788242831",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "promotion",
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-s5k-325-003",
+      "text": "Patlabor EZY brought back a veteran animator from the earlier robot series for a scene featuring a stubborn animal. What animal’s movements did he draw?",
+      "correctCompletion": "A wild boar",
+      "sourceName": "Animate Times: official Patlabor EZY File 2 stage report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1787022429",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "animals",
+        "animation",
+        "robots"
+      ]
+    },
+    {
+      "id": "anime-s5k-376-001",
+      "text": "Two people could buy tickets to the third Patlabor movie during its run and see different MiniPato shorts. How often did theaters swap the short?",
+      "correctCompletion": "Every week",
+      "sourceName": "Production I.G’s official MiniPato overview",
+      "sourceUrl": "https://www.production-ig.com/contents/works_sp/12_/index.html",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "release",
+        "short-film"
+      ]
+    },
+    {
+      "id": "anime-s5k-528-003",
+      "text": "A Patlabor EZY actor improvised a flustered misreading to make her rookie sound less interested in robots. What label is Towa struggling to read?",
+      "correctCompletion": "The robot’s nickname",
+      "sourceName": "Animate Times: official Patlabor EZY File 1 premiere report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1777375022",
+      "category": "patlabor",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "ad-libs"
+      ]
+    },
+    {
+      "id": "anime-s5k-452-008",
+      "text": "Kenji Kawai wanted a sound reminiscent of creaking metal for the score of Peleliu. What instrument did he reach for instead of using a recorded effect?",
+      "correctCompletion": "A steel tongue drum",
+      "sourceName": "Animate Times: Peleliu creator panel on sound and music",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1766038489",
+      "category": "peleliu",
+      "difficulty": "hard",
+      "tags": [
+        "music",
+        "instruments",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-429-006",
+      "text": "In Penguin Highway script meetings, the writer turned scenes and relationships into funny diagrams. What did he draw them on as he talked the director through them?",
+      "correctCompletion": "A whiteboard",
+      "sourceName": "Penguin Highway official site: director Hiroyasu Ishida interview",
+      "sourceUrl": "https://penguin-highway.com/interview/",
+      "category": "penguin-highway",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "production",
+        "penguin-highway"
+      ]
+    },
+    {
+      "id": "anime-s5k-696-002",
+      "text": "Before Penguin Highway had a plot, Tomihiko Morimi heard the phrase ‘penguin highway’ and knew it should be the title. What was he watching at the time?",
+      "correctCompletion": "A wildlife documentary",
+      "sourceName": "All the Anime: Tomihiko Morimi interview",
+      "sourceUrl": "https://blog.alltheanime.com/interview-tomihiko-morimi/",
+      "category": "penguin-highway",
+      "difficulty": "medium",
+      "tags": [
+        "penguin-highway",
+        "adaptation",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-817-003",
+      "text": "Penguin Highway's earliest pictures had penguins walking. The director wanted a bigger crowd-pleaser for the film. What two surprising ways of getting around did he add to the parade?",
+      "correctCompletion": "Running and flying",
+      "sourceName": "Penguin Highway official interview with director Hiroyasu Ishida",
+      "sourceUrl": "https://penguin-highway.com/interview/",
+      "category": "penguin-highway",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "animals",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-524-001",
+      "text": "Penguin no Mondai sends a detective to guard a museum after a thief sends a warning. The target is made of gold. What wearable object is the thief after?",
+      "correctCompletion": "A wig",
+      "sourceName": "TV Tokyo: Penguin no Mondai episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/pengin/episodes/episodes02/",
+      "category": "penguin-no-mondai",
+      "difficulty": "easy",
+      "tags": [
+        "museum",
+        "mystery-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-524-002",
+      "text": "Five siblings in Penguin no Mondai can’t find paying jobs, so they spend a fortune getting turned into employable penguins. What were they trying to save up to buy?",
+      "correctCompletion": "A house",
+      "sourceName": "TV Tokyo: Penguin no Mondai episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/pengin/episodes/episodes02/",
+      "category": "penguin-no-mondai",
+      "difficulty": "easy",
+      "tags": [
+        "absurd-comedy",
+        "money"
+      ]
+    },
+    {
+      "id": "anime-s5k-797-003",
+      "text": "Beckham the penguin decides to go self-sufficient and grows vegetables for his friends. He can’t stand eating them himself. What does he decide to order instead?",
+      "correctCompletion": "Pizza",
+      "sourceName": "TV Tokyo: Penguin no Mondai MAX episode archive, part three",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/pengin/episodes/episodes03/",
+      "category": "penguin-no-mondai",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "comedy",
+        "farming"
+      ]
+    },
+    {
+      "id": "anime-s5k-797-004",
+      "text": "In Penguin no Mondai MAX, a toy-shop trip takes a back seat to an event that uses an entire town to choose who’ll be ‘it.’ Which children’s game gets this elaborate tournament?",
+      "correctCompletion": "Hide-and-seek",
+      "sourceName": "TV Tokyo: Penguin no Mondai MAX episode archive, part one",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/pengin/episodes/episodes01/",
+      "category": "penguin-no-mondai",
+      "difficulty": "easy",
+      "tags": [
+        "games",
+        "towns",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-295-005",
+      "text": "Before Sadayuki Murai wrote Perfect Blue, his day job gave him a view into the pop-idol world. What kind of work had he done?",
+      "correctCompletion": "Publicity for idol events",
+      "sourceName": "Midnight Eye: Satoshi Kon interview",
+      "sourceUrl": "https://old.midnighteye.com/interviews/satoshi_kon.shtml",
+      "category": "perfect-blue",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "pop-idols",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-494-002",
+      "text": "Before anyone brought Satoshi Kon on board, Perfect Blue was going to be made for the video market in what very different format?",
+      "correctCompletion": "A live-action movie",
+      "sourceName": "Midnight Eye: Satoshi Kon interview",
+      "sourceUrl": "https://www.midnighteye.com/interviews/satoshi-kon/",
+      "category": "perfect-blue",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-611-003",
+      "text": "The actors on Perfect Blue had to record to a barely finished copy of the movie. Only about a quarter of the shots had what visual ingredient already added?",
+      "correctCompletion": "Color",
+      "sourceName": "KON’S TONE: Satoshi Kon’s overseas Perfect Blue interview",
+      "sourceUrl": "https://konstone.s-kon.net/modules/pb/index.php?content_id=40",
+      "category": "perfect-blue",
+      "difficulty": "medium",
+      "tags": [
+        "voice-recording",
+        "unfinished-film"
+      ]
+    },
+    {
+      "id": "anime-s5k-359-003",
+      "text": "Persona 3’s anime staff gave the hero a placeholder name nobody was supposed to like. What name were they nearly stuck with after months of reading it in the script?",
+      "correctCompletion": "Tsukitarō Yamada",
+      "sourceName": "Anime! Anime!: Persona 3 director Noriaki Akitaya, page 2",
+      "sourceUrl": "https://animeanime.jp/article/2013/11/22/16418_2.html",
+      "category": "persona",
+      "difficulty": "hard",
+      "tags": [
+        "video-games",
+        "character-names",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-541-001",
+      "text": "The Persona 5 anime kept the game’s colors in its opening, but its director drew musical inspiration from a different era. Which decade did he point to?",
+      "correctCompletion": "The 1980s",
+      "sourceName": "Crunchyroll / Persona 5 director and producer interview",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2018/8/2/bringing-the-phantom-thieves-to-life-an-interview-with-the-director-and-producer-of-persona5-the-animation",
+      "category": "persona",
+      "difficulty": "hard",
+      "tags": [
+        "opening-music",
+        "game-adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-644-003",
+      "text": "The director of Persona 5 scarcely needed to give notes when the Phantom Thieves recorded their anime dialogue. Where had most of the cast already done heaps of lines as those characters?",
+      "correctCompletion": "In the video game",
+      "sourceName": "Animate Times – Persona 5 advance screening staff talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1522502375",
+      "category": "persona",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "game-adaptations"
+      ]
+    },
+    {
+      "id": "anime-s5k-644-004",
+      "text": "The Persona 5 anime’s preview screening handed out a souvenir featuring Morgana the cat. It wasn’t a toy or a poster. What could fans actually use it for?",
+      "correctCompletion": "A hand towel",
+      "sourceName": "Animate Times – Persona 5 advance screening staff talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1522502375",
+      "category": "persona",
+      "difficulty": "medium",
+      "tags": [
+        "anime-events",
+        "merchandise"
+      ]
+    },
+    {
+      "id": "anime-s5k-705-002",
+      "text": "A shop wall falls over during a Persona 4 the Animation fight. Instead of another room, the characters find themselves on what kind of set?",
+      "correctCompletion": "A theater stage",
+      "sourceName": "Persona 4 the Animation official site: Seiji Kishi and Katsura Hashino",
+      "sourceUrl": "https://www.p4a.jp/special/interview02.html",
+      "category": "persona",
+      "difficulty": "medium",
+      "tags": [
+        "adaptations",
+        "visual-gags"
+      ]
+    },
+    {
+      "id": "anime-s5k-536-003",
+      "text": "To sing like the least enthusiastic idol in Phantom of the Idol, Fumiya Imai stood still and practically read the lyrics. Where did he put his hands to get into character?",
+      "correctCompletion": "In his pockets",
+      "sourceName": "Animate Times: Fumiya Imai and Shun Horie on Phantom of the Idol",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1644285172",
+      "category": "phantom-of-the-idol",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "anime-s5k-536-004",
+      "text": "Two actors on Phantom of the Idol kept hearing little footsteps from Nao Toyama’s part of the studio. What was she doing without realizing it while reading her lines?",
+      "correctCompletion": "Copying her character’s movements",
+      "sourceName": "Animate Times: Fumiya Imai and Shun Horie on Phantom of the Idol",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1644285172",
+      "category": "phantom-of-the-idol",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "studio-stories"
+      ]
+    },
+    {
+      "id": "anime-s5k-678-005",
+      "text": "One Phi Brain tie-in is a real wooden puzzle that the hero owns in the anime. What shape do its six loose pieces lock into?",
+      "correctCompletion": "A star",
+      "sourceName": "Sunrise: Phi Brain official puzzle merchandise",
+      "sourceUrl": "https://www.sunrise-inc.co.jp/work/news.php?id=4651",
+      "category": "phi-brain",
+      "difficulty": "medium",
+      "tags": [
+        "phi-brain",
+        "puzzles",
+        "merchandise"
+      ]
+    },
+    {
+      "id": "anime-s5k-752-001",
+      "text": "Phoenix 2772 imported circular workstations from the United States. What easy movement did that shape let animators do with the drawing surface?",
+      "correctCompletion": "Spin it around",
+      "sourceName": "Anime Hack: Susumu Aketagawa recalls Phoenix 2772",
+      "sourceUrl": "https://anime.eiga.com/news/column/aketagawa_oto/106787/",
+      "category": "phoenix",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "tools"
+      ]
+    },
+    {
+      "id": "anime-s5k-752-002",
+      "text": "At a Phoenix 2772 preview, two producers had to come onstage and apologize, then give the audience admission tickets. Why hadn’t the screening happened?",
+      "correctCompletion": "The film wasn’t ready",
+      "sourceName": "Anime Hack: Susumu Aketagawa recalls Phoenix 2772",
+      "sourceUrl": "https://anime.eiga.com/news/column/aketagawa_oto/106787/",
+      "category": "phoenix",
+      "difficulty": "medium",
+      "tags": [
+        "screening",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-348-004",
+      "text": "In Pikachin-Kit, a schoolkid builds a lock to keep his own robot from having a taste. What prized thing is he locking up?",
+      "correctCompletion": "A rare bottled drink",
+      "sourceName": "TV Tokyo: Pikachin-Kit episodes 6–15",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pikachin/episodes/index_11.html",
+      "category": "pikachin-kit",
+      "difficulty": "easy",
+      "tags": [
+        "gadgets",
+        "snacks",
+        "robots"
+      ]
+    },
+    {
+      "id": "anime-s5k-348-005",
+      "text": "The kid in Pikachin-Kit teams up with a robot crow to make a chore fun. What chore do they turn into a race?",
+      "correctCompletion": "Cleaning",
+      "sourceName": "TV Tokyo: Pikachin-Kit episodes 6–15",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pikachin/episodes/index_11.html",
+      "category": "pikachin-kit",
+      "difficulty": "easy",
+      "tags": [
+        "robots",
+        "chores",
+        "racing"
+      ]
+    },
+    {
+      "id": "anime-s5k-348-006",
+      "text": "A robot tanuki and a schoolkid open a shop in Pikachin-Kit. They sell a sweet spin on what normally savory Japanese rice topping?",
+      "correctCompletion": "Furikake",
+      "sourceName": "TV Tokyo: Pikachin-Kit episodes 1–5",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pikachin/episodes/index_12.html",
+      "category": "pikachin-kit",
+      "difficulty": "medium",
+      "tags": [
+        "robots",
+        "food",
+        "school-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-720-001",
+      "text": "Someone is after a famous painting in Pikachin-Kit, so the museum calls a detective agency. The robot detective is named Sherlock, but which armored animal is he built to resemble?",
+      "correctCompletion": "An armadillo",
+      "sourceName": "TV Tokyo: Pikachin-Kit episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pikachin/episodes/index_11.html",
+      "category": "pikachin-kit",
+      "difficulty": "medium",
+      "tags": [
+        "robots",
+        "mystery"
+      ]
+    },
+    {
+      "id": "anime-s5k-720-002",
+      "text": "In Pikachin-Kit, Eiji and his dad are so determined to keep a secret from Mom that they invent a way to write notes she can’t read. What are they planning behind her back?",
+      "correctCompletion": "Her surprise birthday party",
+      "sourceName": "TV Tokyo: Pikachin-Kit episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pikachin/episodes/index_11.html",
+      "category": "pikachin-kit",
+      "difficulty": "medium",
+      "tags": [
+        "family",
+        "inventions"
+      ]
+    },
+    {
+      "id": "anime-s5k-720-003",
+      "text": "Eiji gets blamed for a mess in Pikachin-Kit. The evidence against his robot buddy is the remains of one very crumbly snack. What had the robot been eating?",
+      "correctCompletion": "Potato chips",
+      "sourceName": "TV Tokyo: Pikachin-Kit episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pikachin/episodes/index_11.html",
+      "category": "pikachin-kit",
+      "difficulty": "medium",
+      "tags": [
+        "robots",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-316-006",
+      "text": "The character designer on Ping Pong the Animation wanted parts of his clean drawings to look like they’d been done with a real pen. What mark did he deliberately add?",
+      "correctCompletion": "Little pools of ink",
+      "sourceName": "Ping Pong the Animation official creative note: Yuasa and Matsumoto in conversation",
+      "sourceUrl": "https://www.pingpong-anime.tv/img/bddvd/viewer/list/note/pingpong_creative-note.pdf#page=11",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "drawing",
+        "character-design",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-316-007",
+      "text": "Making Ping Pong the Animation sent Masaaki Yuasa back to the table in the middle of the night. What did he practice alone after once complaining when opponents did it?",
+      "correctCompletion": "Putting spin on the ball",
+      "sourceName": "Ping Pong the Animation official creative note: Yuasa and Matsumoto in conversation",
+      "sourceUrl": "https://www.pingpong-anime.tv/img/bddvd/viewer/list/note/pingpong_creative-note.pdf#page=9",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "table-tennis",
+        "research",
+        "direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-316-008",
+      "text": "The creator of Ping Pong nearly quit drawing the manga behind the anime. After seeing artists in which country at a comics festival, did he feel excited to draw again?",
+      "correctCompletion": "France",
+      "sourceName": "Ping Pong the Animation official creative note: Yuasa and Matsumoto in conversation",
+      "sourceUrl": "https://www.pingpong-anime.tv/img/bddvd/viewer/list/note/pingpong_creative-note.pdf#page=11",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "manga",
+        "comics",
+        "festivals"
+      ]
+    },
+    {
+      "id": "anime-s5k-379-001",
+      "text": "The Ping Pong the Animation booth at AnimeJapan 2014 let fans square off against Peco or Smile. How did visitors play two fictional athletes?",
+      "correctCompletion": "In virtual reality",
+      "sourceName": "Ping Pong the Animation’s official AnimeJapan 2014 announcement",
+      "sourceUrl": "https://www.pingpong-anime.tv/news/news_detail.html?id=29839",
+      "category": "ping-pong",
+      "difficulty": "easy",
+      "tags": [
+        "promotion",
+        "sports",
+        "games"
+      ]
+    },
+    {
+      "id": "anime-s5k-379-002",
+      "text": "Before Kong and his teammates go to karaoke in Ping Pong the Animation, only one of the director’s little bonding scenes survived the cuts. What do they make together in it?",
+      "correctCompletion": "Wontons",
+      "sourceName": "Ping Pong the Animation’s official episode-by-episode interview with Masaaki Yuasa",
+      "sourceUrl": "https://www.pingpong-anime.tv/taaf/",
+      "category": "ping-pong",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "adaptation",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-379-003",
+      "text": "Ping Pong the Animation combines a bridge scene and a seaside scene. The director then had to make sure viewers could spot Peco drifting away. What did he put on screen to point him out?",
+      "correctCompletion": "An arrow",
+      "sourceName": "Ping Pong the Animation’s official episode-by-episode interview with Masaaki Yuasa",
+      "sourceUrl": "https://www.pingpong-anime.tv/taaf/",
+      "category": "ping-pong",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "adaptation",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-408-006",
+      "text": "Aya Suzuki animated her Ping Pong shots digitally and emailed them from London. Why did the team in Japan print them out before sending the feedback back?",
+      "correctCompletion": "To make corrections in pencil",
+      "sourceName": "All the Anime, Aya Suzuki: In Her Own Words",
+      "sourceUrl": "https://blog.alltheanime.com/aya-suzuki-in-her-own-words/",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "remote",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-565-001",
+      "text": "Dragon’s theme in Ping Pong the Animation already mixed European church music with Tibetan chanting. What sound did the director ask the composer to pile on top?",
+      "correctCompletion": "Thunder",
+      "sourceName": "LisAni!: Ping Pong sound-team roundtable",
+      "sourceUrl": "https://www.lisani.jp/0000001316/",
+      "category": "ping-pong",
+      "difficulty": "easy",
+      "tags": [
+        "soundtrack",
+        "sound"
+      ]
+    },
+    {
+      "id": "anime-s5k-565-002",
+      "text": "During a match in Ping Pong the Animation, the racket returns fall into time with the soundtrack. What noise from the players’ feet joins the beat?",
+      "correctCompletion": "Squeaking shoes",
+      "sourceName": "LisAni!: Ping Pong sound-team roundtable",
+      "sourceUrl": "https://www.lisani.jp/0000001316/",
+      "category": "ping-pong",
+      "difficulty": "easy",
+      "tags": [
+        "soundtrack",
+        "foley"
+      ]
+    },
+    {
+      "id": "anime-s5k-565-003",
+      "text": "The ball sounds in Ping Pong the Animation weren’t all made in a recording studio. At what kind of club did the sound team go to record the real thing?",
+      "correctCompletion": "A university table tennis club",
+      "sourceName": "LisAni!: Ping Pong sound-team roundtable",
+      "sourceUrl": "https://www.lisani.jp/0000001316/",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "audio",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-610-004",
+      "text": "Ping Pong the Animation could turn a match from tense to upbeat without abandoning its rhythm. How did having several cues written to the same beat let the sound team do that?",
+      "correctCompletion": "They mixed parts of different tracks",
+      "sourceName": "Ping Pong the Animation official production column by Ryota Fujitsu",
+      "sourceUrl": "https://www.pingpong-anime.tv/special/05.html",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "editing",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-610-005",
+      "text": "The manga creator returned to design Yurie, a character added for the Ping Pong anime to flesh out Dragon’s story. Whose daughter is she?",
+      "correctCompletion": "The coach’s",
+      "sourceName": "Ping Pong the Animation official production column by Ryota Fujitsu",
+      "sourceUrl": "https://www.pingpong-anime.tv/special/05.html",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "manga-adaptation",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-663-001",
+      "text": "Peco quits table tennis in Ping Pong the Animation, but he still hangs around the dojo. Instead of picking up a paddle, what does he spend his time doing there?",
+      "correctCompletion": "Eating snacks",
+      "sourceName": "Ping Pong the Animation official site – Episode 6",
+      "sourceUrl": "https://www.pingpong-anime.tv/story/06.html",
+      "category": "ping-pong",
+      "difficulty": "easy",
+      "tags": [
+        "sports-comedy",
+        "hobbies"
+      ]
+    },
+    {
+      "id": "anime-s5k-663-002",
+      "text": "Peco tries to get back in table tennis shape in Ping Pong the Animation. His coach doesn’t start him off at a gym. Where does she have him run up and down steps?",
+      "correctCompletion": "At a shrine",
+      "sourceName": "Ping Pong the Animation official site – Episode 7",
+      "sourceUrl": "https://www.pingpong-anime.tv/story/07.html",
+      "category": "ping-pong",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "training"
+      ]
+    },
+    {
+      "id": "anime-s5k-701-005",
+      "text": "For the final episode of Ping Pong the Animation, the original manga creator did more than lend his name to the credits. What did he actually draw for the TV crew?",
+      "correctCompletion": "Key animation frames",
+      "sourceName": "Ping Pong the Animation: Masaaki Yuasa’s Creative Note",
+      "sourceUrl": "https://www.pingpong-anime.tv/img/bddvd/viewer/list/note/pingpong_creative-note.pdf#page=16",
+      "category": "ping-pong",
+      "difficulty": "medium",
+      "tags": [
+        "adaptations",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-295-004",
+      "text": "The people shaping Planetes had homework before the anime’s script was even started. What subject did they take a course in?",
+      "correctCompletion": "Space technology and physics",
+      "sourceName": "Full Frontal: Gorō Taniguchi long interview",
+      "sourceUrl": "https://fullfrontal.moe/goro-taniguchi-interview/",
+      "category": "planetes",
+      "difficulty": "medium",
+      "tags": [
+        "space",
+        "research",
+        "worldbuilding"
+      ]
+    },
+    {
+      "id": "anime-s5k-579-001",
+      "text": "Clicking a menu button on the Planetes Blu-ray didn’t just play a generic beep. What did the team use for those clicks?",
+      "correctCompletion": "Sound effects from the show",
+      "sourceName": "PHILE WEB: Planetes Blu-ray production interview",
+      "sourceUrl": "https://www.phileweb.com/sp/interview/article/200909/11/27.html",
+      "category": "planetes",
+      "difficulty": "easy",
+      "tags": [
+        "sound",
+        "home-video"
+      ]
+    },
+    {
+      "id": "anime-s5k-579-002",
+      "text": "The producer of Planetes expected the Blu-ray surround-sound mix to need minor tweaks. The direction of the sounds no longer lined up with the picture. What did they end up recording again almost entirely?",
+      "correctCompletion": "The sound effects",
+      "sourceName": "PHILE WEB: Planetes Blu-ray production interview",
+      "sourceUrl": "https://www.phileweb.com/sp/interview/article/200909/11/27.html",
+      "category": "planetes",
+      "difficulty": "medium",
+      "tags": [
+        "sound",
+        "editing"
+      ]
+    },
+    {
+      "id": "anime-s5k-623-003",
+      "text": "A producer asked Goro Taniguchi who could turn Planetes into a full television series. Taniguchi said it couldn't be done. What did he offer to do when the producer insisted?",
+      "correctCompletion": "Direct it himself",
+      "sourceName": "Planetes official site: Goro Taniguchi interview",
+      "sourceUrl": "https://www.planet-es.net/TECHNORA/staff/iv001.html",
+      "category": "planetes",
+      "difficulty": "medium",
+      "tags": [
+        "directing",
+        "adaptation",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-711-001",
+      "text": "One space scene in Planetes had no usable footage for reference, so the director pieced it together from accounts by people who had seen the phenomenon. What lights were they trying to draw?",
+      "correctCompletion": "An aurora",
+      "sourceName": "Amusement Media Academy: Goro Taniguchi’s special lecture",
+      "sourceUrl": "https://www.amgakuin.co.jp/archives/16484",
+      "category": "planetes",
+      "difficulty": "medium",
+      "tags": [
+        "space",
+        "research"
+      ]
+    },
+    {
+      "id": "anime-s5k-711-002",
+      "text": "The architects of the Moon city in Planetes had to account for residents bouncing upward in low gravity. What feature did the anime crew give its buildings to keep residents from banging their heads?",
+      "correctCompletion": "Higher ceilings",
+      "sourceName": "Amusement Media Academy: Goro Taniguchi’s special lecture",
+      "sourceUrl": "https://www.amgakuin.co.jp/archives/16484",
+      "category": "planetes",
+      "difficulty": "medium",
+      "tags": [
+        "worldbuilding",
+        "space"
+      ]
+    },
+    {
+      "id": "anime-s5k-329-007",
+      "text": "In Play It Cool, Guys, what secret office nickname does Takayuki earn because his clumsy moments put his coworkers at ease?",
+      "correctCompletion": "Office morale booster",
+      "sourceName": "TV Tokyo: Play It Cool, Guys episode guide, episodes 1–4",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/cooldoji/episodes/index_3.html",
+      "category": "play-it-cool-guys",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "workplace-comedy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1302 @@
+{
+  "contentPackId": "anime-p-s-010",
+  "questions": [
+    {
+      "id": "anime-s5k-332-001",
+      "text": "Katsuhiro Otomo handed his crew a centuries-old reference for the flames in Combustible and told them to get it moving. What kind of artwork was he showing them?",
+      "correctCompletion": "A painted scroll",
+      "sourceName": "Asianbeat: Interview with Short Peace director Katsuhiro Otomo",
+      "sourceUrl": "https://asianbeat.com/en/feature/issue_anime/otomo/interview.html",
+      "category": "short-peace",
+      "difficulty": "medium",
+      "tags": [
+        "drawing-reference",
+        "animation-history"
+      ]
+    },
+    {
+      "id": "anime-s5k-332-002",
+      "text": "In the Short Peace segment Combustible, some pieces of the hand-drawn characters had 3D models placed on top like costume pieces. Which part of their appearance got that treatment?",
+      "correctCompletion": "Their hairstyles",
+      "sourceName": "Asianbeat: Interview with Short Peace director Katsuhiro Otomo",
+      "sourceUrl": "https://asianbeat.com/en/feature/issue_anime/otomo/interview.html",
+      "category": "short-peace",
+      "difficulty": "medium",
+      "tags": [
+        "mixed-media",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-332-003",
+      "text": "Some Combustible crew members dressed up and let their coworkers film and sketch them. What did Otomo need to see in motion so the folds and silhouettes wouldn’t look wrong?",
+      "correctCompletion": "Kimonos",
+      "sourceName": "Asianbeat: Interview with Short Peace director Katsuhiro Otomo",
+      "sourceUrl": "https://asianbeat.com/en/feature/issue_anime/otomo/interview.html",
+      "category": "short-peace",
+      "difficulty": "easy",
+      "tags": [
+        "costume",
+        "drawing-reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-636-003",
+      "text": "In Possessions, the Short Peace traveler fixes worn objects instead of throwing them out. In the director’s research, the wooden puzzle box he keeps his tools in was traditionally made by reusing what?",
+      "correctCompletion": "Scraps of wood",
+      "sourceName": "CGWORLD: Shuhei Morita on Short Peace’s Possessions",
+      "sourceUrl": "https://cgworld.jp/interview/short-peace.html",
+      "category": "short-peace",
+      "difficulty": "medium",
+      "tags": [
+        "props",
+        "craft",
+        "recycling"
+      ]
+    },
+    {
+      "id": "anime-s5k-600-001",
+      "text": "In SHOSHIMIN: How to Become Ordinary, a cup of homemade cocoa starts a detective case. Which kitchen fixture contains evidence that contradicts the host’s recipe?",
+      "correctCompletion": "The sink",
+      "sourceName": "SHOSHIMIN: How to Become Ordinary official episode 2 guide",
+      "sourceUrl": "https://shoshimin-anime.com/story/02.html",
+      "category": "shoshimin",
+      "difficulty": "medium",
+      "tags": [
+        "everyday-mystery",
+        "cocoa"
+      ]
+    },
+    {
+      "id": "anime-s5k-635-001",
+      "text": "After finding out Kobato has no summer plans in SHOSHIMIN, Osanai shows up at his house with a map of the city. What did she mark for him to visit?",
+      "correctCompletion": "Dessert shops",
+      "sourceName": "SHOSHIMIN official site: Episode 6",
+      "sourceUrl": "https://shoshimin-anime.com/story/06.html",
+      "category": "shoshimin",
+      "difficulty": "medium",
+      "tags": [
+        "maps",
+        "sweets",
+        "summer"
+      ]
+    },
+    {
+      "id": "anime-s5k-792-002",
+      "text": "SHOSHIMIN’s director wanted his leads to talk unusually softly. What kind of public place did he tell the actors to imagine they were speaking in?",
+      "correctCompletion": "A quiet library",
+      "sourceName": "Febri: SHOSHIMIN director Mamoru Kambe, part one",
+      "sourceUrl": "https://febri.jp/topics/shoshimin-director-interview-1/",
+      "category": "shoshimin",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "direction",
+        "mystery"
+      ]
+    },
+    {
+      "id": "anime-s5k-792-003",
+      "text": "SHOSHIMIN’s director asked the designer not to hint at the animals the two leads get compared to. One was a fox. Which other animal did he want left out of the design?",
+      "correctCompletion": "A wolf",
+      "sourceName": "Febri: SHOSHIMIN director Mamoru Kambe, part one",
+      "sourceUrl": "https://febri.jp/topics/shoshimin-director-interview-1/",
+      "category": "shoshimin",
+      "difficulty": "medium",
+      "tags": [
+        "mystery",
+        "animation",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-641-002",
+      "text": "Auditioning for Showa Genroku Rakugo Shinju wasn’t just a matter of reading lines. The actors had to cut down and record three minutes of which kind of performance?",
+      "correctCompletion": "Rakugo storytelling",
+      "sourceName": "Waseda Theatre Museum – Showa Genroku Rakugo Shinju talk report",
+      "sourceUrl": "https://enpaku.w.waseda.jp/ex/4881/",
+      "category": "showa-genroku-rakugo-shinju",
+      "difficulty": "medium",
+      "tags": [
+        "casting",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "anime-s5k-641-003",
+      "text": "The sound director of Showa Genroku Rakugo Shinju wanted viewers who’d never heard traditional Japanese comic storytelling to stay hooked. Which style of music did he use behind it?",
+      "correctCompletion": "Jazz",
+      "sourceName": "Waseda Theatre Museum – Showa Genroku Rakugo Shinju talk report",
+      "sourceUrl": "https://enpaku.w.waseda.jp/ex/4881/",
+      "category": "showa-genroku-rakugo-shinju",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "sound-direction"
+      ]
+    },
+    {
+      "id": "anime-s5k-734-003",
+      "text": "At a Showa Genroku Rakugo Shinju event, a professional storyteller updated a traditional incantation with the name of a musician who’d just won a Nobel Prize. Who got name-dropped?",
+      "correctCompletion": "Bob Dylan",
+      "sourceName": "Waseda Theatre Museum: Showa Genroku Rakugo Shinju event report",
+      "sourceUrl": "https://enpaku.w.waseda.jp/ex/4881/",
+      "category": "showa-genroku-rakugo-shinju",
+      "difficulty": "medium",
+      "tags": [
+        "events",
+        "spoken-word"
+      ]
+    },
+    {
+      "id": "anime-s5k-289-006",
+      "text": "In Shugo Chara! Party!, Amu finds a girl whose magical heart’s egg has gone missing. What damaged childhood object is the girl holding?",
+      "correctCompletion": "A broken stuffed toy",
+      "sourceName": "TV Tokyo: Shugo Chara! Party! episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/shugo-chara-party/episodes/episodes1/",
+      "category": "shugo-chara",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "school",
+        "objects"
+      ]
+    },
+    {
+      "id": "anime-s5k-294-008",
+      "text": "A school cleanup in Shugo Chara!! Doki turns into an underground adventure when Yaya throws her broom. What bit of school landscaping hides the entrance?",
+      "correctCompletion": "A fountain",
+      "sourceName": "TV Tokyo: Shugo Chara!! Doki episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/shugo-chara-doki/episodes/episodes4/",
+      "category": "shugo-chara",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "hidden-passages",
+        "cleanup"
+      ]
+    },
+    {
+      "id": "anime-s5k-294-009",
+      "text": "In Shugo Chara!! Doki, why are representatives from every class asked to help the Guardians after a classroom escape causes chaos?",
+      "correctCompletion": "To find a kitten’s owner",
+      "sourceName": "TV Tokyo: Shugo Chara!! Doki episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/contents/shugo-chara-doki/episodes/episodes4/",
+      "category": "shugo-chara",
+      "difficulty": "medium",
+      "tags": [
+        "lost-pets",
+        "school",
+        "teamwork"
+      ]
+    },
+    {
+      "id": "anime-s5k-490-004",
+      "text": "Hachiken ends up at an agricultural boarding school in Silver Spoon without being particularly into farming. What practical feature was his reason for enrolling?",
+      "correctCompletion": "It had a dormitory",
+      "sourceName": "Silver Spoon: official first episode synopsis",
+      "sourceUrl": "https://www.ginsaji-anime.com/story/1st/01.html",
+      "category": "silver-spoon",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "farming"
+      ]
+    },
+    {
+      "id": "anime-s5k-490-005",
+      "text": "The equestrian club needs an enormous course for the Silver Spoon school festival. It isn’t for regular riding horses. What bulky kind of horse do they want to show off?",
+      "correctCompletion": "Draft horses",
+      "sourceName": "Silver Spoon: official season two episode 5 synopsis",
+      "sourceUrl": "https://www.ginsaji-anime.com/story/2nd/05.html",
+      "category": "silver-spoon",
+      "difficulty": "medium",
+      "tags": [
+        "school",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-490-006",
+      "text": "Lots of kids name a farm animal after its color or its personality. In Silver Spoon, Hachiken names a pig after what rice dish?",
+      "correctCompletion": "A pork bowl",
+      "sourceName": "Silver Spoon: official season one episode 10 synopsis",
+      "sourceUrl": "https://www.ginsaji-anime.com/story/1st/10.html",
+      "category": "silver-spoon",
+      "difficulty": "easy",
+      "tags": [
+        "animals",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-437-005",
+      "text": "For Sing a Bit of Harmony, paper storyboards wouldn't tell the director if the jokes and songs matched the timing of the pictures. What kind of storyboard did he use instead?",
+      "correctCompletion": "A video storyboard",
+      "sourceName": "Full Frontal: Yasuhiro Yoshiura on thinking in 3D",
+      "sourceUrl": "https://fullfrontal.moe/interview-yasuhiro-yoshiura/",
+      "category": "sing-a-bit-of-harmony",
+      "difficulty": "medium",
+      "tags": [
+        "storyboards",
+        "music",
+        "sing-a-bit-of-harmony"
+      ]
+    },
+    {
+      "id": "anime-s5k-437-006",
+      "text": "Sing a Bit of Harmony's director loves stories where a robot seems to be acting strangely until you understand its logic. Which science-fiction writer had him reading those stories as a kid?",
+      "correctCompletion": "Isaac Asimov",
+      "sourceName": "Full Frontal: Yasuhiro Yoshiura on thinking in 3D",
+      "sourceUrl": "https://fullfrontal.moe/interview-yasuhiro-yoshiura/",
+      "category": "sing-a-bit-of-harmony",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "influences",
+        "sing-a-bit-of-harmony"
+      ]
+    },
+    {
+      "id": "anime-s5k-487-006",
+      "text": "Sing a Bit of Harmony has a singing android at a high school. The director says it’s in the same universe as his earlier anime about a café. Which anime is that?",
+      "correctCompletion": "Time of Eve",
+      "sourceName": "Popkulturowy Kociołek: interview with Yasuhiro Yoshiura",
+      "sourceUrl": "https://popkulturowykociolek.pl/wywiad-z-yasuhiro-yoshiura-rezyserem-anime/",
+      "category": "sing-a-bit-of-harmony",
+      "difficulty": "medium",
+      "tags": [
+        "science-fiction",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-616-001",
+      "text": "The director of Sing a Bit of Harmony wanted a sultry jazz song for a judo match. From the singing android’s point of view, what was she and her sparring partner really doing?",
+      "correctCompletion": "Ballroom dancing",
+      "sourceName": "Sing a Bit of Harmony official site: Judo scene",
+      "sourceUrl": "https://www.ainouta.jp/news/331.html",
+      "category": "sing-a-bit-of-harmony",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "judo",
+        "directing"
+      ]
+    },
+    {
+      "id": "anime-s5k-772-003",
+      "text": "Sing a Bit of Harmony found its island setting after a drive to Sado. Why did the art director have a personal reason to suggest visiting in the first place?",
+      "correctCompletion": "He had family there",
+      "sourceName": "Anime Hack: Sing a Bit of Harmony film festival talk",
+      "sourceUrl": "https://anime.eiga.com/news/123430/",
+      "category": "sing-a-bit-of-harmony",
+      "difficulty": "medium",
+      "tags": [
+        "scouting",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-783-006",
+      "text": "Sing a Bit of Harmony’s director got a message after the trailer went out from someone who recognized themselves as Thunder, the judo student. Who was it?",
+      "correctCompletion": "A friend he based Thunder on",
+      "sourceName": "Anime Hack: Sing a Bit of Harmony release event",
+      "sourceUrl": "https://anime.eiga.com/news/114703/",
+      "category": "sing-a-bit-of-harmony",
+      "difficulty": "medium",
+      "tags": [
+        "characters",
+        "casting",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-418-001",
+      "text": "The art team of Sing ‘Yesterday’ for Me quietly changes the background colors along with the characters’ moods. Which color do they turn up when somebody feels uneasy?",
+      "correctCompletion": "Green",
+      "sourceName": "Official Sing Yesterday for Me art interview part two, translated by Crunchyroll",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2020/6/17/dissecting-the-art-of-sing-yesterday-for-me-part-two",
+      "category": "sing-yesterday-for-me",
+      "difficulty": "medium",
+      "tags": [
+        "art",
+        "color",
+        "mood"
+      ]
+    },
+    {
+      "id": "anime-s5k-418-002",
+      "text": "To make Sing ‘Yesterday’ for Me look right for 2001, the artists erased signs for a smart card that didn’t exist yet. What were the vending machines selling?",
+      "correctCompletion": "Cigarettes",
+      "sourceName": "Official Sing Yesterday for Me art interview part one, translated by Crunchyroll",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2020/6/16/dissecting-the-art-of-sing-yesterday-for-me-part-one",
+      "category": "sing-yesterday-for-me",
+      "difficulty": "medium",
+      "tags": [
+        "art",
+        "history",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-350-007",
+      "text": "Weekly writers’ meetings weren’t enough for the director of Sisters of Wellber. How did he extend some meetings so he could hash out the story with the writer and producer?",
+      "correctCompletion": "They held sleepovers",
+      "sourceName": "Production I.G: Takayuki Hamana interview, part 1",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/63_/s08_/000767.html",
+      "category": "sisters-of-wellber",
+      "difficulty": "easy",
+      "tags": [
+        "staff-stories",
+        "writing",
+        "filmmaking"
+      ]
+    },
+    {
+      "id": "anime-s5k-515-002",
+      "text": "Sisters of Wellber has a fantasy kingdom, but the director took his team overseas to get its streets and buildings right. Which country’s fairy-tale towns did they visit?",
+      "correctCompletion": "Germany",
+      "sourceName": "Production I.G: Takayuki Hamana interview, part one",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/63_/s08_/000767.html",
+      "category": "sisters-of-wellber",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "location-research"
+      ]
+    },
+    {
+      "id": "anime-s5k-515-003",
+      "text": "Galahad was so popular with viewers of Sisters of Wellber that the filmmakers changed his status in the director’s-cut movie. Instead of just pursuing the heroines, what new role did he get?",
+      "correctCompletion": "He became the lead character",
+      "sourceName": "Production I.G: Takayuki Hamana interview, part one",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/63_/s08_/000767.html",
+      "category": "sisters-of-wellber",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-455-004",
+      "text": "There were already plenty of skateboarders in SK8 the Infinity, but the producer wanted a masked character. Adam’s costume borrowed its flair from what profession?",
+      "correctCompletion": "A Spanish bullfighter",
+      "sourceName": "Febri: SK8 the Infinity director Hiroko Utsumi interview, part one",
+      "sourceUrl": "https://febri.jp/topics/sk8-0330/",
+      "category": "sk8-the-infinity",
+      "difficulty": "medium",
+      "tags": [
+        "costumes",
+        "character-design",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-512-003",
+      "text": "In SK8 the Infinity Extra Part, Shadow’s loud, intimidating skating persona is only his night life. Where does he have a much gentler day job?",
+      "correctCompletion": "A flower shop",
+      "sourceName": "SK8 the Infinity official site: Extra Part episode summaries",
+      "sourceUrl": "https://sk8-project.com/news/?id=66616",
+      "category": "sk8-the-infinity",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "workplace"
+      ]
+    },
+    {
+      "id": "anime-s5k-652-001",
+      "text": "SK8 the Infinity’s director fell and got hurt. She then banned the crew of her skateboarding anime from doing what, even for research?",
+      "correctCompletion": "Riding skateboards",
+      "sourceName": "Febri – Hiroko Utsumi and Akemi Hayashi on SK8 the Infinity, part 1",
+      "sourceUrl": "https://febri.jp/topics/sk8-the-infinity1/",
+      "category": "sk8-the-infinity",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "skateboarding"
+      ]
+    },
+    {
+      "id": "anime-s5k-652-002",
+      "text": "SK8 the Infinity’s director gave a tired storyboard artist a beach-and-hot-springs episode as a break. What part of his earlier assignments had left him worn out?",
+      "correctCompletion": "Drawing action scenes",
+      "sourceName": "Febri – Hiroko Utsumi and Akemi Hayashi on SK8 the Infinity, part 1",
+      "sourceUrl": "https://febri.jp/topics/sk8-the-infinity1/",
+      "category": "sk8-the-infinity",
+      "difficulty": "easy",
+      "tags": [
+        "storyboarding",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-748-005",
+      "text": "Langa's a newcomer to skating in SK8 the Infinity, yet he pulls off a surprise win. Which cold-weather sport gave him a head start?",
+      "correctCompletion": "Snowboarding",
+      "sourceName": "Aniplex: SK8 the Infinity episode guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/sk8/story/",
+      "category": "sk8-the-infinity",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "skills"
+      ]
+    },
+    {
+      "id": "anime-s5k-387-006",
+      "text": "A TV assistant accidentally locks the SKET Dance trio in a storeroom just before a taping. What are they wearing that makes it hard even to pick things up?",
+      "correctCompletion": "Bulky mascot costumes",
+      "sourceName": "TV Tokyo: SKET Dance episodes 27–38",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/episodes/episodes3/",
+      "category": "sket-dance",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "television",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-419-005",
+      "text": "The occult club in SKET Dance says it has photographed one of the school’s seven mysteries. What bit of school infrastructure is supposedly haunted?",
+      "correctCompletion": "The incinerator",
+      "sourceName": "TV Tokyo official SKET Dance archive, episodes 1 to 13",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/sp/episodes/episodes1/",
+      "category": "sket-dance",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "school",
+        "ghost"
+      ]
+    },
+    {
+      "id": "anime-s5k-419-006",
+      "text": "A game tournament in SKET Dance comes down to Bossun versus the student council president. They’re already in the finals when the president says the loser should have to do what?",
+      "correctCompletion": "Quit their club",
+      "sourceName": "TV Tokyo official SKET Dance archive, episodes 1 to 13",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/sp/episodes/episodes1/",
+      "category": "sket-dance",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "games",
+        "forfeit"
+      ]
+    },
+    {
+      "id": "anime-s5k-573-002",
+      "text": "A request for the SKET Dance club sounds like a job for the lost-and-found. It turns out the missing tin holds memories of a close friend. What was the tin made to hold?",
+      "correctCompletion": "Hard candies",
+      "sourceName": "TV Tokyo: SKET Dance episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201202/21538_201202091800.html",
+      "category": "sket-dance",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-573-003",
+      "text": "In SKET Dance, Switch speaks through a voice synthesizer. His actor wasn’t sure how literally to take the script, so along with the dialogue what nonverbal parts did he try performing out loud?",
+      "correctCompletion": "Sound effects and background music",
+      "sourceName": "TV Tokyo: SKET Dance cast at the recording booth",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/afreco/sketdance.html",
+      "category": "sket-dance",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-811-005",
+      "text": "The student council in SKET Dance tries to ignore an unwanted quiz challenge. What do the challengers threaten to show the whole school if the council refuses to play?",
+      "correctCompletion": "Private photos",
+      "sourceName": "TV Tokyo: SKET Dance episode archive, block four",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/sketdance/episodes/episodes4/",
+      "category": "sket-dance",
+      "difficulty": "easy",
+      "tags": [
+        "quiz",
+        "school",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-533-001",
+      "text": "The Skip and Loafer director kept taking pictures of a dark feature on the houses around Mitsumi’s hometown. What did she want the background artists to draw in that unusual color?",
+      "correctCompletion": "The roof tiles",
+      "sourceName": "Animate Times: Kotomi Deai on Skip and Loafer episode six",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1687780661&p=2",
+      "category": "skip-and-loafer",
+      "difficulty": "easy",
+      "tags": [
+        "background-art",
+        "location-scouting"
+      ]
+    },
+    {
+      "id": "anime-s5k-533-002",
+      "text": "The Skip and Loafer cast broke into applause for Shima’s actor during a voice session. It wasn’t for a line reading. What had he just replaced in the studio?",
+      "correctCompletion": "A light bulb",
+      "sourceName": "Animate Times: Tomoyo Kurosawa on Skip and Loafer recording",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1680158226",
+      "category": "skip-and-loafer",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "studio-stories"
+      ]
+    },
+    {
+      "id": "anime-s5k-628-001",
+      "text": "The Skip and Loafer anime gives Mitsumi a tiny moment of slapstick in her grandma’s garden that wasn’t in the manga. What gets an abrupt whack?",
+      "correctCompletion": "A mosquito",
+      "sourceName": "Febri: Skip and Loafer director Kotomi Deai, part 2",
+      "sourceUrl": "https://febri.jp/topics/skip-and-loafer_02/",
+      "category": "skip-and-loafer",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "comedy",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "anime-s5k-628-002",
+      "text": "The dancing in the Skip and Loafer opening had a precedent: a chapter illustration from the manga paid tribute to which Hollywood musical about an actress and a jazz musician?",
+      "correctCompletion": "La La Land",
+      "sourceName": "Febri: Skip and Loafer director Kotomi Deai, part 2",
+      "sourceUrl": "https://febri.jp/topics/skip-and-loafer_02/",
+      "category": "skip-and-loafer",
+      "difficulty": "easy",
+      "tags": [
+        "opening",
+        "dance",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-660-001",
+      "text": "On Skip and Loafer, animation supervisors sometimes sent drawings back asking for Mitsumi to look less polished. Which moments did they want the animators to push further?",
+      "correctCompletion": "Her goofy facial expressions",
+      "sourceName": "Febri – Kotomi Deai on Skip and Loafer, part 1",
+      "sourceUrl": "https://febri.jp/topics/skip-and-loafer_01/",
+      "category": "skip-and-loafer",
+      "difficulty": "medium",
+      "tags": [
+        "character-animation",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-660-002",
+      "text": "Mika can’t resist following two classmates on an outing in Skip and Loafer. Where does she end up spying on them, among some distinctly nonhuman onlookers?",
+      "correctCompletion": "At the zoo",
+      "sourceName": "Skip and Loafer official season-one story guide",
+      "sourceUrl": "https://skip-and-loafer.com/story.html",
+      "category": "skip-and-loafer",
+      "difficulty": "easy",
+      "tags": [
+        "slice-of-life",
+        "outings"
+      ]
+    },
+    {
+      "id": "anime-s5k-707-001",
+      "text": "The score in Skip and Loafer takes the title literally for one cue. What did someone do in a pair of loafers to make a sound you can hear in the music?",
+      "correctCompletion": "Tap danced",
+      "sourceName": "Animate Times: Skip and Loafer director Kotomi Deai, part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1687780661&p=2",
+      "category": "skip-and-loafer",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "sound-effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-707-002",
+      "text": "The director of Skip and Loafer owned a little instrument she says was practically a toy. What thumb-played instrument did she lend the soundtrack?",
+      "correctCompletion": "A kalimba",
+      "sourceName": "Animate Times: Skip and Loafer director Kotomi Deai, part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1687780661&p=2",
+      "category": "skip-and-loafer",
+      "difficulty": "medium",
+      "tags": [
+        "soundtracks",
+        "instruments"
+      ]
+    },
+    {
+      "id": "anime-s5k-798-003",
+      "text": "Skip and Loafer borrowed a color quirk from certain kinds of camera film. What tint did the team sometimes give the shadows?",
+      "correctCompletion": "Blue",
+      "sourceName": "Real Sound: Skip and Loafer director and manga author interview",
+      "sourceUrl": "https://realsound.jp/movie/2023/04/post-1311555_2.html",
+      "category": "skip-and-loafer",
+      "difficulty": "medium",
+      "tags": [
+        "color",
+        "photography",
+        "backgrounds"
+      ]
+    },
+    {
+      "id": "anime-s5k-565-005",
+      "text": "Motion capture gave The First Slam Dunk the players’ movements, but not everything that moved with them. What did the CG team start with as a flat model, then simulate to get the sharp folds right?",
+      "correctCompletion": "The players’ jerseys",
+      "sourceName": "Real Sound: Daiki Nakazawa interview",
+      "sourceUrl": "https://realsound.jp/movie/2023/04/post-1306272.html",
+      "category": "slam-dunk",
+      "difficulty": "medium",
+      "tags": [
+        "basketball",
+        "clothing"
+      ]
+    },
+    {
+      "id": "anime-s5k-659-004",
+      "text": "During a player’s inner monologue in The First Slam Dunk, the gym suddenly sounds muffled. Where did sound director Masafumi Mima say he felt he was?",
+      "correctCompletion": "Underwater",
+      "sourceName": "Japan Foundation JFF Theater – Masafumi Mima interview",
+      "sourceUrl": "https://www.jff.jpf.go.jp/article/masafumimima/",
+      "category": "slam-dunk",
+      "difficulty": "easy",
+      "tags": [
+        "sound-design",
+        "sports"
+      ]
+    },
+    {
+      "id": "anime-s5k-796-002",
+      "text": "When Rukawa dunks in The First Slam Dunk, what sound did his voice actor struggle to make instead of the usual grunt of effort?",
+      "correctCompletion": "A tiny puff of breath",
+      "sourceName": "Animate Times: The First Slam Dunk cast talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1683538033",
+      "category": "slam-dunk",
+      "difficulty": "easy",
+      "tags": [
+        "basketball",
+        "voice-acting",
+        "sound"
+      ]
+    },
+    {
+      "id": "anime-s5k-389-004",
+      "text": "In Sleepy Princess in the Demon Castle, the Demon King calls his senior monsters in for a meeting about the hero who’s coming to rescue his hostage. What problem are they trying to solve for him?",
+      "correctCompletion": "He keeps getting lost",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle episode archive, page 1",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "fantasy",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-436-006",
+      "text": "The voice director for Sleepy Princess in the Demon Castle didn't want a scary storyteller. What activity did they ask Saori Hayami to imitate for her narration?",
+      "correctCompletion": "Reading children a picture book",
+      "sourceName": "Sleepy Princess in the Demon Castle official site: Saori Hayami on narration",
+      "sourceUrl": "https://maoujo-anime.com/news/2020/12/11/%E8%BF%BD%E5%8A%A0%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%EF%BC%86%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%E5%85%AC%E9%96%8B%EF%BC%81-3/",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "medium",
+      "tags": [
+        "narration",
+        "voice-acting",
+        "sleepy-princess"
+      ]
+    },
+    {
+      "id": "anime-s5k-531-002",
+      "text": "The Demon King is holding an emergency meeting about a lost hero in Sleepy Princess in the Demon Castle. Meanwhile, the princess has a more urgent problem: what did she spill on her favorite sheets?",
+      "correctCompletion": "Juice",
+      "sourceName": "TV Tokyo: Sleepy Princess in the Demon Castle episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/maoujo/episodes/index.html",
+      "category": "sleepy-princess-in-the-demon-castle",
+      "difficulty": "easy",
+      "tags": [
+        "castle-comedy",
+        "household-accidents"
+      ]
+    },
+    {
+      "id": "anime-s5k-528-001",
+      "text": "The director of Slow Start worried a brown hallway would make one lonely student look even sadder. What brighter color did he give the school’s walls?",
+      "correctCompletion": "Pink",
+      "sourceName": "Animate Times: Hiroyuki Hashimoto on Slow Start",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1518164769",
+      "category": "slow-start",
+      "difficulty": "easy",
+      "tags": [
+        "color-design",
+        "school-life"
+      ]
+    },
+    {
+      "id": "anime-s5k-528-002",
+      "text": "In the Slow Start manga, the swimsuit story really is just a shopping trip. What did the director finally let the girls do in the anime version?",
+      "correctCompletion": "Go swimming",
+      "sourceName": "Animate Times: Hiroyuki Hashimoto on Slow Start",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1518164769",
+      "category": "slow-start",
+      "difficulty": "easy",
+      "tags": [
+        "adaptation",
+        "school-life"
+      ]
+    },
+    {
+      "id": "anime-s5k-400-002",
+      "text": "The Snack Basue staff built a little shrine-like display at the booth entrance. Alongside the manga, what very fitting kind of bottle did they put on it?",
+      "correctCompletion": "Japanese whisky",
+      "sourceName": "Animate Times interview: the cast of Snack Basue",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1710225968",
+      "category": "snack-basue",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "voice",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-755-002",
+      "text": "Rie Takahashi visited a real bar to prepare for Snack Basue, but it was so lively she came back with the wrong impression. What kind of venue did the director say she sounded like she was performing in?",
+      "correctCompletion": "A show pub",
+      "sourceName": "Febri: Rie Takahashi on Snack Basue",
+      "sourceUrl": "https://febri.jp/topics/snackbasue_cast_01/",
+      "category": "snack-basue",
+      "difficulty": "medium",
+      "tags": [
+        "acting",
+        "nightlife"
+      ]
+    },
+    {
+      "id": "anime-s5k-277-001",
+      "text": "For the white-on-black part of Jinwoo’s fight with Igris in Solo Leveling, the action animator handled which two jobs besides drawing the action?",
+      "correctCompletion": "Backgrounds and coloring",
+      "sourceName": "Cartoon Brew: Solo Leveling producer and action director interview",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/from-light-novel-to-anime-sensation-solo-leveling-producer-and-action-director-discuss-the-breakout-hit-242140.html",
+      "category": "solo-leveling",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "animation",
+        "action"
+      ]
+    },
+    {
+      "id": "anime-s5k-385-001",
+      "text": "Solo Leveling’s Japanese-speaking actors recorded the same scenes twice in Japanese. What could change between the takes for Japan and the rest of the world?",
+      "correctCompletion": "The characters’ names",
+      "sourceName": "Cocotame: Solo Leveling co-production, part 1",
+      "sourceUrl": "https://cocotame.jp/en/series/110047/",
+      "category": "solo-leveling",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "localization",
+        "voice"
+      ]
+    },
+    {
+      "id": "anime-s5k-385-002",
+      "text": "The team animating a crowd of knights for Solo Leveling used wearable motion sensors instead of a full motion-capture suit. What everyday device collected the movements?",
+      "correctCompletion": "A smartphone",
+      "sourceName": "Sony XYN: Solo Leveling animation case study",
+      "sourceUrl": "https://xyn.sony.net/en/case/sololeveling-anime",
+      "category": "solo-leveling",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "animation",
+        "technology"
+      ]
+    },
+    {
+      "id": "anime-s5k-385-003",
+      "text": "The Solo Leveling producer was surprised when a French convention specifically asked for someone from behind the scenes to appear. Which job did the requested guest have?",
+      "correctCompletion": "Action director",
+      "sourceName": "Cocotame: Solo Leveling co-production, part 2",
+      "sourceUrl": "https://cocotame.jp/en/series/110054/",
+      "category": "solo-leveling",
+      "difficulty": "medium",
+      "tags": [
+        "promotion",
+        "animation",
+        "credits"
+      ]
+    },
+    {
+      "id": "anime-s5k-716-004",
+      "text": "Solo Leveling gave its action director so much to draw that he changed how he worked mid-production. Which tools did he say he had mostly relied on before he went digital?",
+      "correctCompletion": "Pen and paper",
+      "sourceName": "Cartoon Brew: Solo Leveling producer and action director interview",
+      "sourceUrl": "https://www.cartoonbrew.com/anime/from-light-novel-to-anime-sensation-solo-leveling-producer-and-action-director-discuss-the-breakout-hit-242140.html",
+      "category": "solo-leveling",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-802-002",
+      "text": "Solo Leveling’s Japanese lead joked that he could have pushed his screams even further. What did the people around him specifically tell him not to do in the booth?",
+      "correctCompletion": "Pass out",
+      "sourceName": "Entax: Solo Leveling interview with Taito Ban and Reina Ueda",
+      "sourceUrl": "https://www.entax.news/interview/202412071215.html",
+      "category": "solo-leveling",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "recording",
+        "interview"
+      ]
+    },
+    {
+      "id": "anime-s5k-520-004",
+      "text": "Sonny Boy’s director wanted you to spot when characters’ words didn’t match their actions. What common kind of anime voice-over did he leave out so you’d have to read their behavior?",
+      "correctCompletion": "Internal monologues",
+      "sourceName": "Full Frontal: Shingo Natsume at Annecy",
+      "sourceUrl": "https://fullfrontal.moe/2000-lightyears-into-sonny-boy-interview-with-shingo-natsume/",
+      "category": "sonny-boy",
+      "difficulty": "medium",
+      "tags": [
+        "direction",
+        "writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-635-003",
+      "text": "A kid builds his own baseball field in Sonny Boy. There’s a catch: he says some of the players are invisible animals. What kind of animals?",
+      "correctCompletion": "Monkeys",
+      "sourceName": "Shochiku: Sonny Boy official episode guide",
+      "sourceUrl": "https://sh-anime.shochiku.co.jp/sonny-boy/story.html",
+      "category": "sonny-boy",
+      "difficulty": "medium",
+      "tags": [
+        "sports",
+        "alternate-worlds",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-635-004",
+      "text": "In Sonny Boy, the students find a movie theater where every film shares one strange camera angle. What do all the films have in common?",
+      "correctCompletion": "They’re all seen through Nagara’s eyes",
+      "sourceName": "Shochiku: Sonny Boy official episode guide",
+      "sourceUrl": "https://sh-anime.shochiku.co.jp/sonny-boy/story.html",
+      "category": "sonny-boy",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "alternate-worlds",
+        "perspective"
+      ]
+    },
+    {
+      "id": "anime-s5k-692-001",
+      "text": "In Sonny Boy, Mizuho can get just about anything delivered to a stranded class. Who actually brings the orders?",
+      "correctCompletion": "Her three cats",
+      "sourceName": "Shochiku: Sonny Boy character guide",
+      "sourceUrl": "https://sh-anime.shochiku.co.jp/sonny-boy/character.html",
+      "category": "sonny-boy",
+      "difficulty": "medium",
+      "tags": [
+        "sonny-boy",
+        "powers",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-692-002",
+      "text": "The director of Sonny Boy wanted Mizuho to sound especially feisty. What animal did he compare her to when he briefed her voice actor?",
+      "correctCompletion": "A stray tomcat",
+      "sourceName": "Shochiku: Sonny Boy cast and staff notes",
+      "sourceUrl": "https://sh-anime.shochiku.co.jp/sonny-boy/staff.html",
+      "category": "sonny-boy",
+      "difficulty": "medium",
+      "tags": [
+        "sonny-boy",
+        "casting",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-346-005",
+      "text": "Sorairo Utility’s sound team could compare what a shot sounded like across different golf clubs. Who personally took the reference shots for them?",
+      "correctCompletion": "The anime’s director",
+      "sourceName": "Pony Canyon: Sorairo Utility sound staff interview",
+      "sourceUrl": "https://news.ponycanyon.co.jp/2025/01/108119",
+      "category": "sorairo-utility",
+      "difficulty": "easy",
+      "tags": [
+        "sound-effects",
+        "golf",
+        "filmmaking"
+      ]
+    },
+    {
+      "id": "anime-s5k-693-004",
+      "text": "The director of Sorairo Utility imagined a simulator course so outrageous you could curve your shot to the far side of the course’s entire world. Where would that hole be?",
+      "correctCompletion": "On the Moon",
+      "sourceName": "Yohaku no Golf: Sorairo Utility director Kengo Saito interview",
+      "sourceUrl": "https://note.com/ryota_imaoka/n/naab8fa128d58?hl=en",
+      "category": "sorairo-utility",
+      "difficulty": "medium",
+      "tags": [
+        "sorairo-utility",
+        "golf",
+        "games"
+      ]
+    },
+    {
+      "id": "anime-s5k-776-001",
+      "text": "The director of the original Sorairo Utility short wanted the hollow clunk of a golf ball dropping into the cup to echo in the next scene. Where did he find a matching sound?",
+      "correctCompletion": "In a bath",
+      "sourceName": "Febri: Sorairo Utility director and storyboard artist, part two",
+      "sourceUrl": "https://febri.jp/topics/sorairo_utility_2/",
+      "category": "sorairo-utility",
+      "difficulty": "medium",
+      "tags": [
+        "sound",
+        "golf",
+        "editing"
+      ]
+    },
+    {
+      "id": "anime-s5k-776-002",
+      "text": "A girl reluctantly agreed to be in a photo in an early Sorairo Utility script. To keep his golf short easygoing, what kind of everyday words did the director ask the writer to avoid?",
+      "correctCompletion": "Negative words like ‘no’",
+      "sourceName": "Febri: Sorairo Utility director and storyboard artist, part two",
+      "sourceUrl": "https://febri.jp/topics/sorairo_utility_2/",
+      "category": "sorairo-utility",
+      "difficulty": "medium",
+      "tags": [
+        "writing",
+        "dialogue",
+        "golf"
+      ]
+    },
+    {
+      "id": "anime-s5k-631-002",
+      "text": "Yasuhiro Irie directed the first Soul Eater opening and says it was unusually free of constraints. What other substantial job on that sequence did he do entirely himself?",
+      "correctCompletion": "Animating it",
+      "sourceName": "Full Frontal: Yasuhiro Irie interview",
+      "sourceUrl": "https://fullfrontal.moe/halloween-pajama-yasuhiro-irie/",
+      "category": "soul-eater",
+      "difficulty": "medium",
+      "tags": [
+        "opening",
+        "animation",
+        "solo-work"
+      ]
+    },
+    {
+      "id": "anime-s5k-702-001",
+      "text": "The music in Sound! Euphonium comes from real instrumental recordings. The actors still supply one noise in those performance scenes without saying a word. Which noise?",
+      "correctCompletion": "The players’ breathing",
+      "sourceName": "Febri: Tatsuya Ishihara on Sound! Euphonium: Ensemble Contest",
+      "sourceUrl": "https://febri.jp/topics/anime-eupho_02_02/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-702-002",
+      "text": "The composer of Sound! Euphonium says the title instrument is like a friend who jumps in uninvited when you’re doing karaoke. What does that friend start doing?",
+      "correctCompletion": "Singing harmony",
+      "sourceName": "Sound! Euphonium official site: Akito Matsuda and Hitomi Koto soundtrack discussion",
+      "sourceUrl": "https://anime-eupho.com/special/interview/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "instruments"
+      ]
+    },
+    {
+      "id": "anime-s5k-754-002",
+      "text": "The director of Sound! Euphonium’s Ensemble Contest filled almost 200 slips with writing for a brief animated effect. What was he writing over and over?",
+      "correctCompletion": "The band members’ names",
+      "sourceName": "Febri: Tatsuya Ishihara on Sound! Euphonium’s Ensemble Contest, part two",
+      "sourceUrl": "https://febri.jp/topics/anime-eupho_02_02/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "handwriting"
+      ]
+    },
+    {
+      "id": "anime-s5k-754-003",
+      "text": "The Sound! Euphonium animators drew one Ensemble Contest performance on every frame instead of holding drawings. Which instrument’s two mallets per hand helped make that worth it?",
+      "correctCompletion": "A marimba",
+      "sourceName": "Febri: Tatsuya Ishihara on Sound! Euphonium’s Ensemble Contest, part two",
+      "sourceUrl": "https://febri.jp/topics/anime-eupho_02_02/",
+      "category": "sound-euphonium",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-527-004",
+      "text": "Space Battleship Tiramisu gave veteran actor Joji Nakata a role where the entire character design was just one strand. What tiny thing did he voice?",
+      "correctCompletion": "A loose body hair",
+      "sourceName": "Animate Times: Kaito Ishikawa and Takahiro Sakurai on Space Battleship Tiramisu",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1526366985",
+      "category": "space-battleship-tiramisu",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "absurd-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-474-004",
+      "text": "Nobuyoshi Habara finally fit something into the opening of Space Battleship Yamato 2202 that he’d wanted to show in Yamato Resurrection. What is happening to the ship in that sequence?",
+      "correctCompletion": "It’s being built",
+      "sourceName": "CosmoDNA: Nobuyoshi Habara and Yo Moriyama director conversation",
+      "sourceUrl": "https://www.ourstarblazers.com/vault/313a/",
+      "category": "space-battleship-yamato",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "science-fiction"
+      ]
+    },
+    {
+      "id": "anime-s5k-474-005",
+      "text": "Nobuyoshi Habara says he sometimes keeps shots he’d normally cut, or even makes them longer, in Space Battleship Yamato 2202. What does he want to give more time to?",
+      "correctCompletion": "The music",
+      "sourceName": "CosmoDNA: Nobuyoshi Habara and Yo Moriyama director conversation",
+      "sourceUrl": "https://www.ourstarblazers.com/vault/313a/",
+      "category": "space-battleship-yamato",
+      "difficulty": "medium",
+      "tags": [
+        "editing",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-299-001",
+      "text": "In Space Brothers, the astronaut candidates in two separate isolation rooms suddenly lose track of time. What has been sabotaged in both rooms?",
+      "correctCompletion": "Their only clock",
+      "sourceName": "Yomiuri TV: Space Brothers Episode 16",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20120715.html",
+      "category": "space-brothers",
+      "difficulty": "easy",
+      "tags": [
+        "astronaut-training",
+        "isolation",
+        "mystery"
+      ]
+    },
+    {
+      "id": "anime-s5k-299-002",
+      "text": "While waiting for his final astronaut exam in Space Brothers, Mutta gets a job posing for photos with kids. Who does he have to dress up as?",
+      "correctCompletion": "Santa Claus",
+      "sourceName": "Yomiuri TV: Space Brothers Episode 23",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20120909.html",
+      "category": "space-brothers",
+      "difficulty": "medium",
+      "tags": [
+        "astronaut-training",
+        "part-time-jobs",
+        "costumes"
+      ]
+    },
+    {
+      "id": "anime-s5k-299-003",
+      "text": "Before a NASA pool test in Space Brothers, Hibito gets a dog-themed good-luck charm from his brother. Pressing the paw opens it to reveal what everyday object?",
+      "correctCompletion": "A three-panel mirror",
+      "sourceName": "Yomiuri TV: Space Brothers Episode 90",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20140118.html",
+      "category": "space-brothers",
+      "difficulty": "medium",
+      "tags": [
+        "astronaut-training",
+        "good-luck-charms",
+        "brothers"
+      ]
+    },
+    {
+      "id": "anime-s5k-320-007",
+      "text": "In the Space Brothers planetarium story, Mutta gets a request from a show he listens to all the time. What kind of broadcast makes the astronaut its guest?",
+      "correctCompletion": "A live radio show",
+      "sourceName": "Animate Times: Space Dreamers planetarium production announcement",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1498699071",
+      "category": "space-brothers",
+      "difficulty": "easy",
+      "tags": [
+        "space",
+        "radio",
+        "publicity"
+      ]
+    },
+    {
+      "id": "anime-s5k-320-008",
+      "text": "Before the Space Brothers TV anime began, its cast talked about not being outdone by another version they’d already seen. What kind of adaptation was it?",
+      "correctCompletion": "A live-action movie",
+      "sourceName": "Animate Times: Space Brothers #0 recording event with Hiroaki Hirata and KENN",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1404093836",
+      "category": "space-brothers",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "adaptations",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-383-004",
+      "text": "A TV host credits Mutta’s astronaut training for stopping a crook in Space Brothers. Who really did the work?",
+      "correctCompletion": "His brother’s dog",
+      "sourceName": "Yomiuri Television: Space Brothers episode 8",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20120520.html",
+      "category": "space-brothers",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "television"
+      ]
+    },
+    {
+      "id": "anime-s5k-383-005",
+      "text": "Space Brothers promoted a new time slot with a five-meter tall mascot outside a Tokyo station. Which animal drew a crowd?",
+      "correctCompletion": "A pug",
+      "sourceName": "Yomiuri Television: Space Brothers promotional news archive",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/info/index_5.html",
+      "category": "space-brothers",
+      "difficulty": "medium",
+      "tags": [
+        "promotion",
+        "mascot",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-480-004",
+      "text": "Rain turns a rover course to mud in Space Brothers. One team has a glaring design flaw: its tires will soak up the water. What are they made of?",
+      "correctCompletion": "Sponge",
+      "sourceName": "Yomiuri TV: Space Brothers episode from June 1, 2013",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20130601.html",
+      "category": "space-brothers",
+      "difficulty": "medium",
+      "tags": [
+        "engineering",
+        "competition"
+      ]
+    },
+    {
+      "id": "anime-s5k-480-005",
+      "text": "Before every training flight in Space Brothers, Mutta’s instructor salutes a photograph. Who’s in the picture?",
+      "correctCompletion": "Pilots who died on duty",
+      "sourceName": "Yomiuri TV: Space Brothers episode from July 27, 2013",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20130727.html",
+      "category": "space-brothers",
+      "difficulty": "medium",
+      "tags": [
+        "aviation",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-480-006",
+      "text": "Mutta goes to a welcome party for new astronaut trainees in Space Brothers. Fellow trainee Amanti offers to show him a skill you won’t learn at flight school. What does she do?",
+      "correctCompletion": "Tells his fortune",
+      "sourceName": "Yomiuri TV: Space Brothers episode from March 10, 2013",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/back/20130310.html",
+      "category": "space-brothers",
+      "difficulty": "medium",
+      "tags": [
+        "space",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-579-003",
+      "text": "When a real astronaut played himself in Space Brothers, the studio couldn’t hand him his lines. He was already in orbit. How did the crew send him his script?",
+      "correctCompletion": "By email",
+      "sourceName": "Yomiuri TV: Akihiko Hoshide’s Space Brothers recording",
+      "sourceUrl": "https://www.ytv.co.jp/uchukyodai/smartphone/info/info20121009.html",
+      "category": "space-brothers",
+      "difficulty": "easy",
+      "tags": [
+        "space",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-453-001",
+      "text": "Space Dandy’s writers met every week, but Keiko Nobumoto once went five weeks without turning up. What did the director joke she must be?",
+      "correctCompletion": "A ghostwriter",
+      "sourceName": "Full Frontal: Interview with Shinichiro Watanabe at Paris Manga",
+      "sourceUrl": "https://fullfrontal.moe/shinichiro-watanabe/",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "writers",
+        "comedy",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-574-001",
+      "text": "The singer behind Space Dandy’s theme played special recordings at his concerts for anime fans. Whose voices were on them?",
+      "correctCompletion": "The three lead voice actors",
+      "sourceName": "HOUYHNHNM: Space Dandy roundtable",
+      "sourceUrl": "https://www.houyhnhnm.jp/mag/spacedandy/sp/",
+      "category": "space-dandy",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "concerts"
+      ]
+    },
+    {
+      "id": "anime-s5k-574-002",
+      "text": "A jeweler saw the wrist communicators in early Space Dandy storyboards and imagined they could transform. What could fans do to his replica that the anime’s version never did?",
+      "correctCompletion": "Split it into two bracelets",
+      "sourceName": "HOUYHNHNM: Space Dandy roundtable",
+      "sourceUrl": "https://www.houyhnhnm.jp/mag/spacedandy/sp/",
+      "category": "space-dandy",
+      "difficulty": "easy",
+      "tags": [
+        "props",
+        "merchandise"
+      ]
+    },
+    {
+      "id": "anime-s5k-814-004",
+      "text": "Space Dandy’s director didn’t want one musician to define the whole show. What kind of event did he say he wanted the mix of DJs, veterans and newcomers to feel like?",
+      "correctCompletion": "A music festival",
+      "sourceName": "Houyhnhnm: Space Dandy special talk with Watanabe, Okamura and Masui",
+      "sourceUrl": "https://www.houyhnhnm.jp/mag/spacedandy/sp/",
+      "category": "space-dandy",
+      "difficulty": "easy",
+      "tags": [
+        "music",
+        "soundtrack",
+        "production"
+      ]
+    }
+  ]
+}

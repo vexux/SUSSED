@@ -1,0 +1,1086 @@
+{
+  "contentPackId": "anime-l-o-008",
+  "questions": [
+    {
+      "id": "anime-s5k-768-004",
+      "text": "The photography club in mono faces closure for having too few members. Which other club facing the same fate agrees to team up with them?",
+      "correctCompletion": "The film research club",
+      "sourceName": "Aniplex: mono episode guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/mono/story/",
+      "category": "mono",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "filming"
+      ]
+    },
+    {
+      "id": "anime-s5k-420-001",
+      "text": "A name in Nisemonogatari’s Karen Bee opening credits contained a kanji Takatsu could make part of the drawing. Which part of a character’s face does that character replace?",
+      "correctCompletion": "An eye",
+      "sourceName": "Full Frontal, Yukio Takatsu's Kaleidoscopic Animation panel at Japan Expo",
+      "sourceUrl": "https://fullfrontal.moe/yukio-yakatsu-paris-japan-expo/",
+      "category": "monogatari",
+      "difficulty": "medium",
+      "tags": [
+        "opening",
+        "credits",
+        "typography"
+      ]
+    },
+    {
+      "id": "anime-s5k-420-002",
+      "text": "A floor pattern in Tsukimonogatari’s paper-doll-style opening came from a hotel hallway in a Stanley Kubrick movie. Which horror film was Takatsu sneaking in?",
+      "correctCompletion": "The Shining",
+      "sourceName": "Full Frontal, Yukio Takatsu's Kaleidoscopic Animation panel at Japan Expo",
+      "sourceUrl": "https://fullfrontal.moe/yukio-yakatsu-paris-japan-expo/",
+      "category": "monogatari",
+      "difficulty": "easy",
+      "tags": [
+        "opening",
+        "film",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-420-003",
+      "text": "The sports car in Koimonogatari’s retro opening is a model its animator used to own. The cartoon version is red. What color was Yukio Takatsu’s real one?",
+      "correctCompletion": "Dark green",
+      "sourceName": "Full Frontal, Yukio Takatsu's Kaleidoscopic Animation panel at Japan Expo",
+      "sourceUrl": "https://fullfrontal.moe/yukio-yakatsu-paris-japan-expo/",
+      "category": "monogatari",
+      "difficulty": "medium",
+      "tags": [
+        "opening",
+        "cars",
+        "nostalgia"
+      ]
+    },
+    {
+      "id": "anime-s5k-491-005",
+      "text": "Koyomi has a different design in the Kizumonogatari films. According to his actor, there’s one gym-storage-room scene where the director switches him back to what?",
+      "correctCompletion": "His TV-series design",
+      "sourceName": "Animate Times: Hiroshi Kamiya and Maaya Sakamoto on Kizumonogatari III",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1484448460&p=2",
+      "category": "monogatari",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-631-001",
+      "text": "Anime episodes are often split between crews that take turns. According to the character designer, how many teams were available to make every episode of Bakemonogatari?",
+      "correctCompletion": "Just one",
+      "sourceName": "Full Frontal: Akio Watanabe on the Monogatari series",
+      "sourceUrl": "https://fullfrontal.moe/behind-monogatari-series-akio-watanabe/",
+      "category": "monogatari",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "animation",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "anime-s5k-769-004",
+      "text": "At Shaft’s anniversary exhibition, a Monogatari headband lets fans copy one stubborn part of Araragi’s hairstyle without styling their own hair. What does it give them?",
+      "correctCompletion": "A single stick-up hair tuft",
+      "sourceName": "Aniplex: Shaft 50th anniversary Monogatari Araragi headband",
+      "sourceUrl": "https://online.aniplex.co.jp/itemcuQYgPPI110.html",
+      "category": "monogatari",
+      "difficulty": "easy",
+      "tags": [
+        "merchandise",
+        "hair"
+      ]
+    },
+    {
+      "id": "anime-s5k-325-004",
+      "text": "The cast of Mononoke the Movie got so much character and story material on paper that the interviewer compared the lead actor’s script to what thick household directory?",
+      "correctCompletion": "A phone book",
+      "sourceName": "Animate Times: Kenji Nakamura on Mononoke the Movie, page 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1720574914&p=2",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "writing",
+        "preparation"
+      ]
+    },
+    {
+      "id": "anime-s5k-325-005",
+      "text": "The artists on Mononoke: The Ashes of Rage thought ordinary flames would look boring. What unexpected palette did they try for the fire?",
+      "correctCompletion": "Translucent pastel colors",
+      "sourceName": "Animate Times: Mononoke Chapter II production documentary, part two",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1742994106",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "color",
+        "animation",
+        "effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-325-006",
+      "text": "At a Mononoke movie preview, audience members held up masks for a group photo. Instead of the Medicine Seller, whose faces were on the masks?",
+      "correctCompletion": "Palace maids",
+      "sourceName": "Animate Times: official Mononoke the Movie preview report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1720403262",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "promotion",
+        "characters",
+        "masks"
+      ]
+    },
+    {
+      "id": "anime-s5k-501-004",
+      "text": "Mononoke the Movie: The Ashes of Rage wanted its people to look flat like figures in a print. What familiar part of character lighting did the team deliberately leave off?",
+      "correctCompletion": "Shadows",
+      "sourceName": "Mononoke official site: The Ashes of Rage making-of, part one",
+      "sourceUrl": "https://www.mononoke-movie.com/news/detail.html?id=911",
+      "category": "mononoke",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "animation-style"
+      ]
+    },
+    {
+      "id": "anime-s5k-583-001",
+      "text": "The Mononoke director broke a voice-recording convention because real conversations aren’t always polite. What did he let a character do before someone else finished their line?",
+      "correctCompletion": "Start talking over them",
+      "sourceName": "Twin Engine: Mononoke fifteenth anniversary director comments",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000033.000032680.html",
+      "category": "mononoke",
+      "difficulty": "easy",
+      "tags": [
+        "dialogue",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-583-002",
+      "text": "In Mononoke the Movie: The Phantom in the Rain, the director tended to go for close-ups or pull way back. What in-between framing did he usually keep out of his storyboards?",
+      "correctCompletion": "Medium shots",
+      "sourceName": "Anime Hack: Kenji Nakamura on Mononoke",
+      "sourceUrl": "https://anime.eiga.com/news/121699/",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "storyboards",
+        "cinematography"
+      ]
+    },
+    {
+      "id": "anime-s5k-583-003",
+      "text": "Most backgrounds in Mononoke the Movie: The Phantom in the Rain were built in 3D. What did the director want those 3D backgrounds to have as little of as possible on screen?",
+      "correctCompletion": "A sense of depth",
+      "sourceName": "Animate Times: Kenji Nakamura on the Mononoke film",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1720574914&p=3",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "backgrounds",
+        "prints"
+      ]
+    },
+    {
+      "id": "anime-s5k-780-002",
+      "text": "The Fire Rat in Mononoke the Movie: Chapter II changes more than its mood. It starts out animated in CG. What technique eventually takes over for the creature?",
+      "correctCompletion": "Hand-drawn animation",
+      "sourceName": "Anime Hack: Mononoke movie chapter two directors, part one",
+      "sourceUrl": "https://anime.eiga.com/news/123348/",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "monsters",
+        "technique"
+      ]
+    },
+    {
+      "id": "anime-s5k-780-003",
+      "text": "When the Medicine Seller faces the Fire Rat in Mononoke the Movie: Chapter II, the score doesn’t stick to menacing battle music. What soothing kind of song does the director say comes in along the way?",
+      "correctCompletion": "A lullaby",
+      "sourceName": "Anime Hack: Mononoke movie chapter two directors, part one",
+      "sourceUrl": "https://anime.eiga.com/news/123348/",
+      "category": "mononoke",
+      "difficulty": "medium",
+      "tags": [
+        "sound",
+        "music",
+        "monsters"
+      ]
+    },
+    {
+      "id": "anime-s5k-326-001",
+      "text": "The Japanese chorus of the Monthly Girls’ Nozaki-kun opening was written to trick your ear. Without changing languages, what did the singer want it to sound like?",
+      "correctCompletion": "English",
+      "sourceName": "Animate Times: Masayoshi Oishi on Monthly Girls’ Nozaki-kun, part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1407906735",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "medium",
+      "tags": [
+        "opening",
+        "lyrics",
+        "language"
+      ]
+    },
+    {
+      "id": "anime-s5k-326-002",
+      "text": "The Nozaki-kun opening singer wrote the single’s B-side after spotting someone in a shop. What was the stranger carrying that made him want to write about her?",
+      "correctCompletion": "Every volume of the manga",
+      "sourceName": "Animate Times: Masayoshi Oishi on Monthly Girls’ Nozaki-kun, part 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1407906735",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "medium",
+      "tags": [
+        "songwriting",
+        "fandom",
+        "books"
+      ]
+    },
+    {
+      "id": "anime-s5k-370-001",
+      "text": "In Monthly Girls’ Nozaki-kun, Chiyo accidentally rediscovers an undelivered Valentine’s gift long after the holiday. Where had the gift been hiding?",
+      "correctCompletion": "At the back of the fridge",
+      "sourceName": "TV Tokyo’s Monthly Girls’ Nozaki-kun episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/episodes/",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "romance"
+      ]
+    },
+    {
+      "id": "anime-s5k-370-002",
+      "text": "Nozaki needs fresh material for his romance manga, so naturally he tells one of his real-life character models to go on a date he’s dreading. What did Yuzuki give Wakamatsu to invite him?",
+      "correctCompletion": "Movie tickets",
+      "sourceName": "TV Tokyo’s Monthly Girls’ Nozaki-kun episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/episodes/",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "romance"
+      ]
+    },
+    {
+      "id": "anime-s5k-598-004",
+      "text": "In Monthly Girls’ Nozaki-kun, the manga artist’s food aversion is about the name, not the taste. What sort of dishes spook him until he actually tries them?",
+      "correctCompletion": "Trendy dishes with foreign names",
+      "sourceName": "TV Tokyo: Monthly Girls’ Nozaki-kun character profiles",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/chara/",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "medium",
+      "tags": [
+        "character-quirk",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-598-005",
+      "text": "A book falls into the wrong hands in Monthly Girls’ Nozaki-kun. Kashima finds a copy of Nozaki’s romance manga in Hori’s bag, not realizing he keeps it there because he ____.",
+      "correctCompletion": "Helps draw the manga",
+      "sourceName": "TV Tokyo: Monthly Girls’ Nozaki-kun episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/nozakikun/sp/episodes/index.html",
+      "category": "monthly-girls-nozaki-kun",
+      "difficulty": "medium",
+      "tags": [
+        "romance",
+        "manga-keeping-secret"
+      ]
+    },
+    {
+      "id": "anime-s5k-294-001",
+      "text": "In the 1990 Moomin anime, the family gets woken up from hibernation and told somebody or something is coming tomorrow. What does Moomin sit and wait for?",
+      "correctCompletion": "Christmas",
+      "sourceName": "HiHi Records: Adventures from Moominvalley episodes",
+      "sourceUrl": "https://www.hihirecords.com/moomin/story/",
+      "category": "moomin",
+      "difficulty": "medium",
+      "tags": [
+        "hibernation",
+        "holidays",
+        "misunderstandings"
+      ]
+    },
+    {
+      "id": "anime-s5k-294-002",
+      "text": "Sniff has a dream about getting rich with Moomin in the 1990 anime. What job does he give Moomin so they can start charging customers?",
+      "correctCompletion": "Fortune teller",
+      "sourceName": "HiHi Records: Adventures from Moominvalley episodes",
+      "sourceUrl": "https://www.hihirecords.com/moomin/story/",
+      "category": "moomin",
+      "difficulty": "medium",
+      "tags": [
+        "dreams",
+        "small-business",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-294-003",
+      "text": "Moomin drinks special herbal tea because his tail is thinning in the 1990 anime. What unexpected color does his tail turn by morning?",
+      "correctCompletion": "Gold",
+      "sourceName": "HiHi Records: Adventures from Moominvalley episodes",
+      "sourceUrl": "https://www.hihirecords.com/moomin/story/",
+      "category": "moomin",
+      "difficulty": "easy",
+      "tags": [
+        "magic",
+        "herbs",
+        "transformations"
+      ]
+    },
+    {
+      "id": "anime-s5k-464-004",
+      "text": "The stop-motion short Moon of a Sleepless Night used carved puppets in its forest. What part of that scenery did the crew plant for real instead of sculpting it?",
+      "correctCompletion": "The trees",
+      "sourceName": "Japan Media Arts Festival: Moon of a Sleepless Night",
+      "sourceUrl": "https://www.bunka.go.jp/j-mediaarts-festival/en/award/single/moon-of-a-sleepless-night/index-2.html",
+      "category": "moon-of-a-sleepless-night",
+      "difficulty": "easy",
+      "tags": [
+        "stop-motion",
+        "nature",
+        "production-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-464-005",
+      "text": "When the moon gets stuck in a tree in the Japanese short Moon of a Sleepless Night, a boy helps get it loose. What animal had been piloting it?",
+      "correctCompletion": "A squirrel",
+      "sourceName": "Skwigly: Encounters screening and Q&A with Takeshi Yashiro and Satoshi Akutsu",
+      "sourceUrl": "https://www.skwigly.co.uk/encounters-kotatsu/",
+      "category": "moon-of-a-sleepless-night",
+      "difficulty": "easy",
+      "tags": [
+        "fantasy",
+        "animals",
+        "stop-motion"
+      ]
+    },
+    {
+      "id": "anime-s5k-444-003",
+      "text": "The novelist whose work became Moribito: Guardian of the Spirit is a cultural anthropologist. Indigenous communities on which continent were her academic specialty?",
+      "correctCompletion": "Australia",
+      "sourceName": "Production I.G: Moribito novelist Nahoko Uehashi interview",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/53_/s08_/000778.html",
+      "category": "moribito-guardian-of-the-spirit",
+      "difficulty": "hard",
+      "tags": [
+        "author",
+        "research",
+        "moribito"
+      ]
+    },
+    {
+      "id": "anime-s5k-444-004",
+      "text": "For the landscapes in Moribito, the director deliberately made the colors more intense than on Ghost in the Shell: Stand Alone Complex. What element did he describe the land as especially rich in?",
+      "correctCompletion": "Water",
+      "sourceName": "Production I.G: Moribito director Kenji Kamiyama interview",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/53_/s08_/index.html",
+      "category": "moribito-guardian-of-the-spirit",
+      "difficulty": "medium",
+      "tags": [
+        "art-direction",
+        "landscapes",
+        "moribito"
+      ]
+    },
+    {
+      "id": "anime-s5k-787-004",
+      "text": "From tiny chopsticks to entire buildings, director Kenji Kamiyama felt this kind of anime would have to invent every detail. What genre had he sworn off directing before Moribito changed his mind?",
+      "correctCompletion": "Fantasy",
+      "sourceName": "Production I.G: Guardian of the Spirit director Kenji Kamiyama",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/53_/s08_/000880.html",
+      "category": "moribito-guardian-of-the-spirit",
+      "difficulty": "medium",
+      "tags": [
+        "adaptation",
+        "genre",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-307-004",
+      "text": "In Mr. Osomatsu, a wolf attack brings a famous detective back on the case. What is the dapper Karamatsu wearing when the wolf goes for him?",
+      "correctCompletion": "A bathrobe",
+      "sourceName": "TV Tokyo: Mr. Osomatsu Season 3 episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2021/episodes/index_2.html",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "mystery",
+        "parody",
+        "costume"
+      ]
+    },
+    {
+      "id": "anime-s5k-307-005",
+      "text": "Iyami and Chibita try to make quick cash with a rental business in Mr. Osomatsu. Rather than lend out objects, what are they trying to rent out?",
+      "correctCompletion": "Girlfriends",
+      "sourceName": "TV Tokyo: Mr. Osomatsu Season 1 episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan/sp/episodes/index_2.html",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "side-hustles",
+        "relationships",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-307-006",
+      "text": "In Mr. Osomatsu, the brothers spend time fretting over a delivery flyer even though they don’t order from it. What’s being advertised?",
+      "correctCompletion": "Pizza",
+      "sourceName": "TV Tokyo: Mr. Osomatsu Season 3 episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2021/episodes/index_2.html",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "delivery",
+        "advertising",
+        "brothers"
+      ]
+    },
+    {
+      "id": "anime-s5k-341-005",
+      "text": "Mr. Osomatsu treats cooking one regional specialty like a Grand Prix. What humble dish are the competitors trying to perfect?",
+      "correctCompletion": "A taro stew",
+      "sourceName": "TV Tokyo: Mr. Osomatsu season three episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-342-001",
+      "text": "Mr. Osomatsu does a RoboCop-style parody set in a near-future crime city. Instead of a robotic police officer, what job does its perfectly obedient robot have?",
+      "correctCompletion": "Office worker",
+      "sourceName": "TV Tokyo: Mr. Osomatsu season three episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "episode-story",
+        "parody"
+      ]
+    },
+    {
+      "id": "anime-s5k-389-005",
+      "text": "In Mr. Osomatsu, Ichimatsu pulls out an old piece of audio gear in the dead of night and starts talking. What has he grabbed?",
+      "correctCompletion": "A radio cassette player",
+      "sourceName": "TV Tokyo: Mr. Osomatsu season three episodes 1–5",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan/episodes/index_3.html",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "story",
+        "nostalgia",
+        "audio"
+      ]
+    },
+    {
+      "id": "anime-s5k-401-004",
+      "text": "The Mr. Osomatsu dub script made Billy Kametz laugh too hard to read certain lines. What was there so much of that the director could easily switch to something else?",
+      "correctCompletion": "Alternative jokes for each line",
+      "sourceName": "VIZ interview: Billy Kametz and Ray Chase on dubbing Mr. Osomatsu",
+      "sourceUrl": "https://www.viz.com/blog/posts/giving-the-matsu-brothers-a-voice",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "dub",
+        "writing"
+      ]
+    },
+    {
+      "id": "anime-s5k-401-005",
+      "text": "Ray Chase’s favorite Mr. Osomatsu job interview is the one where Jyushimatsu answers the questions without using his mouth. What does he talk through?",
+      "correctCompletion": "His butt",
+      "sourceName": "VIZ interview: Billy Kametz and Ray Chase on dubbing Mr. Osomatsu",
+      "sourceUrl": "https://www.viz.com/blog/posts/giving-the-matsu-brothers-a-voice",
+      "category": "mr-osomatsu",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "interview"
+      ]
+    },
+    {
+      "id": "anime-s5k-445-001",
+      "text": "By the time Karamatsu and Ichimatsu stumble across a time machine in Mr. Osomatsu, they've already failed to find a secondhand replacement for what broken appliance?",
+      "correctCompletion": "An electric fan",
+      "sourceName": "Mr. Osomatsu official site: season four episode 6",
+      "sourceUrl": "https://osomatsusan.com/story/detail/?id=1001461",
+      "category": "mr-osomatsu",
+      "difficulty": "easy",
+      "tags": [
+        "props",
+        "comedy",
+        "mr-osomatsu"
+      ]
+    },
+    {
+      "id": "anime-s5k-445-002",
+      "text": "A cat is stealing from shops in Mr. Osomatsu. When it finally hits Totoko's family business, what kind of shop has it picked?",
+      "correctCompletion": "A fish shop",
+      "sourceName": "Mr. Osomatsu official site: season four episode 8",
+      "sourceUrl": "https://osomatsusan.com/story/detail/?id=1001463",
+      "category": "mr-osomatsu",
+      "difficulty": "easy",
+      "tags": [
+        "animals",
+        "episode",
+        "mr-osomatsu"
+      ]
+    },
+    {
+      "id": "anime-s5k-445-003",
+      "text": "Even the AI robots get something to wear at the summer festival in Mr. Osomatsu. What matching clothes are the first-time guests handed?",
+      "correctCompletion": "Festival jackets",
+      "sourceName": "Mr. Osomatsu official site: season four episode 4",
+      "sourceUrl": "https://osomatsusan.com/story/detail/?id=1001445",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "clothing",
+        "episode",
+        "mr-osomatsu"
+      ]
+    },
+    {
+      "id": "anime-s5k-550-005",
+      "text": "Getting away from his five brothers feels like the best thing ever to Todomatsu in Mr. Osomatsu. Where does he get the part-time job that makes it possible?",
+      "correctCompletion": "A trendy café",
+      "sourceName": "TV Tokyo / Mr. Osomatsu, episode 7",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2015/episodes/index_2.html",
+      "category": "mr-osomatsu",
+      "difficulty": "easy",
+      "tags": [
+        "part-time-job",
+        "siblings"
+      ]
+    },
+    {
+      "id": "anime-s5k-550-006",
+      "text": "Iyami in Mr. Osomatsu has a crisis of confidence about being in the show. Instead of talking to a friend in the story, whose advice does he seek?",
+      "correctCompletion": "The show’s producer",
+      "sourceName": "TV Tokyo / Mr. Osomatsu, season two episode 23",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2017/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "fourth-wall",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-709-004",
+      "text": "A couple sneaks off to a mountain hot-spring inn in Mr. Osomatsu. What unexpected resident is already living there, in the form of a little child?",
+      "correctCompletion": "A household spirit",
+      "sourceName": "TV Tokyo: Mr. Osomatsu season 2 episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2017/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "folklore",
+        "travel"
+      ]
+    },
+    {
+      "id": "anime-s5k-808-005",
+      "text": "Mr. Osomatsu has a gourmet sketch that reveals the sextuplets’ dad fancies himself a serious cook. What humble hot-pot dish does he set out to make the ultimate version of?",
+      "correctCompletion": "Oden",
+      "sourceName": "TV Tokyo: Mr. Osomatsu season two episode archive",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/osomatsusan2017/episodes/",
+      "category": "mr-osomatsu",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "family",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-778-003",
+      "text": "The General in Mr. Villain’s Day Off is jealous that a stray cat likes a stranger better. Instead of starting a fight, what does the undercover superhero hand him?",
+      "correctCompletion": "Cat treats",
+      "sourceName": "TV Tokyo: Mr. Villain’s Day Off episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/warumonosan/episodes/",
+      "category": "mr-villains-day-off",
+      "difficulty": "easy",
+      "tags": [
+        "animals",
+        "comedy",
+        "heroes"
+      ]
+    },
+    {
+      "id": "anime-s5k-447-004",
+      "text": "For Mt. Head, the anime short about a man who grows a cherry tree on his scalp, how did a traditional musician come up with the entire musical track in three takes?",
+      "correctCompletion": "He improvised it",
+      "sourceName": "Animation World Network: Drawing and Thinking with Koji Yamamura",
+      "sourceUrl": "https://www.awn.com/animationworld/drawing-and-thinking-koji-yamamura",
+      "category": "mt-head",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "anime-shorts",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-428-003",
+      "text": "In Murai in Love, Tanaka calls Murai to her office over his written post-high-school plans. He hasn't picked a college or a job. What does he say he plans to do?",
+      "correctCompletion": "Marry his teacher",
+      "sourceName": "Disney+: Murai in Love anime details and episodes",
+      "sourceUrl": "https://www.disneyplus.com/en-cx/browse/entity-cd0d005f-85d3-4d8c-bfc7-a46be3f9a2ce",
+      "category": "murai-in-love",
+      "difficulty": "easy",
+      "tags": [
+        "school",
+        "episode",
+        "romcom"
+      ]
+    },
+    {
+      "id": "anime-s5k-428-004",
+      "text": "Borrowing a romance video game in Murai in Love comes with a condition. Instead of paying, what fan event does Murai agree to take part in?",
+      "correctCompletion": "A fan comics convention",
+      "sourceName": "Disney+: Murai in Love anime details and episodes",
+      "sourceUrl": "https://www.disneyplus.com/en-cx/browse/entity-cd0d005f-85d3-4d8c-bfc7-a46be3f9a2ce",
+      "category": "murai-in-love",
+      "difficulty": "medium",
+      "tags": [
+        "fandom",
+        "episode",
+        "romcom"
+      ]
+    },
+    {
+      "id": "anime-s5k-354-004",
+      "text": "After the anime Musashi: The Dream of the Last Samurai opened, fans asked where to buy the tie-in samurai comics shown on screen. Why couldn’t the studio point them to a shop?",
+      "correctCompletion": "They were made-up props",
+      "sourceName": "Production I.G: Mizuho Nishikubo on Musashi, part 1",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/69_/s08_/000986.html",
+      "category": "musashi-the-dream-of-the-last-samurai",
+      "difficulty": "easy",
+      "tags": [
+        "comics",
+        "mockumentary",
+        "filmmaking"
+      ]
+    },
+    {
+      "id": "anime-s5k-354-005",
+      "text": "The artist on the Musashi anime designed its talkative professor to resemble the real swordsman in old age. Who did the surprised crew think he looked like instead?",
+      "correctCompletion": "The film’s writer",
+      "sourceName": "Production I.G: Mizuho Nishikubo on Musashi, part 1",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/69_/s08_/000986.html",
+      "category": "musashi-the-dream-of-the-last-samurai",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "staff-stories",
+        "filmmaking"
+      ]
+    },
+    {
+      "id": "anime-s5k-514-004",
+      "text": "Mamoru Oshii spent a night discussing movie ideas with a producer, but didn’t pitch his Musashi anime until the next morning. Where did that much shorter pitch happen?",
+      "correctCompletion": "In a car",
+      "sourceName": "Production I.G: Musashi, The Dream of the Last Samurai press conference",
+      "sourceUrl": "https://www.productionig.com/contents/works_sp/69_/s08_/000936.html",
+      "category": "musashi-the-dream-of-the-last-samurai",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "early-plans"
+      ]
+    },
+    {
+      "id": "anime-s5k-460-005",
+      "text": "The first music meeting for Mushishi began with the director and a composer agreeing that the anime could do without what?",
+      "correctCompletion": "A musical score",
+      "sourceName": "Animate Times: Mushishi live performance interview with Toshio Masuda and Yuto Nakano",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1544782409",
+      "category": "mushishi",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "sound-design",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-634-001",
+      "text": "For the shimmer in Mushishi’s opening, a photographer stacked and filmed old-fashioned photos like animation cels. What were those photos printed on?",
+      "correctCompletion": "Glass plates",
+      "sourceName": "Hobonichi: Ichigo Sugawara on the Mushishi opening",
+      "sourceUrl": "https://www.1101.com/photograph/2017-01-26.html",
+      "category": "mushishi",
+      "difficulty": "medium",
+      "tags": [
+        "photography",
+        "opening",
+        "analog"
+      ]
+    },
+    {
+      "id": "anime-s5k-738-004",
+      "text": "Mutafukaz is set in a fictional American city, but its Japanese director wasn't familiar with the US. Who sent him reference photos from the States?",
+      "correctCompletion": "An animator he knew",
+      "sourceName": "Japan Media Arts Festival: Shojiro Nishimi interview",
+      "sourceUrl": "https://www.bunka.go.jp/j-mediaarts/en/animation/SpecialInterviews/NISHIMI-Shojiro.html",
+      "category": "mutafukaz",
+      "difficulty": "medium",
+      "tags": [
+        "art",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-431-004",
+      "text": "Before rough brush marks became Yoshimichi Kameda’s signature, he copied the look of some artwork by the designer of My Bride is a Mermaid. Where did the designer use the brush?",
+      "correctCompletion": "On the show's package illustrations",
+      "sourceName": "Full Frontal: Yoshimichi Kameda interview",
+      "sourceUrl": "https://fullfrontal.moe/kameda/",
+      "category": "my-bride-is-a-mermaid",
+      "difficulty": "medium",
+      "tags": [
+        "illustration",
+        "animation",
+        "mermaid"
+      ]
+    },
+    {
+      "id": "anime-s5k-366-001",
+      "text": "The My Dress-Up Darling crew went to the same dressing shop the manga creator had researched. How did they get video reference of Marin’s pleated cosplay pants in motion?",
+      "correctCompletion": "They put the outfit on",
+      "sourceName": "Febri interview with the My Dress-Up Darling season 2 production staff, part 1",
+      "sourceUrl": "https://febri.jp/topics/bisquedoll-anime-season2-1/",
+      "category": "my-dress-up-darling",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "costume",
+        "reference"
+      ]
+    },
+    {
+      "id": "anime-s5k-366-002",
+      "text": "One episode of My Dress-Up Darling opens with an explanation of how traditional hina dolls are made. What surprisingly literal TV format did the anime crew stage and film to teach it?",
+      "correctCompletion": "A live-action puppet show",
+      "sourceName": "Febri interview with the My Dress-Up Darling season 2 production staff, part 3",
+      "sourceUrl": "https://febri.jp/topics/bisquedoll-anime-season2-3/",
+      "category": "my-dress-up-darling",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "dolls",
+        "mixed-media"
+      ]
+    },
+    {
+      "id": "anime-s5k-366-003",
+      "text": "In My Dress-Up Darling’s horror-themed cosplay shoot, the crew turned one costume detail into a separate image they could stick onto each frame. What messy-looking detail did they add this way?",
+      "correctCompletion": "Fake blood",
+      "sourceName": "Febri interview with the My Dress-Up Darling season 2 production staff, part 2",
+      "sourceUrl": "https://febri.jp/topics/bisquedoll-anime-season2-2/",
+      "category": "my-dress-up-darling",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "costume",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-671-001",
+      "text": "Marin makes her first packed lunch for Gojo in My Dress-Up Darling. Instead of getting excited, he immediately remembers a previous encounter with which of her dishes?",
+      "correctCompletion": "Fried rice",
+      "sourceName": "My Dress-Up Darling official site – Episode 17",
+      "sourceUrl": "https://bisquedoll-anime.com/story/?id=17",
+      "category": "my-dress-up-darling",
+      "difficulty": "easy",
+      "tags": [
+        "cooking",
+        "romantic-comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-671-002",
+      "text": "The artists on My Dress-Up Darling visited a real business to get Gojo’s childhood home right. What kind of shop did they use for the reference?",
+      "correctCompletion": "A traditional doll shop",
+      "sourceName": "Febri – Keisuke Shinohara on My Dress-Up Darling, part 1",
+      "sourceUrl": "https://febri.jp/topics/my-dress-up-darling-an-interview1/",
+      "category": "my-dress-up-darling",
+      "difficulty": "easy",
+      "tags": [
+        "location-research",
+        "traditional-crafts"
+      ]
+    },
+    {
+      "id": "anime-s5k-750-003",
+      "text": "To make the outfits for a magical-girl cosplay, Gojo visits Marin to borrow a reference. Not a costume pattern, not a figure: what does he pick up?",
+      "correctCompletion": "The show's DVDs",
+      "sourceName": "Aniplex: My Dress-Up Darling episode guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/bisquedoll-anime/story/",
+      "category": "my-dress-up-darling",
+      "difficulty": "easy",
+      "tags": [
+        "cosplay",
+        "research"
+      ]
+    },
+    {
+      "id": "anime-s5k-570-004",
+      "text": "The composer plays a traditional three-stringed instrument on the My Happy Marriage soundtrack. He got it from the mother of a creator he’d worked with on another anime. What did she give him?",
+      "correctCompletion": "A shamisen",
+      "sourceName": "LisAni!: Evan Call on My Happy Marriage",
+      "sourceUrl": "https://www.lisani.jp/0000240130/2/",
+      "category": "my-happy-marriage",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "instruments"
+      ]
+    },
+    {
+      "id": "anime-s5k-316-001",
+      "text": "Deku’s internship interview in My Hero Academia lasts three minutes. Instead of answering questions, he has to grab which piece of office equipment from his would-be boss?",
+      "correctCompletion": "His personal stamp",
+      "sourceName": "My Hero Academia official site: episode 66",
+      "sourceUrl": "https://heroaca.com/episodes/4th/ep66/",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "internship",
+        "comedy",
+        "office"
+      ]
+    },
+    {
+      "id": "anime-s5k-316-002",
+      "text": "My Hero Academia: Heroes: Rising recruited eight real athletes to voice islanders. What sport did all eight play professionally?",
+      "correctCompletion": "Rugby",
+      "sourceName": "Animate Times: Japanese rugby players try voice acting for Heroes: Rising",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1572914075",
+      "category": "my-hero-academia",
+      "difficulty": "medium",
+      "tags": [
+        "sports",
+        "voice-acting",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-352-004",
+      "text": "Deku wasn’t out on patrol when he ran into Gentle Criminal on the day of the school festival. What was he on his way to buy?",
+      "correctCompletion": "Props for the stage show",
+      "sourceName": "My Hero Academia official site: Episode 84",
+      "sourceUrl": "https://www.heroaca.com/episodes/4th/ep84/",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "school-festival",
+        "shopping",
+        "superheroes"
+      ]
+    },
+    {
+      "id": "anime-s5k-352-005",
+      "text": "The Orcas and the Lionels recruit superpowered ringers for a championship in a My Hero Academia special. Which sport are the rival heroes actually playing?",
+      "correctCompletion": "Baseball",
+      "sourceName": "My Hero Academia official site: HLB special",
+      "sourceUrl": "https://heroaca.com/originalanimationep/ep5.html",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "sports",
+        "superheroes",
+        "anime-specials"
+      ]
+    },
+    {
+      "id": "anime-s5k-403-003",
+      "text": "Deku shows up for his first day as an intern in a My Hero Academia bonus story. Bubble Girl warns him that his boss will judge him on which unlikely job skill?",
+      "correctCompletion": "His sense of humor",
+      "sourceName": "My Hero Academia official season four volume one voice drama synopsis",
+      "sourceUrl": "https://heroaca.com/news/6701/",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "plot",
+        "internship",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-403-004",
+      "text": "Endeavor unexpectedly joins three other teachers for dinner in a My Hero Academia bonus story. What kind of restaurant are all four at?",
+      "correctCompletion": "A Japanese barbecue restaurant",
+      "sourceName": "My Hero Academia official season four volume four voice drama synopsis",
+      "sourceUrl": "https://heroaca.com/news/6883/",
+      "category": "my-hero-academia",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "dinner",
+        "heroes"
+      ]
+    },
+    {
+      "id": "anime-s5k-434-003",
+      "text": "One My Hero Academia attraction at Anime Expo let fans test their strength with a California Smash. What were they actually playing on?",
+      "correctCompletion": "An arcade punching machine",
+      "sourceName": "TOHO Animation: Anime Expo 2026 booth recap",
+      "sourceUrl": "https://tohoanimationstore.us/blogs/news/toho-animation-celebrated-anime-expo-2026-with-photo-ops-giveaways-and-exclusives",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "promotion",
+        "games",
+        "my-hero-academia"
+      ]
+    },
+    {
+      "id": "anime-s5k-503-003",
+      "text": "With Class 1-A stuck in the dorms over winter break in a My Hero Academia special, Mirio brings something featuring the students themselves. What kind of game has the support course made?",
+      "correctCompletion": "A card battle game",
+      "sourceName": "My Hero Academia official site: U.A. Heroes Battle announcement",
+      "sourceUrl": "https://www.heroaca.com/news/19895/",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "episode-plot",
+        "gaming"
+      ]
+    },
+    {
+      "id": "anime-s5k-589-001",
+      "text": "When the creator of My Hero Academia heard the anime’s All Might talk to young Deku, he could picture the giant hero doing what to make the boy feel at ease?",
+      "correctCompletion": "Crouching to meet his eye level",
+      "sourceName": "My Hero Academia official interview: Kohei Horikoshi",
+      "sourceUrl": "https://heroaca.com/special/authorinterview.html",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "characters"
+      ]
+    },
+    {
+      "id": "anime-s5k-589-002",
+      "text": "Before Kohei Horikoshi started reading American superhero comics, a live-action movie made him want to seek them out. Which superhero’s movie got the My Hero Academia creator hooked?",
+      "correctCompletion": "Spider-Man",
+      "sourceName": "My Hero Academia official interview: Kohei Horikoshi",
+      "sourceUrl": "https://heroaca.com/special/authorinterview.html",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "film",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-695-004",
+      "text": "The school brings in Mt. Lady for a special lesson in My Hero Academia. Instead of fighting, she has the class practice dealing with whom?",
+      "correctCompletion": "Reporters interviewing them",
+      "sourceName": "My Hero Academia official episode 101",
+      "sourceUrl": "https://heroaca.com/episodes/5th/ep101/",
+      "category": "my-hero-academia",
+      "difficulty": "medium",
+      "tags": [
+        "my-hero-academia",
+        "school",
+        "publicity"
+      ]
+    },
+    {
+      "id": "anime-s5k-695-005",
+      "text": "One My Hero Academia tie-in pictured what a student might wear in the dorm, not on patrol. What comfortable footwear did it turn into official merch?",
+      "correctCompletion": "Slippers",
+      "sourceName": "My Hero Academia official Heights Alliance merchandise entry",
+      "sourceUrl": "https://www.heroaca.com/goods/sundries/16022/",
+      "category": "my-hero-academia",
+      "difficulty": "easy",
+      "tags": [
+        "my-hero-academia",
+        "merchandise",
+        "school"
+      ]
+    },
+    {
+      "id": "anime-s5k-701-003",
+      "text": "In character sketches for My Hero Academia: Two Heroes, young All Might’s eyes are drawn much more clearly than fans were used to. What familiar feature was missing from around them?",
+      "correctCompletion": "Deep black shadows",
+      "sourceName": "My Hero Academia: Two Heroes official Blu-ray booklet preview",
+      "sourceUrl": "https://heroaca-movie.com/2018/bddvd/tameshiyomi.php",
+      "category": "my-hero-academia",
+      "difficulty": "medium",
+      "tags": [
+        "hero-design",
+        "prequels"
+      ]
+    },
+    {
+      "id": "anime-s5k-428-001",
+      "text": "Akane finally adds Yamada as a friend in their online game. Then what part of her setup actually explodes?",
+      "correctCompletion": "Her computer",
+      "sourceName": "Aniplex: My Love Story with Yamada-kun at Lv999 episode 6",
+      "sourceUrl": "https://yamadalv999-anime.com/story/?id=06",
+      "category": "my-love-story-with-yamada-kun-at-lv999",
+      "difficulty": "easy",
+      "tags": [
+        "gaming",
+        "episode",
+        "romcom"
+      ]
+    },
+    {
+      "id": "anime-s5k-428-002",
+      "text": "While My Love Story with Yamada-kun at Lv999 was airing, the anime's online gaming guild opened a real section on the official site. What kind of advice could fans ask its guild leader for?",
+      "correctCompletion": "Dating advice",
+      "sourceName": "Aniplex: Rurihime's romance advice room announcement",
+      "sourceUrl": "https://yamadalv999-anime.com/news/?id=63079",
+      "category": "my-love-story-with-yamada-kun-at-lv999",
+      "difficulty": "medium",
+      "tags": [
+        "promotion",
+        "gaming",
+        "romcom"
+      ]
+    },
+    {
+      "id": "anime-s5k-750-004",
+      "text": "Akane logs on in My Love Story with Yamada-kun at Lv999 to ask about something she lost in real life. Instead, Yamada criticizes how she uses which room in the guild?",
+      "correctCompletion": "The armory",
+      "sourceName": "Aniplex: My Love Story with Yamada-kun at Lv999 episode guide",
+      "sourceUrl": "https://www.aniplex.co.jp/lineup/yamada999/story/",
+      "category": "my-love-story-with-yamada-kun-at-lv999",
+      "difficulty": "medium",
+      "tags": [
+        "gaming",
+        "comedy"
+      ]
+    }
+  ]
+}
