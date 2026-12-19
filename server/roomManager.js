@@ -130,6 +130,7 @@ function createRoom(playerId, playerName, selectedGameId = gameRegistry.DEFAULT_
         locked: false,
         banned: new Set(),
         finishedMatches: new Map(),
+        questionHistoryByGame: new Map(),
         reminderSessionId: null
     };
 

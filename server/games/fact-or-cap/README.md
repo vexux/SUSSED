@@ -5,7 +5,8 @@
 The registered game IDs are `fact-or-cap` and `fact-or-cap-anime`. Both IDs
 use the same submission, voting, scoring, reveal, round, and rematch engine.
 The general game reads packs only from `content/general/`; the Anime game reads
-packs only from `content/anime/`. Each bank has independent question selection history.
+packs only from `content/anime/`. Each room keeps independent selection history
+for the two banks.
 Each game variant has a curated library of playable, source-attributed
 questions. Both variants require at least two players to start and support up
 to eight players per room. The host can choose 5, 7, or 10 rounds in the lobby; new rooms
@@ -36,8 +37,9 @@ game-state projections.
 
 New candidate batches go in the shared, offline
 [`incoming/` folder](research/general-question-generation-guide.md#5-identity-format-and-incoming-workflow),
-outside both runtime content directories. The runtime loads JSON only from
-`content/general/` and `content/anime/`; it never scans `incoming/`. Bruh wtf?'
+outside both runtime content directories. The runtime loads playable questions
+only from `content/general/` and `content/anime/`. It never scans `incoming/`.
+Bruh wtf?
 uses a separate prompt-pack format and workflow.
 
 The incoming-batch instructions document the current legacy question format,
@@ -57,7 +59,7 @@ and its reconciled
 The guide records editorial generation and review practice; the ledger indexes
 published question identities and provisional topic/claim classifications to
 help plan coverage and spot possible repetition. Published JSON packs remain
-the only runtime content. New candidates stay in `incoming/` until reviewed
+the only source of playable questions. New candidates stay in `incoming/` until reviewed
 and explicitly imported. Update the ledger only after accepted questions are
 present in published packs, then reconcile identity and pack membership
 against the inventory as described in the guide. The ledger does not replace
@@ -81,12 +83,32 @@ gameplay. Use the `validate:canonical`, `validate:migration`,
 with those records. Structural results do not establish factual or rights
 approval.
 
-The game shuffles valid playable questions and selects the configured number of
-unique prompts per session (5, 7, or 10). If a session needs more prompts than
-the library contains, game start fails with `QUESTION_POOL_EXHAUSTED`. A new session avoids questions used by
-the immediately preceding session when enough unused questions remain; when
-the library is too small for that, it fills the selection from previously used
-questions while still preventing repeats within the session.
+## Question selection
+
+The server records an ID only when its round opens. The room keeps that history
+through rematches, game changes, host transfers and reconnections. Closing the
+room or restarting the server clears it. Every match uses unique prompts.
+When fresh prompts run out, the server fills the remaining slots with the
+least recently shown eligible questions. A bank too small for a single match
+fails with `QUESTION_POOL_EXHAUSTED`.
+
+Among fresh questions, the server prefers the least used topic or franchise
+in the match. General favors varied subtopics and Anime uses the first tag
+to vary question styles. The server reads grouping metadata from the General
+and Anime ledgers at startup. Missing classifications fall back to the pack's
+category and tags. Ledger entries alone cannot make a question playable.
+
+| Rounds | Easy | Medium | Hard (including extremely hard) | Familiar Anime slots |
+| --- | --- | --- | --- | --- |
+| 5 | 2 | 2 | 1 | 3 |
+| 7 | 2 | 4 | 1 | 4 |
+| 10 | 3 | 5 | 2 | 6 |
+
+These are targets. Freshness and topic or franchise variety come first.
+The first slot favors easy questions. Remaining fresh slots are shuffled.
+[`familiarFranchises.json`](familiarFranchises.json) is an editorial list
+of franchise IDs for the familiar slots. Other slots favor discovery.
+Both pools can fill in for each other.
 
 ## Scoring
 

@@ -1,5 +1,6 @@
 const { randomInt, randomUUID } = require("node:crypto");
 const questionLibrary = require("./questionLibrary");
+const { rememberQuestion, selectDiverse } = require("../questionSelection");
 const { DEFAULT_ROUND_COUNT, isSupportedRoundCount } = require("../../roundConfiguration");
 
 const MAX_ANSWER_LENGTH = 160;
@@ -32,7 +33,15 @@ function resolvePrompt(question, participants) {
     });
 }
 
-function createInitialState(players, { roundCount = DEFAULT_ROUND_COUNT } = {}) {
+function describePrompt(question) {
+    return {
+        question,
+        group: question.category,
+        style: question.tags?.find((tag) => tag.startsWith("tone-")) ?? question.requiredPlayers
+    };
+}
+
+function createInitialState(players, { roundCount = DEFAULT_ROUND_COUNT, questionHistory = new Set() } = {}) {
     if (!isSupportedRoundCount(roundCount)) {
         throw new BruhWtfError("INVALID_ROUND_COUNT", "Choose 5, 7, or 10 rounds.");
     }
@@ -54,7 +63,8 @@ function createInitialState(players, { roundCount = DEFAULT_ROUND_COUNT } = {}) 
         roundParticipants: players.map(({ id, name }) => ({ id, name })),
         connectedPlayerIds: new Set(players.map(({ id }) => id)),
         roundEligiblePlayerIds: new Set(players.map(({ id }) => id)),
-        questionOrder: shuffle(eligible).slice(0, roundCount),
+        questionHistory,
+        questionOrder: selectDiverse(eligible.map(describePrompt), roundCount, { history: questionHistory }),
         currentQuestion: null,
         resolvedPrompt: null,
         submittedAnswers: new Map(),
@@ -83,6 +93,7 @@ function openRound(state, roundIndex) {
     );
     state.currentQuestion = question;
     state.resolvedPrompt = resolvePrompt(question, state.participants);
+    rememberQuestion(state.questionHistory, question.id);
     state.roundId = randomUUID();
     state.phase = "answer-submission";
     state.submittedAnswers = new Map();
@@ -308,18 +319,14 @@ function removeParticipant(state, playerId) {
     state.continueReady.delete(playerId);
 
     const currentAndPast = state.questionOrder.slice(0, state.currentRound);
-    const usedIds = new Set(currentAndPast.map(({ id }) => id));
-    const future = state.questionOrder.slice(state.currentRound)
-        .filter(({ id, requiredPlayers }) => requiredPlayers <= state.participants.length && !usedIds.has(id));
-    for (const { id } of future) usedIds.add(id);
-    const futureTarget = state.totalRounds - state.currentRound;
-    const replacements = shuffle(allQuestions.filter(({ id, requiredPlayers }) =>
-        requiredPlayers <= state.participants.length && !usedIds.has(id)
-    ));
-    while (future.length < futureTarget && replacements.length) {
-        const question = replacements.shift();
-        future.push(question);
-        usedIds.add(question.id);
+    const eligible = ({ requiredPlayers }) => requiredPlayers <= state.participants.length;
+    const future = state.questionOrder.slice(state.currentRound).filter(eligible);
+    const missing = state.totalRounds - currentAndPast.length - future.length;
+    if (missing > 0) {
+        future.push(...selectDiverse(allQuestions.filter(eligible).map(describePrompt), missing, {
+            history: state.questionHistory,
+            kept: [...currentAndPast, ...future].map(describePrompt)
+        }));
     }
     state.questionOrder = [...currentAndPast, ...future];
     state.totalRounds = state.currentRound + future.length;
