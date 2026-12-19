@@ -77,10 +77,10 @@ test("playable Anime questions match the ledger and exclude archived migration e
     );
 });
 
-test("the library selector avoids reusing the immediately preceding session when possible", () => {
+test("the library selector avoids questions previously shown in this room", () => {
     const firstSession = selectQuestions(5);
-    const secondSession = selectQuestions(5);
     const firstIds = new Set(firstSession.map(({ id }) => id));
+    const secondSession = selectQuestions(5, firstIds);
 
     assert.equal(firstSession.length, 5);
     assert.equal(secondSession.length, 5);

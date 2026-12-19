@@ -1,5 +1,6 @@
 const { randomInt, randomUUID } = require("node:crypto");
 const questionBank = require("./questionBank");
+const { rememberQuestion } = require("../questionSelection");
 
 const {
     DEFAULT_ROUND_COUNT,
@@ -15,7 +16,7 @@ class FakeAnswerError extends Error {
     }
 }
 
-function createInitialState(players, { roundCount = DEFAULT_ROUND_COUNT } = {}) {
+function createInitialState(players, { roundCount = DEFAULT_ROUND_COUNT, questionHistory = new Set() } = {}) {
     if (!isSupportedRoundCount(roundCount)) {
         throw new FakeAnswerError("INVALID_ROUND_COUNT", "Choose 5, 7, or 10 rounds.");
     }
@@ -31,6 +32,7 @@ function createInitialState(players, { roundCount = DEFAULT_ROUND_COUNT } = {}) 
         connectedPlayerIds: new Set(players.map(({ id }) => id)),
         roundEligiblePlayerIds: new Set(players.map(({ id }) => id)),
         playerRecords: new Map(players.map(({ id, name }) => [id, { id, name }])),
+        questionHistory,
         questionOrder: [],
         currentQuestion: null,
         submissions: new Map(),
@@ -53,13 +55,14 @@ function createInitialState(players, { roundCount = DEFAULT_ROUND_COUNT } = {}) 
 function start(state, selectQuestions) {
     let questionOrder;
     try {
-        questionOrder = selectQuestions(state.totalRounds);
+        questionOrder = selectQuestions(state.totalRounds, state.questionHistory);
     } catch (error) {
         if (error.code === "QUESTION_POOL_EXHAUSTED") {
             throw new FakeAnswerError(error.code, error.message);
         }
         throw error;
     }
+    rememberQuestion(state.questionHistory, questionOrder[0].id);
     return {
         ...state,
         phase: "question",
@@ -121,6 +124,7 @@ function advanceToNextRound(state) {
     state.currentRound = nextRound;
     state.roundId = randomUUID();
     state.currentQuestion = nextQuestion;
+    rememberQuestion(state.questionHistory, nextQuestion.id);
     state.roundParticipants = state.participants.map(({ id, name }) => ({ id, name }));
     state.roundEligiblePlayerIds = new Set(
         state.roundParticipants

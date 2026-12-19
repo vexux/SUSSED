@@ -2139,8 +2139,14 @@ test("Anime rematches retain the selected game and use only the Anime question b
     });
     const clients = [game.host, ...game.players];
     let roundState = game.gameState;
+    const shown = new Set();
+    const history = roomManager.getRoom(game.roomCode).questionHistoryByGame.get("fact-or-cap-anime");
 
     for (let round = 1; round <= roundState.state.totalRounds; round += 1) {
+        assert.equal(history.size, round);
+        assert.equal(shown.has(roundState.state.prompt.text), false);
+        shown.add(roundState.state.prompt.text);
+        assert.equal(Object.hasOwn(roundState.state, "questionHistory"), false);
         const resultStates = await completeSocketRound(game.host, game.players, roundState);
         assert.ok(animeQuestions.some(({ text }) => text === roundState.state.prompt.text));
         assert.equal(questions.some(({ text }) => text === roundState.state.prompt.text), false);
@@ -2225,6 +2231,8 @@ test("Anime rematches retain the selected game and use only the Anime question b
     const replay = await emitWithAck(game.host, "start-game");
     assert.equal(replay.starting, true);
     assert.equal(replay.game.gameId, "fact-or-cap-anime");
+    assert.equal(history.size, shown.size + 1);
+    assert.equal(shown.has(replay.game.state.prompt.text), false);
     assert.ok(animeQuestions.some(({ text }) => text === replay.game.state.prompt.text));
     assert.equal(questions.some(({ text }) => text === replay.game.state.prompt.text), false);
     const [newHostState, newGuestState] = await Promise.all([replayHost, replayGuest]);
