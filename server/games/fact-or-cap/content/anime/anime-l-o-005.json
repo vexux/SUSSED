@@ -1,0 +1,1267 @@
+{
+  "contentPackId": "anime-l-o-005",
+  "questions": [
+    {
+      "id": "anime-s5k-416-001",
+      "text": "The creator of Labyrinth first met his lead actor Suzuka while the cameras were already running. What scene was she there to perform for motion capture?",
+      "correctCompletion": "A live concert",
+      "sourceName": "Crunchyroll interview with Labyrinth director Shoji Kawamori",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2026/5/10/shoji-kawamori-labyrinth-anime-movie-interview",
+      "category": "labyrinth",
+      "difficulty": "medium",
+      "tags": [
+        "voice",
+        "animation",
+        "performance"
+      ]
+    },
+    {
+      "id": "anime-s5k-416-002",
+      "text": "What tiny images in Labyrinth were borrowed from real messaging apps, with permission, so the animated phone world would feel like present-day Yokohama?",
+      "correctCompletion": "Chat stickers",
+      "sourceName": "Crunchyroll interview with Labyrinth director Shoji Kawamori",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2026/5/10/shoji-kawamori-labyrinth-anime-movie-interview",
+      "category": "labyrinth",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "technology",
+        "clearance"
+      ]
+    },
+    {
+      "id": "anime-s5k-416-003",
+      "text": "Labyrinth’s director made the 3D modelers’ job harder on purpose. Rather than let them hide behind lots of shiny accessories and detail, how did he ask for the characters to look?",
+      "correctCompletion": "As simple as possible",
+      "sourceName": "Crunchyroll interview with Labyrinth director Shoji Kawamori",
+      "sourceUrl": "https://www.crunchyroll.com/news/interviews/2026/5/10/shoji-kawamori-labyrinth-anime-movie-interview",
+      "category": "labyrinth",
+      "difficulty": "easy",
+      "tags": [
+        "animation",
+        "design",
+        "modeling"
+      ]
+    },
+    {
+      "id": "anime-s5k-308-007",
+      "text": "The campers in Laid-Back Camp try to make cheap camp stoves out of soft aluminum cans. Nadeshiko gets frustrated and switches to cans made of ____.",
+      "correctCompletion": "Steel",
+      "sourceName": "Laid-Back Camp Season 3 official anime site: Episode 1",
+      "sourceUrl": "https://yurucamp.jp/third/episodes/ep01.php",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "camping",
+        "crafts",
+        "materials"
+      ]
+    },
+    {
+      "id": "anime-s5k-308-008",
+      "text": "Rin meets people camping out of their cars in Laid-Back Camp. What did she do at their unstaffed campsite that got them talking about good camping manners?",
+      "correctCompletion": "Picked up someone else’s trash",
+      "sourceName": "Laid-Back Camp Season 3 official anime site: Episode 9",
+      "sourceUrl": "https://yurucamp.jp/third/episodes/ep09.php",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "camping",
+        "etiquette",
+        "litter"
+      ]
+    },
+    {
+      "id": "anime-s5k-349-007",
+      "text": "Rin’s actor made such convincing eating noises in Laid-Back Camp that a co-star made a sound of her own. What did the sound director mistakenly blame on Rin’s actor?",
+      "correctCompletion": "A growling stomach",
+      "sourceName": "Anime! Anime!: Laid-Back Camp voice cast interview",
+      "sourceUrl": "https://s.animeanime.jp/article/2022/06/29/70476.html",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "food",
+        "sound-effects"
+      ]
+    },
+    {
+      "id": "anime-s5k-379-005",
+      "text": "The artists on Laid-Back Camp’s third opening initially gave the grass the color it would really have before spring. What color did they replace in the final footage because green simply looked better?",
+      "correctCompletion": "Brown",
+      "sourceName": "CGWORLD’s production session breakdown for Blue Lock and Laid-Back Camp openings",
+      "sourceUrl": "https://cgworld.jp/article/2510-atsuc-maxon.html",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "production",
+        "openings",
+        "color-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-490-001",
+      "text": "The group pitches its tents in Ena’s yard in Laid-Back Camp. Why is this backyard camp also an appointment for Chiaki?",
+      "correctCompletion": "She’s getting a haircut",
+      "sourceName": "Laid-Back Camp season three: official episode 2 synopsis",
+      "sourceUrl": "https://yurucamp.jp/third/episodes/ep02.php",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "camping",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-490-002",
+      "text": "In Laid-Back Camp, Chiaki tries making her own sausages again on a camping trip. What everyday packaging does she turn into a smoker?",
+      "correctCompletion": "A cardboard box",
+      "sourceName": "Laid-Back Camp season three: official episode 8 synopsis",
+      "sourceUrl": "https://yurucamp.jp/third/episodes/ep08.php",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "camping",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-490-003",
+      "text": "Ena falls asleep beside her dog on a park bench in Laid-Back Camp. A girl comes over but doesn’t wake them. What does she start doing instead?",
+      "correctCompletion": "Drawing the pair",
+      "sourceName": "Laid-Back Camp season three: official episode 10 synopsis",
+      "sourceUrl": "https://yurucamp.jp/third/episodes/ep10.php",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "camping",
+        "art"
+      ]
+    },
+    {
+      "id": "anime-s5k-535-001",
+      "text": "During voice recording for Room Camp, the cast saw a real photo standing in for the animated bus. Who from the anime crew was sitting with the characters in the picture?",
+      "correctCompletion": "The director",
+      "sourceName": "Animate Times: Room Camp cast roundtable",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1578380822&p=2",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "studio-stories",
+        "location-photography"
+      ]
+    },
+    {
+      "id": "anime-s5k-613-003",
+      "text": "Lots of anime give the main characters their own theme music. In Laid-Back Camp, the sound team gave separate themes to what instead?",
+      "correctCompletion": "The individual campsites",
+      "sourceName": "Laid-Back Camp official interview with sound director Takeshi Takadera",
+      "sourceUrl": "https://yurucamp.jp/news/special/5729",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "location-themes"
+      ]
+    },
+    {
+      "id": "anime-s5k-646-003",
+      "text": "Adult Rin works for a publisher in the Laid-Back Camp movie. The director looked for someone to interview about that job. Where did he already have a convenient contact?",
+      "correctCompletion": "The manga’s own publisher",
+      "sourceName": "Animate Times – Laid-Back Camp film opening-day cast and director talk",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1656830137",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "anime-production",
+        "location-research"
+      ]
+    },
+    {
+      "id": "anime-s5k-646-004",
+      "text": "The campers in Laid-Back Camp cook burgers that leave an unusual amount of grease. Rather than use it to cook something else, what do they make with it?",
+      "correctCompletion": "A candle",
+      "sourceName": "Animate Times – Laid-Back Camp season 3 cast interview, page 3",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1712630721&p=3",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "camping",
+        "improvised-objects"
+      ]
+    },
+    {
+      "id": "anime-s5k-717-001",
+      "text": "A Laid-Back Camp animator bought about a dozen of one snack and handed some to other people so he could watch them eat. What was he trying to draw convincingly?",
+      "correctCompletion": "Cup noodles",
+      "sourceName": "Laid-Back Camp official site: Yoshiaki Kyogoku interview",
+      "sourceUrl": "https://yurucamp.jp/news/special/6112",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "research"
+      ]
+    },
+    {
+      "id": "anime-s5k-717-002",
+      "text": "Before directing Laid-Back Camp, Yoshiaki Kyogoku says he owned just one piece of camping equipment. What did he already use to nap at the studio?",
+      "correctCompletion": "A sleeping bag",
+      "sourceName": "Laid-Back Camp official site: Yoshiaki Kyogoku interview",
+      "sourceUrl": "https://yurucamp.jp/news/special/6112",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "camping"
+      ]
+    },
+    {
+      "id": "anime-s5k-717-003",
+      "text": "Rin gets an anime-only line where she wakes Nadeshiko in Laid-Back Camp. Instead of a close-up of her face, what did the director decide to show as she said it?",
+      "correctCompletion": "A wide shot of the tent",
+      "sourceName": "Laid-Back Camp official site: Yoshiaki Kyogoku interview",
+      "sourceUrl": "https://yurucamp.jp/news/special/6112",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "cinematography"
+      ]
+    },
+    {
+      "id": "anime-s5k-791-002",
+      "text": "After seeing food photos from the Laid-Back Camp movie’s research trip, an actor joked that lunch should be just as good. What kind of boxed meal did the cast actually get?",
+      "correctCompletion": "Japanese barbecue bento",
+      "sourceName": "Anime Hack: Yumiri Hanamori and Nao Tōyama on the Laid-Back Camp film",
+      "sourceUrl": "https://anime.eiga.com/news/116393/",
+      "category": "laid-back-camp",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "recording",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-812-003",
+      "text": "Laid-Back Camp's sound crew went out to record in winter even when they didn't need the real campsite. What interfering noise did that season spare them?",
+      "correctCompletion": "Insect calls",
+      "sourceName": "Laid-Back Camp official staff interview: sound director Takeshi Takadera",
+      "sourceUrl": "https://yurucamp.jp/news/special/5729",
+      "category": "laid-back-camp",
+      "difficulty": "easy",
+      "tags": [
+        "sound",
+        "field-recording",
+        "wildlife"
+      ]
+    },
+    {
+      "id": "anime-s5k-333-007",
+      "text": "In Land of the Lustrous, Diamond’s minute-long fight with the Lunarians kept almost one animator entirely occupied. How many cuts does the 62-second sequence actually use?",
+      "correctCompletion": "One continuous shot",
+      "sourceName": "CGWORLD: Studio Orange staff interview, Orikasa on Land of the Lustrous",
+      "sourceUrl": "https://cgworld.jp/interview/201805-orange-2.html",
+      "category": "land-of-the-lustrous",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "action-staging"
+      ]
+    },
+    {
+      "id": "anime-s5k-333-008",
+      "text": "A digital hair simulator made Cinnabar’s hair look silky in Land of the Lustrous. Why did the team go back to shaping its motion by hand?",
+      "correctCompletion": "The motion was hard to control",
+      "sourceName": "CGWORLD: How Studio Orange Animated Cinnabar’s Hair",
+      "sourceUrl": "https://cgworld.jp/feature/201710-cgw231T2-houseki02.html",
+      "category": "land-of-the-lustrous",
+      "difficulty": "medium",
+      "tags": [
+        "character-animation",
+        "production-history"
+      ]
+    },
+    {
+      "id": "anime-s5k-391-003",
+      "text": "For Rutile’s hair in Land of the Lustrous, the artists hid a texture inside the 3D model based on the real mineral. What shape were those crystals?",
+      "correctCompletion": "Long needles",
+      "sourceName": "CGWORLD: Land of the Lustrous character materials, part 4",
+      "sourceUrl": "https://cgworld.jp/feature/201710-cgw231T2-houseki04.html",
+      "category": "land-of-the-lustrous",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "production",
+        "geology"
+      ]
+    },
+    {
+      "id": "anime-s5k-391-004",
+      "text": "The manga gave Morganite round highlights in Land of the Lustrous. The anime didn’t paint them on. Where did it put the invisible light that made them glow?",
+      "correctCompletion": "Floating just above their head",
+      "sourceName": "CGWORLD: Land of the Lustrous character materials, part 4",
+      "sourceUrl": "https://cgworld.jp/feature/201710-cgw231T2-houseki04.html",
+      "category": "land-of-the-lustrous",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "production",
+        "lighting"
+      ]
+    },
+    {
+      "id": "anime-s5k-580-004",
+      "text": "The creator of Land of the Lustrous drew new reference material for the anime. She laid out the school the gems live in and who sleeps where. What did she draw to show how their home fit into the larger setting?",
+      "correctCompletion": "A map of the island",
+      "sourceName": "PASH! PLUS: Katsuhiro Takei interview",
+      "sourceUrl": "https://www.pashplus.jp/anime/64365/",
+      "category": "land-of-the-lustrous",
+      "difficulty": "medium",
+      "tags": [
+        "maps",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-743-001",
+      "text": "Land of the Lustrous takes place after human society is gone. Its composer mixed Western strings with what Indonesian ensemble tradition, even though matching their pitch was tricky?",
+      "correctCompletion": "Gamelan",
+      "sourceName": "Febri: Yoshiaki Fujisawa on Land of the Lustrous",
+      "sourceUrl": "https://febri.jp/febri_talk/fujisawa_yoshiaki_3/",
+      "category": "land-of-the-lustrous",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "instruments"
+      ]
+    },
+    {
+      "id": "anime-s5k-601-001",
+      "text": "Last Exile’s character designer arrived in Tokyo for what he thought would be a week of work. When the job dragged on and he couldn’t go home, where did he live?",
+      "correctCompletion": "In an apartment above the studio",
+      "sourceName": "EDITION88: interview with Last Exile designer Range Murata",
+      "sourceUrl": "https://edition-88.com/blogs/blog/edition88-interview-murataranji01",
+      "category": "last-exile",
+      "difficulty": "medium",
+      "tags": [
+        "production-crunch",
+        "character-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-574-004",
+      "text": "A director from Hollywood agreed to help with Lazarus because he’d taken inspiration from Cowboy Bebop and Samurai Champloo. Which Keanu Reeves film series does that director make?",
+      "correctCompletion": "John Wick",
+      "sourceName": "Aniplex: Shinichiro Watanabe and Koji Kawamoto panel",
+      "sourceUrl": "https://news.aniplex.co.jp/detail.html?id=67592",
+      "category": "lazarus",
+      "difficulty": "easy",
+      "tags": [
+        "film",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-787-002",
+      "text": "Le Chevalier D’Eon’s director didn’t want a flashy transformation when Lia takes over. Besides loosening D’Eon’s hair, what small color change did he think could signal it?",
+      "correctCompletion": "A shift in lip color",
+      "sourceName": "Production I.G: Le Chevalier D’Eon director interview, part two",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/44_/s08_/000803.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "design",
+        "color",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "anime-s5k-787-003",
+      "text": "The designer of written props for Le Chevalier D’Eon deliberately broke a modern rule about capital letters. What did the period-style lettering mix together?",
+      "correctCompletion": "Uppercase and lowercase letters",
+      "sourceName": "Production I.G: Le Chevalier D’Eon prop designer toi8",
+      "sourceUrl": "https://production-ig.com/contents/works_sp/44_/s08_/000558.html",
+      "category": "le-chevalier-deon",
+      "difficulty": "medium",
+      "tags": [
+        "props",
+        "art",
+        "lettering"
+      ]
+    },
+    {
+      "id": "anime-s5k-805-001",
+      "text": "The bridge of Reinhard’s starship in Legend of the Galactic Heroes: Die Neue These wasn’t meant to look like a futuristic office. What old-fashioned surface did the designer put under the crew’s feet?",
+      "correctCompletion": "A wooden deck",
+      "sourceName": "Legend of the Galactic Heroes: Die Neue These official mecha design interview",
+      "sourceUrl": "https://gineiden-anime.com/special-interview3.html",
+      "category": "legend-of-the-galactic-heroes",
+      "difficulty": "easy",
+      "tags": [
+        "design",
+        "science-fiction",
+        "architecture"
+      ]
+    },
+    {
+      "id": "anime-s5k-805-002",
+      "text": "The composer of Legend of the Galactic Heroes: Die Neue These wanted the depth of real instruments, but a sharper focus on some melodies. What did he add to the live recordings to achieve that?",
+      "correctCompletion": "Digitally sampled instruments",
+      "sourceName": "Legend of the Galactic Heroes: Die Neue These official composer interview",
+      "sourceUrl": "https://gineiden-anime.com/special-interview5.html",
+      "category": "legend-of-the-galactic-heroes",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "recording",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-674-003",
+      "text": "Joe Hisaishi’s songs for Leviathan were made unusually early. What did the crew need to time to the finished songs, rather than fitting the songs to it?",
+      "correctCompletion": "The animation in those scenes",
+      "sourceName": "Final Weapon: Leviathan author and staff interview",
+      "sourceUrl": "https://finalweapon.net/2025/08/15/interview-leviathan-scott-westerfeld-qubic-pictures-studio-orange-netflix-anime/",
+      "category": "leviathan",
+      "difficulty": "medium",
+      "tags": [
+        "leviathan",
+        "music",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-371-004",
+      "text": "Iketeru from Life Lessons with Uramichi Oniisan can sing like a pro, but the official character profile says he can’t read one ordinary object. What stumps him?",
+      "correctCompletion": "An analog clock",
+      "sourceName": "TV Tokyo’s Life Lessons with Uramichi Oniisan character guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/uramichi/chara/",
+      "category": "life-lessons-with-uramichi-oniisan",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "character"
+      ]
+    },
+    {
+      "id": "anime-s5k-371-005",
+      "text": "One little girl on Life Lessons with Uramichi Oniisan compares the cheerful exercise host to her dad. What part of his private life does she ask him to explain?",
+      "correctCompletion": "Why he has no wife or kids",
+      "sourceName": "Crunchyroll’s official Life Lessons with Uramichi Oniisan episode 1 page",
+      "sourceUrl": "https://www.crunchyroll.com/watch/GPWUK1347/uramichi-oniisan",
+      "category": "life-lessons-with-uramichi-oniisan",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "workplace"
+      ]
+    },
+    {
+      "id": "anime-s5k-643-003",
+      "text": "Uramichi is thrilled to have a long weekend until he finds out work has already booked his time. Where is the entire children’s TV crew expected to go?",
+      "correctCompletion": "A hot-spring retreat",
+      "sourceName": "TV Tokyo – Life Lessons with Uramichi Oniisan episode guide",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/uramichi/episodes/",
+      "category": "life-lessons-with-uramichi-oniisan",
+      "difficulty": "easy",
+      "tags": [
+        "workplace-comedy",
+        "days-off"
+      ]
+    },
+    {
+      "id": "anime-s5k-766-003",
+      "text": "A stationery shop in LINE TOWN sells a pen that claims to make drawings real. Hungry or just curious, what does Connie draw in her notebook to test it?",
+      "correctCompletion": "A pizza",
+      "sourceName": "TV Tokyo: LINE TOWN episode guide, page 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/line-town/sp/episodes/index_2.html",
+      "category": "line-town",
+      "difficulty": "easy",
+      "tags": [
+        "food",
+        "magic"
+      ]
+    },
+    {
+      "id": "anime-s5k-766-004",
+      "text": "Five cyclists in LINE TOWN follow a tip about a hidden restaurant where everything tastes good. What single ingredient is the entire menu built around?",
+      "correctCompletion": "Mushrooms",
+      "sourceName": "TV Tokyo: LINE TOWN episode guide, page 2",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/line-town/sp/episodes/index_2.html",
+      "category": "line-town",
+      "difficulty": "medium",
+      "tags": [
+        "food",
+        "cycling"
+      ]
+    },
+    {
+      "id": "anime-s5k-775-004",
+      "text": "Connie borrows a fashion icon’s dress in LINE TOWN. First she tears it. What fresh problem does she create by trying to sew it back together?",
+      "correctCompletion": "The dress gets smaller",
+      "sourceName": "TV Tokyo: LINE TOWN episode archive, page five",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/anime/line-town/episodes/index_5.html",
+      "category": "line-town",
+      "difficulty": "easy",
+      "tags": [
+        "comedy",
+        "clothes",
+        "repair"
+      ]
+    },
+    {
+      "id": "anime-s5k-452-006",
+      "text": "A famous American science-fiction author was originally in charge of the story for the Japanese-American animated film Little Nemo. Who was it?",
+      "correctCompletion": "Ray Bradbury",
+      "sourceName": "Full Frontal: Tales of Anime Production, Kôji Takeuchi at Annecy",
+      "sourceUrl": "https://fullfrontal.moe/koji-takeuchi/",
+      "category": "little-nemo",
+      "difficulty": "hard",
+      "tags": [
+        "writers",
+        "film-history",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "anime-s5k-650-001",
+      "text": "Chris Columbus co-wrote Little Nemo: Adventures in Slumberland. A few years earlier, he wrote which live-action adventure about kids following an old pirate’s treasure map?",
+      "correctCompletion": "The Goonies",
+      "sourceName": "TMS Entertainment – Little Nemo official credits",
+      "sourceUrl": "https://www.tms-e.co.jp/alltitles/1980s/062301.html",
+      "category": "little-nemo",
+      "difficulty": "easy",
+      "tags": [
+        "screenwriters",
+        "film-crossovers"
+      ]
+    },
+    {
+      "id": "anime-s5k-650-002",
+      "text": "The brothers who wrote Little Nemo’s opening and closing songs also wrote a Disney song about making medicine go down. Which movie was that song for?",
+      "correctCompletion": "Mary Poppins",
+      "sourceName": "TMS Entertainment – Little Nemo official credits",
+      "sourceUrl": "https://www.tms-e.co.jp/alltitles/1980s/062301.html",
+      "category": "little-nemo",
+      "difficulty": "easy",
+      "tags": [
+        "songwriting",
+        "film-crossovers"
+      ]
+    },
+    {
+      "id": "anime-s5k-491-004",
+      "text": "Little Witch Academia: The Enchanted Parade was aiming for forty minutes. Yoh Yoshinari says the short version didn’t leave enough room for a quiet thing between lines and reactions. What did he need more of?",
+      "correctCompletion": "Pauses",
+      "sourceName": "Wave Motion Cannon: Yoh Yoshinari interview on Little Witch Academia",
+      "sourceUrl": "https://wavemotioncannon.com/2017/02/15/little-witch-academia-interviw-with-director-yoh-yoshinari/",
+      "category": "little-witch-academia",
+      "difficulty": "medium",
+      "tags": [
+        "film",
+        "editing"
+      ]
+    },
+    {
+      "id": "anime-s5k-327-007",
+      "text": "The fortress in Lonely Castle in the Mirror sits atop a towering rock far out at sea. Hara got the idea from a real landmark he saw on TV. Which country is that rock part of?",
+      "correctCompletion": "Australia",
+      "sourceName": "Cinema Art Online: Lonely Castle in the Mirror director Keiichi Hara interview",
+      "sourceUrl": "https://cinema.u-cs.jp/interview/kagaminokojo_hara-keiichi/",
+      "category": "lonely-castle-in-the-mirror",
+      "difficulty": "medium",
+      "tags": [
+        "location-inspiration",
+        "background-art"
+      ]
+    },
+    {
+      "id": "anime-s5k-327-008",
+      "text": "For the room where the kids gather by the fireplace in Lonely Castle in the Mirror, the director didn’t use photographs of castles. What kind of buildings did his reference book show instead?",
+      "correctCompletion": "Old libraries",
+      "sourceName": "Cinema Art Online: Lonely Castle in the Mirror director Keiichi Hara interview",
+      "sourceUrl": "https://cinema.u-cs.jp/interview/kagaminokojo_hara-keiichi/",
+      "category": "lonely-castle-in-the-mirror",
+      "difficulty": "medium",
+      "tags": [
+        "set-design",
+        "background-art"
+      ]
+    },
+    {
+      "id": "anime-s5k-572-003",
+      "text": "Rion’s voice actor wanted to keep the emotion going for hours in the Lonely Castle in the Mirror recording booth. What did he refuse to do until he was finished?",
+      "correctCompletion": "Sit down",
+      "sourceName": "WEB The Television: Lonely Castle in the Mirror premiere",
+      "sourceUrl": "https://thetv.jp/news/detail/1112887/",
+      "category": "lonely-castle-in-the-mirror",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "recording"
+      ]
+    },
+    {
+      "id": "anime-s5k-818-003",
+      "text": "The room that grants a wish in Lonely Castle in the Mirror got a distinctive look made for the movie. What color did the director flood the space with?",
+      "correctCompletion": "Red",
+      "sourceName": "Shochiku: Keiichi Hara’s Lonely Castle in the Mirror screening and Q&A",
+      "sourceUrl": "https://movies.shochiku.co.jp/kagaminokojo/news/221213event/",
+      "category": "lonely-castle-in-the-mirror",
+      "difficulty": "easy",
+      "tags": [
+        "color",
+        "adaptation",
+        "background"
+      ]
+    },
+    {
+      "id": "anime-s5k-277-002",
+      "text": "To score a little girl’s four-panel comic in Look Back, the director limited the composer to instruments you’d find in what kind of room?",
+      "correctCompletion": "An elementary school music room",
+      "sourceName": "MANTANWEB: Look Back composer haruka nakamura interview",
+      "sourceUrl": "https://mantan-web.jp/article/20241003dog00m200068000c.html",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "production",
+        "restrictions"
+      ]
+    },
+    {
+      "id": "anime-s5k-277-008",
+      "text": "Look Back’s theme song has a vocalist but no formal lyrics. What did the singer write in her notebook to learn the part?",
+      "correctCompletion": "The sounds she heard in the demo",
+      "sourceName": "MANTANWEB: Look Back composer haruka nakamura interview",
+      "sourceUrl": "https://mantan-web.jp/article/20241003dog00m200068000c.html",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "music",
+        "voice-recording",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-303-006",
+      "text": "In Look Back, a girl imagines her own four-panel comic with a cast. What kind of movies did the director pick those voices from to make her fantasy sound like her viewing habits?",
+      "correctCompletion": "Japanese dubs of Western movies",
+      "sourceName": "JoySauce: Kiyotaka Oshiyama on making Look Back",
+      "sourceUrl": "https://joysauce.com/kiyotaka-oshiyamas-look-back-is-the-most-striking-anime-of-the-year/",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "casting",
+        "imagination",
+        "films"
+      ]
+    },
+    {
+      "id": "anime-s5k-303-007",
+      "text": "The director of Look Back got to know Tatsuki Fujimoto’s work while designing monsters for a very different anime. Which one?",
+      "correctCompletion": "Chainsaw Man",
+      "sourceName": "Anime News Network: Kiyotaka Oshiyama on Look Back’s small crew",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-08-16/how-a-small-team-created-a-huge-hit-look-back-anime-film-director-kiyotaka-oshiyama/.212585",
+      "category": "look-back",
+      "difficulty": "easy",
+      "tags": [
+        "adaptations",
+        "production",
+        "monster-design"
+      ]
+    },
+    {
+      "id": "anime-s5k-303-008",
+      "text": "In Look Back, Fujino boasts that she can finish a manga in five minutes. In the anime’s added desk scenes, what piles up beside her and gives away how hard she’s been working?",
+      "correctCompletion": "Sketchbooks and reference drawings",
+      "sourceName": "Anime News Network: Kiyotaka Oshiyama on Look Back’s small crew",
+      "sourceUrl": "https://my.worldacg.com/interview/2024-08-16/how-a-small-team-created-a-huge-hit-look-back-anime-film-director-kiyotaka-oshiyama/.212585",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "storytelling",
+        "adaptations",
+        "drawings"
+      ]
+    },
+    {
+      "id": "anime-s5k-322-001",
+      "text": "A week before being asked to score Look Back, haruka nakamura discovered Chainsaw Man and read the volumes on hand. What kind of business had a bandmate stocked them in?",
+      "correctCompletion": "A curry shop",
+      "sourceName": "Animate Times: official Look Back talk with Kiyotaka Oshiyama and haruka nakamura",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1721630765",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "soundtrack",
+        "manga",
+        "food"
+      ]
+    },
+    {
+      "id": "anime-s5k-322-002",
+      "text": "Look Back’s composer played the music he heard in his head while watching the film. What standard thing did he say he couldn’t read?",
+      "correctCompletion": "Sheet music",
+      "sourceName": "Animate Times: official Look Back talk with Kiyotaka Oshiyama and haruka nakamura",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1721630765",
+      "category": "look-back",
+      "difficulty": "easy",
+      "tags": [
+        "soundtrack",
+        "composition",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-322-003",
+      "text": "Look Back was Miyuki Yoshida’s first anime voice role. She practiced an oddly specific one-handed trick, then used both hands anyway. What was the trick?",
+      "correctCompletion": "Turning script pages quietly",
+      "sourceName": "Animate Times: official Look Back premiere report",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1717299664",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "rehearsal",
+        "film"
+      ]
+    },
+    {
+      "id": "anime-s5k-458-002",
+      "text": "Look Back opens by moving toward Fujino’s house across rice fields and greenhouses. Instead of just zooming into a still background, how did the crew make the approach?",
+      "correctCompletion": "They animated the moving background",
+      "sourceName": "Animate Times: Look Back screening talk with animator Toshiyuki Inoue",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1720423735",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "backgrounds",
+        "camera-movement",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-602-004",
+      "text": "Look Back is about young artists sizing each other up. As a teenager, how did its creator use the age field on an illustration website to track his competition?",
+      "correctCompletion": "He listed talented artists his age",
+      "sourceName": "Cinema Today: official Look Back interview with Tatsuki Fujimoto",
+      "sourceUrl": "https://www.cinematoday.jp/news/N0143648",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "artist-rivalry",
+        "personal-inspiration"
+      ]
+    },
+    {
+      "id": "anime-s5k-602-005",
+      "text": "The creator of Look Back noticed an extra touch in the film when Fujino drops a four-panel comic outside Kyomoto’s room. How did the animators keep the floor tiles from looking identical?",
+      "correctCompletion": "They gave each a different color",
+      "sourceName": "Cinema Today: official Look Back interview with Tatsuki Fujimoto",
+      "sourceUrl": "https://www.cinematoday.jp/news/N0143648",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "background-detail",
+        "adaptation"
+      ]
+    },
+    {
+      "id": "anime-s5k-814-001",
+      "text": "A Look Back exhibition rebuilt the hallway piled with sketchbooks. Where did Oshiyama say those real sketchbooks were borrowed from?",
+      "correctCompletion": "The live-action adaptation’s set",
+      "sourceName": "Hills Life: Kiyotaka Oshiyama’s Look Back exhibition roundtable",
+      "sourceUrl": "https://hillslife.jp/culture/2026/03/14/creative-process9/",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "exhibition",
+        "adaptation",
+        "props"
+      ]
+    },
+    {
+      "id": "anime-s5k-814-002",
+      "text": "To keep a little of the manga’s inked look in Look Back, the director colored one part of the characters solid black, without shading. Which part?",
+      "correctCompletion": "Their hair",
+      "sourceName": "Hills Life: Kiyotaka Oshiyama’s Look Back exhibition roundtable",
+      "sourceUrl": "https://hillslife.jp/culture/2026/03/14/creative-process9/",
+      "category": "look-back",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "coloring",
+        "manga"
+      ]
+    },
+    {
+      "id": "anime-s5k-814-003",
+      "text": "The Look Back anime quietly gives Fujino another interest besides drawing manga. Which decorations in her room tell the audience about it?",
+      "correctCompletion": "Movie posters",
+      "sourceName": "Pen: Kiyotaka Oshiyama on the making of Look Back",
+      "sourceUrl": "https://www.pen-online.jp/article/017507.html",
+      "category": "look-back",
+      "difficulty": "easy",
+      "tags": [
+        "background",
+        "props",
+        "character"
+      ]
+    },
+    {
+      "id": "anime-s5k-694-004",
+      "text": "Honoka quits being an idol in Love Live! Her friends take her to an arcade. What kind of game gets her competitive enough to reconsider?",
+      "correctCompletion": "A dance game",
+      "sourceName": "Love Live! official worldwide season one episode guide",
+      "sourceUrl": "https://www.lovelive-anime.jp/otonokizaka/worldwide/story.php",
+      "category": "love-live",
+      "difficulty": "easy",
+      "tags": [
+        "love-live",
+        "arcade",
+        "idols"
+      ]
+    },
+    {
+      "id": "anime-s5k-694-005",
+      "text": "Kotori wants to build her confidence in Love Live! Her friends catch on when they spot a photo of her in a uniform. Where has she secretly been working?",
+      "correctCompletion": "A maid café",
+      "sourceName": "Love Live! official worldwide season one episode guide",
+      "sourceUrl": "https://www.lovelive-anime.jp/otonokizaka/worldwide/story.php",
+      "category": "love-live",
+      "difficulty": "medium",
+      "tags": [
+        "love-live",
+        "work",
+        "idols"
+      ]
+    },
+    {
+      "id": "anime-s5k-562-004",
+      "text": "Masaaki Yuasa found water hard to draw, so in Lu Over the Wall he turns it into something surprisingly simple. What shape does the water take?",
+      "correctCompletion": "Cubes",
+      "sourceName": "Animate Times / Masaaki Yuasa interview on Lu Over the Wall",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1495095334",
+      "category": "lu-over-the-wall",
+      "difficulty": "easy",
+      "tags": [
+        "animation-technique",
+        "water"
+      ]
+    },
+    {
+      "id": "anime-s5k-562-005",
+      "text": "The dinner table in Lu Over the Wall has a running joke that helps explain Kai’s quiet granddad. What kind of food keeps coming back?",
+      "correctCompletion": "Shellfish dishes",
+      "sourceName": "Animate Times / Masaaki Yuasa interview on Lu Over the Wall",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1495095334",
+      "category": "lu-over-the-wall",
+      "difficulty": "easy",
+      "tags": [
+        "running-gag",
+        "family-meals"
+      ]
+    },
+    {
+      "id": "anime-s5k-562-006",
+      "text": "Lu Over the Wall cast a singer from Sphere as the local band’s vocalist. What odd request did the director make when she recorded the music?",
+      "correctCompletion": "Sing badly on purpose",
+      "sourceName": "Animate Times / Masaaki Yuasa interview on Lu Over the Wall",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1495095334",
+      "category": "lu-over-the-wall",
+      "difficulty": "easy",
+      "tags": [
+        "voice-direction",
+        "band-music"
+      ]
+    },
+    {
+      "id": "anime-s5k-696-003",
+      "text": "Lu over the Wall has wild, springy dance scenes. The director wanted them to recapture the feeling he had watching what as a child?",
+      "correctCompletion": "Old Disney movies",
+      "sourceName": "Anime UK News: Masaaki Yuasa interview on Lu over the Wall",
+      "sourceUrl": "https://animeuknews.net/2017/10/interview-masaaki-yuasa/",
+      "category": "lu-over-the-wall",
+      "difficulty": "medium",
+      "tags": [
+        "lu-over-the-wall",
+        "dance",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-696-004",
+      "text": "Masaaki Yuasa thought drawing Lu over the Wall’s characters himself would make them look old-fashioned. He wanted another designer to give them the feel of what kind of manga?",
+      "correctCompletion": "Girls’ comics, or shōjo manga",
+      "sourceName": "GIGAZINE: Masaaki Yuasa interview on Lu over the Wall and Night Is Short",
+      "sourceUrl": "https://gigazine.net/gsc_news/en/20170417-masaaki-yuasa-interview",
+      "category": "lu-over-the-wall",
+      "difficulty": "medium",
+      "tags": [
+        "lu-over-the-wall",
+        "character-design",
+        "manga"
+      ]
+    },
+    {
+      "id": "anime-s5k-556-001",
+      "text": "At a cherry-blossom outing in Lucky Star, someone asks about the tiny prize Kagami brought home from a summer festival. It’s huge now. What was it?",
+      "correctCompletion": "A goldfish",
+      "sourceName": "Lucky Star official site / episode 15",
+      "sourceUrl": "https://www.lucky-ch.com/luckypedia/story_index.html",
+      "category": "lucky-star",
+      "difficulty": "easy",
+      "tags": [
+        "festival",
+        "pets"
+      ]
+    },
+    {
+      "id": "anime-s5k-556-002",
+      "text": "Konata and her friends try copying Miyuki’s wistful look in Lucky Star. Miyuki isn’t posing. Which broken item is making her squint at the blackboard?",
+      "correctCompletion": "Her glasses",
+      "sourceName": "Lucky Star official site / episode 7",
+      "sourceUrl": "https://www.lucky-ch.com/luckypedia/story_index.html",
+      "category": "lucky-star",
+      "difficulty": "easy",
+      "tags": [
+        "school-comedy",
+        "visual-gag"
+      ]
+    },
+    {
+      "id": "anime-s5k-288-001",
+      "text": "At a pirate treasure auction in Lupin III Part 6, Lupin ignores the more impressive objects to go after a map hidden inside what toy?",
+      "correctCompletion": "A wooden doll",
+      "sourceName": "Lupin III Part 6 official episode guide",
+      "sourceUrl": "https://www.lupin-3rd.net/part6/episode/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "treasure",
+        "objects"
+      ]
+    },
+    {
+      "id": "anime-s5k-288-003",
+      "text": "A railway buff in Lupin III Part 6 owns an old railway ticket but also built a second attraction just for himself. What’s in his garden?",
+      "correctCompletion": "A miniature railway",
+      "sourceName": "Lupin III Part 6 official episode guide",
+      "sourceUrl": "https://www.lupin-3rd.net/part6/episode/",
+      "category": "lupin-iii",
+      "difficulty": "easy",
+      "tags": [
+        "episode-canon",
+        "hobbies",
+        "transport"
+      ]
+    },
+    {
+      "id": "anime-s5k-288-005",
+      "text": "In Lupin III Part 5, a retired forger adds Picasso’s signature to a painting and a rich buyer snaps it up. Who does the forger say actually painted it?",
+      "correctCompletion": "His grandchild",
+      "sourceName": "Lupin III Part 5 official site: episode 7",
+      "sourceUrl": "https://www.lupin-3rd.net/part5/archives/story/%E3%81%9D%E3%81%AE%E5%90%8D%E3%81%AF%E3%82%A2%E3%83%AB%E3%83%99%E3%83%BC%E3%83%AB/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "episode-canon",
+        "art",
+        "family"
+      ]
+    },
+    {
+      "id": "anime-s5k-306-006",
+      "text": "To make the secret island in Lupin the IIIRD: The Immortal Bloodline feel uncanny, the director took inspiration from a novel about a scientist’s island. Which one?",
+      "correctCompletion": "The Island of Doctor Moreau",
+      "sourceName": "Animate Times: Takeshi Koike on Lupin the IIIRD: The Immortal Bloodline",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1751416708",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "films",
+        "literary-inspirations",
+        "settings"
+      ]
+    },
+    {
+      "id": "anime-s5k-306-007",
+      "text": "Lupin III’s longtime voice actor went to see the kabuki version in the audience. When the actor onstage joked that the real Lupin was there, what did the theater do to him?",
+      "correctCompletion": "Shone a spotlight on him",
+      "sourceName": "Animate Times: Kanichi Kurita on Lupin the IIIRD: The Immortal Bloodline",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1750730122",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "kabuki",
+        "audience",
+        "voice-acting"
+      ]
+    },
+    {
+      "id": "anime-s5k-306-008",
+      "text": "Kanichi Kurita had spent years retaining the original Lupin III voice. What did the director of The Woman Called Fujiko Mine ask him to stop doing?",
+      "correctCompletion": "Imitating the original actor",
+      "sourceName": "Animate Times: Kanichi Kurita on Lupin the IIIRD: The Immortal Bloodline",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1750730122",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "voice-direction",
+        "casting",
+        "adaptations"
+      ]
+    },
+    {
+      "id": "anime-s5k-341-004",
+      "text": "Lupin, Jigen and Goemon agree to stop talking shop and go for sushi. What unsuspecting extra passenger is already in the car when they get in?",
+      "correctCompletion": "A dog",
+      "sourceName": "Lupin the Third Part 4 official episode guide: Lupin’s Day Off",
+      "sourceUrl": "https://www.lupin-3rd.net/part4/story/story16.html",
+      "category": "lupin-iii",
+      "difficulty": "easy",
+      "tags": [
+        "episode-story",
+        "comic-surprise"
+      ]
+    },
+    {
+      "id": "anime-s5k-378-004",
+      "text": "In Lupin the Third Part 4, portraits of Lupin and his gang turn up at a fashion show in Milan. Which impossible artist does the appraisal credit?",
+      "correctCompletion": "Leonardo da Vinci",
+      "sourceName": "Official Lupin the Third Part 4 episode 18 page",
+      "sourceUrl": "https://www.lupin-3rd.net/part4/sp/story/story18.html",
+      "category": "lupin-iii",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "art",
+        "mystery"
+      ]
+    },
+    {
+      "id": "anime-s5k-378-005",
+      "text": "Lupin and his gang get an unscheduled holiday on a sleepy island in Lupin the Third Part 6. What breaks and leaves them with time to kill?",
+      "correctCompletion": "The bridge off the island",
+      "sourceName": "Official Lupin the Third Part 6 episode archive",
+      "sourceUrl": "https://www.lupin-3rd.net/part6/episode/",
+      "category": "lupin-iii",
+      "difficulty": "easy",
+      "tags": [
+        "story",
+        "comedy",
+        "setting"
+      ]
+    },
+    {
+      "id": "anime-s5k-385-005",
+      "text": "The director of Lupin the IIIRD: The Immortal Bloodline thought Goemon looked too cautious with a parachute. Footage of which extreme sport gave him another idea?",
+      "correctCompletion": "Wingsuit flying",
+      "sourceName": "Febri interview: Takeshi Koike on Lupin the IIIRD, part 2",
+      "sourceUrl": "https://febri.jp/topics/lupin-the-3rd-the-movie_2/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "production",
+        "influence",
+        "scene"
+      ]
+    },
+    {
+      "id": "anime-s5k-404-003",
+      "text": "In an early Lupin III chase, Lupin drives straight through somebody’s house. According to an animator, who’s the family sitting there eating their dinner?",
+      "correctCompletion": "Hayao Miyazaki’s family",
+      "sourceName": "Full Frontal interview with animator Toshiyuki Honda",
+      "sourceUrl": "https://fullfrontal.moe/interview-toshiyuki-honda/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "cameo",
+        "comedy"
+      ]
+    },
+    {
+      "id": "anime-s5k-419-001",
+      "text": "Fujiko and Rebecca both ask Lupin to the same couples-only auction. The prize isn’t jewelry. What are they bidding on to make any couple who shares it fall in love?",
+      "correctCompletion": "A bottle of wine",
+      "sourceName": "Lupin III Part 4 official episode 10 synopsis",
+      "sourceUrl": "https://www.lupin-3rd.net/part4/story/story10.html",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "plot",
+        "auction",
+        "romance"
+      ]
+    },
+    {
+      "id": "anime-s5k-419-002",
+      "text": "In Lupin III Part 6, Goemon’s intense expression makes him a muse. Instead of training for a duel, what kind of event does he have to learn to model for?",
+      "correctCompletion": "A fashion show",
+      "sourceName": "Lupin III Part 6 official episode archive",
+      "sourceUrl": "https://lupin-3rd.net/part6/episode/",
+      "category": "lupin-iii",
+      "difficulty": "easy",
+      "tags": [
+        "plot",
+        "fashion",
+        "career"
+      ]
+    },
+    {
+      "id": "anime-s5k-457-001",
+      "text": "The future director of Lupin Zero used to insist that the original series got Lupin right. What made him realize casual viewers pictured the thief in a red jacket instead?",
+      "correctCompletion": "A Lupin coloring book",
+      "sourceName": "Animate Times: LUPIN ZERO director Daisuke Sakō and writer Ichirō Ōkouchi interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1671684214",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "costumes",
+        "animation-fandom",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "anime-s5k-457-002",
+      "text": "A character brief for the Koike Lupin films compared Fujiko to a cat. What kind of landscape did the screenwriter choose as a motif for her story?",
+      "correctCompletion": "A sandy landscape",
+      "sourceName": "Animate Times: Yūya Takahashi on the Koike Lupin film series, page 2",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1749777080&p=2",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "screenwriting",
+        "animals"
+      ]
+    },
+    {
+      "id": "anime-s5k-590-004",
+      "text": "Lupin’s face was fairly straightforward for the artists to make in 3D. Which member of the Lupin III: The First cast took the director more effort and a lot of second opinions to get right?",
+      "correctCompletion": "Fujiko Mine",
+      "sourceName": "Eiga.com: Takashi Yamazaki on Lupin III: The First",
+      "sourceUrl": "https://eiga.com/movie/90609/interview/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "character-design",
+        "animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-594-004",
+      "text": "To catch the rhythm of Jigen’s dialogue in Lupin Zero, his actor went to a musician he knew for lessons. What kind of music did he study to prepare for the role?",
+      "correctCompletion": "Jazz",
+      "sourceName": "Animate Times: Lupin Zero lead actor interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1671608676&p=2",
+      "category": "lupin-iii",
+      "difficulty": "easy",
+      "tags": [
+        "voice-acting",
+        "music"
+      ]
+    },
+    {
+      "id": "anime-s5k-594-005",
+      "text": "The Lupin Zero cast got away with a lot of improvised lines. According to Jigen’s actor, what could they actually look at while judging whether a new line would fit?",
+      "correctCompletion": "Mostly finished animation",
+      "sourceName": "Animate Times: Lupin Zero lead actor interview",
+      "sourceUrl": "https://www.animatetimes.com/news/details.php?id=1671608676&p=2",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "voice-acting",
+        "production"
+      ]
+    },
+    {
+      "id": "anime-s5k-622-005",
+      "text": "Yasuo takes up the Lupin name in Lupin III: Green vs Red. Before he steals the thing that sends him down that path, what kind of restaurant is he working at?",
+      "correctCompletion": "A ramen shop",
+      "sourceName": "TMS Entertainment: Lupin III Green vs Red",
+      "sourceUrl": "https://www.tms-e.co.jp/alltitles/lupin/010405.html",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "secret-identities",
+        "food",
+        "work"
+      ]
+    },
+    {
+      "id": "anime-s5k-650-003",
+      "text": "Lupin III: The First didn’t give its Japanese premiere the usual red-carpet treatment. What color was the carpet instead?",
+      "correctCompletion": "Yellow",
+      "sourceName": "GKIDS – Lupin III: The First home-video feature guide",
+      "sourceUrl": "https://gkids.com/2021/01/28/gkids-unboxed-lupin-iii-the-first/",
+      "category": "lupin-iii",
+      "difficulty": "easy",
+      "tags": [
+        "film-premieres",
+        "publicity"
+      ]
+    },
+    {
+      "id": "anime-s5k-650-004",
+      "text": "Lupin III: The First used a recording method the director called prescoring. What did the actors get to record before the CG animation was made?",
+      "correctCompletion": "Their dialogue",
+      "sourceName": "Fiat magazine CIAO! – Takashi Yamazaki interview, part 2",
+      "sourceUrl": "https://www.fiat-jp.com/ciao/lupin-the-first-interview-vol2/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "voice-recording",
+        "cg-animation"
+      ]
+    },
+    {
+      "id": "anime-s5k-732-001",
+      "text": "To check whether his thief still looked like himself in Lupin III: The First, Takashi Yamazaki brought in people who didn’t normally work on the new 3D model. Whose eyes did he want on it?",
+      "correctCompletion": "Animators from earlier Lupin projects",
+      "sourceName": "Slashfilm: Takashi Yamazaki on Lupin III: The First",
+      "sourceUrl": "https://www.slashfilm.com/577250/lupin-iii-the-first-takashi-yamazaki-interview/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "animation",
+        "design"
+      ]
+    },
+    {
+      "id": "anime-s5k-732-002",
+      "text": "Before he made Lupin III: The First, Takashi Yamazaki had looked to Hollywood for the kind of movie he wanted to make. Which older Lupin movie convinced him Japanese animation could reach that level?",
+      "correctCompletion": "The Castle of Cagliostro",
+      "sourceName": "Slashfilm: Takashi Yamazaki on Lupin III: The First",
+      "sourceUrl": "https://www.slashfilm.com/577250/lupin-iii-the-first-takashi-yamazaki-interview/",
+      "category": "lupin-iii",
+      "difficulty": "medium",
+      "tags": [
+        "films",
+        "influences"
+      ]
+    },
+    {
+      "id": "anime-s5k-809-001",
+      "text": "Lupin III Part 5’s writer was used to being told his scripts wouldn’t fit a half-hour slot. When he watched episode one, what action had the director found time to add instead of cut?",
+      "correctCompletion": "More car chasing",
+      "sourceName": "Lupin III Part 5 official site: director, producer and writer interview",
+      "sourceUrl": "https://www.lupin-3rd.net/part5/special-1/",
+      "category": "lupin-iii",
+      "difficulty": "easy",
+      "tags": [
+        "action",
+        "adaptation",
+        "editing"
+      ]
+    }
+  ]
+}
